@@ -14,12 +14,12 @@
 Constellation Churches Database is the largest open-source database of US churches, built to help
 people get out of unhealthy churches and into great ones.
 
-The published set holds 229,954 records, with active work to get as close as
+The published set holds 230,103 records, with active work to get as close as
 possible to the country's roughly 450,000 churches. Records are sourced from government records,
 denominational listings, and mapping datasets, assembled with a custom pipeline, and published
 only when two different kinds of source vouch that the church exists.
 
-Up to 100,000 records will carry data extracted to our custom [90-field extraction schema](https://www.constellation.church/data), suitable for building search applications or filtering the data for research.
+171,252 records also carry data extracted to our custom [90-field extraction schema](https://www.constellation.church/data), suitable for building search applications or filtering the data for research. The target is 100,000.
 
 This database was assembled over hundreds of hours of human work at a five-figure cost. Agentic
 development made a monumental amount of that work possible, but it was built with blood, sweat,
@@ -49,10 +49,24 @@ Poke around. Everything here is meant to be opened, read, and built on.
   page, website and social pages) and its public advisories. `name` is spelled exactly as the
   church's source record spells it (`POLO COMMUNITY CHURCH INC`); `displayName` is ours, the
   name we publish it under (`Polo Community Church`), and changes when our naming rules do.
+- **Read its profile.** A church with extracted data has it under `profile`, by category
+  (`visit`, `beliefs`, `leadership`, …). Each field holds its `value`, its `badge`
+  (how reliable the field is: `published`, `beta` or `alpha`) and its `evidence`: the
+  church's own words, the page they are on, and the date we read it. `profile.about.name` is the
+  name the church's own website gives it, which the site shows in place of `displayName`. A
+  church with none has `"profile": null`, and a field we could not find is left out: absence
+  isn't a no.
 - **Grab it all at once.** `churches.parquet` / `churches.csv` are the same churches in one
   file each, built from the JSON, with `retired-identifiers.parquet` / `.csv` beside them.
   They are attached to the GitHub release of the same date and to `latest`, not committed.
   Identifiers and ZIP codes are text; do not let a spreadsheet convert them.
+- **Dig into the profiles.** `church_profiles.parquet` / `.csv` hold the same profiles flat,
+  one row per church: per field its value (text; JSON for a list or a structure) and
+  `<field>_badge`. `enriched_name` is `profile.about.name`, renamed so it never reads as the
+  source record's `name`. Phone numbers, emails and the names of anyone but the lead pastor are never
+  included. The [fields dictionary](https://www.constellation.church/data) explains every field.
+- **Check our work.** `citations.parquet` / `.csv` hold one row per piece of evidence behind
+  a profile field: church, field, quote, path, date read and basis. The quotes are the churches' own words, copyright theirs, included to substantiate each fact.
 - **Cite a date.** Each release is the commit tagged with its date, so a paper can point at
   exactly the data it used.
 - **Tell us what's wrong.** Data corrections, thoughts, and offers to help grow the database all
@@ -77,9 +91,10 @@ of this project.
 
 ## This release
 
-Last updated with release 2026-10-27.
+Last updated with release 2026-11-30.
 
 | | |
 | --- | ---: |
-| Churches | 229,954 |
+| Churches | 230,103 |
+| Churches with extracted profile data | 171,252 |
 | Retired identifiers | 1,514 |
