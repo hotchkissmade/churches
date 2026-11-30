@@ -27,11 +27,105 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "mass",
+            "language": "es",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "mass",
+            "language": "vi",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "SUNDAYS:8:00AM ENGLISH",
+            "path": "/about.html",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "9:30AM SPANISH",
+            "path": "/about.html",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "11:00AM VIETAMESE",
+            "path": "/about.html",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "133 Golden Gate Ave",
+            "city": "San Francisco",
+            "state": "CA",
+            "zip": "94102",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "133 Golden Gate Ave\nSan Francisco, CA 94102",
+            "path": "/about.html",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Catholic",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Roman Catholic community",
+            "path": "/about.html",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "catholic"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Roman Catholic community",
+            "path": "/about.html",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +137,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +161,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +204,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -147,12 +241,12 @@
       "ritesOffered": {
         "value": [
           "baptism",
-          "confirmation",
           "communion",
+          "confirmation",
           "reconciliation",
           "anointing_of_sick",
-          "holy_orders",
-          "marriage"
+          "marriage",
+          "holy_orders"
         ],
         "badge": "beta",
         "evidence": [
@@ -166,7 +260,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,13 +272,32 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
             "path": "https://www.vatican.va/archive/ENG0015/__P7O.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "friday"
+            ],
+            "frequency": "by_appointment"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "CONFESSION: FRIDAY'S BY APPOINTMENT",
+            "path": "/about.html",
+            "read": "2026-08-19",
+            "basis": "stated"
           }
         ]
       }
@@ -208,13 +321,93 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. Boniface Parish",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We, the people of St. Boniface Parish",
+            "path": "/about.html",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "to proclaim the liberating message and to practice the values of the Gospel of Jesus Christ, with a preferential option to serve the economically poor and marginalized of our community",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "we are committed to proclaim the liberating message and to practice the values of the Gospel of Jesus Christ, with a preferential option to serve the economically poor and marginalized",
+            "path": "/about.html",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a culturally diverse and inclusive Roman Catholic community deeply rooted in the Franciscan Tradition, who seek a place of beauty, hope and refuge. An Oasis in the Tenderloin",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "a culturally diverse and inclusive Roman Catholic community deeply rooted in the Franciscan Tradition, who seek a place of beauty, hope and refuge. An Oasis in the Tenderloin",
+            "path": "/about.html",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "religious_order",
+            "name": "Franciscan Tradition"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "deeply rooted in the Franciscan Tradition",
+            "path": "/about.html",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "peace",
+          "faith",
+          "justice",
+          "reconciliation",
+          "integrity of creation",
+          "preferential option to serve the economically poor and marginalized"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "promote peace, faith, justice, reconciliation and the integrity of creation among all of our brothers and sisters",
+            "path": "/about.html",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "with a preferential option to serve the economically poor and marginalized of our community",
+            "path": "/about.html",
+            "read": "2026-08-19",
+            "basis": "stated"
           }
         ]
       }

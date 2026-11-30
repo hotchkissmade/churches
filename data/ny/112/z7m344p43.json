@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -36,6 +36,13 @@
             "time": "14:30",
             "kind": "main_worship",
             "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "14:30",
+            "kind": "main_worship",
+            "language": "ind",
             "seasonal": false
           }
         ],
@@ -54,12 +61,6 @@
             "basis": "stated"
           },
           {
-            "quote": "Every Sunday at 2:30 PM (EST",
-            "path": "/worship.php",
-            "read": "2026-10-21",
-            "basis": "stated"
-          },
-          {
             "quote": "Sunday Worship — 2:30 PM (EST",
             "path": "/events.php",
             "read": "2026-10-21",
@@ -74,6 +75,12 @@
           {
             "quote": "Sunday Worship — 2:30 PM (EST",
             "path": "/sermons.php",
+            "read": "2026-10-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "Every Sunday at 2:30 PM (EST) — in the HKBP liturgical tradition",
+            "path": "/worship.php",
             "read": "2026-10-21",
             "basis": "stated"
           }
@@ -99,27 +106,10 @@
           }
         ]
       },
-      "firstVisit": {
-        "value": {
-          "steps": [
-            "Arrive 5-10 minutes early",
-            "Enter from Seabury Street",
-            "Look for signage at the gate and in front of the door"
-          ]
-        },
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Please enter from Seabury Street, where you can see our signage at the gate and in front of the door",
-            "path": "/visit.php",
-            "read": "2026-10-21",
-            "basis": "stated"
-          }
-        ]
-      },
       "worshipStyle": {
         "value": [
-          "liturgical"
+          "liturgical",
+          "traditional"
         ],
         "badge": "published",
         "evidence": [
@@ -130,21 +120,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Our service follows the traditional HKBP liturgical order",
-            "path": "/worship.php",
-            "read": "2026-10-21",
-            "basis": "stated"
-          }
-        ]
-      },
-      "musicStyle": {
-        "value": [
-          "hymns"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Hymn / Bernyanyi\nCongregational singing",
+            "quote": "Our service follows the traditional HKBP liturgical order — a structured, Christ-centered service rooted in the Lutheran Protestant tradition",
             "path": "/worship.php",
             "read": "2026-10-21",
             "basis": "stated"
@@ -156,7 +132,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Our worship service typically lasts about 1.5 hours",
+            "quote": "Our worship service typically lasts about 1.5 hours (2:30 – 4 PM EST",
             "path": "/visit.php",
             "read": "2026-10-21",
             "basis": "stated"
@@ -219,31 +195,77 @@
         ]
       }
     },
-    "ministries": {
-      "adultEducation": {
+    "family": {
+      "children": {
         "value": [
           {
-            "name": "Monthly Bible Study",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
+            "name": "Sunday School",
             "meets": [
               {
                 "days": [
-                  "friday"
+                  "sunday"
                 ],
-                "frequency": "monthly"
+                "frequency": "weekly",
+                "note": "Classes run every Sunday before the main worship service."
               }
-            ],
-            "kind": "bible_study"
+            ]
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
+            "quote": "Our Sunday School ministers to the children of our congregation … Classes run every Sunday before the main worship service",
+            "path": "/ministries.php",
+            "read": "2026-10-21",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
             "quote": "Monthly Bible Study Part-9",
-            "path": "/",
+            "path": "/events.php",
+            "read": "2026-10-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "women": {
+        "value": [
+          {
+            "name": "Women's Fellowship"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Women's Fellowship",
+            "path": "/ministries.php",
+            "read": "2026-10-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men's Fellowship"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Men's Fellowship … Coming Soon",
+            "path": "/ministries.php",
             "read": "2026-10-21",
             "basis": "stated"
           }
@@ -309,7 +331,7 @@
             "basis": "stated"
           },
           {
-            "quote": "traditional Lutheran liturgy",
+            "quote": "Our services blend traditional Lutheran liturgy with contemporary elements",
             "path": "/visit.php",
             "read": "2026-10-21",
             "basis": "stated"
@@ -396,7 +418,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "We celebrate Holy Communion once a month",
+            "quote": "We celebrate Holy Communion once a month, in addition to special services such as Easter and Christmas",
             "path": "/worship.php",
             "read": "2026-10-21",
             "basis": "stated"
@@ -462,25 +484,25 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "[name]\nJanuary 2025 – present",
+            "quote": "[name]",
             "path": "/about.php",
             "read": "2026-10-21",
             "basis": "stated"
           },
           {
-            "quote": "[name], [name] Candidate\nJanuary 2025 – present",
+            "quote": "[name]",
             "path": "/about.php",
             "read": "2026-10-21",
             "basis": "stated"
           },
           {
-            "quote": "[name], [name] Candidate\nJanuary 2025 – present",
+            "quote": "[name]",
             "path": "/about.php",
             "read": "2026-10-21",
             "basis": "stated"
           },
           {
-            "quote": "[name]\nJanuary 2025 – present",
+            "quote": "[name]",
             "path": "/about.php",
             "read": "2026-10-21",
             "basis": "stated"
@@ -498,23 +520,6 @@
             "basis": "stated"
           }
         ]
-      },
-      "polity": {
-        "value": {
-          "polity": "congregational",
-          "bodies": [
-            "elders"
-          ]
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "every decision is made by our own Congregational Meeting",
-            "path": "/about.php",
-            "read": "2026-10-21",
-            "basis": "stated"
-          }
-        ]
       }
     },
     "about": {
@@ -524,18 +529,6 @@
         "evidence": [
           {
             "quote": "HKBP Panondang",
-            "path": "/",
-            "read": "2026-10-21",
-            "basis": "stated"
-          }
-        ]
-      },
-      "mission": {
-        "value": "to be a light in this city and to one another.",
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Our name Panondang — meaning \"light\" in Batak — reflects our calling to be a light in this city and to one another",
             "path": "/",
             "read": "2026-10-21",
             "basis": "stated"
@@ -613,7 +606,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Education: Preparing our young people — Sunday School, Youth, and Young Adults — to grow with steadfast faith",
+            "quote": "Education: Preparing our young people — Sunday School, Youth, and Young Adults",
             "path": "/about.php",
             "read": "2026-10-21",
             "basis": "stated"
@@ -652,7 +645,7 @@
       },
       "onlineGiving": {
         "value": {
-          "platform": "paypal",
+          "platform": "zelle",
           "methods": [
             "online"
           ]
@@ -660,7 +653,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "PayPal\n\nThe online donation feature is currently in the testing phase",
+            "quote": "Zelle\n\nThe online donation feature is currently in the testing phase",
             "path": "/give.php",
             "read": "2026-10-21",
             "basis": "stated"

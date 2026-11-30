@@ -31,11 +31,141 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:45",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "17:30",
+            "kind": "youth",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Adult Sunday School at 9:30 AM",
+            "path": "/",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Worship Time 10:45 AM",
+            "path": "/",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "SAUMC Kids and Students Sunday School at 10:45 AM",
+            "path": "/",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Youth Group\n5:30PM",
+            "path": "/",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube",
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Join us in person for worship or online via live stream:\n\nFacebook YouTube",
+            "path": "/",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Adult Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Adult Sunday School at 9:30 AM",
+            "path": "/",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "click HERE"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Register your attendance and submit your prayer requests by clicking HERE",
+            "path": "/",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Methodist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "As a United Methodist Church, we’re part of a global connection",
+            "path": "/about",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -47,7 +177,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
@@ -112,7 +242,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
@@ -124,17 +254,118 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Kristin Warthen",
+          "title": "Senior Pastor",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev Kristin Warthen\nSenior Pastor",
+            "path": "/media",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "polity": {
+        "value": {
+          "polity": "connectional"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "As a United Methodist Church, we’re part of a global connection",
+            "path": "/about",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "selfDescription": {
+        "value": "St. Andrew’s is a diverse, welcoming congregation where people of all backgrounds and life stages can belong and find purpose.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Andrew’s is a diverse, welcoming congregation where people of all backgrounds and\nlife stages can belong and find purpose",
+            "path": "/about",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "In the mid-1980s, members of the United Methodist Church began worshiping at Atherton Elementary School in 1987. In 1991, the church established permanent roots on six acres along Green Oaks Boulevard.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "That calling led to the first worship gatherings\nof what would become St. Andrew’s, held at Atherton Elementary School in 1987.\n\nA few years later, in 1991, we put down permanent roots on six acres along Green Oaks\nBoulevard",
+            "path": "/about",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1987,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "That calling led to the first worship gatherings\nof what would become St. Andrew’s, held at Atherton Elementary School in 1987",
+            "path": "/about",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "United Methodist Church"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "As a United Methodist Church, we’re part of a global connection",
+            "path": "/about",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "love boldly",
+          "serve joyfully",
+          "live courageously"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "we are a people called to love boldly, serve\njoyfully, and live courageously",
+            "path": "/about",
+            "read": "2026-08-17",
+            "basis": "stated"
           }
         ]
       }

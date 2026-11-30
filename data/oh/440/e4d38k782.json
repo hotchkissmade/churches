@@ -24,11 +24,170 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:15",
+            "kind": "divine_service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "divine_service",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Please visit us on Sundays at 10:15am for Worship",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Please visit us on Sundays at 10:15am for Worship",
+            "path": "/about-us",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "our Sunday Divine Service will begin at 9:00am for the summer months (June, July, and August",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a confessional, liturgical congregation",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are a confessional, liturgical congregation",
+            "path": "/about-us",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "a more formal and liturgical form of worship can sometimes be challenging for visitors",
+            "path": "/worship",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "provide a bulletin with page numbers to the appropriate place in the red hymnal (The Lutheran Hymnal",
+            "path": "/worship",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Doughnut Sundays",
+            "when": "Second Sunday of every month"
+          },
+          {
+            "kind": "community",
+            "name": "Potluck Sundays",
+            "when": "Fifth Sunday of every month"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Doughnut Sundays\n\nSecond Sunday of every month",
+            "path": "/news-1",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Potluck Sundays\n\nFifth Sunday of every month",
+            "path": "/news-1",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a confessional, liturgical congregation of the Lutheran Church - Missouri Synod",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are a confessional, liturgical congregation of the Lutheran Church - Missouri Synod",
+            "path": "/about-us",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a confessional, liturgical congregation of the Lutheran Church - Missouri Synod",
+            "path": "/about-us",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "A confessional, liturgical congregation that celebrates the joy of Christ crucified for the forgiveness of sins delivered in His Word and Sacraments.",
+          "path": "/"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Please come and share in the joy of Christ crucified for the forgiveness of sins delivered in His Word and Sacraments",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -40,7 +199,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -52,13 +211,16 @@
       },
       "creeds": {
         "value": [
-          "apostles_creed",
-          "nicene_creed",
-          "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "we are fully committed to the Holy Scriptures, the Book of Concord",
+            "path": "/worship",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -93,10 +255,36 @@
           }
         ]
       },
-      "communionAccess": {
-        "value": "closed",
+      "ritesOffered": {
+        "value": [
+          "communion"
+        ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "We celebrate Holy Communion every 1st, 3rd, and 5th Sunday",
+            "path": "/about-us",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "communionAccess": {
+        "value": "closed",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "This is the historic and Biblical practice of closed communion",
+            "path": "/about-us",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Here at Bethany we practice closed communion",
+            "path": "/worship",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -107,17 +295,98 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Garrett Buvinghausen",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Garrett Buvinghausen was installed as sole pastor at Bethany on October 28th, 2023",
+            "path": "/about-us",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2023,
+          "education": [
+            "B.A. from Southwestern University",
+            "M.A. in Youth Ministry from Huntington University, IN",
+            "May 2019 graduate of Concordia Theological Seminary, Fort Wayne, IN"
+          ],
+          "summary": "Rev. Garrett Buvinghausen was installed as sole pastor on October 28th, 2023."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Garrett Buvinghausen was installed as sole pastor at Bethany on October 28th, 2023",
+            "path": "/about-us",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "selfDescription": {
+        "value": "We are a confessional, liturgical congregation of the Lutheran Church - Missouri Synod in the beautiful and historic village of Wellington, Ohio.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a confessional, liturgical congregation of the Lutheran Church - Missouri Synod in the beautiful and historic village of Wellington, Ohio",
+            "path": "/about-us",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Lutheran Church - Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are a confessional, liturgical congregation of the Lutheran Church - Missouri Synod",
+            "path": "/about-us",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "confessional",
+          "liturgical"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a confessional, liturgical congregation of the Lutheran Church - Missouri Synod",
+            "path": "/about-us",
+            "read": "2026-06-14",
+            "basis": "stated"
           }
         ]
       }

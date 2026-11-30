@@ -31,11 +31,191 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday Worship at 10:00am",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube",
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "on FACEBOOK LIVE at 10:00 a.m. or on YouTube",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School is held during worship every Sunday",
+            "path": "/grow/kids-activities",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "marriageFamily": {
+        "value": [
+          {
+            "name": "Children, Youth [name] Family Ministries",
+            "ages": {
+              "min": "child",
+              "max": "youth"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "[name], Directors of Children, Youth [name] Family Ministries",
+            "path": "/who-we-are/ministers-and-staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "women": {
+        "value": [
+          {
+            "name": "Mary Meets"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Mary Meets: Randomly as announced",
+            "path": "/grow/united-methodist-women",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "name": "Sanctuary Choir",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              },
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "choir"
+          },
+          {
+            "name": "Music Ministry",
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Sanctuary Choir rehearses Wednesdays at 7:00 pm [name] Sundays at 9:00 am … Any questions, reach out to our Music Director, [name]",
+            "path": "/worship-sunday-mornings/sanctuary-choir",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Director of Music Ministry",
+            "path": "/who-we-are/ministers-and-staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Methodist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "As Methodists, we believe in nurturing the whole person",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are … United Methodists",
+            "path": "/who-we-are",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in the Holy Trinity (Creator, Redeemer, and Holy Spirit), that all people are created in God's image, and that grace is everywhere. They view salvation as an ongoing, lifelong process of growing in love for God, neighbor, and self.",
+          "path": "/who-we-are"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are … Christians and believe that God is the Holy Trinity … We believe that grace, God’s generous love for us, is present everywhere",
+            "path": "/who-we-are",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -47,8 +227,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "believe that God is the Holy Trinity, God in three persons yet united in one",
+            "path": "/who-we-are",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
             "path": "https://www.umc.org/en/content/articles-of-religion",
@@ -112,7 +298,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
@@ -121,20 +307,179 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "communionFrequency": {
+        "value": "monthly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We celebrate the sacrament of Holy Communion* on the first Sunday of the month",
+            "path": "/worship-sunday-mornings/what-to-expect",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Eun-Hye Choi",
+          "title": "Rev. Dr.",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Dr. Eun-Hye Choi, Senior Pastor",
+            "path": "/who-we-are/ministers-and-staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "Dr."
+          ],
+          "summary": "Senior Pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Dr. Eun-Hye Choi, Senior Pastor",
+            "path": "/who-we-are/ministers-and-staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "children"
+          },
+          {
+            "role": "children"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "business_finance"
+          },
+          {
+            "role": "business_finance"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name], Directors of Children, Youth [name] Family Ministries",
+            "path": "/who-we-are/ministers-and-staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Directors of Children, Youth [name] Family Ministries",
+            "path": "/who-we-are/ministers-and-staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Director of Music Ministry",
+            "path": "/who-we-are/ministers-and-staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Administrative Assistant",
+            "path": "/who-we-are/ministers-and-staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Financial Secretary",
+            "path": "/who-we-are/ministers-and-staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Treasurer",
+            "path": "/who-we-are/ministers-and-staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "selfDescription": {
+        "value": "We are committed to ministry with the global family of God. We seek new and creative ways to nurture families, especially children and youth.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "At Glenview United Methodist Church, we are committed to ministry with the global family of God. We seek new and creative ways to nurture families",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "nurturing the whole person: body, mind, and spirit",
+          "outreach and mission"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "As Methodists, we believe in nurturing the whole person: body, mind, and spirit. We are passionate about outreach and mission",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "As Methodists, we believe in nurturing the whole person: body, mind, and spirit. We are passionate about outreach and mission",
+            "path": "/who-we-are/hello-and-welcome",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "on YouTube, anytime after 12:00 for the recorded service",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
           }
         ]
       }

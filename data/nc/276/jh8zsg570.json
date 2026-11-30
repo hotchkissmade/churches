@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -74,12 +74,6 @@
           },
           {
             "quote": "Worship: 9:15 am Newpath Kids: Sign-In 9:00-9:15am",
-            "path": "/nextsteps",
-            "read": "2026-08-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "Worship: 9:15 am Newpath Kids: Sign-In 9:00-9:15am",
             "path": "/the-abiding-challenge-1",
             "read": "2026-08-07",
             "basis": "stated"
@@ -92,25 +86,19 @@
           },
           {
             "quote": "Worship: 9:15 am Newpath Kids: Sign-In 9:00-9:15am",
-            "path": "/sermons",
+            "path": "/nextsteps",
             "read": "2026-08-07",
             "basis": "stated"
           },
           {
             "quote": "Worship: 9:15 am Newpath Kids: Sign-In 9:00-9:15am",
-            "path": "/event-request",
+            "path": "/sermons",
             "read": "2026-08-07",
             "basis": "stated"
           },
           {
             "quote": "Durham Service 11:00 am",
             "path": "/",
-            "read": "2026-08-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "Newpath Durham 922 Ninth St Durham, NC 27705\n\nWorship: 11:00 am",
-            "path": "/nextsteps",
             "read": "2026-08-07",
             "basis": "stated"
           },
@@ -128,7 +116,7 @@
           },
           {
             "quote": "Newpath Durham 922 Ninth St Durham, NC 27705\n\nWorship: 11:00 am",
-            "path": "/event-request",
+            "path": "/nextsteps",
             "read": "2026-08-07",
             "basis": "stated"
           }
@@ -163,6 +151,12 @@
           {
             "quote": "Newpath Durham\n\n922 Ninth St, Durham NC 27705",
             "path": "/welcome",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Newpath Durham 922 Ninth St Durham, NC 27705",
+            "path": "/events",
             "read": "2026-08-07",
             "basis": "stated"
           },
@@ -205,12 +199,6 @@
           {
             "quote": "Raleigh Mailing Address PO Box 90984 Raleigh, NC 27676",
             "path": "/event-request",
-            "read": "2026-08-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "Raleigh Mailing Address PO Box 90984 Raleigh, NC 27676",
-            "path": "/events",
             "read": "2026-08-07",
             "basis": "stated"
           }
@@ -320,15 +308,15 @@
       "firstVisit": {
         "value": {
           "steps": [
-            "Visit the Welcome area on Sunday Mornings",
-            "Talk with staff at the Welcome area"
+            "welcoming and inviting environment",
+            "casual dress"
           ]
         },
         "badge": "published",
         "evidence": [
           {
-            "quote": "On Sunday Mornings look for our Welcome sign. At our Welcome area you can talk with us",
-            "path": "/nextsteps",
+            "quote": "From the moment you walk into our buildings on Sunday morning, the environment is welcoming and inviting. Our dress is casual",
+            "path": "/welcome",
             "read": "2026-08-07",
             "basis": "stated"
           }
@@ -368,7 +356,16 @@
       "children": {
         "value": [
           {
-            "name": "Newpath Kids"
+            "name": "Newpath Kids",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ]
           }
         ],
         "badge": "alpha",
@@ -421,10 +418,33 @@
       }
     },
     "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "life_group"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Newpath is offering a Sunday Night Small Group",
+            "path": "/the-abiding-challenge-1",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
       "men": {
         "value": [
           {
-            "name": "Men's Breakfast",
             "meets": [
               {
                 "days": [
@@ -438,7 +458,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Men's Breakfast - August 15th 9:00 am\n\nNote that the Men's Breakfast will now be held on the 3rd Saturday of the month",
+            "quote": "Men's Breakfast will now be held on the 3rd Saturday of the month",
             "path": "/the-abiding-challenge-1",
             "read": "2026-08-07",
             "basis": "stated"
@@ -448,6 +468,7 @@
       "supportRecovery": {
         "value": [
           {
+            "name": "DivorceCare",
             "kind": "divorcecare"
           }
         ],
@@ -489,13 +510,13 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "feed the hungry, cloth the naked and bring HOPE to the hopeless",
+            "quote": "embrace the truth of the Gospel, feed the hungry, cloth the naked and bring HOPE to the hopeless",
             "path": "/missions",
             "read": "2026-08-07",
             "basis": "stated"
           },
           {
-            "quote": "feed the hungry, cloth the naked and bring HOPE to the hopeless",
+            "quote": "embrace the truth of the Gospel, feed the hungry, cloth the naked and bring HOPE to the hopeless",
             "path": "/missions",
             "read": "2026-08-07",
             "basis": "stated"
@@ -524,123 +545,69 @@
         "value": [
           {
             "kind": "partner_organization",
-            "name": "Brazilian Evangelist Association"
+            "name": "Brazilian Evangelist Association",
+            "place": "Brazil"
           },
           {
             "kind": "partner_organization",
-            "name": "Child Evangelism Fellowship"
+            "name": "DUGIT Messianic Outreach Israel",
+            "place": "Israel"
           },
           {
             "kind": "partner_organization",
-            "name": "Compassion International"
+            "name": "EME Ministries",
+            "place": "Greece"
           },
           {
             "kind": "partner_organization",
-            "name": "DUGIT Messianic Outreach Israel"
+            "name": "King of Kings Ministries",
+            "place": "Israel"
           },
           {
             "kind": "partner_organization",
-            "name": "Elisha Vision"
+            "name": "MAOZ Israel Church",
+            "place": "Israel"
           },
           {
-            "kind": "partner_organization",
-            "name": "EME Ministries"
-          },
-          {
-            "kind": "partner_organization",
-            "name": "Emergency Chaplains"
-          },
-          {
-            "kind": "partner_organization",
-            "name": "King of Kings Ministries"
-          },
-          {
-            "kind": "partner_organization",
-            "name": "MAOZ Israel Church"
-          },
-          {
-            "kind": "partner_organization",
-            "name": "Missionary Companion Ministries"
-          },
-          {
-            "kind": "partner_organization",
-            "name": "Samaritans Purse Operations Christmas Child"
-          },
-          {
-            "kind": "partner_organization",
-            "name": "Shekinah Glory Ministry"
+            "kind": "missionary",
+            "name": "Paul & Sue Floyd",
+            "place": "Indonesia"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Brazilian Evangelist Association (https://www.beaministries.org",
+            "quote": "Brazilian Evangelist Association … They work primarily in the country of Brazil",
             "path": "/missions",
             "read": "2026-08-07",
             "basis": "stated"
           },
           {
-            "quote": "Child Evangelism Fellowship (https://www.cefonline.com",
+            "quote": "DUGIT Messianic Outreach Israel … in the heart of Tel Aviv Israel",
             "path": "/missions",
             "read": "2026-08-07",
             "basis": "stated"
           },
           {
-            "quote": "Compassion International (https://www.compassion.com",
+            "quote": "EME Ministries Greece",
             "path": "/missions",
             "read": "2026-08-07",
             "basis": "stated"
           },
           {
-            "quote": "DUGIT Messianic Outreach Israel (https://dugit.org",
+            "quote": "King of Kings Ministries Israel … King of Kings ministry is in Jerusalem",
             "path": "/missions",
             "read": "2026-08-07",
             "basis": "stated"
           },
           {
-            "quote": "Elisha Vision (https://elishavision.com",
+            "quote": "MAOZ Israel Church … dedicated to reaching the lost in Israel",
             "path": "/missions",
             "read": "2026-08-07",
             "basis": "stated"
           },
           {
-            "quote": "EME Ministries Greece (https://emeministries.org",
-            "path": "/missions",
-            "read": "2026-08-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "Emergency Chaplains (https://www.echap.org",
-            "path": "/missions",
-            "read": "2026-08-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "King of Kings Ministries Israel (https://kkm.network",
-            "path": "/missions",
-            "read": "2026-08-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "MAOZ Israel Church (https://maozisrael.org",
-            "path": "/missions",
-            "read": "2026-08-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "Missionary Companion Ministries Indonesia (https://missionarycompanionministries.org",
-            "path": "/missions",
-            "read": "2026-08-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "Samaritans Purse Operations Christmas Child (https://www.samaritanspurse.org",
-            "path": "/missions",
-            "read": "2026-08-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "Shekinah Glory Ministry (http://shekinahgloryint.com",
+            "quote": "Paul & Sue Floyd are our missionaries that live and work in Indonesia",
             "path": "/missions",
             "read": "2026-08-07",
             "basis": "stated"
@@ -663,15 +630,36 @@
       }
     },
     "beliefs": {
-      "statementOfFaith": {
-        "value": {
-          "summary": "Newpath believes in a triune God (Father, Son, and Holy Spirit), the fall of man due to sin, and salvation through faith in Jesus Christ alone. They hold the Bible to be the inspired, inerrant word of God and believe in the eternal security of believers through God's grace.",
-          "path": "About God, About Man, About Eternity, About Jesus Christ, About Salvation, About Eternal Security, About The Holy Spirit, About The Bible"
-        },
-        "badge": "alpha",
+      "scriptureView": {
+        "value": "inerrant",
+        "badge": "published",
         "evidence": [
           {
-            "quote": "What Do We Believe?\n\nAbout God … About Man … About Eternity … About Jesus Christ … About Salvation … About Eternal Security … About The Holy Spirit … About The Bible",
+            "quote": "Because it is inspired by God, it is truth without any mixture of error",
+            "path": "/beliefs",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "He has eternally existed in three persons – the Father, the Son, and the Holy Spirit",
+            "path": "/beliefs",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "only by trusting in Jesus Christ as God’s offer of forgiveness can man be saved from sin’s penalty",
             "path": "/beliefs",
             "read": "2026-08-07",
             "basis": "stated"
@@ -700,6 +688,18 @@
           }
         ]
       },
+      "baptismMeaning": {
+        "value": "ordinance_symbol",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Baptism by immersion symbolizes the death, burial, and resurrection of Jesus",
+            "path": "/beliefs",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
       "ritesOffered": {
         "value": [
           "baptism",
@@ -708,8 +708,26 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "Baptism by immersion symbolizes the death, burial, and resurrection of Jesus … Communion, or the Lord’s Supper, is an ordinance given to all believers",
+            "path": "/beliefs",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
             "quote": "Water Baptism",
             "path": "/baptism",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "communionAccess": {
+        "value": "believers",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Communion, or the Lord’s Supper, is an ordinance given to all believers by Jesus Christ",
+            "path": "/beliefs",
             "read": "2026-08-07",
             "basis": "stated"
           }
@@ -732,19 +750,19 @@
           }
         ]
       },
-      "staff": {
+      "clergy": {
         "value": [
           {
             "role": "executive_pastor"
           },
           {
-            "role": "children"
+            "role": "youth"
           },
           {
-            "role": "worship_music"
+            "role": "other"
           },
           {
-            "role": "communications"
+            "role": "other"
           }
         ],
         "badge": "published",
@@ -756,7 +774,13 @@
             "basis": "stated"
           },
           {
-            "quote": "[name] - Children's Director",
+            "quote": "[name] - Youth [name]",
+            "path": "/staff-1",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]- Ladies Ministry [name]",
             "path": "/staff-1",
             "read": "2026-08-07",
             "basis": "stated"
@@ -766,9 +790,37 @@
             "path": "/staff-1",
             "read": "2026-08-07",
             "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "children"
+          },
+          {
+            "role": "communications"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] - Children's Director",
+            "path": "/staff-1",
+            "read": "2026-08-07",
+            "basis": "stated"
           },
           {
             "quote": "[name] - Communications Director",
+            "path": "/staff-1",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] - Connections Director",
             "path": "/staff-1",
             "read": "2026-08-07",
             "basis": "stated"
@@ -852,12 +904,30 @@
       "app": {
         "value": {
           "provider": "church_center",
-          "name": "Church Center Mobile App"
+          "name": "Church Center"
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Mobile Phone: Church Center Mobile App for smart phones",
+            "quote": "For the Church Center mobile app, download the app from your app store",
+            "path": "/giving",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "onlineGiving": {
+        "value": {
+          "platform": "church_center",
+          "methods": [
+            "online",
+            "app"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Mobile Phone: Church Center Mobile App for smart phones\n * church center mobile App for Iphone\n * church center mobile App for Android",
             "path": "/giving",
             "read": "2026-08-07",
             "basis": "stated"

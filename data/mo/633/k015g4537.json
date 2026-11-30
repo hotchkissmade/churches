@@ -24,11 +24,189 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Services are on Sundays at 09:00am / 11:00am",
+            "path": "/inperson",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Services are on Sundays at 09:00am / 11:00am",
+            "path": "/inperson",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "101 N 2nd St",
+            "city": "Clarksville",
+            "state": "MO",
+            "zip": "63336",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Clarksville - 101 N 2nd St, Clarksville, MO 63336",
+            "path": "/contact",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Clarksville",
+            "address": {
+              "street": "101 N 2nd St",
+              "city": "Clarksville",
+              "state": "MO",
+              "zip": "63336",
+              "kind": "physical"
+            },
+            "kind": "campus"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Clarksville - 101 N 2nd St, Clarksville, MO 63336",
+            "path": "/contact",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "greeted at our doors by one of our friendly ushers"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "When you arrive, you will be greeted at our doors by one of our friendly ushers",
+            "path": "/services",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 60,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Services are on Sundays at 09:00am / 11:00am and are about 60-minutes long",
+            "path": "/inperson",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "casual",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our church doesn't have a dress code. Suit or T-shirt, dress or jeans, you are welcome to wear whatever is you",
+            "path": "/inperson",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "You can watch live at our designated worship times or on-demand throughout the week on our YouTube channel",
+            "path": "/services",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:45",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our Sunday School for the children is at 9:45 am, before Sunday worship",
+            "path": "/inperson",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "Belief in one God in three persons (Father, Son, Holy Spirit); Jesus as the Savior who died and resurrected; the Holy Spirit empowering believers; the Bible as the inspired authority; and the importance of discipleship and prayer.",
+          "path": "ADDITIONALLY, WE BELIEVE: … in one God who exists eternally in three persons: Father, Son, and Holy Spirit. … that Jesus is the Son of God... the Bible is the inspired word of God..."
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "in one God who exists eternally in three persons: Father, Son, and Holy Spirit … that Jesus is the Son of God … the Bible is the inspired word of God",
+            "path": "/about-us",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -40,7 +218,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
@@ -105,7 +283,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
@@ -114,20 +292,121 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "communionFrequency": {
+        "value": "monthly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Holy Communion served on the first Sunday of each month",
+            "path": "/inperson",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Beomseon Hong",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Beomseon Hong",
+            "path": "/about-5",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Each Sunday Pastor Beomseon Hong shares the timeless truth of God’s Word",
+            "path": "/online",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "KNOW God, LOVE God, and SERVE the world",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The greatest purpose in your life is to:\n\n\nKNOW God, LOVE God, and SERVE the world",
+            "path": "/about-us",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Emissaries of Christ's Love to our neighborhood and the world.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are deeply passionate\n\nEmissaries of Christ's Love\n\nto our neighborhood and the world",
+            "path": "/about-us",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "conference",
+            "name": "Missouri Annual Conference"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are a United Methodist Church, one of the churches within the Missouri Annual Conference",
+            "path": "/about-us",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "KNOW God",
+          "LOVE God",
+          "SERVE the world",
+          "grace",
+          "forgiveness",
+          "community"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The greatest purpose in your life is to:\n\n\nKNOW God, LOVE God, and SERVE the world",
+            "path": "/about-us",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "His ministry centers on helping others rediscover faith through grace, forgiveness, and community",
+            "path": "/about-5",
+            "read": "2026-10-30",
+            "basis": "stated"
           }
         ]
       }

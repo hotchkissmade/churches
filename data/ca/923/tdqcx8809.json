@@ -27,12 +27,193 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:00",
+            "kind": "youth",
+            "name": "Collide",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:30",
+            "kind": "other",
+            "name": "AWANA",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Morning Worship: 10:30 am",
+            "path": "/",
+            "read": "2026-03-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Collide:  6:00 - 8:00 pm",
+            "path": "/",
+            "read": "2026-03-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "AWANA: 6:30 - 8:00 pm",
+            "path": "/",
+            "read": "2026-03-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "time": "10:00",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Hours: Tuesday-Friday, 10:00 AM-3:00 PM",
+            "path": "/contact-us.html",
+            "read": "2026-03-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "AWANA",
+            "ages": {
+              "min": "3",
+              "max": "6th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "AWANA is for age 3 through 6th grade.  It meets Wednesday night during the school year from 6:30 to 8 p.m",
+            "path": "/",
+            "read": "2026-03-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Collide",
+            "ages": {
+              "min": "7th grade",
+              "max": "12th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Collide is our teen ministry for students from 7th-12th grade",
+            "path": "/",
+            "read": "2026-03-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Home Bible Fellowships",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Home Bible Fellowships are small group based Bible studies designed to build fellowship and relationships in the church and with God",
+            "path": "/",
+            "read": "2026-03-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "food",
+            "name": "FBC Food Pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "FBC Food Pantry: Our community food pantry is open to anyone in need of help with food",
+            "path": "/",
+            "read": "2026-03-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe that the Bible is the inspired Word of God, without error, and the sole authority for faith and practice",
+            "path": "/our-doctrine.html",
+            "read": "2026-03-04",
+            "basis": "stated"
+          },
           {
             "quote": "It is infallible, inerrant, and authoritative in all matters of which it speaks",
             "path": "https://www.garbc.org/about",
@@ -43,8 +224,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "in the unity of the Godhead there are three persons - God the Father, God the Son, and God the Holy Spirit",
+            "path": "/our-doctrine.html",
+            "read": "2026-03-04",
+            "basis": "stated"
+          },
           {
             "quote": "that in the unity of the Godhead there are three persons, the Father, the Son, and the Holy Spirit",
             "path": "https://www.garbc.org/about",
@@ -53,12 +240,44 @@
           }
         ]
       },
-      "eschatology": {
-        "value": "premillennial_pretribulation",
+      "salvation": {
+        "value": "grace_through_faith",
         "badge": "beta",
         "evidence": [
           {
+            "quote": "God, in grace, offers the free gift of salvation through the sacrificial work of Jesus Christ",
+            "path": "/our-doctrine.html",
+            "read": "2026-03-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "eschatology": {
+        "value": "premillennial_pretribulation",
+        "badge": "published",
+        "evidence": [
+          {
             "quote": "We believe in the pretribulational rapture of the church",
+            "path": "https://www.garbc.org/about",
+            "read": "2026-10-28",
+            "basis": "denomination_default"
+          }
+        ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "traditional"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We believe that the Bible teaches that marriage is the joining of one man and woman",
+            "path": "/our-doctrine.html",
+            "read": "2026-03-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "we believe that the Bible teaches that marriage is the joining of one man and one woman",
             "path": "https://www.garbc.org/about",
             "read": "2026-10-28",
             "basis": "denomination_default"
@@ -71,7 +290,7 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We believe that Christian baptism is the single immersion of a believer in water",
@@ -95,7 +314,7 @@
       },
       "communionAccess": {
         "value": "close",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "participants in the Lord’s Supper should be immersed believers.",
@@ -107,6 +326,59 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Tim Farley",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Tim Farley",
+            "path": "/",
+            "read": "2026-03-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Tim Farley\n\nSenior Pastor",
+            "path": "/staff.html",
+            "read": "2026-03-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "associate_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Pastor [name] is the full-time Associate Pastor of Youth Ministry",
+            "path": "/staff.html",
+            "read": "2026-03-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "youth"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Pastor [name] is the full-time Associate Pastor of Youth Ministry",
+            "path": "/staff.html",
+            "read": "2026-03-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "congregational"
@@ -118,6 +390,56 @@
             "path": "https://www.garbc.org/about",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "First Baptist Church Of Mentone",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "First Baptist Church Of Mentone",
+            "path": "/staff.html",
+            "read": "2026-03-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "First Baptist Church Of Mentone",
+            "path": "/contact-us.html",
+            "read": "2026-03-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Tim Farley began his ministry at FBC in April of 2021 after Pastor Michael Wilhite retired.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Tim Farley began his ministry at FBC in April of 2021 after Pastor Michael Wilhite retired",
+            "path": "/staff.html",
+            "read": "2026-03-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "A complete listing of sermons is available on our YouTube page, FBC Mentone",
+            "path": "/seromons.html",
+            "read": "2026-03-04",
+            "basis": "stated"
           }
         ]
       }

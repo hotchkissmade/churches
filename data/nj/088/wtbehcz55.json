@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -50,6 +50,13 @@
             "time": "11:30",
             "kind": "mass",
             "language": "ml",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "19:30",
+            "kind": "mass",
+            "language": "en",
             "seasonal": false
           },
           {
@@ -84,12 +91,6 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "7:30 AM ( Malayalam",
-            "path": "/",
-            "read": "2026-07-10",
-            "basis": "stated"
-          },
-          {
             "quote": "7:30 AM - Holy Mass in Malayalam",
             "path": "/liturgy",
             "read": "2026-07-10",
@@ -108,13 +109,13 @@
             "basis": "stated"
           },
           {
-            "quote": "11:30 AM ( Malayalam",
-            "path": "/",
+            "quote": "11:30 AM - Holy Mass in Malayalam",
+            "path": "/liturgy",
             "read": "2026-07-10",
             "basis": "stated"
           },
           {
-            "quote": "11:30 AM - Holy Mass in Malayalam",
+            "quote": "Tues - Holy Mass at 7:30 pm followed by Novena to Infant Jesus",
             "path": "/liturgy",
             "read": "2026-07-10",
             "basis": "stated"
@@ -122,6 +123,12 @@
           {
             "quote": "Tuesday through Friday (& lenten Mondays): 7:30 PM",
             "path": "/",
+            "read": "2026-07-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wed - Holy Mass at 7:30 pm",
+            "path": "/liturgy",
             "read": "2026-07-10",
             "basis": "stated"
           },
@@ -144,7 +151,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Fri - Holy Mass at 7:30 pm",
+            "quote": "Fri - Holy Mass at 7:30 pm and St. Jude Novena followed by Adoration",
             "path": "/liturgy",
             "read": "2026-07-10",
             "basis": "stated"
@@ -160,6 +167,7 @@
       "languages": {
         "value": [
           "en",
+          "may",
           "ml"
         ],
         "badge": "beta",
@@ -188,13 +196,6 @@
               "min": "child",
               "max": "child"
             }
-          },
-          {
-            "name": "Cherupushpa Mission League(CML)",
-            "ages": {
-              "min": "childhood",
-              "max": "childhood"
-            }
           }
         ],
         "badge": "alpha",
@@ -202,12 +203,6 @@
           {
             "quote": "Care for creation is a children's organization under Green Army",
             "path": "/pious-organizations",
-            "read": "2026-07-10",
-            "basis": "stated"
-          },
-          {
-            "quote": "Cherupushpa Mission League(CML) inspires children in their faith formation and promotes vocation",
-            "path": "/about",
             "read": "2026-07-10",
             "basis": "stated"
           }
@@ -219,18 +214,10 @@
         "value": [
           {
             "name": "Marian Mothers",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
             "kind": "womens"
           },
           {
             "name": "Prayer Group",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
             "kind": "prayer"
           }
         ],
@@ -253,14 +240,6 @@
       "musicArts": {
         "value": [
           {
-            "name": "Adult Choir Ministry",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
-            "kind": "choir"
-          },
-          {
             "name": "Children’s Choir Ministry",
             "ages": {
               "min": "6th grade",
@@ -280,12 +259,6 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The adult choir aims to enhance the Mass through sacred music throughout the Liturgy",
-            "path": "/pious-organizations",
-            "read": "2026-07-10",
-            "basis": "stated"
-          },
-          {
             "quote": "Children from 6th - 10th grade come together to lead the Mass through singing and playing instruments",
             "path": "/pious-organizations",
             "read": "2026-07-10",
@@ -299,10 +272,48 @@
           }
         ]
       },
+      "volunteer": {
+        "value": [
+          "tech",
+          "facilities",
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The altar servers assist the celebrant during the Qurbana by saying prayers, singing hymns, and more",
+            "path": "/pious-organizations",
+            "read": "2026-07-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Lector Ministry takes care of assigning lectors to read the Bible for Sunday Masses",
+            "path": "/pious-organizations",
+            "read": "2026-07-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "Priceless Generals Ministry works to ensure the efficiency of the Church facility",
+            "path": "/pious-organizations",
+            "read": "2026-07-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "The audiovisual team handles the sound system in the Church",
+            "path": "/pious-organizations",
+            "read": "2026-07-10",
+            "basis": "stated"
+          }
+        ]
+      },
       "mediaTech": {
         "value": [
           {
-            "name": "AV & Livestream Team Ministry"
+            "name": "AV & Livestream Team Ministry",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            }
           }
         ],
         "badge": "alpha",
@@ -321,23 +332,14 @@
         "value": [
           {
             "kind": "service_projects",
-            "name": "Raising Hope"
-          },
-          {
-            "kind": "service_projects",
-            "name": "SVDP"
+            "name": "Raising Hope",
+            "partner": "Mariyasadanam"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Raising Hope is a service organization under CML dedicated to helping impoverished students in Kerala, India",
-            "path": "/pious-organizations",
-            "read": "2026-07-10",
-            "basis": "stated"
-          },
-          {
-            "quote": "SVDP is an organization that raises money for those in need all around the world",
+            "quote": "Raising Hope is a service organization under CML dedicated to helping impoverished students in Kerala, India at Mariyasadanam",
             "path": "/pious-organizations",
             "read": "2026-07-10",
             "basis": "stated"
@@ -347,14 +349,14 @@
       "foodAssistance": {
         "value": [
           {
-            "name": "Sunday Lunch Program",
+            "name": "Sunday Lunch Program (SLP)",
             "kind": "community_meal"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The Sunday Lunch Program team manage food program on Sundays for members who have signed up",
+            "quote": "The Sunday Lunch Program team manage food program on Sundays for members who have signed up for the SLP program",
             "path": "/pious-organizations",
             "read": "2026-07-10",
             "basis": "stated"
@@ -374,7 +376,7 @@
             "basis": "stated"
           },
           {
-            "quote": "St. Thomas Syro Malabar Catholic Forane Church in Somerset",
+            "quote": "St. Thomas Syro Malabar Catholic Forane Church",
             "path": "/about",
             "read": "2026-07-10",
             "basis": "stated"
@@ -394,7 +396,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "full communion with the Pope",
+            "quote": "As one of 23 Eastern Catholic Churches in full communion with the Pope",
             "path": "/syro-malabar",
             "read": "2026-07-10",
             "basis": "stated"
@@ -489,6 +491,31 @@
             "basis": "stated"
           }
         ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Current Trustees\n\n[name] (2024 - till date",
+            "path": "/about",
+            "read": "2026-07-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "Current Trustees … [name] (2024 - till date",
+            "path": "/about",
+            "read": "2026-07-10",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "about": {
@@ -509,7 +536,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "The St. Thomas Syro Malabar Catholic Forane Church in Somerset stands out among similar Syro-Malabar parishes in the diocese for the Christian love among parish families",
+            "quote": "stands out among similar Syro-Malabar parishes in the diocese for the Christian love among parish families",
             "path": "/",
             "read": "2026-07-10",
             "basis": "stated"
@@ -517,7 +544,7 @@
         ]
       },
       "history": {
-        "value": "The parish originated as a mission of 15 families in 2000, progressed to become the first parish in New Jersey, and officially inaugurated in December 2006. It moved to a new church building in Somerset in 2015.",
+        "value": "Originated as a mission of 15 families in 2000, the community moved to East Millstone in 2004 and purchased buildings in 2006. The parish was officially inaugurated in December 2006 and moved to a new church in Somerset in 2015.",
         "badge": "beta",
         "evidence": [
           {
@@ -539,7 +566,7 @@
             "basis": "stated"
           },
           {
-            "quote": "St. Thomas Syro Malabar Catholic Forane Church in Somerset was originated as a mission organized by 15 families in the year 2000",
+            "quote": "originated as a mission organized by 15 families in the year 2000",
             "path": "/about",
             "read": "2026-07-10",
             "basis": "stated"
@@ -562,29 +589,22 @@
       },
       "coreValues": {
         "value": [
-          "love",
+          "Christian love",
           "fellowship",
           "sharing",
           "unity",
-          "cooperation",
-          "Christian Love"
+          "cooperation"
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Let us pray that this sense of love, fellowship, and sharing continue in our parish",
+            "quote": "this sense of love, fellowship, and sharing continue in our parish",
             "path": "/",
             "read": "2026-07-10",
             "basis": "stated"
           },
           {
-            "quote": "The main strength of this parish is the unity and cooperation of its members for all parish endeavors",
-            "path": "/about",
-            "read": "2026-07-10",
-            "basis": "stated"
-          },
-          {
-            "quote": "Let us pray that this sense of love, fellowship, and sharing continue in our parish as we grow together",
+            "quote": "Let us pray that this sense of love, fellowship, and sharing continue in our parish",
             "path": "/about",
             "read": "2026-07-10",
             "basis": "stated"

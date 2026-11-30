@@ -31,11 +31,75 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Worship service begins at 9:30am",
+            "path": "/worship",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "parking": {
+        "value": "Large handicapped accessible parking lot on the North side, additional parking West of the educational building, and street parking.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "There is a large handicapped accessible parking lot on the North side of our building and additional parking West of our educational building.  Street parking is also available",
+            "path": "/worship",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "musicArts": {
+        "value": [
+          {
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Seeking: Choir Director",
+            "path": "/leadership",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Methodist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "In the fall of 1871 the Methodist Church was organized",
+            "path": "/history",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -47,7 +111,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
@@ -109,32 +173,105 @@
             "basis": "denomination_default"
           }
         ]
-      },
-      "communionAccess": {
-        "value": "open_to_all",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
-            "path": "https://www.umc.org/content/an-open-table-how-united-methodists-understand-communion",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
       }
     },
     "leadership": {
-      "womenInLeadership": {
+      "leadPastor": {
         "value": {
-          "stance": "all_offices_open"
+          "name": "Jodi Rushing",
+          "title": "Pastor",
+          "role": "lead_pastor"
         },
         "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Jodi Rushing is married to Charles (Skip) Rushing",
+            "path": "/leadership",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2002,
+          "summary": "Pastor Jodi has previously served the Lamoni, Decatur and Davis City United Methodist Churches and Milo, Green Plain and Liberty Center United Methodist Churches. She has been in pastoral ministry since 2002."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "She has been in pastoral ministry since 2002",
+            "path": "/leadership",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Organist",
+            "role": "organist_pianist"
+          },
+          {
+            "title": "Secretary",
+            "role": "administration"
+          },
+          {
+            "title": "Custodian",
+            "role": "facilities"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nOrganist",
+            "path": "/leadership",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nSecretary",
+            "path": "/leadership",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nCustodian",
+            "path": "/leadership",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "stance": "all_offices_open",
+          "femaleLeadPastor": true,
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "foundedYear": {
+        "value": 1871,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "In the fall of 1871 the Methodist Church was organized",
+            "path": "/history",
+            "read": "2026-10-31",
+            "basis": "stated"
           }
         ]
       }

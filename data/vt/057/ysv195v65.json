@@ -27,13 +27,161 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "All services begin at 9:30 AM",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Gathering at Mission Farm on the first and third Sundays at 9:30am",
+            "path": "/events",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Liturgy & gatherings",
+            "path": "/who-we-are",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "zoom"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our services are also available via Zoom",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "chapel",
+          "kitchen"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Mission Farm Chapel",
+            "path": "/our-land",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mission Farm Chapel",
+            "path": "/trails",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "The historic stone chapel was designed by architect Arthur Smith",
+            "path": "/mission-farm-chapel",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Cooperative Kitchen Space",
+            "path": "/who-we-are",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Eco Spirituality Book Group",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "affinity"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Eco Spirituality Book Group … This month we will be reading The Language of Flowers",
+            "path": "/events",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "fundraiser",
+            "name": "annual coat drive"
+          },
+          {
+            "kind": "community",
+            "name": "BROC Coat Drive",
+            "when": "Annually in November"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Mission Farm’s annual coat drive",
+            "path": "/community-news",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Annual BROC Coat Drive",
+            "path": "/events",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "creeds": {
         "value": [
           "book_of_common_prayer"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "A catechism is a set of questions and answers that teach the foundational truths of a church’s faith. The catechism of The Episcopal Church is contained in the Book of Common Prayer.",
@@ -50,7 +198,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "we believe that baptism—through immersion or the pouring of water—marks a formal entrance into the body of Christ, the church.",
@@ -75,20 +223,252 @@
       "ritesOffered": {
         "value": [
           "baptism",
-          "communion",
-          "confirmation",
-          "reconciliation",
           "marriage",
-          "holy_orders",
-          "anointing_of_sick"
+          "funeral"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "The Church of Our Saviour has hosted hundreds of weddings, baptisms and funerals",
+            "path": "/mission-farm-chapel",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "All weddings at Mission Farm are officiated by Rev. Lisa Ransom",
+            "path": "/weddings",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
           {
             "quote": "We recognize baptism and Eucharist as the two sacraments Christ gave the church. Our journey of faith and worship also commonly includes these sacramental markers: confirmation, confession, marriage, ordination, and anointing with oil those who are sick or dying.",
             "path": "https://www.episcopalchurch.org/who-we-are/what-we-believe/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "weddings": {
+        "value": {
+          "prepRequired": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "All wedding celebrants at Mission Farm participate in 1 to 2 pre-marital counseling sessions with the officiant",
+            "path": "/weddings",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "staff": {
+        "value": [
+          {
+            "role": "administration"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "As Operations Manager , [name] supports the day-to-day needs",
+            "path": "/staff",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "President of the Mission Farm Advisory Council",
+            "path": "/staff",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "serves as Treasurer of the Mission Farm Advisory Council",
+            "path": "/staff",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Laura Kent … President of the Mission Farm Advisory Council",
+            "path": "/staff",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Church of Our Saviour",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Church of Our Saviour",
+            "path": "/mission-farm-chapel",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "A meeting place for social gatherings both mundane and sacred.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "A meeting place for social gatherings both mundane and sacred",
+            "path": "/mission-farm-chapel",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "the active Episcopal congregation has been stewards of this land and has offered hospitality to the community.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "the active Episcopal congregation has been stewards of this land and has offered hospitality to the community",
+            "path": "/mission-farm-chapel",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Church of Our Saviour has served the local community for over 125 years as the founder Elizabeth Wood Clement envisioned its mission. The historic stone chapel was built in 1895.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Church of Our Saviour has served the local community for over 125 years as the founder Elizabeth Wood Clement envisioned its mission",
+            "path": "/mission-farm-chapel",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1895,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Est. 1895",
+            "path": "/mission-farm-chapel",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "She built the Mission of The Church of Our Saviour, in 1895",
+            "path": "/our-history",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "diocese",
+            "name": "Episcopal Diocese in Vermont"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Wood-Clement deeded the property to the Episcopal Diocese in Vermont",
+            "path": "/our-history",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "social gatherings both mundane and sacred",
+          "stewards of this land",
+          "hospitality to the community",
+          "love",
+          "care for and nurture Creation",
+          "faith",
+          "justice",
+          "ecology",
+          "reciprocity",
+          "living simply",
+          "living humbly",
+          "living gently"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "A meeting place for social gatherings both mundane and sacred … the active Episcopal congregation has been stewards of this land and has offered hospitality to the community",
+            "path": "/mission-farm-chapel",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "The foundation of Mission Farm is love",
+            "path": "/who-we-are",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our work is to care for and nurture Creation",
+            "path": "/who-we-are",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Join us at Mission Farm and Church of Our Saviour as we live into the intersection of faith, justice and ecology",
+            "path": "/who-we-are",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "We seek to grow and share food with our community in a spirit of reciprocity",
+            "path": "/who-we-are",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "seeking to live more simply, humbly and gently on the earth",
+            "path": "/our-history",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "other",
+          "methods": [
+            "online"
+          ],
+          "path": "Donate Now"
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "To donate online via credit card, click “Donate Now” below",
+            "path": "/giving",
+            "read": "2026-10-31",
+            "basis": "stated"
           }
         ]
       }

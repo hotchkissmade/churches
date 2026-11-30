@@ -31,11 +31,183 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We gather on Sunday mornings at 8, 9:30 & 11 am",
+            "path": "/sundays",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "We gather on Sunday mornings at 8, 9:30 & 11 am",
+            "path": "/sundays",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Tune in on Sundays at 9:30AM (EST) for our LIVE service broadcast",
+            "path": "/church-at-home",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "We gather on Sunday mornings at 8, 9:30 & 11 am",
+            "path": "/sundays",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 65,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our services last about 65 minutes",
+            "path": "/sundays",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "you can visit our YouTube page to watch",
+            "path": "/church-at-home",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "0",
+            "max": "3"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Nursery (birth - 3 years), Pre-K/K (3 - Kindergarten), Lower Elementary (1st - 3rd grade), and Upper Elementary (4th - 6th grade",
+            "path": "/kidsandyouth",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "safeguarding": {
+        "value": {
+          "program": "other",
+          "backgroundChecks": true,
+          "secureCheckIn": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Each room has two background-checked, quality volunteers … We use a registration system that prints out name tags for all children",
+            "path": "/kidsandyouth",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "youngAdults": {
+        "value": [
+          {
+            "name": "College & Young Adult",
+            "ages": {
+              "min": "college",
+              "max": "young adult"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "[name]\n\nCollege & Young Adult Director",
+            "path": "/leadership",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "missions": {
+        "value": [
+          {
+            "kind": "church_plant",
+            "name": "River Valley Church",
+            "place": "Walpole"
+          },
+          {
+            "kind": "church_plant",
+            "name": "Rock City Church",
+            "place": "Merrimack"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We launched River Valley Church in Walpole in September 2024",
+            "path": "/church-planting",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Rock City Church in Merrimack have begun early stages of meeting in September 2025",
+            "path": "/church-planting",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "As the verbally inspired Word of God, the Bible is without error in the original writings",
@@ -47,8 +219,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe in the unity of the Godhead: God the Father, God the Son, and God the Holy Spirit",
+            "path": "/beliefs",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
           {
             "quote": "eternally existing in a loving unity of three equally divine Persons: the Father, the Son and the Holy Spirit.",
             "path": "https://www.efca.org/resources/document/efca-statement-faith",
@@ -61,6 +239,12 @@
         "value": "grace_through_faith",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "We believe that only by trusting in the person and work of Jesus Christ alone can we be reconciled to God",
+            "path": "/beliefs",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
           {
             "quote": "We believe that the true church comprises all who have been justified by God's grace through faith alone in Christ alone.",
             "path": "https://www.efca.org/resources/document/efca-statement-faith",
@@ -85,16 +269,190 @@
       },
       "ritesOffered": {
         "value": [
-          "baptism",
-          "communion"
+          "baptism"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "We offer a baptism class regularly",
+            "path": "/baptism",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
           {
             "quote": "The Lord Jesus mandated two ordinances, baptism and the Lord’s Supper, which visibly and tangibly express the gospel.",
             "path": "https://www.efca.org/resources/document/efca-statement-faith",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Albie Powers",
+          "title": "Lead Pastor",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Albie Powers\n\nLead Pastor",
+            "path": "/leadership",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "Associate Pastor",
+            "role": "associate_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nAssociate Pastor",
+            "path": "/leadership",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Executive Director of Ministry & Operations",
+            "role": "executive_pastor"
+          },
+          {
+            "title": "Kids Ministry Director",
+            "role": "children"
+          },
+          {
+            "title": "Kids Ministry Assistant",
+            "role": "children"
+          },
+          {
+            "title": "Worship Director & Next Gen Coordinator",
+            "role": "worship_music"
+          },
+          {
+            "title": "Church Plant Resident",
+            "role": "other"
+          },
+          {
+            "title": "College & Young Adult Director",
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nExecutive Director of Ministry & Operations",
+            "path": "/leadership",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nKids Ministry Director",
+            "path": "/leadership",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nKids Ministry Assistant",
+            "path": "/leadership",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nWorship Director & Next Gen Coordinator",
+            "path": "/leadership",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nChurch Plant Resident",
+            "path": "/leadership",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nCollege & Young Adult Director",
+            "path": "/leadership",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "multiply everything that’s healthy. This includes followers of Jesus, leaders, small groups, and churches.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "As a church, we have a value to multiply everything that’s healthy. This includes followers of Jesus, leaders, small groups, and churches",
+            "path": "/church-planting",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "network",
+            "name": "Evangelical Free Church of America"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Elm City Church adheres to the doctrinal statement of the Evangelical Free Church of America (EFCA",
+            "path": "/beliefs",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "If you're looking for a past message … you can visit our YouTube page to watch",
+            "path": "/church-at-home",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "podcast": {
+        "value": {
+          "name": "Immerse",
+          "platforms": [
+            "apple",
+            "spotify"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Immerse Spotify Podcast\nImmerse Apple Podcast",
+            "path": "/resources/immerse",
+            "read": "2026-08-12",
+            "basis": "stated"
           }
         ]
       }

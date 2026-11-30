@@ -27,13 +27,135 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "10:30am - Worship",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "WEDNESDAYS\n\n * 7:00pm - Mid-Week Studies",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "zoom"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We will also be Zooming these meetings for those who wish to study from home",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "classrooms"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The new sanctuary was completed in 1988 … built in five Sunday School rooms",
+            "path": "/history",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Adult Sunday Class",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          },
+          {
+            "name": "Mid-Week Studies",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "9:30am - Adult Sunday Class",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "WEDNESDAYS\n\n * 7:00pm - Mid-Week Studies",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We are Wesleyan Holiness Arminian in our understanding that mankind has been endowed with free will",
@@ -43,9 +165,36 @@
           }
         ]
       },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in the Holy Trinity (God, Jesus, and the Holy Spirit), that Jesus is the Son of God who was born, died, rose, and will return, and that the Bible is the errorless Word of God.",
+          "path": "theology"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Holy Trinity is composed of God, Jesus, and the Holy Spirit … Jesus is the Son of God, fully human and fully divine",
+            "path": "/mission",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inerrant",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Bible is the errorless Word of God",
+            "path": "/mission",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Father, Son, and Holy Spirit are distinct Persons. Each Person is fully God. There is only one God.",
@@ -83,8 +232,8 @@
       },
       "ritesOffered": {
         "value": [
-          "communion",
           "baptism",
+          "communion",
           "foot_washing"
         ],
         "badge": "beta",
@@ -94,6 +243,89 @@
             "path": "https://www.jesusisthesubject.org/mission-beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "David Carroll",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor David and Teresa Carroll",
+            "path": "/staff",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] - Church Secretary",
+            "path": "/staff",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Slusser's Chapel Church of God",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Slusser's Chapel Church of God",
+            "path": "/staff",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Knowing Jesus and Making Him Known",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our Mission\n\nKnowing Jesus and Making Him Known",
+            "path": "/mission",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "It's a good place to be - among friends who love the Lord!",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "It's a good place to be - among friends who love the Lord",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1903,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The congregation at Slusser's Chapel was started … about 1903",
+            "path": "/history",
+            "read": "2026-10-31",
+            "basis": "stated"
           }
         ]
       }

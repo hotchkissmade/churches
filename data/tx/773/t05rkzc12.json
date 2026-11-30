@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -93,6 +93,12 @@
           {
             "quote": "Bible Study: 10:10 AM",
             "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School @ 10:10 AM",
+            "path": "/im-new",
             "read": "2026-08-04",
             "basis": "stated"
           },
@@ -234,44 +240,6 @@
       }
     },
     "family": {
-      "nursery": {
-        "value": {
-          "duringService": true
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Bring the whole family—childcare is provided",
-            "path": "/im-new",
-            "read": "2026-08-04",
-            "basis": "stated"
-          }
-        ]
-      },
-      "children": {
-        "value": [
-          {
-            "name": "Kids Church",
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "frequency": "weekly"
-              }
-            ]
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "head straight to our Kids Church area, where your littles will be welcomed",
-            "path": "/im-new",
-            "read": "2026-08-04",
-            "basis": "stated"
-          }
-        ]
-      },
       "youth": {
         "value": [
           {
@@ -294,7 +262,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Altered is a place where you can be yourself … for students from 6th to 12th grade … Wednesdays at 7 PM",
+            "quote": "Altered is a place where you can be yourself … students from 6th to 12th grade … Wednesdays at 7 PM",
             "path": "/ministries",
             "read": "2026-08-04",
             "basis": "stated"
@@ -303,17 +271,18 @@
       }
     },
     "ministries": {
-      "adultEducation": {
+      "smallGroups": {
         "value": [
           {
-            "kind": "bible_study"
+            "name": "Small Group Ministry",
+            "kind": "life_group"
           }
         ],
-        "badge": "alpha",
+        "badge": "beta",
         "evidence": [
           {
-            "quote": "Bible Study: 10:10 AM",
-            "path": "/",
+            "quote": "Small Group Ministry\n\nMeets at various times",
+            "path": "/ministries",
             "read": "2026-08-04",
             "basis": "stated"
           }
@@ -323,18 +292,25 @@
         "value": [
           {
             "name": "Cornerstone Women",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
             "meets": [
               {
                 "days": [
                   "monday"
                 ],
-                "frequency": "weekly"
+                "time": "19:00",
+                "frequency": "weekly",
+                "note": "Monday Night Bible Study"
               },
               {
                 "days": [
                   "thursday"
                 ],
-                "frequency": "monthly"
+                "frequency": "monthly",
+                "note": "Monthly Dinner & Prayer on the first Thursday"
               }
             ]
           }
@@ -342,7 +318,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "On Monday nights, we dive deep into God’s Word … The first Thursday of each month, we gather for a meal, connection, and prayer",
+            "quote": "On Monday nights, we dive deep into God’s Word with in-depth study. The first Thursday of each month, we gather for a meal, connection, and prayer",
             "path": "/ministries",
             "read": "2026-08-04",
             "basis": "stated"
@@ -363,30 +339,6 @@
         "evidence": [
           {
             "quote": "Are you 18-30 something? Come find community, discover your God-given purpose, and reach your potential",
-            "path": "/ministries",
-            "read": "2026-08-04",
-            "basis": "stated"
-          }
-        ]
-      },
-      "seniors": {
-        "value": [
-          {
-            "name": "Cornerstone 50+",
-            "meets": [
-              {
-                "days": [
-                  "thursday"
-                ],
-                "frequency": "monthly"
-              }
-            ]
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Monthly Mid-Day Gathering\n\n2nd Thursday of the Month at 11:30 AM",
             "path": "/ministries",
             "read": "2026-08-04",
             "basis": "stated"
@@ -416,7 +368,8 @@
             "name": "Hands of Love Outreach"
           },
           {
-            "kind": "prison"
+            "kind": "prison",
+            "name": "Prison Ministry"
           }
         ],
         "badge": "beta",
@@ -428,7 +381,7 @@
             "basis": "stated"
           },
           {
-            "quote": "share the Gospel through outreach and prison ministry",
+            "quote": "Prison Ministry\n\nSharing the Gospel and bringing hope",
             "path": "/ministries",
             "read": "2026-08-04",
             "basis": "stated"
@@ -437,6 +390,21 @@
       }
     },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "Cornerstone Church believes in Christ as the head of the church, the Bible as the authoritative source for salvation and Christian living, and practices passionate, Spirit-led prayer and authentic worship.",
+          "path": "https://cornerstoneconroe.org/about/"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Christ is the Head of our church … The Bible is the authoritative and accurate source for salvation and Christian living",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "infallible",
         "badge": "published",
@@ -646,25 +614,6 @@
         "evidence": [
           {
             "quote": "Cornerstone Church adheres to the Assemblies of God’s 16 Foundational Beliefs",
-            "path": "/",
-            "read": "2026-08-04",
-            "basis": "stated"
-          }
-        ]
-      },
-      "coreValues": {
-        "value": [
-          "Christ",
-          "God’s Word",
-          "Prayer",
-          "Teaching",
-          "Worship",
-          "People"
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "We Believe In—\n\nChrist … God’s Word … Prayer … Teaching … Worship … People",
             "path": "/",
             "read": "2026-08-04",
             "basis": "stated"

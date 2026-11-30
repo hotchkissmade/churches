@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -46,7 +46,7 @@
             "day": "tuesday",
             "time": "10:00",
             "kind": "bible_study",
-            "name": "Morning Manna – Women’s Bible Study",
+            "name": "Morning Manna",
             "language": "en",
             "seasonal": false
           },
@@ -135,24 +135,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "53 North Main Street, Derry, NH 03038",
-            "path": "/",
-            "read": "2026-05-12",
-            "basis": "stated"
-          }
-        ]
-      },
-      "livestream": {
-        "value": {
-          "platforms": [
-            "youtube"
-          ],
-          "live": true
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Sunday Morning Services are live streamed at YouTube – Trinity Church “Live",
+            "quote": "We are located at 53 North Main Street, Derry, NH 03038",
             "path": "/",
             "read": "2026-05-12",
             "basis": "stated"
@@ -217,63 +200,10 @@
             "basis": "stated"
           }
         ]
-      },
-      "preschool": {
-        "value": {
-          "name": "Sonshine Preschool",
-          "ages": {
-            "min": "2 years 9 months",
-            "max": "5 years"
-          },
-          "hours": "8:30am – 11:30am M-F"
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Preschool Class (3N):   8:30am – 11:30am M-F\n   * Ages 2 yrs 9 months to 3 years … Preschool Class (4K):  8:30am – 11:30am M-F\n   * Ages 4 and 5",
-            "path": "/spd/sonshine-programs",
-            "read": "2026-05-12",
-            "basis": "stated"
-          }
-        ]
       }
     },
     "ministries": {
       "smallGroups": {
-        "value": [
-          {
-            "kind": "bible_study"
-          },
-          {
-            "kind": "mens"
-          },
-          {
-            "kind": "womens"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Home Bible Study",
-            "path": "/",
-            "read": "2026-05-12",
-            "basis": "stated"
-          },
-          {
-            "quote": "men’s Bible Study",
-            "path": "/",
-            "read": "2026-05-12",
-            "basis": "stated"
-          },
-          {
-            "quote": "Morning Manna – Women’s Bible Study",
-            "path": "/",
-            "read": "2026-05-12",
-            "basis": "stated"
-          }
-        ]
-      },
-      "adultEducation": {
         "value": [
           {
             "name": "Women’s Bible Study and Fellowship – Morning Manna",
@@ -290,22 +220,61 @@
                 "frequency": "weekly"
               }
             ],
-            "kind": "bible_study"
+            "kind": "womens"
           },
           {
-            "name": "Home Bible Study",
-            "kind": "bible_study"
+            "name": "Morning Manna",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "womens"
           },
           {
             "name": "Men’s Bible Study",
-            "kind": "bible_study"
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "mens"
           },
           {
-            "name": "Morning Manna – Women’s Bible Study",
-            "kind": "bible_study"
+            "name": "Home Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "life_group"
           }
         ],
-        "badge": "alpha",
+        "badge": "beta",
         "evidence": [
           {
             "quote": "Women’s Bible Study and Fellowship – Morning Manna – Tuesday mornings at 9:30 am",
@@ -314,7 +283,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Wednesday Evening: 7:00PM Home Bible Study",
+            "quote": "Tuesday Morning: 10:00AM Morning Manna – Women’s Bible Study",
             "path": "/",
             "read": "2026-05-12",
             "basis": "stated"
@@ -326,7 +295,102 @@
             "basis": "stated"
           },
           {
+            "quote": "Wednesday Evening: 7:00PM Home Bible Study",
+            "path": "/",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:15",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          },
+          {
+            "name": "Morning Manna",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "Men’s Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "Home Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School (all ages) at 9:15",
+            "path": "/ministries",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
             "quote": "Tuesday Morning: 10:00AM Morning Manna – Women’s Bible Study",
+            "path": "/",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Morning: 9:00AM Men’s Bible Study",
+            "path": "/",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Evening: 7:00PM Home Bible Study",
             "path": "/",
             "read": "2026-05-12",
             "basis": "stated"
@@ -365,10 +429,28 @@
       "men": {
         "value": [
           {
-            "name": "Men’s Bible Study"
+            "name": "Men’s Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ]
           },
           {
-            "name": "Men’s Breakfast"
+            "name": "Men’s Breakfast",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "time": "08:00",
+                "frequency": "monthly"
+              }
+            ]
           }
         ],
         "badge": "beta",
@@ -391,7 +473,16 @@
         "value": {
           "groups": [
             {
-              "name": "Intercessory Prayer"
+              "name": "Intercessory Prayer",
+              "meets": [
+                {
+                  "days": [
+                    "tuesday"
+                  ],
+                  "time": "18:30",
+                  "frequency": "weekly"
+                }
+              ]
             }
           ]
         },
@@ -410,7 +501,7 @@
           {
             "kind": "community",
             "name": "Men’s Breakfast",
-            "when": "4th Saturday of each Month"
+            "when": "4th Saturday of each month"
           }
         ],
         "badge": "beta",
@@ -429,8 +520,7 @@
         "value": [
           {
             "kind": "missionary",
-            "name": "foreign and U.S. based missionaries",
-            "place": "foreign and U.S."
+            "name": "foreign and U.S. based missionaries"
           }
         ],
         "badge": "beta",

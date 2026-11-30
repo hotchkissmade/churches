@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -48,6 +48,13 @@
           {
             "day": "tuesday",
             "time": "18:30",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "10:30",
             "kind": "bible_study",
             "language": "en",
             "seasonal": false
@@ -93,7 +100,19 @@
             "basis": "stated"
           },
           {
-            "quote": "Women’s Bible Study … Tuesdays (first and third) at 6:30pm",
+            "quote": "Adult Bible Study and Sunday School\n   * Sundays at 10:30am",
+            "path": "/schedules",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Men’s Bible Study\n   * Tuesdays (second and fourth) at 6:30pm",
+            "path": "/schedules",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Women’s Bible Study\n   * Wednesdays at 10:30am",
             "path": "/schedules",
             "read": "2026-11-01",
             "basis": "stated"
@@ -113,12 +132,6 @@
           {
             "quote": "Midweek Divine Service, Wednesdays at noon",
             "path": "/schedules",
-            "read": "2026-11-01",
-            "basis": "stated"
-          },
-          {
-            "quote": "and Wednesdays at 12:00 noon",
-            "path": "/expect",
             "read": "2026-11-01",
             "basis": "stated"
           }
@@ -145,12 +158,6 @@
           {
             "quote": "1087 W. Country Club Ln Escondido, CA 92026",
             "path": "/contact",
-            "read": "2026-11-01",
-            "basis": "stated"
-          },
-          {
-            "quote": "1087 W. Country Club Ln Escondido, CA 92026",
-            "path": "/calendar",
             "read": "2026-11-01",
             "basis": "stated"
           },
@@ -223,7 +230,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "The liturgy is based in the historical practice of the church, which is deeply rooted in God’s Word",
+            "quote": "The liturgy is based in the historical practice of the church",
             "path": "/expect",
             "read": "2026-11-01",
             "basis": "stated"
@@ -237,7 +244,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "We use the hymnal, Lutheran Service Book, for hymns and orders of service",
+            "quote": "We use the hymnal, Lutheran Service Book, for hymns",
             "path": "/expect",
             "read": "2026-11-01",
             "basis": "stated"
@@ -260,7 +267,6 @@
       },
       "buildings": {
         "value": [
-          "sanctuary",
           "family_life_center"
         ],
         "badge": "published",
@@ -270,12 +276,6 @@
             "path": "/child",
             "read": "2026-11-01",
             "basis": "stated"
-          },
-          {
-            "quote": "We have a cry room in the back of the Sanctuary … bring your child over to Sunday school in the Family Life Center",
-            "path": "/expect",
-            "read": "2026-11-01",
-            "basis": "stated"
           }
         ]
       }
@@ -283,18 +283,6 @@
     "family": {
       "children": {
         "value": [
-          {
-            "name": "Children’s Sunday School",
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "10:30",
-                "frequency": "weekly"
-              }
-            ]
-          },
           {
             "name": "Sunday School",
             "ages": {
@@ -306,9 +294,8 @@
                 "days": [
                   "sunday"
                 ],
-                "time": "10:30",
                 "frequency": "weekly",
-                "note": "Starts after Divine Service"
+                "note": "Starts at 10:30 am after Divine Service"
               }
             ]
           }
@@ -316,14 +303,8 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Children’s Sunday School and Adult Bible Class is at 10:30 AM on Sundays following service",
-            "path": "/home",
-            "read": "2026-11-01",
-            "basis": "stated"
-          },
-          {
-            "quote": "Sunday school starts at 10:30 am after Divine Service … we have four classes: preschool, K-1, Elementary, and Youth",
-            "path": "/child",
+            "quote": "Sunday School and Adult Bible class starts at 10:30am",
+            "path": "/expect",
             "read": "2026-11-01",
             "basis": "stated"
           }
@@ -331,39 +312,13 @@
       }
     },
     "ministries": {
-      "adultEducation": {
-        "value": [
-          {
-            "name": "Adult Bible Class",
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "10:30",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "bible_study"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Children’s Sunday School and Adult Bible Class is at 10:30 AM on Sundays following service",
-            "path": "/home",
-            "read": "2026-11-01",
-            "basis": "stated"
-          }
-        ]
-      },
       "women": {
         "value": [
           {
             "name": "women's bible studies",
             "ages": {
               "min": "adult",
-              "max": "adult"
+              "max": "senior"
             },
             "meets": [
               {
@@ -371,7 +326,7 @@
                   "wednesday"
                 ],
                 "frequency": "weekly",
-                "note": "Wednesday morning bible studies"
+                "note": "Wednesday mornings"
               }
             ]
           }
@@ -386,29 +341,17 @@
           }
         ]
       },
-      "men": {
+      "recurringEvents": {
         "value": [
           {
-            "name": "men's bible studies",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
-            "meets": [
-              {
-                "days": [
-                  "tuesday"
-                ],
-                "frequency": "weekly",
-                "note": "Tuesday evening bible studies"
-              }
-            ]
+            "kind": "community",
+            "name": "fellowship events and potlucks"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Men's and women's bible studies are on Tuesday evenings and Wednesday mornings",
+            "quote": "We also have fellowship events and potlucks throughout the year",
             "path": "/adult",
             "read": "2026-11-01",
             "basis": "stated"
@@ -464,7 +407,7 @@
       "statementOfFaith": {
         "value": {
           "summary": "The church believes in the Triune God (Father, Son, and Holy Spirit), the inerrancy of the Bible, and salvation through grace alone through faith in Jesus Christ.",
-          "path": "What We Believe"
+          "path": "/what-we-believe"
         },
         "badge": "alpha",
         "evidence": [
@@ -586,14 +529,15 @@
     "leadership": {
       "leadPastor": {
         "value": {
-          "name": "Horn",
+          "name": "Jeffrey Horn",
+          "title": "The Rev.",
           "role": "lead_pastor"
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "please contact Pastor Horn",
-            "path": "/home",
+            "quote": "The Rev. Jeffrey Horn has served Christ and His church as a pastor for over 20 years",
+            "path": "/staff",
             "read": "2026-11-01",
             "basis": "stated"
           }
@@ -604,9 +548,9 @@
           "since": 2015,
           "education": [
             "Concordia University Irvine",
-            "Concordia Theological Seminary"
+            "Concordia Theological Seminary, Fort Wayne"
           ],
-          "summary": "Pastor Horn has served as a pastor for over 20 years. He served as a missionary to Papua New Guinea from 2012-2014."
+          "summary": "Pastor Horn has served as a pastor for over 20 years, including missionary work in Papua New Guinea and serving as a Theological Educator."
         },
         "badge": "beta",
         "evidence": [
@@ -621,6 +565,7 @@
       "staff": {
         "value": [
           {
+            "title": "music director and organist",
             "role": "organist_pianist"
           }
         ],
@@ -636,8 +581,7 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "male_only_clergy",
-          "femaleLeadersListed": true
+          "stance": "male_only_clergy"
         },
         "badge": "alpha",
         "evidence": [
@@ -694,12 +638,12 @@
         ]
       },
       "selfDescription": {
-        "value": "Christ is at the center of everything we do at Gloria Dei.",
+        "value": "You will notice the reverence of the worship service, and yet at the same time a warmth and deep joy.",
         "badge": "published",
         "evidence": [
           {
-            "quote": "Christ is at the center of everything we do at Gloria Dei",
-            "path": "/home",
+            "quote": "You will notice the reverence of the worship service, and yet at the same time a warmth and deep joy",
+            "path": "/story",
             "read": "2026-11-01",
             "basis": "stated"
           }
@@ -733,15 +677,15 @@
       "sermonArchive": {
         "value": {
           "platforms": [
-            "website"
+            "youtube"
           ],
-          "path": "/sermons"
+          "path": "Youtube channel"
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Sermons",
-            "path": "/sermons",
+            "quote": "Youtube: Click here to visit our Youtube channel. You will find older services that you can watch",
+            "path": "/resources",
             "read": "2026-11-01",
             "basis": "stated"
           }

@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -103,6 +103,60 @@
           }
         ]
       },
+      "locations": {
+        "value": [
+          {
+            "name": "Denville Community Church UMC",
+            "address": {
+              "street": "190 Diamond Spring Road",
+              "city": "Denville",
+              "state": "NJ",
+              "zip": "07834",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "190 Diamond Spring Road, Denville, NJ 07834",
+            "path": "/calendar",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "190 Diamond Spring Road, Denville, NJ 07834",
+            "path": "/contact",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "time": "09:00",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "OFFICE HOURS:\nMonday-Friday 9AM-2PM",
+            "path": "/staff",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
       "livestream": {
         "value": {
           "platforms": [
@@ -114,13 +168,13 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "online anytime on YouTube and Facebook",
+            "quote": "Join us for worship in the sanctuary on Sundays at 9:30 AM or online anytime on YouTube and Facebook",
             "path": "/",
             "read": "2026-05-27",
             "basis": "stated"
           },
           {
-            "quote": "Join us for worship in the sanctuary on Sundays at 9:30 AM or online anytime on YouTube and Facebook",
+            "quote": "online anytime on YouTube and Facebook",
             "path": "/about-us",
             "read": "2026-05-27",
             "basis": "stated"
@@ -140,7 +194,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Join us for worship in the sanctuary",
+            "quote": "Join us for worship in the sanctuary on Sundays at 9:30 AM",
             "path": "/",
             "read": "2026-05-27",
             "basis": "stated"
@@ -159,8 +213,8 @@
         "value": {
           "duringService": true,
           "ages": {
-            "min": "0",
-            "max": "3"
+            "min": "infant",
+            "max": "3 years"
           }
         },
         "badge": "beta",
@@ -176,22 +230,6 @@
       "children": {
         "value": [
           {
-            "name": "Faith Formation",
-            "ages": {
-              "min": "elementary",
-              "max": "elementary"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "frequency": "weekly",
-                "note": "Offered after worship during Coffee Fellowship"
-              }
-            ]
-          },
-          {
             "name": "Childcare",
             "ages": {
               "min": "infant",
@@ -202,8 +240,23 @@
                 "days": [
                   "sunday"
                 ],
-                "time": "09:30",
                 "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Faith Formation",
+            "ages": {
+              "min": "elementary",
+              "max": "5th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly",
+                "note": "Offered after worship during Coffee Fellowship"
               }
             ]
           }
@@ -211,14 +264,14 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Faith formation, previously called Sunday School, is offered after worship during Coffee Fellowship for elementary-aged kids during the school year",
-            "path": "/dcc-ministries",
+            "quote": "Childcare for Infants - 3 years available during the service",
+            "path": "/about-us",
             "read": "2026-05-27",
             "basis": "stated"
           },
           {
-            "quote": "Childcare for Infants - 3 years available during the service",
-            "path": "/about-us",
+            "quote": "Faith formation, previously called Sunday School, is offered after worship during Coffee Fellowship for elementary-aged kids during the school year",
+            "path": "/dcc-ministries",
             "read": "2026-05-27",
             "basis": "stated"
           }
@@ -238,7 +291,7 @@
                   "sunday"
                 ],
                 "frequency": "weekly",
-                "note": "A yearlong class beginning in January"
+                "note": "Yearlong class beginning in January"
               }
             ]
           },
@@ -269,7 +322,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Youth group for 6th-12th graders usually meets Sunday nights 6-8pm during the school year, with special summer events",
+            "quote": "Youth group for 6th-12th graders usually meets Sunday nights 6-8pm during the school year",
             "path": "/dcc-ministries",
             "read": "2026-05-27",
             "basis": "stated"
@@ -281,17 +334,29 @@
       "smallGroups": {
         "value": [
           {
-            "name": "Spirit Filled Book Group",
+            "name": "Priscilla Quilters",
             "meets": [
               {
                 "days": [
-                  "monday"
+                  "tuesday"
                 ],
-                "frequency": "monthly",
-                "note": "The page does not specify the exact day of the week, but implies a monthly meeting."
+                "frequency": "weekly"
               }
             ],
-            "kind": "life_group"
+            "kind": "affinity"
+          },
+          {
+            "name": "Friday Morning Meditation",
+            "meets": [
+              {
+                "days": [
+                  "friday"
+                ],
+                "time": "07:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "online"
           },
           {
             "name": "Garden Party",
@@ -307,41 +372,14 @@
             "kind": "community_group"
           },
           {
-            "name": "Faithful Steppers",
-            "kind": "community_group"
-          },
-          {
-            "name": "Friday Morning Meditation",
-            "kind": "online"
-          },
-          {
-            "kind": "prayer"
-          },
-          {
             "name": "Short Term Bible Studies",
             "kind": "bible_study"
-          },
-          {
-            "name": "Youth Group",
-            "kind": "young_adults"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Meets once a month to discuss interesting and enlightening book selections",
-            "path": "/groups",
-            "read": "2026-05-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "Garden advice, friendship and food on the second Friday of the month at 7:00 pm",
-            "path": "/groups",
-            "read": "2026-05-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "Take a restful, slow walk to enjoy God’s gifts … Meet once a week whenever you can join the group",
+            "quote": "Each Tuesday morning, you can meet to create quilts",
             "path": "/groups",
             "read": "2026-05-27",
             "basis": "stated"
@@ -353,8 +391,8 @@
             "basis": "stated"
           },
           {
-            "quote": "7:00A - Prayer & Meditation Group",
-            "path": "/calendar",
+            "quote": "Garden advice, friendship and food on the second Friday of the month at 7:00 pm",
+            "path": "/groups",
             "read": "2026-05-27",
             "basis": "stated"
           },
@@ -375,12 +413,6 @@
             "path": "/calendar",
             "read": "2026-05-27",
             "basis": "stated"
-          },
-          {
-            "quote": "The Youth Ministry program at Denville Community Church has been developed as a support to our young adults",
-            "path": "/groups",
-            "read": "2026-05-27",
-            "basis": "stated"
           }
         ]
       },
@@ -397,15 +429,13 @@
                 "days": [
                   "sunday"
                 ],
-                "frequency": "weekly",
-                "note": "Often meet after worship"
+                "frequency": "weekly"
               },
               {
                 "days": [
                   "tuesday"
                 ],
-                "frequency": "weekly",
-                "note": "Often meet on Tuesday nights"
+                "frequency": "weekly"
               }
             ],
             "kind": "bible_study"
@@ -434,6 +464,93 @@
             "basis": "stated"
           }
         ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "kind": "choir"
+          },
+          {
+            "kind": "handbells"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "leading our congregation, our choirs, and our handbell ensembles",
+            "path": "/staff",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "leading our congregation, our choirs, and our handbell ensembles",
+            "path": "/staff",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "sportsRecreation": {
+        "value": [
+          {
+            "name": "Boy Scouts",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "19:30",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "7:30P - Boy Scouts",
+            "path": "/calendar",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "holiday",
+            "name": "Advent"
+          },
+          {
+            "kind": "holiday",
+            "name": "Lent"
+          },
+          {
+            "kind": "festival",
+            "name": "Mission Sunday"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Advent worship series, “The Inn: Housing the Holy” is inspired by the King James Version",
+            "path": "/blog",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Lent begins with Ash Wednesday worship on March 5th at 7pm",
+            "path": "/blog",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "In March, we had our first annual Mission Sunday recognizing leaders of nonprofit organizations",
+            "path": "/blog",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "community": {
@@ -445,7 +562,7 @@
           },
           {
             "kind": "other",
-            "name": "Missions Ministry"
+            "name": "Missions"
           }
         ],
         "badge": "beta",
@@ -457,7 +574,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Our Mission Ministry Committee has recently vetted the following nonprofits",
+            "quote": "MISSIONS + SMALL GROUPS\n\nExperience and share God's compassion",
             "path": "/",
             "read": "2026-05-27",
             "basis": "stated"
@@ -513,6 +630,18 @@
           {
             "kind": "partner_organization",
             "name": "RAMP"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "Rivers Edge Horse Rescue & Sanctuary"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "Roots & Wings"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "Rotary Club of Denville, NJ"
           }
         ],
         "badge": "beta",
@@ -588,11 +717,47 @@
             "path": "/dcc-ministries",
             "read": "2026-05-27",
             "basis": "stated"
+          },
+          {
+            "quote": "Rivers Edge Horse Rescue & Sanctuary",
+            "path": "/dcc-ministries",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Roots & Wings",
+            "path": "/dcc-ministries",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Rotary Club of Denville, NJ",
+            "path": "/dcc-ministries",
+            "read": "2026-05-27",
+            "basis": "stated"
           }
         ]
       }
     },
     "beliefs": {
+      "tradition": {
+        "value": "Methodist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "In response to our global United Methodist denomination’s marginalization of people who are gay",
+            "path": "/",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Pastor Heather is an ordained elder in The United Methodist Church",
+            "path": "/staff",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
         "badge": "published",
@@ -706,9 +871,97 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Heather Valosin",
+          "title": "Senior Pastor",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Heather Valosin\nSenior Pastor",
+            "path": "/staff",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "M.Div. from Drew Theological School"
+          ],
+          "summary": "Pastor Heather is passionate about Christian discipleship, relationship-building, and storytelling. She is an ordained elder in The United Methodist Church and an ICF-trained coach."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "After earning a M.Div. from Drew Theological School, Pastor Heather served congregations in Montville, Randolph, and Warren, NJ before moving to Denville",
+            "path": "/staff",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "youth"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "communications"
+          },
+          {
+            "role": "preschool_director"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] (she/her) is the Ministry Coordinator for Children, Youth, and Young Adults at DCC",
+            "path": "/staff",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] serves as our Director of Music Ministries, here at DCC",
+            "path": "/staff",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] is the Office Administrator at Denville Community Church",
+            "path": "/staff",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] is the Media Ministry Coordinator at Denville Community Church",
+            "path": "/staff",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] is the Director of our Pre-School at Denville Community Church",
+            "path": "/staff",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
-          "stance": "all_offices_open"
+          "stance": "all_offices_open",
+          "femaleLeadPastor": true,
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
         },
         "badge": "alpha",
         "evidence": [
@@ -717,6 +970,12 @@
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          },
+          {
+            "quote": "Rev. Heather Valosin\nSenior Pastor",
+            "path": "/staff",
+            "read": "2026-05-27",
+            "basis": "stated"
           }
         ]
       }
@@ -741,7 +1000,7 @@
         ]
       },
       "mission": {
-        "value": "to be an enthusiastic community of God’s love in action. Empowered by the Holy Spirit and guided by the teachings of Jesus Christ, we seek to share this love in response to human needs, hurts and hopes.",
+        "value": "To be an enthusiastic community of God’s love in action. Empowered by the Holy Spirit and guided by the teachings of Jesus Christ, we seek to share this love in response to human needs, hurts and hopes.",
         "badge": "alpha",
         "evidence": [
           {
@@ -752,26 +1011,8 @@
           }
         ]
       },
-      "selfDescription": {
-        "value": "an enthusiastic community of God’s love in action",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Our purpose at Denville Community Church is to be an enthusiastic community of God’s love in action",
-            "path": "/",
-            "read": "2026-05-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "Our purpose at Denville Community Church is to be an enthusiastic community of God’s love in action",
-            "path": "/about-us",
-            "read": "2026-05-27",
-            "basis": "stated"
-          }
-        ]
-      },
       "history": {
-        "value": "The church's history began with a Methodist preacher in 1785, starting as a house church in Powerville. In 1799, a meeting house was built in Rockaway Valley, and the congregation has since grown into a United Methodist church serving Morris County.",
+        "value": "The church's history began in 1785 with a Methodist preacher on horseback, starting as a house church in Powerville. In 1799, a meeting house was built in Rockaway Valley.",
         "badge": "beta",
         "evidence": [
           {
@@ -785,8 +1026,7 @@
       "coreValues": {
         "value": [
           "inclusive",
-          "inclusive Christian community",
-          "an enthusiastic community of God’s love in action"
+          "welcoming"
         ],
         "badge": "alpha",
         "evidence": [
@@ -797,34 +1037,14 @@
             "basis": "stated"
           },
           {
-            "quote": "We, Denville Community Church, affirm our historical identity of being an inclusive Christian community known as “The Church of the Open Door",
+            "quote": "affirm our historical identity of being an inclusive Christian community known as “The Church of the Open Door",
             "path": "/about-us",
             "read": "2026-05-27",
             "basis": "stated"
           },
           {
-            "quote": "Our purpose at Denville Community Church is to be an enthusiastic community of God’s love in action",
+            "quote": "We covenant to welcome, value, listen and seek to understand the LGBTQ+ community & their families",
             "path": "/about-us",
-            "read": "2026-05-27",
-            "basis": "stated"
-          }
-        ]
-      }
-    },
-    "online": {
-      "onlineGiving": {
-        "value": {
-          "platform": "other",
-          "methods": [
-            "online"
-          ],
-          "path": "/online-giving"
-        },
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Click to Give Online",
-            "path": "/online-giving",
             "read": "2026-05-27",
             "basis": "stated"
           }

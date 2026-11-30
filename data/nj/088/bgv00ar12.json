@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -48,20 +48,6 @@
           {
             "quote": "Join Us For Morning Worship Sundays: 10:00 AM",
             "path": "/",
-            "read": "2026-08-22",
-            "basis": "stated"
-          }
-        ]
-      },
-      "musicStyle": {
-        "value": [
-          "choir"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "the music minister and the choir will meet from time to time to rehearse",
-            "path": "/music-ministry",
             "read": "2026-08-22",
             "basis": "stated"
           }
@@ -105,27 +91,43 @@
       "adultEducation": {
         "value": [
           {
-            "name": "Adult Education Class",
-            "kind": "class"
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
           },
           {
             "kind": "bible_study"
           },
           {
-            "name": "new-member class",
+            "kind": "class"
+          },
+          {
             "kind": "discipleship_course"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "We offer an Adult Education Class taught by [name]\nHartmut",
-            "path": "/education",
+            "quote": "Sunday School: 10:00 AM",
+            "path": "/",
             "read": "2026-08-22",
             "basis": "stated"
           },
           {
             "quote": "We also have Bible Study groups and Book Clubs\nthat meet throughout the year",
+            "path": "/education",
+            "read": "2026-08-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "We offer an Adult Education Class taught by Pastor\nHartmut",
             "path": "/education",
             "read": "2026-08-22",
             "basis": "stated"
@@ -138,18 +140,15 @@
           }
         ]
       },
-      "musicArts": {
-        "value": [
-          {
-            "name": "Choir",
-            "kind": "choir"
-          }
-        ],
-        "badge": "beta",
+      "prayer": {
+        "value": {
+          "requestPath": "call the church office"
+        },
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "JOIN THE CHOIR",
-            "path": "/music-ministry",
+            "quote": "Please call the church office for the next date ([phone]",
+            "path": "/warehouse-of-prayer",
             "read": "2026-08-22",
             "basis": "stated"
           }
@@ -160,9 +159,12 @@
       "outreach": {
         "value": [
           {
+            "kind": "service_projects",
+            "name": "Christmas decorations/cookies for soldiers"
+          },
+          {
             "kind": "housing_homeless",
-            "name": "Dina’s Dwellings",
-            "partner": "Dina’s Dwellings"
+            "name": "Dina’s Dwellings"
           },
           {
             "kind": "disaster_relief",
@@ -173,17 +175,27 @@
             "name": "Operation Christmas Child"
           },
           {
-            "kind": "clothing",
-            "name": "Soles 4 souls",
-            "partner": "Soles4Souls"
+            "kind": "service_projects",
+            "name": "school supplies collection"
           },
           {
-            "kind": "housing_homeless",
-            "name": "Woodmere Senior Housing"
+            "kind": "clothing",
+            "name": "Soles 4 souls"
+          },
+          {
+            "kind": "clothing",
+            "name": "veteran's staying in the Menlo Park, NJ Veteran’s Home",
+            "partner": "Menlo Park, NJ Veteran’s Home"
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Collected and shipped Christmas decorations/cookies to soldiers in Afghanistan",
+            "path": "/mission-outreach",
+            "read": "2026-08-22",
+            "basis": "stated"
+          },
           {
             "quote": "Collections of cleaning supplies for Dina’s Dwellings (housing for victims of domestic violence located in New Brunswick",
             "path": "/mission-outreach",
@@ -203,14 +215,20 @@
             "basis": "stated"
           },
           {
+            "quote": "A collection of school supplies for local children",
+            "path": "/mission-outreach",
+            "read": "2026-08-22",
+            "basis": "stated"
+          },
+          {
             "quote": "Soles 4 souls – shoe collection for those in need throughout the US and the world",
             "path": "/mission-outreach",
             "read": "2026-08-22",
             "basis": "stated"
           },
           {
-            "quote": "Woodmere Senior Housing and Pixie Preschool were started by our church",
-            "path": "/",
+            "quote": "A collection for our veteran’s staying in the Menlo Park, NJ Veteran’s Home – toiletries/socks/t-shirts",
+            "path": "/mission-outreach",
             "read": "2026-08-22",
             "basis": "stated"
           }
@@ -251,7 +269,7 @@
       "statementOfFaith": {
         "value": {
           "summary": "As Reformed Christians, they believe in the lordship of Christ in all matters of life.",
-          "path": "As Reformed Christians we believe in the lordship of Christ in all matters of life."
+          "path": "/"
         },
         "badge": "alpha",
         "evidence": [
@@ -326,7 +344,7 @@
         ]
       },
       "selfDescription": {
-        "value": "Today, we are a vibrant church family with an open and loving attitude.",
+        "value": "a vibrant church family with an open and loving attitude",
         "badge": "published",
         "evidence": [
           {
@@ -355,6 +373,23 @@
         "evidence": [
           {
             "quote": "The Spotswood congregation was founded in 1821",
+            "path": "/",
+            "read": "2026-08-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Reformed Church in America"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Spotswood Reformed Church is a congregation of the Reformed Church in America",
             "path": "/",
             "read": "2026-08-22",
             "basis": "stated"

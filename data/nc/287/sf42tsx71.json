@@ -31,11 +31,179 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:45",
+            "kind": "other",
+            "name": "Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "18:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday School: 9:45am",
+            "path": "/visit",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Morning Worship: 11am",
+            "path": "/visit",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Evening Worship: 6pm",
+            "path": "/visit",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "222 W Burnsville Church Rd",
+            "city": "Burnsville",
+            "state": "NC",
+            "zip": "28714",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Visit us at 222 W Burnsville Church Rd, Burnsville, NC 28714",
+            "path": "/visit",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "West Burnsville Baptist Church",
+            "address": {
+              "street": "222 W Burnsville Church Rd",
+              "city": "Burnsville",
+              "state": "NC",
+              "zip": "28714",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Visit us at 222 W Burnsville Church Rd, Burnsville, NC 28714",
+            "path": "/visit",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "Greeters will assist you",
+            "Complete the C.A.R.E card attached to our bulletin",
+            "Stop by the welcome desk to receive a free gift"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Please complete the C.A.R.E card attached to our bulletin. After the services, please stop by the welcome desk to receive a free gift",
+            "path": "/visit",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "our sanctuary was enlarged to seat 450 people",
+            "path": "/history",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Nursery is provided during regularly scheduled services",
+            "path": "/visit",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Baptist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "WBUC joined the Southern Baptist Convention and was officially named West Burnsville Baptist Church",
+            "path": "/history",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes humans were created for a relationship with God, to be conformed to His image, and to serve His purpose.",
+          "path": "creation_and_purpose"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We were created for a relationship with God; to be conformed in His image; serve His purpose; that relationship is the purpose for eternity",
+            "path": "/vision",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "It has God for its author, salvation for its end, and truth, without any mixture of error, for its matter.",
@@ -47,7 +215,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The eternal triune God reveals Himself to us as Father, Son, and Holy Spirit, with distinct personal attributes, but without division of nature, essence, or being.",
@@ -61,6 +229,12 @@
         "value": "grace_through_faith",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "For by grace are ye saved through faith; and that not of yourselves; it is the gift of God",
+            "path": "/know-jesus",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
           {
             "quote": "There is no salvation apart from personal faith in Jesus Christ as Lord.",
             "path": "https://bfm.sbc.net/bfm2000/",
@@ -89,7 +263,7 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christian baptism is the immersion of a believer in water in the name of the Father, the Son, and the Holy Spirit.",
@@ -140,7 +314,7 @@
       },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Being a church ordinance, it is prerequisite to the privileges of church membership and to the Lord’s Supper.",
@@ -152,6 +326,39 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Chris Fox",
+          "title": "Senior Pastor",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Chris Fox serves Senior Pastor of West Burnsville Baptist Church",
+            "path": "/staff-1",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Church Secretary",
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Renee’ accepted the church secretary position on September 13, 2016",
+            "path": "/staff-1",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "congregational"
@@ -163,6 +370,79 @@
             "path": "https://bfm.sbc.net/bfm2000/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "West Burnsville Baptist Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "West Burnsville Baptist Church",
+            "path": "/staff-1",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "to know the Lord & make Him known.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Mission: to know the Lord & make Him known",
+            "path": "/vision",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1931,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "In 1931, a small group of Baptist, Methodist & Presbyterian Christian believers realized the need for a place of worship",
+            "path": "/history",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Southern Baptist Convention"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "WBUC joined the Southern Baptist Convention",
+            "path": "/history",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Worshipping",
+          "Serving",
+          "Fellowshipping",
+          "Growing in Discipleship",
+          "Evangelizing"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "In Worshipping\n\n * Serving\n\n * Fellowshipping\n\n * Growing in Discipleship\n\n * Evangelizing",
+            "path": "/vision",
+            "read": "2026-07-18",
+            "basis": "stated"
           }
         ]
       }

@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -66,7 +66,7 @@
           {
             "day": "wednesday",
             "time": "12:00",
-            "kind": "online_only",
+            "kind": "midweek",
             "language": "en",
             "seasonal": false
           }
@@ -167,18 +167,6 @@
           }
         ]
       },
-      "serviceDuration": {
-        "value": 70,
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "the time runs about 70 minutes",
-            "path": "/connect/what-to-expect",
-            "read": "2026-05-30",
-            "basis": "stated"
-          }
-        ]
-      },
       "livestream": {
         "value": {
           "platforms": [
@@ -197,13 +185,131 @@
         ]
       }
     },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "0",
+            "max": "2"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our nursery is available for infants 0-2",
+            "path": "/connect/im-new",
+            "read": "2026-05-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "YOUTH GROUP",
+            "ages": {
+              "min": "middle school",
+              "max": "high school"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "YOUTH GROUP - Sundays 6-8 PM",
+            "path": "/",
+            "read": "2026-05-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "MENS' AND LADIES' BIBLE STUDY",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "MENS' AND LADIES' BIBLE STUDY - Tuesdays 6-8 PM",
+            "path": "/",
+            "read": "2026-05-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "name": "MENS' AND LADIES' BIBLE STUDY",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "MENS' AND LADIES' BIBLE STUDY - Tuesdays 6-8 PM",
+            "path": "/",
+            "read": "2026-05-30",
+            "basis": "stated"
+          }
+        ]
+      },
       "prayer": {
         "value": {
           "requestPath": "submit a prayer request by clicking the button",
           "groups": [
             {
-              "name": "online community prayer"
+              "name": "online community prayer",
+              "meets": [
+                {
+                  "days": [
+                    "wednesday"
+                  ],
+                  "time": "12:00",
+                  "frequency": "weekly"
+                }
+              ]
             }
           ]
         },
@@ -414,7 +520,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Joshua Rasdall joined Grace Fellowship as senior pastor in August of 2017 … Masters of Divinity from Trinity Evangelical Divinity School",
+            "quote": "Joshua Rasdall joined Grace Fellowship as senior pastor in August of 2017 … Acting on this call resulted in a Masters of Divinity from Trinity Evangelical Divinity School",
             "path": "/resources/grace-staff-elders",
             "read": "2026-05-30",
             "basis": "stated"
@@ -472,7 +578,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Twice a year we gather at New to Grace to talk about what we believe and make sure it matches your own convictions",
+            "quote": "Twice a year we gather at New to Grace to talk about what we believe … This is the first and primary step to pursue membership",
             "path": "/connect/im-new",
             "read": "2026-05-30",
             "basis": "stated"
@@ -498,22 +604,6 @@
       }
     },
     "online": {
-      "sermonArchive": {
-        "value": {
-          "platforms": [
-            "youtube"
-          ]
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Grace Fellowship Church now has a YouTube channel",
-            "path": "/",
-            "read": "2026-05-30",
-            "basis": "stated"
-          }
-        ]
-      },
       "app": {
         "value": {
           "provider": "church_center",

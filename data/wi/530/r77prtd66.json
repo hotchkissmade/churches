@@ -27,11 +27,177 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "13:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "08:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday\n\n8:00 AM Mass",
+            "path": "/",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:00 AM Mass",
+            "path": "/",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "1:00 PM Mass",
+            "path": "/",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Thursday\n\n8:00 AM Mass",
+            "path": "/",
+            "read": "2026-05-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "time": "08:00",
+            "frequency": "weekly",
+            "note": "Monday through Friday, 8:00 am to 4:30 pm from September to May."
+          },
+          {
+            "days": [
+              "friday"
+            ],
+            "time": "08:00",
+            "frequency": "weekly",
+            "note": "Fridays, 8:00 am to 12:00 pm from June to August."
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Monday - Friday:  8:00 AM - 4:30 PM",
+            "path": "/",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Monday--Friday   8:00 am -- 4:30 pm (Sept. - May",
+            "path": "/scrip",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Friday's  8:00 am -- Noon (12:00 pm) (June - August",
+            "path": "/scrip",
+            "read": "2026-05-09",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "OCIA",
+            "kind": "discipleship_course"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Steps to take for OCIA",
+            "path": "/rcia",
+            "read": "2026-05-09",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Catholic",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St Thomas the Apostle Catholic Community",
+            "path": "/",
+            "read": "2026-05-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "catholic"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Thomas the Apostle Catholic Community",
+            "path": "/about-us",
+            "read": "2026-05-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The community strives to radiate the spirit of Jesus Christ, focusing on education, evangelization, and serving the poor and needy.",
+          "path": "/about-us"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "St. Thomas the Apostle Catholic Community strives to radiate the true spirit of Jesus Christ at all times to all people, especially the poor and needy",
+            "path": "/about-us",
+            "read": "2026-05-09",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +209,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +233,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +276,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -148,14 +314,62 @@
         "value": [
           "baptism",
           "confirmation",
-          "communion",
+          "first_communion",
           "reconciliation",
           "anointing_of_sick",
-          "holy_orders",
-          "marriage"
+          "marriage",
+          "ocia"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Baptism",
+            "path": "/sacraments",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Steps to having your child baptized",
+            "path": "/baptism",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "First Communion",
+            "path": "/sacraments",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Reconciliation",
+            "path": "/sacraments",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Confirmation",
+            "path": "/sacraments",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Matrimony",
+            "path": "/sacraments",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "OCIA",
+            "path": "/sacraments",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Anointing of the Sick",
+            "path": "/sacraments",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
           {
             "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
             "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
@@ -166,7 +380,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,7 +392,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
@@ -187,9 +401,233 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "saturday"
+            ],
+            "time": "15:15",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Saturday\n\n3:15 PM - 4:00 PM Reconciliation",
+            "path": "/",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Reconciliation\n\nSaturdays at 3:15 pm",
+            "path": "/sacraments",
+            "read": "2026-05-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "weddings": {
+        "value": {
+          "prepRequired": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Part of your marriage preparation includes a program through The Diocese of Green Bay",
+            "path": "/matrimony",
+            "read": "2026-05-09",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "clergy": {
+        "value": [
+          {
+            "title": "Deacon",
+            "role": "deacon"
+          },
+          {
+            "title": "Deacon",
+            "role": "deacon"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Deacon\n\n[name]",
+            "path": "/parish-staff",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Deacon\n\n[name]",
+            "path": "/parish-staff",
+            "read": "2026-05-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "O.T.I.S. Youth Coordinator",
+            "role": "youth"
+          },
+          {
+            "title": "Director of Liturgical Music",
+            "role": "worship_music"
+          },
+          {
+            "title": "Religious Education",
+            "role": "education_discipleship"
+          },
+          {
+            "title": "Pastoral Associate & Liturgy Coordinator",
+            "role": "administration"
+          },
+          {
+            "title": "Operations Manager",
+            "role": "administration"
+          },
+          {
+            "title": "Administrative Assistant and Cemetery Manager",
+            "role": "administration"
+          },
+          {
+            "title": "Parish Council Chairperson",
+            "role": "administration"
+          },
+          {
+            "title": "Trustee Secretary",
+            "role": "administration"
+          },
+          {
+            "title": "Assistant Bookkeeper",
+            "role": "business_finance"
+          },
+          {
+            "title": "Finance Council Chairperson",
+            "role": "business_finance"
+          },
+          {
+            "title": "Trustee Treasurer",
+            "role": "business_finance"
+          },
+          {
+            "title": "Cemetery Groundskeeper",
+            "role": "facilities"
+          },
+          {
+            "title": "Maintenance",
+            "role": "facilities"
+          },
+          {
+            "title": "Hispanic Ministry",
+            "role": "volunteer_leader"
+          },
+          {
+            "title": "Young Adult Coordinator",
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "O.T.I.S. Youth Coordinator\n\n\n[email]\n\n[name]",
+            "path": "/parish-staff",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Director of Liturgical Music\n\n[name]",
+            "path": "/parish-staff",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Religious Education\nCreating Catholic Disciples\n\n[name]",
+            "path": "/parish-staff",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Pastoral Associate &\nLiturgy Coordinator\n\n[name]",
+            "path": "/parish-staff",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Operations Manager\n\n[name]",
+            "path": "/parish-staff",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Administrative Assistant \nand Cemetery Manager\n\n[name]",
+            "path": "/parish-staff",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Parish Council Chairperson\n\n[name]",
+            "path": "/parish-staff",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Trustee Secretary\n\n[name]",
+            "path": "/parish-staff",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Assistant Bookkeeper\n\n[name]",
+            "path": "/parish-staff",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Finance Council Chairperson\n\n[name]",
+            "path": "/parish-staff",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Trustee Treasurer\n\n[name]",
+            "path": "/parish-staff",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Cemetery Groundskeeper\n\n[name]",
+            "path": "/parish-staff",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Maintenance\n\n[name]",
+            "path": "/parish-staff",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Hispanic Ministry\n\n[name]",
+            "path": "/parish-staff",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Young Adult Coordinator\n\n\n[email]\n\n[name]",
+            "path": "/parish-staff",
+            "read": "2026-05-09",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "hierarchical"
@@ -206,15 +644,72 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "male_only_clergy"
+          "stance": "male_only_clergy",
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. Thomas the Apostle Catholic Community",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St Thomas the Apostle Catholic Community",
+            "path": "/",
+            "read": "2026-05-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "In the Name of Jesus Christ, St. Thomas the Apostle Catholic Community Welcomes Prays Feeds Heals Comforts ALL!",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "In the Name of Jesus Christ, St. Thomas the Apostle Catholic Community \n\n    Welcomes\n\n    Prays\n\n    Feeds\n\n    Heals\n\n    Comforts\n\n    ALL",
+            "path": "/about-us",
+            "read": "2026-05-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "St. Thomas the Apostle Catholic Community strives to radiate the true spirit of Jesus Christ at all times to all people, especially the poor and needy.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Thomas the Apostle Catholic Community strives to radiate the true spirit of Jesus Christ at all times to all people, especially the poor and needy",
+            "path": "/about-us",
+            "read": "2026-05-09",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "You can watch older videos on our YouTube page",
+            "path": "/",
+            "read": "2026-05-09",
+            "basis": "stated"
           }
         ]
       }

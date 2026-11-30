@@ -27,14 +27,194 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "kitchen",
+          "gym",
+          "family_life_center"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The latest addition to our campus was the Family Life Center … This facility provided us with a full-sized gym, kitchen, and fellowship area",
+            "path": "/our-story",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "0",
+            "max": "3"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We provide a place for parents to drop off their young ones, ages birth to three",
+            "path": "/ministries",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Preschool Class",
+            "ages": {
+              "min": "3",
+              "max": "5"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "All children, ages 3 to 5 are welcome",
+            "path": "/ministries",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Adult Bible Study",
+            "ages": {
+              "min": "Adult",
+              "max": "Adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "This small and intimate meeting provides a time for in depth Bible study lead by [name]",
+            "path": "/copy-of-sunday-ministries-1",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men's Ministry",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "frequency": "monthly"
+              }
+            ]
+          },
+          {
+            "name": "Royal Rangers",
+            "ages": {
+              "min": "K",
+              "max": "12th Grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Meets on the last Wednesday of the month at 7:00pm",
+            "path": "/copy-of-sunday-ministries",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "We have regular meetings on Wednesdays as well as a variety of outings and camping trips throughout the year",
+            "path": "/copy-of-sunday-ministries-1",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "Submit a Prayer Request",
+          "groups": [
+            {
+              "name": "Monthly Prayer",
+              "meets": [
+                {
+                  "days": [
+                    "sunday"
+                  ],
+                  "time": "18:00",
+                  "frequency": "monthly"
+                }
+              ]
+            }
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We invite you to join us, on the first Sunday of each month, at 6pm as we pray and intercede",
+            "path": "/copy-of-sunday-ministries",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "name": "North Pointe Choir",
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The North Pointe Choir, under the direction of [name],  is comprised of a talented group of people with a heart for ministry through music",
+            "path": "/north-pointe-choir",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian",
           "pentecostal_charismatic"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We believe that the Pentecostal baptism of the Holy Ghost and fire is obtainable by a definite act of appropriating faith on the part of the fully cleansed believer",
@@ -44,10 +224,28 @@
           }
         ]
       },
+      "scriptureView": {
+        "value": "inspired_authoritative",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe in the verbal and plenary inspiration of the Holy Scriptures, known as the Bible … We believe the Bible is the Word of God",
+            "path": "/our-belifes",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "And in the unity of this Godhead, there are three Persons of one substance of eternal being, and equal in holiness, justice, wisdom, power, and dignity; the Father, the Son, and the Holy Ghost",
+            "path": "/our-belifes",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
           {
             "quote": "We are Trinitarian, as opposed to Unitarian, in our faith.",
             "path": "https://iphc.org/beliefs/",
@@ -56,10 +254,28 @@
           }
         ]
       },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We believe, teach and firmly maintain the scriptural doctrine of justification by faith alone",
+            "path": "/our-belifes",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
       "spiritualGifts": {
         "value": "pentecostal_initial_evidence",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "the initial evidence of the reception of this experience is speaking with other tongues as the Spirit gives utterance",
+            "path": "/our-belifes",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
           {
             "quote": "the initial evidence of the reception of this experience is speaking with other tongues",
             "path": "https://iphc.org/beliefs/",
@@ -70,13 +286,45 @@
       },
       "eschatology": {
         "value": "premillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe in the imminent, personal, premillennial second coming of our Lord Jesus Christ",
+            "path": "/our-belifes",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
           {
             "quote": "We believe in the imminent, personal, premillennial second coming of our Lord Jesus Christ",
             "path": "https://iphc.org/beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "history": {
+        "value": "North Pointe Church began in 1970 as an evangelism outreach in High Point and Kernersville. After starting with a tent and mobile chapel, the church grew through several building projects in 1980, 1982, and 2002, eventually constructing a new sanctuary in 2008 and a Family Life Center in 2019.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "North Pointe Church began in 1970 as an evangelism outreach to the High Point and Kernersville community",
+            "path": "/our-story",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1970,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "North Pointe Church began in 1970",
+            "path": "/our-story",
+            "read": "2026-07-19",
+            "basis": "stated"
           }
         ]
       }

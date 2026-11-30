@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -61,34 +61,6 @@
             "basis": "stated"
           }
         ]
-      },
-      "firstVisit": {
-        "value": {
-          "steps": [
-            "Welcome Team Members help you check-in children in the lobby"
-          ]
-        },
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Upon arrival one of our Welcome Team Members will help you check-in your children in the lobby",
-            "path": "/pages/about-us--10",
-            "read": "2026-08-05",
-            "basis": "stated"
-          }
-        ]
-      },
-      "parking": {
-        "value": "The main place to park is the public parking lot next to our building that we share with the Jenks center.",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "The main place to park is the public parking lot next to our building that we share with the Jenks center",
-            "path": "/pages/about-us--10",
-            "read": "2026-08-05",
-            "basis": "stated"
-          }
-        ]
       }
     },
     "family": {
@@ -99,14 +71,16 @@
             "ages": {
               "min": "PreK",
               "max": "6th grade"
-            }
+            },
+            "meets": []
           },
           {
             "name": "Nursery",
             "ages": {
               "min": "infant",
               "max": "preschool"
-            }
+            },
+            "meets": []
           }
         ],
         "badge": "alpha",
@@ -128,18 +102,23 @@
       "youth": {
         "value": [
           {
-            "name": "Youth Ministry",
-            "ages": {
-              "min": "6th grade",
-              "max": "12th grade"
-            }
+            "name": "Youth Group",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ]
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Youth Ministry\n   \n   Grades 6-12",
-            "path": "/ministries",
+            "quote": "Youth Group\nAug\n7\n7:00PM",
+            "path": "/",
             "read": "2026-08-05",
             "basis": "stated"
           }
@@ -151,37 +130,10 @@
         "value": [
           {
             "kind": "life_group"
-          },
-          {
-            "kind": "mens"
-          },
-          {
-            "kind": "womens"
-          },
-          {
-            "kind": "young_adults"
           }
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "We have over 15 LIFE groups",
-            "path": "/pages/about-us--10",
-            "read": "2026-08-05",
-            "basis": "stated"
-          },
-          {
-            "quote": "We have over 15 LIFE groups and ministries with college, young adults, families, and men and women's groups",
-            "path": "/pages/about-us--10",
-            "read": "2026-08-05",
-            "basis": "stated"
-          },
-          {
-            "quote": "We have over 15 LIFE groups and ministries with college, young adults, families, and men and women's groups",
-            "path": "/pages/about-us--10",
-            "read": "2026-08-05",
-            "basis": "stated"
-          },
           {
             "quote": "We have over 15 LIFE groups and ministries with college, young adults, families, and men and women's groups",
             "path": "/pages/about-us--10",
@@ -209,13 +161,31 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Discipleship Classes for all ages will resume in the fall",
-            "path": "/",
+            "quote": "We also have Sunday morning 10AM Discipleship classes for all ages",
+            "path": "/ministries",
             "read": "2026-08-05",
             "basis": "stated"
-          },
+          }
+        ]
+      },
+      "women": {
+        "value": [
           {
-            "quote": "We also have Sunday morning 10AM Discipleship classes for all ages",
+            "name": "Women's Ministry",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "frequency": "monthly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Women's Ministry\n   \n   Multigenerational Women's Gatherings Join us one Saturday a month for our",
             "path": "/ministries",
             "read": "2026-08-05",
             "basis": "stated"
@@ -225,24 +195,11 @@
       "men": {
         "value": [
           {
-            "name": "Men's Fires"
-          },
-          {
-            "name": "Men's Ministry",
-            "ages": {
-              "min": "any",
-              "max": "any"
-            }
+            "name": "Men's Ministry"
           }
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "Men's Fires",
-            "path": "/",
-            "read": "2026-08-05",
-            "basis": "stated"
-          },
           {
             "quote": "Men's Ministry\n   \n   All age men",
             "path": "/ministries",
@@ -254,6 +211,13 @@
       "youngAdults": {
         "value": [
           {
+            "name": "College Ministry",
+            "ages": {
+              "min": "18",
+              "max": "22"
+            }
+          },
+          {
             "name": "Young Adults",
             "ages": {
               "min": "20",
@@ -264,6 +228,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "College Ministry\n   \n   College students or anyone from 18-22",
+            "path": "/ministries",
+            "read": "2026-08-05",
+            "basis": "stated"
+          },
+          {
             "quote": "Young Adults\n   \n   Men & Women in their 20s and 30s",
             "path": "/ministries",
             "read": "2026-08-05",
@@ -273,7 +243,6 @@
       },
       "prayer": {
         "value": {
-          "requestPath": "",
           "groups": [
             {
               "name": "Prayer Ministry"
@@ -285,6 +254,25 @@
           {
             "quote": "Prayer Ministry",
             "path": "/ministries",
+            "read": "2026-08-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "service_projects",
+            "name": "serving in compassionate love"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "reach out to the world by sharing the gospel and serving in compassionate love",
+            "path": "/",
             "read": "2026-08-05",
             "basis": "stated"
           }
@@ -321,13 +309,49 @@
       "statementOfFaith": {
         "value": {
           "summary": "The church focuses on worshiping Jesus, biblical teaching, and sharing the gospel through compassionate love.",
-          "path": "https://hopechristianchurch.org"
+          "path": "/"
         },
         "badge": "alpha",
         "evidence": [
           {
             "quote": "We reach up to God by worshiping Jesus and continuing in prayer; reach in to each other through biblical teaching and authentic community; reach out to the world by sharing the gospel and serving in compassionate love",
             "path": "/",
+            "read": "2026-08-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "clergy": {
+        "value": [
+          {
+            "title": "Teaching Pastor",
+            "role": "associate_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\nTeaching Pastor",
+            "path": "/media",
+            "read": "2026-08-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Family & Community Life Pastor",
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\nFamily & Community Life Pastor",
+            "path": "/media",
             "read": "2026-08-05",
             "basis": "stated"
           }
@@ -430,12 +454,29 @@
       }
     },
     "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "vimeo"
+          ],
+          "path": "https://hopechristianchurch.org/media"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Please click below to view previous sermons",
+            "path": "/media",
+            "read": "2026-08-05",
+            "basis": "stated"
+          }
+        ]
+      },
       "onlineGiving": {
         "value": {
           "methods": [
             "text"
           ],
-          "path": "/give"
+          "path": "Text Giving"
         },
         "badge": "published",
         "evidence": [

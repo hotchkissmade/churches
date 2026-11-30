@@ -31,16 +31,173 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "creeds": {
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
         "value": [
-          "book_of_confessions",
-          "nicene_creed",
-          "apostles_creed",
-          "westminster_standards"
+          {
+            "day": "sunday",
+            "time": "09:45",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:15",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
         ],
         "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday\n\n9:45 AMSunday Morning Worship Service",
+            "path": "/Services",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our weekly worship services are held every Sunday at 11:15 am",
+            "path": "/Services",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "11:15 AM   Traditional Worship Service",
+            "path": "/Upcoming-Events",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "201 Madison St",
+            "city": "New Galilee",
+            "state": "PA",
+            "zip": "16141",
+            "kind": "physical"
+          },
+          {
+            "street": "PO box 247",
+            "city": "New Galilee",
+            "state": "PA",
+            "zip": "16141",
+            "kind": "mailing"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Galilean Presbyterian Church Address: 201 Madison St",
+            "path": "/Contact-Us",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "PO box 247\nNew Galilee, PA 16141",
+            "path": "/Contact-Us",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "The Galilean Presbyterian Church",
+            "address": {
+              "street": "201 Madison St",
+              "city": "New Galilee",
+              "state": "PA",
+              "zip": "16141",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Galilean Presbyterian Church Address: 201 Madison St",
+            "path": "/Contact-Us",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional",
+          "contemporary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our Service incorporates a blend of Contemporary and Traditional Worship Styles",
+            "path": "/Services",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "10:00 AM  Sunday School\nBible studies for adults and children",
+            "path": "/Upcoming-Events",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "/Prayer-Requests"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "You may submit a prayer request online now or contact us and we will pray with you",
+            "path": "/Prayer-Requests",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We became The Galilean Presbyterian Church (U.S.A",
+            "path": "/Our-History",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "apostles_creed",
+          "nicene_creed",
+          "westminster_standards",
+          "book_of_confessions"
+        ],
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Confessions contains the Nicene Creed, the Apostles’ Creed, the Scots Confession, the Heidelberg Catechism, the Second Helvetic Confession, the Westminster Confession of Faith, the Shorter Catechism, the Larger Catechism",
@@ -54,11 +211,11 @@
     "sacraments": {
       "baptismMode": {
         "value": [
-          "sprinkling",
+          "immersion",
           "pouring",
-          "immersion"
+          "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The water used for Baptism should be from a local source, and may be applied with the hand, by pouring, or through immersion.",
@@ -82,7 +239,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "All who come to the table are offered the bread and cup, regardless of their age or understanding.",
@@ -94,7 +251,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lord’s Supper shall be celebrated as a regular part of the Service for the Lord’s Day, preceded by the proclamation of the Word, in the gathering of the people of God.",
@@ -127,13 +284,27 @@
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Christ alone rules, calls, teaches, and uses the Church as he wills, exercising his authority by the ministry of women and men for the establishment and extension of God’s new creation.",
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "The Galilean Presbyterian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Galilean Presbyterian Church",
+            "path": "/Contact-Us",
+            "read": "2026-06-04",
+            "basis": "stated"
           }
         ]
       }
