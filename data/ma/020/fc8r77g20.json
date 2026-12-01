@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -118,15 +118,40 @@
           }
         ]
       },
+      "serviceDuration": {
+        "value": 75,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "中文主日崇拜-周日 9:30am-10:45am",
+            "path": "/sunday-worship",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "English Worship Sunday 11:00am-12:15pm",
+            "path": "/sunday-worship",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "languages": {
         "value": [
-          "eng"
+          "eng",
+          "zh"
         ],
         "badge": "beta",
         "evidence": [
           {
             "quote": "Our English ministry welcomes all English-speakers",
             "path": "/ministries/english-ministry",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "中文主日崇拜 … English Worship Sunday",
+            "path": "/sunday-worship",
             "read": "2026-08-18",
             "basis": "stated"
           }
@@ -138,7 +163,7 @@
             "youtube",
             "zoom"
           ],
-          "url": "https://us02web.zoom.us/j/86928903088?pwd=6Qla7Bls1RkKyZKNvjjWRALdBApFEF.1",
+          "url": "https://us02web.zoom.us/j/86928903088?pwd=6Qla7Bls1RkKyZKNvjjWRALdBApFEF.",
           "live": true
         },
         "badge": "alpha",
@@ -153,6 +178,36 @@
       }
     },
     "family": {
+      "children": {
+        "value": [
+          {
+            "name": "AWANA Club",
+            "ages": {
+              "min": "3",
+              "max": "18"
+            },
+            "meets": [
+              {
+                "days": [
+                  "friday"
+                ],
+                "time": "19:30",
+                "frequency": "weekly",
+                "note": "The page lists two different start times for different age groups on Fridays."
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "AWANA Club … 周五, 时间：7:30-8:40pm (age 3-11), 7:00-7:30pm (age 5-18",
+            "path": "/ministries/awana",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "marriageFamily": {
         "value": [
           {
@@ -178,11 +233,20 @@
       "smallGroups": {
         "value": [
           {
+            "name": "盼望",
+            "meets": [
+              {
+                "days": [
+                  "monday"
+                ],
+                "time": "20:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "life_group"
+          },
+          {
             "name": "挪亚",
-            "ages": {
-              "min": "parent",
-              "max": "parent"
-            },
             "meets": [
               {
                 "days": [
@@ -225,32 +289,6 @@
             "kind": "seniors"
           },
           {
-            "name": "以諾",
-            "meets": [
-              {
-                "days": [
-                  "saturday"
-                ],
-                "time": "17:30",
-                "frequency": "biweekly"
-              }
-            ],
-            "kind": "life_group"
-          },
-          {
-            "name": "橋水恩典",
-            "meets": [
-              {
-                "days": [
-                  "saturday"
-                ],
-                "time": "18:30",
-                "frequency": "biweekly"
-              }
-            ],
-            "kind": "life_group"
-          },
-          {
             "kind": "bible_study"
           },
           {
@@ -265,7 +303,13 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "挪亚团契的成员主要是青少年家长 … 我们每周五晚 8:00–9:30 在 383 Old Post Rd 二楼聚会查经",
+            "quote": "周一 8:00pm Zoom",
+            "path": "/fellowships",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "我们每周五晚 8:00–9:30 在 383 Old Post Rd 二楼聚会查经",
             "path": "/fellowships",
             "read": "2026-08-18",
             "basis": "stated"
@@ -277,25 +321,13 @@
             "basis": "stated"
           },
           {
-            "quote": "长青团契的主要服务对象是教会及附近老年公寓的长者 … 团契现定于每两周一次聚会，周六早上9：30点到12点",
+            "quote": "长青团契的主要服务对象是教会及附近老年公寓的长者 … 现定于每两周一次聚会，周六早上9：30点到12点",
             "path": "/fellowships",
             "read": "2026-08-18",
             "basis": "stated"
           },
           {
-            "quote": "每月双周六实体 5:30pm-7:30pm（教会，聚餐和查经",
-            "path": "/fellowships",
-            "read": "2026-08-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "目前聚會是每隔周六6:30有實體也有zoom. 7:30",
-            "path": "/fellowships",
-            "read": "2026-08-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "Bible study fellowship groups",
+            "quote": "adult Sunday school, Bible study fellowship groups",
             "path": "/about-our-church",
             "read": "2026-08-18",
             "basis": "stated"
@@ -341,7 +373,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "特殊关怀事工–对有特殊需要肢体提供支持，诸如患病长期治疗中，婚姻家庭中亲子及夫妻关系，临终关怀等",
+            "quote": "特殊关怀事工–对有特殊需要肢体提供支持，诸如患病长期治疗中",
             "path": "/ministries/caring",
             "read": "2026-08-18",
             "basis": "stated"
@@ -366,8 +398,7 @@
       },
       "volunteer": {
         "value": [
-          "hospitality",
-          "outreach"
+          "hospitality"
         ],
         "badge": "published",
         "evidence": [
@@ -385,8 +416,7 @@
         "value": [
           {
             "kind": "short_term_trip",
-            "name": "Taiwan Short Term Mission",
-            "place": "Taiwan"
+            "name": "Taiwan Short Term Mission"
           }
         ],
         "badge": "beta",
@@ -419,11 +449,11 @@
     },
     "beliefs": {
       "tradition": {
-        "value": "Nondenominational",
+        "value": "Evangelical",
         "badge": "published",
         "evidence": [
           {
-            "quote": "non-denominational church",
+            "quote": "is an evangelical, non-denominational church",
             "path": "/about-our-church",
             "read": "2026-08-18",
             "basis": "stated"
@@ -476,25 +506,6 @@
           }
         ]
       },
-      "leadPastorBio": {
-        "value": {
-          "education": [
-            "北京大學學士",
-            "清華大學博士",
-            "Fuller Theological Seminary"
-          ],
-          "summary": "Born in Beijing, China. Graduated from Peking University and Tsinghua University. Entered ministry in 2003 and earned a Master of Divinity in 2006."
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "韋江牧師（Jiang Wei），生長於中國北京。北京大學學士畢業，清華大學博士畢業 … 2006年取得道學碩士學位",
-            "path": "/about-our-church",
-            "read": "2026-08-18",
-            "basis": "stated"
-          }
-        ]
-      },
       "staff": {
         "value": [
           {
@@ -516,13 +527,31 @@
             "role": "care_visitation"
           },
           {
-            "role": "volunteer_leader"
+            "role": "care_visitation"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "business_finance"
+          },
+          {
+            "role": "facilities"
+          },
+          {
+            "role": "facilities"
           },
           {
             "role": "volunteer_leader"
           },
           {
             "role": "volunteer_leader"
+          },
+          {
+            "role": "other"
           },
           {
             "role": "other"
@@ -564,7 +593,43 @@
             "basis": "stated"
           },
           {
-            "quote": "邵利方[name] [name]，杨卓霖 Allen [name] … 邵利方[name] [name]（关怀 Caring",
+            "quote": "邵利方[name] [name]（关怀 Caring",
+            "path": "/about-our-church",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "叶一贞 [name] [name]（社会关怀 Social Concerns",
+            "path": "/about-our-church",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "汪新文 [name] [name] (主席 Chair",
+            "path": "/about-our-church",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "杨日欣 [name] [name]（秘书和人事 Secretary and HR",
+            "path": "/about-our-church",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "田玉山 [name] [name] (财务 Treasurer",
+            "path": "/about-our-church",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "崔启发 [name] [name]（物业 Stewardship",
+            "path": "/about-our-church",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "秦运君 [name] [name] (厨房事工和场地租借 Kitchen Ministry and Facility rental",
             "path": "/about-our-church",
             "read": "2026-08-18",
             "basis": "stated"
@@ -588,13 +653,13 @@
             "basis": "stated"
           },
           {
-            "quote": "请与韦牧师或邵利方姐妹联系",
+            "quote": "有关基金运作情况，请与莫华姐妹联系",
             "path": "/ministries/caring",
             "read": "2026-08-18",
             "basis": "stated"
           },
           {
-            "quote": "有关基金运作情况，请与莫华姐妹联系",
+            "quote": "请与韦牧师或邵利方姐妹联系",
             "path": "/ministries/caring",
             "read": "2026-08-18",
             "basis": "stated"
@@ -639,24 +704,12 @@
           }
         ]
       },
-      "history": {
-        "value": "CCMSB started as a church planting project of Chinese Bible Church of Greater Boston (CBCGB). Sunday worship services began in March 2011, and the congregation became independent in 2017.",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "CCMSB started as a church planting project of Chinese Bible Church of Greater Boston (CBCGB … In March 2011, brothers and sisters began Sunday worship services … in 2017, our congregation independently became the Chinese Church of Metro South Boston",
-            "path": "/about-our-church",
-            "read": "2026-08-18",
-            "basis": "stated"
-          }
-        ]
-      },
       "foundedYear": {
-        "value": 2011,
+        "value": 2017,
         "badge": "published",
         "evidence": [
           {
-            "quote": "In March 2011, brothers and sisters began Sunday worship services",
+            "quote": "in 2017, our congregation independently became the Chinese Church of Metro South Boston",
             "path": "/about-our-church",
             "read": "2026-08-18",
             "basis": "stated"
@@ -680,12 +733,21 @@
       "coreValues": {
         "value": [
           "preach the gospel",
-          "share the love of Jesus Christ"
+          "share the love of Jesus Christ",
+          "worshiping the Lord",
+          "serving together",
+          "fulfilling the Great Commission"
         ],
         "badge": "alpha",
         "evidence": [
           {
             "quote": "whose mission is to preach the gospel and to share the love of Jesus Christ in the Metro South Boston area",
+            "path": "/about-our-church",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our vision is to see a fellowship of brothers and sisters worshiping the Lord, serving together, and fulfilling the Great Commission",
             "path": "/about-our-church",
             "read": "2026-08-18",
             "basis": "stated"

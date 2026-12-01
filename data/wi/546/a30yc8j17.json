@@ -27,11 +27,192 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "9:00 am: Worship service",
+            "path": "/my-calendar",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "1650 Church Street",
+            "city": "Arkdale",
+            "state": "WI",
+            "zip": "54613",
+            "kind": "physical"
+          },
+          {
+            "street": "P.O. Box 65",
+            "city": "Arkdale",
+            "state": "WI",
+            "zip": "54613",
+            "kind": "mailing"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "1650 Church Street\nArkdale, WI 54613",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "1650 Church Street\nArkdale, WI 54613",
+            "path": "/my-calendar",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "1650 Church Street\nArkdale, WI 54613",
+            "path": "/contact-us",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "P.O. Box 65\nArkdale, WI 54613",
+            "path": "/contact-us",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Trinity Lutheran Church ELCA",
+            "address": {
+              "street": "1650 Church Street",
+              "city": "Arkdale",
+              "state": "WI",
+              "zip": "54613",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Trinity Lutheran Church ELCA\nPO Box 65\n1650 Church Street\nArkdale, WI 54613",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "Trinity Lutheran Church ELCA\n1650 Church Street\nArkdale, WI 54613",
+            "path": "/my-calendar",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "thursday"
+            ],
+            "time": "09:00",
+            "frequency": "weekly",
+            "note": "9:00 am – 2:30 pm"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Church Office Hours:\nMonday, Tuesday, Thursday\n9:00 am – 2:30 pm",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "Monday, Tuesday, Thursday\n9:00 am – 2:30 pm",
+            "path": "/my-calendar",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "Monday, Tuesday, Thursday\n9:00 am – 2:30 pm",
+            "path": "/contact-us",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "prayer": {
+        "value": {
+          "requestPath": "email or calling the church"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Prayer requests are welcome and can be submitted via email or calling the church",
+            "path": "/prayer-request",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Trinity Lutheran Church ELCA",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "Trinity Lutheran Church ELCA",
+            "path": "/history",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church emphasizes the sustaining power and grace of God, the resurrection of Jesus Christ, and the promise of eternal life through baptism and following Him as disciples.",
+          "path": "Romans 8:38-39"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We remember that Jesus our Lord has already walked the path of suffering and death for us and has risen to forever hold us in the promise of new and eternal life",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christians know God as the Holy Trinity: Father, Son and Holy Spirit.",
@@ -61,7 +242,7 @@
           "book_of_concord",
           "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Concord gathers the ecumenical creeds and Lutheran confessions, including the Augsburg Confession and Small and Large Catechisms. The ELCA affirms these teachings in its constitution",
@@ -77,13 +258,74 @@
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The first female presiding bishop of the ELCA, Eaton was reelected to a second six-year term in 2019.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/elca-lutherans",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Trinity Lutheran Church ELCA",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Trinity Lutheran Church ELCA",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A community of faith and mission that follows Jesus on a journey of new and eternal life.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "God has sustained the congregation as a community of faith and mission",
+            "path": "/history",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1853,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "go back to 1853",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "The historical roots of Trinity Lutheran Church of Arkdale go back to 1853",
+            "path": "/history",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "ELCA"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Trinity Lutheran Church ELCA",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
           }
         ]
       }

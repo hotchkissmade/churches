@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -61,6 +61,13 @@
             "kind": "main_worship",
             "language": "en",
             "campus": "Katy Location",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:30",
+            "kind": "online_only",
+            "language": "en",
             "seasonal": false
           }
         ],
@@ -113,13 +120,20 @@
             "path": "/service-times-locations",
             "read": "2026-08-19",
             "basis": "stated"
+          },
+          {
+            "quote": "Online\nSundays 8:15am, 9:45am & 11:30am",
+            "path": "/",
+            "read": "2026-08-19",
+            "basis": "stated"
           }
         ]
       },
       "firstVisit": {
         "value": {
           "steps": [
-            "Kids check-in"
+            "Kids can join the Kid's ministry",
+            "Save time at check-in by adding children's names and birth dates via the form"
           ]
         },
         "badge": "published",
@@ -147,6 +161,24 @@
         "badge": "alpha",
         "evidence": [
           {
+            "quote": "Preschoolers enjoy fun and engaging lessons … 2 yrs - 4 yrs",
+            "path": "/newlands-kids",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "preschool": {
+        "value": {
+          "name": "Preschool",
+          "ages": {
+            "min": "2",
+            "max": "4"
+          }
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
             "quote": "Preschoolers enjoy fun and engaging lessons, worship, and activities … 2 yrs - 4 yrs",
             "path": "/newlands-kids",
             "read": "2026-08-19",
@@ -159,30 +191,11 @@
       "adultEducation": {
         "value": [
           {
-            "name": "Evangelism Path",
-            "kind": "class"
-          },
-          {
-            "name": "Know God Path",
-            "kind": "class"
-          },
-          {
-            "name": "Marriage Path",
-            "kind": "class"
-          },
-          {
-            "name": "Stewardship Path",
             "kind": "class"
           }
         ],
         "badge": "alpha",
         "evidence": [
-          {
-            "quote": "Evangelism Pathway is a 6-week class designed to help you grow in confidence, deepen your love for Jesus",
-            "path": "/pathways",
-            "read": "2026-08-19",
-            "basis": "stated"
-          },
           {
             "quote": "This class is designed to help you build a strong foundation for growing in your relationship with God",
             "path": "/pathways",
@@ -190,13 +203,7 @@
             "basis": "stated"
           },
           {
-            "quote": "If you’re married and want to strengthen your relationship, or if you’re dating and considering marriage, we invite you to join our Marriage Pathway",
-            "path": "/pathways",
-            "read": "2026-08-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "If finances are a constant source of stress, we invite you to join our Stewardship Path",
+            "quote": "Evangelism Pathway is a 6-week class designed to help you grow in confidence, deepen your love for Jesus",
             "path": "/pathways",
             "read": "2026-08-19",
             "basis": "stated"
@@ -219,21 +226,36 @@
       }
     },
     "beliefs": {
-      "statementOfFaith": {
-        "value": {
-          "summary": "The church believes in the Trinity (Father, Son, and Holy Spirit), the inerrancy and authority of the Bible, the atonement through Christ's death, and salvation as a free gift of God received through faith and repentance.",
-          "path": "/about-us"
-        },
-        "badge": "alpha",
+      "scriptureView": {
+        "value": "infallible",
+        "badge": "published",
         "evidence": [
           {
-            "quote": "God is both One and Triune",
+            "quote": "the Bible, containing the Old and New Testaments, is alone the only infallible, inspired Word of God",
             "path": "/about-us",
             "read": "2026-08-19",
             "basis": "stated"
-          },
+          }
+        ]
+      },
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
           {
-            "quote": "the Bible … is alone the only infallible, inspired Word of God … Christ’s vicarious death on the cross paid the penalty",
+            "quote": "God is both One and Triune. The biblical revelation testifies that there is only one God and that He is eternally existent in three persons",
+            "path": "/about-us",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "salvation is a free gift of God, based on the merits of the death of His Son, and is appropriated by faith",
             "path": "/about-us",
             "read": "2026-08-19",
             "basis": "stated"
@@ -327,8 +349,105 @@
           }
         ]
       },
+      "clergy": {
+        "value": [
+          {
+            "role": "associate_pastor"
+          },
+          {
+            "role": "associate_pastor"
+          },
+          {
+            "role": "associate_pastor"
+          },
+          {
+            "role": "associate_pastor"
+          },
+          {
+            "role": "youth"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "outreach_missions"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n   \n   Pastor | Central Ministries",
+            "path": "/our-team",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Pastor | Central Operations & Location Leadership",
+            "path": "/our-team",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Pastor | Central Programming",
+            "path": "/our-team",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Operations Pastor",
+            "path": "/our-team",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Associate Youth Pastor",
+            "path": "/our-team",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Worship Pastor",
+            "path": "/our-team",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Worship Pastor",
+            "path": "/our-team",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Global Outreach and Central NextGen Pastor",
+            "path": "/our-team",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
       "staff": {
         "value": [
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "administration"
+          },
           {
             "role": "business_finance"
           },
@@ -352,10 +471,49 @@
           },
           {
             "role": "other"
+          },
+          {
+            "role": "other"
           }
         ],
         "badge": "published",
         "evidence": [
+          {
+            "quote": "[name]\n   \n   Worship Director",
+            "path": "/our-team",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Ministry Operations Coordinator",
+            "path": "/our-team",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Ministries Coordinator",
+            "path": "/our-team",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Programming Coordinator",
+            "path": "/our-team",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Executive Coordinator to Pastors Ethan & [name]",
+            "path": "/our-team",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   HR Coordinator",
+            "path": "/our-team",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
           {
             "quote": "[name]\n   \n   Bookkeeper",
             "path": "/our-team",
@@ -393,13 +551,19 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n   \n   Creative Manager",
+            "quote": "[name]\n   \n   Kids Coordinator",
             "path": "/our-team",
             "read": "2026-08-19",
             "basis": "stated"
           },
           {
-            "quote": "[name]\n   \n   Worship Director",
+            "quote": "[name]\n   \n   Youth Administrative Assistant",
+            "path": "/our-team",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Creative Manager",
             "path": "/our-team",
             "read": "2026-08-19",
             "basis": "stated"
@@ -408,18 +572,6 @@
       }
     },
     "about": {
-      "name": {
-        "value": "Newlands",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Newlands",
-            "path": "/",
-            "read": "2026-08-19",
-            "basis": "stated"
-          }
-        ]
-      },
       "mission": {
         "value": "helping people hear the life-giving message of Jesus",
         "badge": "alpha",
@@ -427,18 +579,6 @@
           {
             "quote": "helping people hear the life-giving message of Jesus",
             "path": "/",
-            "read": "2026-08-19",
-            "basis": "stated"
-          }
-        ]
-      },
-      "selfDescription": {
-        "value": "Know God, Belong to Family, Discover Purpose, and Build the Kingdom.",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "We exist to help people Know God, Belong to Family,\nDiscover Purpose, and Build the Kingdom",
-            "path": "/about-us",
             "read": "2026-08-19",
             "basis": "stated"
           }
@@ -456,6 +596,23 @@
           {
             "quote": "Our vision is that every person goes on a journey where they Know God, Belong to Family, Discover their Purpose, and Build the Kingdom",
             "path": "/about-us",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "app": {
+        "value": {
+          "provider": "custom",
+          "name": "The Newlands App"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Newlands App is the quickest way to give",
+            "path": "/giving",
             "read": "2026-08-19",
             "basis": "stated"
           }

@@ -31,19 +31,151 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "creeds": {
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
         "value": [
-          "book_of_confessions",
-          "nicene_creed",
-          "apostles_creed",
-          "westminster_standards"
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
         ],
         "badge": "beta",
         "evidence": [
           {
+            "quote": "Sundays at 10 AM",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "We worship on Sunday mornings at 10AM",
+            "path": "/worship",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "1917 Fifth Avenue",
+            "city": "Troy",
+            "state": "NY",
+            "zip": "12180",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "1917 Fifth Avenue • Troy, NY 12180",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "1917 Fifth Avenue • Troy, NY 12180",
+            "path": "/about",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "wear whatever makes you feel comfortable",
+            "complete your ensemble with a nametag"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We want you to wear whatever makes you feel comfortable, and might invite you to complete your ensemble with a nametag so that we can greet you",
+            "path": "/worship",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "informal"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The atmosphere is pretty casual",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "The atmosphere is pretty casual",
+            "path": "/worship",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a More Light Congregation of the Presbyterian Church (USA",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "form the First United Presbyterian Church of Troy",
+            "path": "/about",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "apostles_creed",
+          "nicene_creed",
+          "westminster_standards",
+          "book_of_confessions"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
             "quote": "The Book of Confessions contains the Nicene Creed, the Apostles’ Creed, the Scots Confession, the Heidelberg Catechism, the Second Helvetic Confession, the Westminster Confession of Faith, the Shorter Catechism, the Larger Catechism",
+            "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
+            "read": "2026-10-28",
+            "basis": "denomination_default"
+          }
+        ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "affirming",
+          "networks": [
+            "more_light_pcusa"
+          ]
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "standing up for LGTBQ+ rights in the Church through the More Light movement",
+            "path": "/about",
+            "read": "2026-08-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "God unites persons through baptism regardless of race, ethnicity, age, sex, gender identity, sexual orientation, disability, geography, or theological conviction. There is therefore no place in the life of the Church for discrimination against any person.",
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
@@ -54,11 +186,11 @@
     "sacraments": {
       "baptismMode": {
         "value": [
-          "sprinkling",
+          "immersion",
           "pouring",
-          "immersion"
+          "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The water used for Baptism should be from a local source, and may be applied with the hand, by pouring, or through immersion.",
@@ -82,7 +214,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "All who come to the table are offered the bread and cup, regardless of their age or understanding.",
@@ -94,7 +226,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lord’s Supper shall be celebrated as a regular part of the Service for the Lord’s Day, preceded by the proclamation of the Word, in the gathering of the people of God.",
@@ -106,15 +238,64 @@
       }
     },
     "leadership": {
-      "polity": {
+      "leadPastorBio": {
         "value": {
-          "polity": "presbyterian",
-          "bodies": [
-            "session"
-          ]
+          "since": 2023,
+          "education": [
+            "Wellesley College",
+            "Union Theological Seminary"
+          ],
+          "summary": "Marranda graduated from Wellesley College in 2013... completed her Master of Divinity at Union Theological Seminary in New York City in 2018"
         },
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Marranda graduated from Wellesley College in 2013 … completed her Master of Divinity at Union Theological Seminary in New York City in 2018",
+            "path": "/about",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Administrative Assistant",
+            "role": "administration"
+          },
+          {
+            "title": "Bookkeeper",
+            "role": "business_finance"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "My name is [name], and I am the newly appointed Administrative Assistant",
+            "path": "/about",
+            "read": "2026-08-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bookkeeper",
+            "path": "/about",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "polity": {
+        "value": {
+          "polity": "presbyterian"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are part of the Presbyterian Church (USA",
+            "path": "/about",
+            "read": "2026-08-24",
+            "basis": "stated"
+          },
           {
             "quote": "These councils are called the session, the presbytery, the synod, and the General Assembly.",
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
@@ -127,13 +308,148 @@
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Christ alone rules, calls, teaches, and uses the Church as he wills, exercising his authority by the ministry of women and men for the establishment and extension of God’s new creation.",
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "First United Presbyterian Church of Troy",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to First United Presbyterian Church of Troy",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "form the First United Presbyterian Church of Troy",
+            "path": "/about",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "God through Christ and explore all dimensions of life in the Spirit; WE DEMONSTRATE God's inclusive love as we work for peace and justice; WE SERVE God in the world as we seek to heal wounds and care for God's creation.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "WE WORSHIP\nGod through Christ … WE DEMONSTRATE\nGod's inclusive love … WE SERVE\nGod in the world",
+            "path": "/about",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "The atmosphere is pretty casual, and you’ll spy a range of fashions—from rainbow sequins and feathers during Pride Season to flannel",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The atmosphere is pretty casual, and you’ll spy a range of fashions—from rainbow sequins and feathers during Pride Season to flannel",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "On December 31, 1791, a small but faithful group gathered at Ashley’s Tavern to formally organize the Presbyterian Church of Troy. Over 200 years, twelve more congregations were planted and eventually merged to form the current church.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "On December 31, 1791, a small but faithful group gathered at Ashley’s Tavern to formally organize the Presbyterian Church of Troy",
+            "path": "/about",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1791,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "On December 31, 1791",
+            "path": "/about",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Presbyterian Church (USA)"
+          },
+          {
+            "kind": "presbytery",
+            "name": "Albany Presbytery"
+          },
+          {
+            "kind": "affirming_network",
+            "name": "More Light movement"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are a More Light Congregation of the Presbyterian Church (USA",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are part of the Presbyterian Church (USA",
+            "path": "/about",
+            "read": "2026-08-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "a part of the Albany Presbytery",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "and the Albany Presbytery",
+            "path": "/about",
+            "read": "2026-08-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "a More Light congregation",
+            "path": "/about",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "inclusive love",
+          "peace",
+          "justice",
+          "healing wounds",
+          "care for God's creation"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "WE DEMONSTRATE\nGod's inclusive love\nas we work for peace and justice;\n \nWE SERVE\nGod in the world as we seek\nto heal wounds and care for God's creation",
+            "path": "/about",
+            "read": "2026-08-24",
+            "basis": "stated"
           }
         ]
       }

@@ -31,11 +31,456 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:30",
+            "kind": "main_worship",
+            "name": "Traditional Service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:45",
+            "kind": "other",
+            "name": "Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "name": "Contemporary Service",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Traditional Service-8:30am",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School-9:45am",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Contemporary Service-11:00am",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "time": "09:00",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "ALC Office Hours\nMonday - Friday\n9 am - 3 pm",
+            "path": "/contact",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional",
+          "contemporary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Traditional Service-8:30am",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Contemporary Service-11:00am",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Elementary",
+            "ages": {
+              "min": "1st Grade",
+              "max": "4th Grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:45",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Exploration",
+            "ages": {
+              "min": "Pre school",
+              "max": "Kindergarten"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:45",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Elementary (1-4 Grade",
+            "path": "/sunday-school",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Pre school-Kindergarten",
+            "path": "/sunday-school",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "HAVEN",
+            "ages": {
+              "min": "9",
+              "max": "12"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:45",
+                "frequency": "weekly"
+              },
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Weekly Meetings … Sunday Morning, 9:45am - 10:45am … Wednesday Night, 7:00pm - 9:00pm",
+            "path": "/haven-9-12-grade",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "KALEO",
+            "ages": {
+              "min": "20",
+              "max": "39"
+            },
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "young_adults"
+          },
+          {
+            "name": "Nuer Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "friday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "KALEO (20's & 30's Study)\n\n\nTuesdays nights 6:30pm (Year Round",
+            "path": "/education-ministry",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Nuer Bible Study,  Friday Evenings at 6:30pm",
+            "path": "/sudanese-ministry",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School (All Ages)",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:45",
+                "frequency": "seasonal",
+                "note": "Sep-May"
+              }
+            ],
+            "kind": "sunday_school"
+          },
+          {
+            "name": "Nuer Immersion Classes",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "class"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School (All Ages)\n\nAll Ages-Sunday at 9:45am (Sep-May",
+            "path": "/education-ministry",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Nuer Immersion  Classes,  Saturday evenings at 6pm",
+            "path": "/sudanese-ministry",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "name": "Choir",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "choir"
+          },
+          {
+            "name": "Adult Praise Team",
+            "kind": "band"
+          },
+          {
+            "name": "Youth Praise Team",
+            "kind": "band"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Choir Practice and Nuer Immersion  Classes,  Saturday evenings at 6pm",
+            "path": "/sudanese-ministry",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Rehearsal:  Wednesday's,  7pm in the sanctuary",
+            "path": "/music-ministry",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Whether we are making music as a congregation, as individual musicians, or as ensembles such as the choir or the praise team",
+            "path": "/alc-staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "consider joining\nthe Adult Praise Team",
+            "path": "/music-ministry",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "or the Youth Praise Team",
+            "path": "/music-ministry",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "concert",
+            "name": "Concerts"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "With year round concerts",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mediaTech": {
+        "value": [
+          {
+            "name": "media team"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "it is a privilege to serve on the media team",
+            "path": "/alc-staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "service_projects",
+            "name": "community services"
+          },
+          {
+            "kind": "other",
+            "name": "statewide ministries"
+          },
+          {
+            "kind": "other",
+            "name": "worldwide missions"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We share the Gospel of Jesus Christ through participation in community services",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "participation in community services, statewide ministries, and worldwide missions",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "participation in community services, statewide ministries, and worldwide missions",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Lutheran Church - Missouri Synod",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Anchorage Lutheran Church",
+            "path": "/what-we-believe",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church desires to know Jesus through the study of His Word and the celebration of sacraments like Baptism and the Lord's Supper, sharing the Good News through worship and education.",
+          "path": "WE BELIEVE"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "desire to know Him and understand His purpose in our lives through the study of His Word and the celebration of His sacraments",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,13 +492,31 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "There is one eternally existing God who has three distinct persons:\nGod the Father, God the Son, and God the Holy Spirit",
+            "path": "/what-we-believe",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "For by grace you have been saved through faith.\nAnd this is not your own doing; it is the gift of God",
+            "path": "/what-we-believe",
+            "read": "2026-08-20",
+            "basis": "stated"
           }
         ]
       },
@@ -64,7 +527,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -88,21 +551,9 @@
           }
         ]
       },
-      "baptismMeaning": {
-        "value": "means_of_grace",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Baptism is a Sacrament, a physical means established by Christ to give salvation.",
-            "path": "https://www.lcms.org/what-we-believe/beliefs",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -114,17 +565,141 @@
       }
     },
     "leadership": {
+      "clergy": {
+        "value": [
+          {
+            "role": "associate_pastor"
+          },
+          {
+            "role": "associate_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\n\nAssociate Pastor",
+            "path": "/alc-staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n\nAssociate Pastor,  Sudanese Ministry",
+            "path": "/alc-staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "education_discipleship"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "communications"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\n\nMinister of Worship & Music",
+            "path": "/alc-staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n\nDirector  of Christian Education",
+            "path": "/alc-staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n\nAdministrative Assistant",
+            "path": "/alc-staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n\nMedia Director",
+            "path": "/alc-staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
-          "stance": "male_only_clergy"
+          "stance": "male_only_clergy",
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          },
+          {
+            "quote": "Dr. Tamara McCoy\n\n\nMinister of Worship & Music",
+            "path": "/alc-staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Growing in Faith - Building Community - Following Christ",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Growing in Faith - Building Community - Following Christ\" is the ministry goal of ALC",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "As a ministry because of Jesus Christ, our Savior and Lord, we desire to know Him and understand His purpose in our lives through the study of His Word and the celebration of His sacraments—Baptism and the Lord’s Supper.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "As a ministry because of Jesus Christ, our Savior and Lord, we desire to know Him and understand His purpose in our lives",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Growing in Faith",
+          "Building Community",
+          "Following Christ"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Growing in Faith \nBuilding Community \nFollowing Christ",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "As we make disciples we are\n“Growing in Faith - Building Community - Following Christ",
+            "path": "/mission-vision",
+            "read": "2026-08-20",
+            "basis": "stated"
           }
         ]
       }

@@ -31,13 +31,142 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "divine_liturgy",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "17:00",
+            "kind": "vespers",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Sunday Divine Liturgy begins at 9:30 am",
+            "path": "/visitors",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday Vespers begins at 5 pm",
+            "path": "/visitors",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Orthodox services are liturgical, sacramental, and ceremonial",
+            "path": "/visitors",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "chant"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Most of them are sung or chanted, as has been the tradition since the days of Jewish/Christian practice",
+            "path": "/visitors",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "mixed",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "There is not a formal dress code. However, common sense should be used– this is the House of God. Provocative clothing should not be worn",
+            "path": "/visitors",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "languages": {
+        "value": [
+          "en"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We use English in our services",
+            "path": "/visitors",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Orthodox",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Holy Trinity Church, is located in Overland Park, KS and is part of the Orthodox Church in America",
+            "path": "/",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Holy Trinity Orthodox Church was founded in 1917",
+            "path": "/about",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "orthodox"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "converts to Orthodoxy",
+            "path": "/about",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are the One, Holy, Catholic and Apostolic Church that was established on the day of Pentecost in the first century AD",
+            "path": "/visitors",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "sacraments": {
       "baptismMode": {
         "value": [
           "trine_immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the person is immersed three times in the water in the name of the Father, the Son and the Holy Spirit.",
@@ -62,8 +191,8 @@
       "ritesOffered": {
         "value": [
           "baptism",
-          "chrismation",
-          "communion"
+          "communion",
+          "chrismation"
         ],
         "badge": "beta",
         "evidence": [
@@ -77,6 +206,78 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Timothy Sawchak",
+          "title": "V. Rev.",
+          "role": "priest"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "V. Rev. Timothy Sawchak\n\nRector",
+            "path": "/",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2005,
+          "education": [
+            "St. Vladimir’s Orthodox Theological Seminary",
+            "University of Kansas"
+          ],
+          "summary": "Fr Timothy was assigned as the rector of Holy Trinity Church on April 1, 2005. He graduated from St. Vladimir’s Orthodox Theological Seminary in 1993..."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Fr Timothy was assigned as the rector of Holy Trinity Church on April 1, 2005. He graduated from St. Vladimir’s Orthodox Theological Seminary in 1993",
+            "path": "/about",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "Very Reverend",
+            "role": "associate_pastor"
+          },
+          {
+            "title": "Reverend",
+            "role": "priest"
+          },
+          {
+            "title": "Rev. Dn.",
+            "role": "deacon"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Very Reverend [name]\n\nASSOCIATE PRIEST",
+            "path": "/about",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Reverend [name]\n\nATTACHED",
+            "path": "/about",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Rev. Dn. [name]\n\nATTACHED",
+            "path": "/about",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "episcopal"
@@ -88,6 +289,95 @@
             "path": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/holy-orders",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Holy Trinity Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Holy Trinity Church, is located in Overland Park, KS",
+            "path": "/",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "warm and inviting, and an excellent place to deepen your relationship with Jesus Christ and His Holy Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "we think you, too, will discover our church to be warm and inviting, and an excellent place to deepen your relationship with Jesus Christ",
+            "path": "/",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Founded in 1917 by Russian immigrants in the Russian Hill neighborhood of Kansas City, Kansas. The parish moved to a larger temple in Overland Park in 2002 and was consecrated in 2007.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Holy Trinity Orthodox Church was founded in 1917 by Russian immigrants in the Kansas City, Kansas neighborhood known as Russian Hill",
+            "path": "/about",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1917,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Holy Trinity Orthodox Church was founded in 1917",
+            "path": "/about",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "sizeBand": {
+        "value": "100_249",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "At present, Holy Trinity has around 170 adult members and well over 100 children under the age of 18",
+            "path": "/about",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "association",
+            "name": "Orthodox Church in America"
+          },
+          {
+            "kind": "diocese",
+            "name": "Diocese of the Midwest"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "is part of the Orthodox Church in America",
+            "path": "/",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "and in the Diocese of the Midwest",
+            "path": "/",
+            "read": "2026-07-09",
+            "basis": "stated"
           }
         ]
       }

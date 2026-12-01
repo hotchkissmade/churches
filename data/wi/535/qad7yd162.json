@@ -27,11 +27,211 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Join us each Sunday at 10:30 AM",
+            "path": "/",
+            "read": "2026-05-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:30 AM - Worship",
+            "path": "/worship",
+            "read": "2026-05-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "Fall Worship Schedule\n\n9:00 am - Adult Bible Study",
+            "path": "/",
+            "read": "2026-05-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "9:00 AM- Adult Bible Study",
+            "path": "/worship",
+            "read": "2026-05-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our services are available live on our Facebook page each Sunday at 10:30 AM",
+            "path": "/worship",
+            "read": "2026-05-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "vbsCamps": {
+        "value": [
+          {
+            "name": "Summer Church Camp",
+            "ages": {
+              "min": "youth",
+              "max": "youth"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Register for Summer Camp",
+            "path": "/",
+            "read": "2026-05-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Men's Group",
+            "kind": "mens"
+          },
+          {
+            "name": "Women's Group",
+            "kind": "womens"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The CFMC Men's Group offers opportunities for\nfellowship and service",
+            "path": "/fellowshipgroups",
+            "read": "2026-05-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "The CFMC Women’s Group provides opportunities for fellowship and service to the church and the community",
+            "path": "/fellowshipgroups",
+            "read": "2026-05-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Adult Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "11:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "9:00 am - Adult Bible Study",
+            "path": "/",
+            "read": "2026-05-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "11 am- Sunday School",
+            "path": "/",
+            "read": "2026-05-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "other",
+            "name": "DeForest Sharing Shed",
+            "partner": "The DeForest Sharing Shed"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "25% support        The DeForest Sharing Shed",
+            "path": "/",
+            "read": "2026-05-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Moravian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Christian Faith Moravian Church",
+            "path": "/",
+            "read": "2026-05-08",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Scripture is the sole standard of the doctrine and faith of the Unitas Fratrum and therefore shapes our life.",
@@ -43,7 +243,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "With the whole of Christendom we share faith in God the Father, the Son, and the Holy Spirit.",
@@ -56,10 +256,10 @@
       "creeds": {
         "value": [
           "apostles_creed",
-          "athanasian_creed",
-          "nicene_creed"
+          "nicene_creed",
+          "athanasian_creed"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the following creeds in particular gained special importance, because in them the main doctrines of the Christian faith find clear and simple expression: The Apostles’ Creed The Athanasian Creed The Nicene Creed",
@@ -73,10 +273,10 @@
     "sacraments": {
       "baptismMode": {
         "value": [
-          "sprinkling",
-          "pouring"
+          "pouring",
+          "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "In the Moravian church in North America, baptism is customarily done by sprinkling or pouring.",
@@ -113,8 +313,8 @@
       "ritesOffered": {
         "value": [
           "confirmation",
-          "holy_orders",
           "marriage",
+          "holy_orders",
           "funeral"
         ],
         "badge": "beta",
@@ -129,13 +329,167 @@
       },
       "communionAccess": {
         "value": "believers",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Since we believe Holy Communion is a gift of God’s grace, it is intended for Christians of all denominations.",
             "path": "https://www.moravian.org/wp-content/uploads/2021/03/2020-Final-Approved-Catechism-for-posting.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "staff": {
+        "value": [
+          {
+            "title": "Music Director",
+            "role": "worship_music"
+          },
+          {
+            "title": "Vice Chair of the Elders",
+            "role": "other"
+          },
+          {
+            "title": "Secretary",
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "title": "Chair",
+            "role": "other"
+          },
+          {
+            "title": "Vice Chair",
+            "role": "other"
+          },
+          {
+            "title": "Secretary",
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Music Director\n\n[name]",
+            "path": "/leadership",
+            "read": "2026-05-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], the Vice-Chair of the Elders",
+            "path": "/leadership",
+            "read": "2026-05-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] - Secretary",
+            "path": "/leadership",
+            "read": "2026-05-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]",
+            "path": "/leadership",
+            "read": "2026-05-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]",
+            "path": "/leadership",
+            "read": "2026-05-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]",
+            "path": "/leadership",
+            "read": "2026-05-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]- Chair",
+            "path": "/leadership",
+            "read": "2026-05-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] - Vice Chair",
+            "path": "/leadership",
+            "read": "2026-05-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] - Secretary",
+            "path": "/leadership",
+            "read": "2026-05-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]",
+            "path": "/leadership",
+            "read": "2026-05-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]",
+            "path": "/leadership",
+            "read": "2026-05-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Shirley Block, the Vice-Chair of the Elders",
+            "path": "/leadership",
+            "read": "2026-05-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Christian Faith Moravian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Christian Faith Moravian Church",
+            "path": "/",
+            "read": "2026-05-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Whether you are new to the church, have been a Christian for many years, or need a fresh start, we welcome you with open arms!",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Whether you are new to the church, have been a Christian for many years,\nor need a fresh start, we welcome you with open arms",
+            "path": "/",
+            "read": "2026-05-08",
+            "basis": "stated"
           }
         ]
       }

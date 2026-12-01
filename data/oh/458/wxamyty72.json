@@ -31,11 +31,170 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:15",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Worship service: 10:15 a.m",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "1431 Sixth St.",
+            "city": "Findlay",
+            "state": "OH",
+            "zip": "45840",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "1431 Sixth St.\nFindlay, OH 45840",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Concordia Lutheran Church",
+            "address": {
+              "street": "1431 Sixth St.",
+              "city": "Findlay",
+              "state": "OH",
+              "zip": "45840",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "1431 Sixth St.\nFindlay, OH 45840",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "kind": "bible_study"
+          },
+          {
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Adult Bible Class: 9:00 a.m",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School: 9:00 a.m",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "women": {
+        "value": [
+          {
+            "name": "International Friends in Christ",
+            "meets": [
+              {
+                "days": [
+                  "monday"
+                ],
+                "time": "09:30",
+                "frequency": "seasonal"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Each semester, the English Class for Women meets on Monday mornings, 9:30 – 11:10 a.m",
+            "path": "/ministry-links",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a Lutheran congregation",
+            "path": "/what-we-believe",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a Lutheran congregation who accepts and teaches the Bible-based teachings of Martin Luther",
+            "path": "/what-we-believe",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church follows the teachings of Martin Luther, emphasizing Scripture alone as God's perfect Word, salvation through grace alone in Jesus Christ, and faith alone in His work.",
+          "path": "Scripture, Grace, and Faith"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Scripture alone: The Bible is God’s true and perfect Word … Grace alone: God loves the people of the world … Faith alone: By His suffering and death",
+            "path": "/what-we-believe",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,13 +206,25 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "By His suffering and death as the substitute for all people of all time, Jesus purchased and won forgiveness and eternal life for them",
+            "path": "/what-we-believe",
+            "read": "2026-06-14",
+            "basis": "stated"
           }
         ]
       },
@@ -64,7 +235,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -102,7 +273,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -114,17 +285,208 @@
       }
     },
     "leadership": {
-      "womenInLeadership": {
+      "leadPastor": {
         "value": {
-          "stance": "male_only_clergy"
+          "name": "David DePaoli",
+          "role": "lead_pastor"
         },
         "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor David DePaoli was born and raised in central California",
+            "path": "/staff",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2018,
+          "education": [
+            "Concordia University Irvine",
+            "Concordia Theological Seminary, Fort Wayne, IN"
+          ],
+          "summary": "Born and raised in central California, he has served congregations in California and Wisconsin before coming to Concordia here in Findlay in 2018."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "He has served congregations in California and Wisconsin before coming to Concordia here in Findlay in 2018",
+            "path": "/staff",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "administration"
+          },
+          {
+            "role": "business_finance"
+          },
+          {
+            "role": "business_finance"
+          },
+          {
+            "role": "business_finance"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Church Secretary: [name]",
+            "path": "/staff",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Treasurer: [name]",
+            "path": "/staff",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Financial Secretary: [name]",
+            "path": "/staff",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Recording Secretary: [name]",
+            "path": "/staff",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Altar Guild Chair: [name]",
+            "path": "/staff",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Church President: [name]",
+            "path": "/staff",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Church Vice President: [name]",
+            "path": "/staff",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Head Elder: [name]",
+            "path": "/staff",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Outreach Chair: [name]",
+            "path": "/staff",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "ESL Class Leaders: [name] & [name]",
+            "path": "/staff",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Missions Chair: [name]",
+            "path": "/staff",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Fellowship Chair: [name]",
+            "path": "/staff",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "ESL Class Leaders: [name] & [name]",
+            "path": "/staff",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "stance": "male_only_clergy",
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Concordia Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Concordia Lutheran Church",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Know Jesus Christ and Make Him Known",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "At Concordia, our mission is simple yet powerful:\nKnow Jesus Christ and Make Him Known",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a warm and welcoming community rooted in faith, committed to sharing the love and teachings of Jesus Christ.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a warm and welcoming community rooted in faith,\ncommitted to sharing the love and teachings of Jesus Christ",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
           }
         ]
       }

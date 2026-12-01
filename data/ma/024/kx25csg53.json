@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -101,17 +101,26 @@
             "path": "/what-to-expect",
             "read": "2026-05-13",
             "basis": "stated"
-          },
-          {
-            "quote": "At our services, we provide care for little ones to experience the love of God through attentive loving caregivers and a fun creative environment in our nursery",
-            "path": "/childrens-ministry",
-            "read": "2026-05-13",
-            "basis": "stated"
           }
         ]
       },
       "children": {
         "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "K",
+              "max": "5th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          },
           {
             "name": "Children's Ministry",
             "ages": {
@@ -130,13 +139,19 @@
         "badge": "alpha",
         "evidence": [
           {
+            "quote": "We provide Sunday School classes for all ages ranging from K to grade 5",
+            "path": "/childrens-ministry",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
             "quote": "Sunday School programs are offered through our Children's Ministry for grades K-5",
             "path": "/what-to-expect",
             "read": "2026-05-13",
             "basis": "stated"
           },
           {
-            "quote": "WEC Kids: Nursery . Elementary",
+            "quote": "WEC Kids: Nursery . Elementary . Youth\nAges: 6 months to 12th grade",
             "path": "/",
             "read": "2026-05-13",
             "basis": "stated"
@@ -157,7 +172,8 @@
                   "monday"
                 ],
                 "time": "18:30",
-                "frequency": "weekly"
+                "frequency": "weekly",
+                "note": "6:30 to 8 PM"
               }
             ]
           }
@@ -183,7 +199,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Community Groups are a great place to make connection and build strong relationships with others in the church",
+            "quote": "Community Groups are a great place to make connection and build strong relationships with others in [name] church",
             "path": "/community-groups",
             "read": "2026-05-13",
             "basis": "stated"
@@ -201,7 +217,7 @@
                 ],
                 "time": "19:00",
                 "frequency": "monthly",
-                "note": "Meeting online via Zoom"
+                "note": "Meets online via Zoom"
               }
             ]
           }
@@ -237,33 +253,8 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Join us every Thursday 7PM at church to pray for families, churches, missionaries, nations and the world",
+            "quote": "Join us every Thursday 7PM at church to pray for families, churches, missionaries, nations and [name] world",
             "path": "/prayer-ministry",
-            "read": "2026-05-13",
-            "basis": "stated"
-          }
-        ]
-      },
-      "musicArts": {
-        "value": [
-          {
-            "kind": "band"
-          },
-          {
-            "kind": "media_tech"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Paulius serves as a church pianist, music director",
-            "path": "/our-leadership",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "handling the sound equipment and screen presentations",
-            "path": "/our-leadership",
             "read": "2026-05-13",
             "basis": "stated"
           }
@@ -367,33 +358,15 @@
       }
     },
     "beliefs": {
-      "tradition": {
-        "value": "Nondenominational",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "We are an independent, non-denominational church",
-            "path": "/",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "We are an independent, non-denominational church",
-            "path": "/about-us",
-            "read": "2026-05-13",
-            "basis": "stated"
-          }
-        ]
-      },
       "statementOfFaith": {
         "value": {
-          "summary": "The church believes in God as revealed in the Bible, which they hold to be the Word of God. They emphasize worshiping in Spirit and Truth.",
+          "summary": "The church believes in God as revealed in the Bible, which they hold to be the Word of God. They believe worshipers must worship in Spirit and in Truth.",
           "path": "About Us"
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "We believe that the Bible is the Word of God, and that those who worship Him must worship in Spirit and in Truth",
+            "quote": "We believe that the Bible is the Word of God, and that those who worship Him must worship in Spirit and in Truth (John 4:23",
             "path": "/",
             "read": "2026-05-13",
             "basis": "stated"
@@ -455,26 +428,11 @@
           }
         ]
       },
-      "leadPastorBio": {
-        "value": {
-          "since": 2012,
-          "education": [
-            "Ph.D."
-          ],
-          "summary": "Rev. Calvin W. Choi, Ph.D. began preaching and teaching at WEC in 2012 and has faithfully led the congregation ever since."
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "In 2012, Rev. Calvin Choi began preaching and teaching at WEC and has faithfully led the congregation ever since",
-            "path": "/our-story",
-            "read": "2026-05-13",
-            "basis": "stated"
-          }
-        ]
-      },
-      "staff": {
+      "clergy": {
         "value": [
+          {
+            "role": "deacon"
+          },
           {
             "role": "deacon"
           },
@@ -483,10 +441,19 @@
           },
           {
             "role": "elder"
+          },
+          {
+            "role": "youth"
           }
         ],
         "badge": "published",
         "evidence": [
+          {
+            "quote": "[name]\nDeacon/Music Director",
+            "path": "/our-leadership",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
           {
             "quote": "[name]\n\nDeacon",
             "path": "/our-leadership",
@@ -501,6 +468,73 @@
           },
           {
             "quote": "[name]\nElder",
+            "path": "/our-leadership",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nYouth Pastor",
+            "path": "/our-leadership",
+            "read": "2026-05-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "deacon"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] - a group of men and women who are nominated, trained, elected and appointed by [name] WEC elders and members",
+            "path": "/diaconate-ministry",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nDeaconess",
+            "path": "/our-leadership",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nDeaconess",
+            "path": "/our-leadership",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nDeaconess",
+            "path": "/our-leadership",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nDeaconess",
+            "path": "/our-leadership",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nDeaconess",
             "path": "/our-leadership",
             "read": "2026-05-13",
             "basis": "stated"
@@ -551,45 +585,10 @@
           }
         ]
       },
-      "foundedYear": {
-        "value": 1938,
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "In 1938, the church's foundation is laid in Watertown, Massachusetts",
-            "path": "/our-story",
-            "read": "2026-05-13",
-            "basis": "stated"
-          }
-        ]
-      },
-      "affiliations": {
-        "value": [
-          {
-            "kind": "network",
-            "name": "non-denominational"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "We are an independent, non-denominational church",
-            "path": "/",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "We are an independent, non-denominational church",
-            "path": "/about-us",
-            "read": "2026-05-13",
-            "basis": "stated"
-          }
-        ]
-      },
       "coreValues": {
         "value": [
-          "believe in God as He has been revealed in the Bible",
-          "serve God both in our personal relationships with Him and as a community"
+          "serving God in personal relationships",
+          "serving God as a community"
         ],
         "badge": "alpha",
         "evidence": [

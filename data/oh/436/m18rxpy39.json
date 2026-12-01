@@ -27,11 +27,134 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "17:30",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays 8:00 a.m. Mass (No Music",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sundays 10:00 a.m. (Live Streamed on Historic St Patrick Facebook Page",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesdays 5:30 p.m. (Live Streamed on Historic St Patrick Facebook Page",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Live Streamed on Historic St Patrick Facebook Page",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "parish_hall"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The parish hall, constructed in 1873-1874, was used as a temporary church",
+            "path": "/index.php/history",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "musicArts": {
+        "value": [
+          {
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Choir Director: [name]",
+            "path": "/index.php/parish-leadership",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Catholic",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St Patrick’s Historic Catholic Church Toledo, Ohio",
+            "path": "/index.php/history",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "catholic"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Historic St. Patrick’s Catholic Church",
+            "path": "/index.php/parish-leadership",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +166,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +190,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +233,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -147,15 +270,38 @@
       "ritesOffered": {
         "value": [
           "baptism",
-          "confirmation",
           "communion",
+          "confirmation",
           "reconciliation",
           "anointing_of_sick",
-          "holy_orders",
           "marriage"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Preparation for the unbaptized culminates in the celebration of baptism, confirmation, and Eucharist at the Easter Vigil",
+            "path": "/index.php/sacraments",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Sacrament of Penance is celebrated",
+            "path": "/index.php/sacraments",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "the healing Presence of the Lord should be requested in the\nSacrament of the Sick",
+            "path": "/index.php/sacraments",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Matrimony",
+            "path": "/index.php/sacraments",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
           {
             "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
             "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
@@ -166,7 +312,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -176,20 +322,168 @@
           }
         ]
       },
-      "communionFrequency": {
-        "value": "weekly",
-        "badge": "beta",
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "sunday"
+            ],
+            "frequency": "seasonal"
+          },
+          {
+            "days": [
+              "sunday",
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "frequency": "by_appointment"
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "time": "09:30",
+            "frequency": "monthly"
+          }
+        ],
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
-            "path": "https://www.vatican.va/archive/ENG0015/__P7O.HTM",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "during a Communal Penance Service during Advent and Lent",
+            "path": "/index.php/sacraments",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "or by appointment",
+            "path": "/index.php/sacraments",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Sacrament of Penance is celebrated at 9:30am on the first Sunday\nof every month",
+            "path": "/index.php/sacraments",
+            "read": "2026-06-14",
+            "basis": "stated"
           }
         ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Reverend Monsignor Christopher P. Vasko",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor: Reverend Monsignor Christopher P. Vasko [email]",
+            "path": "/index.php/parish-leadership",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "associate_pastor"
+          },
+          {
+            "role": "[name]"
+          },
+          {
+            "role": "[name]"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Associate Pastor: [name] [email]",
+            "path": "/index.php/parish-leadership",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]: [name] [email]",
+            "path": "/index.php/parish-leadership",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]: [name] [email]",
+            "path": "/index.php/parish-leadership",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "organist_pianist"
+          },
+          {
+            "role": "business_finance"
+          },
+          {
+            "role": "facilities"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Music Coordinator/ Organist:\n[name] [email]",
+            "path": "/index.php/parish-leadership",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Business Manager: [name] [email]",
+            "path": "/index.php/parish-leadership",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Maintenance: [name]",
+            "path": "/index.php/parish-leadership",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Administrative Assistant,\nDeSales Outreach Center,\nand Wedding Coordinator: [name]",
+            "path": "/index.php/parish-leadership",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Choir Director: [name]",
+            "path": "/index.php/parish-leadership",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sacristan: [name]",
+            "path": "/index.php/parish-leadership",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "hierarchical"
@@ -206,15 +500,112 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "male_only_clergy"
+          "stance": "male_only_clergy",
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "The Historic Church of St. Patrick",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Historic Church of St. Patrick",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "The Community Members at the Historic Church of St. Patrick are dedicated people from diverse backgrounds, who are committed to quality growth as a Christian Community. The members of the Christian Community must foster a constant outreach to the larger community to allow the parish to grow in the spirit of faith.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Community Members at the Historic Church of St. Patrick are dedicated people from diverse backgrounds, who are committed to quality growth as a Christian Community",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "The Historic Church of St. Patrick is an award-winning, beautiful venue!",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Historic Church of St. Patrick is an award-winning, beautiful venue",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "membershipProcess": {
+        "value": {
+          "steps": [
+            "parish_registration"
+          ],
+          "className": "New Parishioner Registration"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "You can download the new parishioner registration forms here: New Parishioner Registration",
+            "path": "/index.php/new-parishioner",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Enjoy our Historic Church of St Patrick YouTube Channel!\n\nView Mass videos and “Moments with Monsignor” episodes right here",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "onlineGiving": {
+        "value": {
+          "platform": "paypal",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Please click the button below where you will be directed to the safe, secure, online PayPal portal",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "where you will be directed to the safe, secure, online\nPayPal portal where you can make your contribution via credit card or PayPal account",
+            "path": "/index.php/donate",
+            "read": "2026-06-14",
+            "basis": "stated"
           }
         ]
       }

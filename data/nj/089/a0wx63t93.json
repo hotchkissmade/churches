@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -261,7 +261,7 @@
       "locations": {
         "value": [
           {
-            "name": "St. Peter the Apostle Parish",
+            "name": "St. Peter the Apostle Church",
             "address": {
               "street": "94 Somerset Street",
               "city": "New Brunswick",
@@ -315,7 +315,8 @@
               "thursday"
             ],
             "time": "09:00",
-            "frequency": "seasonal"
+            "frequency": "seasonal",
+            "note": "Summer hours exclude Fridays."
           }
         ],
         "badge": "published",
@@ -402,10 +403,6 @@
               }
             ],
             "kind": "catechesis"
-          },
-          {
-            "name": "Adult Confirmation",
-            "kind": "class"
           }
         ],
         "badge": "alpha",
@@ -415,10 +412,29 @@
             "path": "/rcia-adults",
             "read": "2026-05-27",
             "basis": "stated"
-          },
+          }
+        ]
+      },
+      "women": {
+        "value": [
           {
-            "quote": "They participate in a separate Adult Confirmation process",
-            "path": "/rcia-adults",
+            "name": "Altar Rosary Society",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "monthly",
+                "note": "Meets on the 2nd Sunday of the month between September and May after the 9 AM Mass."
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Membership is open to any Catholic women … On the 2nd Sunday of the month between September and May, the Altar Rosary Society attends the 9 AM Mass together",
+            "path": "/altar-rosary-society",
             "read": "2026-05-27",
             "basis": "stated"
           }
@@ -427,32 +443,7 @@
       "care": {
         "value": [
           {
-            "name": "Extraordinary Ministers of Holy Communion",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday",
-                  "monday",
-                  "tuesday",
-                  "wednesday",
-                  "thursday",
-                  "friday",
-                  "saturday"
-                ],
-                "frequency": "weekly",
-                "note": "EMs assist during Mass or visits."
-              }
-            ]
-          },
-          {
-            "name": "Homebound Communion"
-          },
-          {
-            "name": "Pastoral Care of Sick"
+            "name": "Extraordinary Ministers of Holy Communion"
           }
         ],
         "badge": "alpha",
@@ -460,18 +451,6 @@
           {
             "quote": "lay people can serve by assisting with the distribution of Holy Communion during Mass (on Sundays or weekdays), at our local hospitals or nursing homes, or during visits to homebound parishioners",
             "path": "/liturgical-ministries",
-            "read": "2026-05-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "For those who are homebound, regular opportunities for Holy Communion can be arranged through one of our dedicated lay volunteers",
-            "path": "/pastoral-care-of-sick",
-            "read": "2026-05-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "Our priests are available to visit sick or elderly members of our parish family, whether at home, in the hospital, or in a nursing facility",
-            "path": "/pastoral-care-of-sick",
             "read": "2026-05-27",
             "basis": "stated"
           }
@@ -509,14 +488,33 @@
         "value": [
           {
             "name": "Parish Choir",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "19:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "choir"
+          },
+          {
+            "name": "Sacred Music",
             "kind": "choir"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The Parish Choir, whose membership is open to anyone high school age or older, sings at the Sunday 11:00 am Mass",
+            "quote": "The Parish Choir, whose membership is open to anyone high school age or older … The choir rehearses on Thursdays at 7:30 PM",
             "path": "/music-ministry",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mr. [name]\n      Director of Sacred Music",
+            "path": "/staff",
             "read": "2026-05-27",
             "basis": "stated"
           }
@@ -530,6 +528,30 @@
         "evidence": [
           {
             "quote": "There are many opportunities to serve St. Peter’s as a lay liturgical minster",
+            "path": "/liturgical-ministries",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Readers are those lay people called to serve through the proclamation of the Word of God",
+            "path": "/liturgical-ministries",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "As an Extraordinary Minister of Holy Communion … lay people can serve by assisting with the distribution of Holy Communion",
+            "path": "/liturgical-ministries",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "The youth of our parish have the opportunity to serve at Mass as Altar Servers",
+            "path": "/liturgical-ministries",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "At Mass, ushers serve the community by greeting worshippers",
             "path": "/liturgical-ministries",
             "read": "2026-05-27",
             "basis": "stated"
@@ -634,6 +656,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "It is the normal practice, according to our Catholic tradition, to baptize infants shortly after birth",
+            "path": "/baptism-children",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
             "quote": "Born with a fallen human nature and tainted by original sin, children also have need of the new birth in Baptism",
             "path": "https://www.vatican.va/archive/ENG0015/__P3K.HTM",
             "read": "2026-10-28",
@@ -655,14 +683,28 @@
       },
       "ritesOffered": {
         "value": [
+          "baptism",
           "reconciliation",
-          "marriage"
+          "marriage",
+          "ocia"
         ],
         "badge": "beta",
         "evidence": [
           {
             "quote": "Sacrament of Reconciliation (confession",
             "path": "/reconciliation",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Sacrament of Baptism is the basis for the Christian life",
+            "path": "/baptism-children",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Adults, as well as children of catechetical age (about 7 or older), who seek Baptism participate in the Rite of Christian Initiation of Adults (RCIA",
+            "path": "/baptism-children",
             "read": "2026-05-27",
             "basis": "stated"
           },
@@ -867,23 +909,11 @@
             "role": "business_finance"
           },
           {
-            "title": "",
-            "role": "facilities"
-          },
-          {
             "title": "Br.",
             "role": "other"
           },
           {
             "title": "Mr.",
-            "role": "other"
-          },
-          {
-            "title": "Br.",
-            "role": "other"
-          },
-          {
-            "title": "Mrs.",
             "role": "other"
           }
         ],
@@ -914,12 +944,6 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n      Facilities Maintenance",
-            "path": "/staff",
-            "read": "2026-05-27",
-            "basis": "stated"
-          },
-          {
             "quote": "Br. [name], B.H.\n      Pastoral Associate",
             "path": "/staff",
             "read": "2026-05-27",
@@ -930,32 +954,6 @@
             "path": "/staff",
             "read": "2026-05-27",
             "basis": "stated"
-          },
-          {
-            "quote": "Br. [name], B.H., Director, Catholic Center at Rutgers (ex officio",
-            "path": "/staff",
-            "read": "2026-05-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "Mrs. [name], Finance Council Chair (ex officio",
-            "path": "/staff",
-            "read": "2026-05-27",
-            "basis": "stated"
-          }
-        ]
-      },
-      "polity": {
-        "value": {
-          "polity": "hierarchical"
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "The pastor (parochus) is the proper pastor (pastor) of the parish entrusted to him, exercising the pastoral care of the community committed to him under the authority of the diocesan bishop",
-            "path": "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann460-572_en.html",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
           }
         ]
       },
@@ -1006,6 +1004,18 @@
         "evidence": [
           {
             "quote": "Today, St. Peter’s Parish is an active center of Catholic life in New Brunswick",
+            "path": "/parish-history",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The parish traces its roots to 1825 with the first recorded visits of a priest. Ss. Peter & Paul Parish was erected in 1829, and a brick church was built in 1831. The current church on Somerset Street was built between 1854 and 1865. The parish has served as a 'Mother Church' for Central Jersey and has a long history of providing education and hospital services to the community.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The first recorded visit of a Catholic priest to New Brunswick occurred in 1825",
             "path": "/parish-history",
             "read": "2026-05-27",
             "basis": "stated"

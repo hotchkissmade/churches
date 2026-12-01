@@ -27,17 +27,10 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
-          {
-            "day": "sunday",
-            "time": "08:30",
-            "kind": "main_worship",
-            "language": "ko",
-            "seasonal": false
-          },
           {
             "day": "sunday",
             "time": "11:00",
@@ -48,21 +41,14 @@
           {
             "day": "sunday",
             "time": "12:45",
-            "kind": "main_worship",
-            "language": "ko",
-            "seasonal": false
-          },
-          {
-            "day": "tuesday",
-            "time": "20:30",
-            "kind": "prayer",
+            "kind": "youth",
             "language": "ko",
             "seasonal": false
           },
           {
             "day": "friday",
             "time": "20:30",
-            "kind": "prayer",
+            "kind": "youth",
             "language": "ko",
             "seasonal": false
           }
@@ -70,25 +56,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "주일1부 예배오전 08:30",
-            "path": "/welcome/service-guide",
-            "read": "2026-11-03",
-            "basis": "stated"
-          },
-          {
-            "quote": "청년부 (KM) 예배오전 11:00",
-            "path": "/welcome/service-guide",
-            "read": "2026-11-03",
-            "basis": "stated"
-          },
-          {
             "quote": "중고등부 예배 (6-12)오전 11:00",
-            "path": "/welcome/service-guide",
-            "read": "2026-11-03",
-            "basis": "stated"
-          },
-          {
-            "quote": "2부 예배오전 12:45",
             "path": "/welcome/service-guide",
             "read": "2026-11-03",
             "basis": "stated"
@@ -106,13 +74,13 @@
             "basis": "stated"
           },
           {
-            "quote": "중보기도용사의밤오후 08:30",
+            "quote": "유초등부 예배 (K-5)오후 08:30",
             "path": "/welcome/service-guide",
             "read": "2026-11-03",
             "basis": "stated"
           },
           {
-            "quote": "금요성령집회오후 08:30",
+            "quote": "중고등부 예배 (6-12)오후 08:30",
             "path": "/welcome/service-guide",
             "read": "2026-11-03",
             "basis": "stated"
@@ -123,8 +91,8 @@
         "value": {
           "steps": [
             "Fill out a registration card at the information desk",
-            "Have a photo taken",
-            "Have dinner with the senior pastor in the new family room after the service"
+            "Take a photo",
+            "Have a meal with the senior pastor in the new family room after the service"
           ]
         },
         "badge": "published",
@@ -142,7 +110,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "교회 뒤편에 주차장 시설을 이용하시면 됩니다.  인근 도로에 스트릿파킹도 가능합니다 … 우리의 주차 봉사요원은 교회에 주차를 할 수 있도록 여러분을 안내해 드릴 것입니다",
+            "quote": "교회 뒤편에 주차장 시설을 이용하시면 됩니다.  인근 도로에 스트릿파킹도 가능합니다 … 주차 봉사요원은 교회에 주차를 할 수 있도록 여러분을 안내해 드릴 것입니다",
             "path": "/welcome",
             "read": "2026-11-03",
             "basis": "stated"
@@ -151,54 +119,22 @@
       }
     },
     "family": {
+      "nursery": {
+        "value": {
+          "duringService": true
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "장년 예배시간에 맞추어 영유아부, 유초등부, 중고등부 예배 및 특별활동과 식사를 제공합니다",
+            "path": "/welcome",
+            "read": "2026-11-03",
+            "basis": "stated"
+          }
+        ]
+      },
       "children": {
         "value": [
-          {
-            "name": "Elementary",
-            "ages": {
-              "min": "K",
-              "max": "5"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "12:45",
-                "frequency": "weekly"
-              },
-              {
-                "days": [
-                  "friday"
-                ],
-                "time": "20:30",
-                "frequency": "weekly"
-              }
-            ]
-          },
-          {
-            "name": "Nursery-Preschool",
-            "ages": {
-              "min": "N",
-              "max": "PK"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "12:45",
-                "frequency": "weekly"
-              },
-              {
-                "days": [
-                  "friday"
-                ],
-                "time": "20:30",
-                "frequency": "weekly"
-              }
-            ]
-          },
           {
             "name": "Elementary Ministry",
             "ages": {
@@ -219,18 +155,6 @@
         ],
         "badge": "alpha",
         "evidence": [
-          {
-            "quote": "유초등부 예배 (K-5)오전 12:45",
-            "path": "/welcome/service-guide",
-            "read": "2026-11-03",
-            "basis": "stated"
-          },
-          {
-            "quote": "주일영유아부 예배 (N-PK)오전 12:45",
-            "path": "/welcome/service-guide",
-            "read": "2026-11-03",
-            "basis": "stated"
-          },
           {
             "quote": "장년 예배시간에 맞추어 영유아부, 유초등부, 중고등부 예배 및 특별활동과 식사를 제공합니다",
             "path": "/welcome",
@@ -279,11 +203,21 @@
         "value": [
           {
             "kind": "revival",
-            "name": "Holy Spirit Meeting"
+            "name": "금요성령집회"
+          },
+          {
+            "kind": "revival",
+            "name": "성령 집회"
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "뉴욕어린양교회(담임 박윤선목사)는 8월21일(금) 금요성령집회를 갖고",
+            "path": "/blog/category/webzine/news",
+            "read": "2026-11-03",
+            "basis": "stated"
+          },
           {
             "quote": "성령 집회",
             "path": "/community/adult",
@@ -374,8 +308,8 @@
           },
           {
             "kind": "missionary",
-            "name": "중남미 지역 선교",
-            "place": "Dominican Republic, Brazil Amazon, Guatemala, Nicaragua"
+            "name": "선교",
+            "place": "도미니카, 브라질 아마존, 과테말라, 니콰라과의 중남미 지역"
           },
           {
             "kind": "missionary",
@@ -416,12 +350,6 @@
             "basis": "stated"
           },
           {
-            "quote": "2026년 8월 도미니카 기도편지",
-            "path": "/community/em",
-            "read": "2026-11-03",
-            "basis": "stated"
-          },
-          {
             "quote": "2026년 8월 니카라과 기도편지",
             "path": "/community",
             "read": "2026-11-03",
@@ -446,12 +374,6 @@
             "basis": "stated"
           },
           {
-            "quote": "2026년 8월 니카라과 기도편지",
-            "path": "/community/em",
-            "read": "2026-11-03",
-            "basis": "stated"
-          },
-          {
             "quote": "2026년 8월 파라과이 기도편지",
             "path": "/community",
             "read": "2026-11-03",
@@ -472,12 +394,6 @@
           {
             "quote": "2026년 8월 파라과이 기도편지",
             "path": "/community/km",
-            "read": "2026-11-03",
-            "basis": "stated"
-          },
-          {
-            "quote": "2026년 8월 파라과이 기도편지",
-            "path": "/community/em",
             "read": "2026-11-03",
             "basis": "stated"
           },
@@ -515,21 +431,6 @@
       }
     },
     "beliefs": {
-      "statementOfFaith": {
-        "value": {
-          "summary": "The church confesses the death and resurrection of Jesus Christ and seeks to live for Him based on Romans 11:36, emphasizing the Great Commission and the power of the Holy Spirit.",
-          "path": "/welcome/introduction"
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "우리는 잊지 않습니다. 우리의 죄를 위하여 죽임 당하시고 부활하신 어린양 예수 그리스도를",
-            "path": "/welcome/introduction",
-            "read": "2026-11-03",
-            "basis": "stated"
-          }
-        ]
-      },
       "scriptureView": {
         "value": "inerrant",
         "badge": "published",
@@ -583,6 +484,7 @@
       "leadPastor": {
         "value": {
           "name": "박윤선",
+          "title": "목사",
           "role": "lead_pastor"
         },
         "badge": "beta",
@@ -598,9 +500,11 @@
       "clergy": {
         "value": [
           {
+            "title": "목사",
             "role": "associate_pastor"
           },
           {
+            "title": "목사",
             "role": "associate_pastor"
           }
         ],
@@ -623,9 +527,19 @@
       "staff": {
         "value": [
           {
+            "title": "장로",
             "role": "other"
           },
           {
+            "title": "장로",
+            "role": "other"
+          },
+          {
+            "title": "집사",
+            "role": "other"
+          },
+          {
+            "title": "자매",
             "role": "other"
           }
         ],
@@ -639,6 +553,18 @@
           },
           {
             "quote": "최용호 장로 재정/건축사역팀",
+            "path": "/welcome/staff",
+            "read": "2026-11-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "박지원 집사 음향사역팀",
+            "path": "/welcome/staff",
+            "read": "2026-11-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "윤미나 자매 영상사역팀",
             "path": "/welcome/staff",
             "read": "2026-11-03",
             "basis": "stated"
@@ -661,32 +587,8 @@
       }
     },
     "about": {
-      "name": {
-        "value": "뉴욕어린양교회",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "뉴욕어린양교회",
-            "path": "/welcome/staff",
-            "read": "2026-11-03",
-            "basis": "stated"
-          }
-        ]
-      },
-      "mission": {
-        "value": "예수님처럼 키와 지혜가 자라 하나님과 사람 앞에 사랑 받으셨던 것처럼 이 세대의 어린이들이 하나님의 말씀으로 양육 받아 세상의 빛과 소금이 되어 하나님께 영광 돌리는 자녀들로 성장하는 것입니다.",
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "예수님처럼 키와 지혜가 자라 하나님과 사람 앞에 사랑 받으셨던 것처럼 이 세대의 어린이들이 하나님의 말씀으로 양육 받아 세상의 빛과 소금이 되어 하나님께 영광 돌리는 자녀들로 성장하는 것입니다",
-            "path": "/community",
-            "read": "2026-11-03",
-            "basis": "stated"
-          }
-        ]
-      },
       "history": {
-        "value": "Founded in 1990 by Pastor Kim Su-tae, the church focused on evangelism in New York, including prison and homeless ministries, before shifting focus to worship-centered ministry.",
+        "value": "Founded in 1990 by Pastor Kim Su-tae, the church focuses on worship and missions, including work with the homeless and prison ministry in its early years.",
         "badge": "beta",
         "evidence": [
           {

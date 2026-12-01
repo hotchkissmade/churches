@@ -27,11 +27,11 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
     "beliefs": {
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +43,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +67,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +110,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -146,16 +146,16 @@
       },
       "ritesOffered": {
         "value": [
-          "baptism",
-          "confirmation",
-          "communion",
-          "reconciliation",
-          "anointing_of_sick",
-          "holy_orders",
           "marriage"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Living the Sacrament of Holy Matrimony is a life-long process",
+            "path": "/vocations",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
           {
             "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
             "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
@@ -166,7 +166,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,13 +178,27 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
             "path": "https://www.vatican.va/archive/ENG0015/__P7O.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "weddings": {
+        "value": {
+          "prepRequired": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Couples desiring to be married in the Catholic Church must attend a marriage preparation session at the parish",
+            "path": "/vocations",
+            "read": "2026-06-28",
+            "basis": "stated"
           }
         ]
       }
@@ -206,15 +220,30 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "male_only_clergy"
+          "stance": "male_only_clergy",
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Vision 2012 Goal is to listen to the needs of parishioners, help them to understand their gifts, and empower them to be a blessing to others here at St. Columbkille!",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Vision 2012 Goal is to listen to the needs of parishioners, help them to understand their gifts, and empower them to be a blessing to others",
+            "path": "/stewardship",
+            "read": "2026-06-28",
+            "basis": "stated"
           }
         ]
       }

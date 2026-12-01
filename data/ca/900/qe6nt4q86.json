@@ -27,8 +27,91 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "18:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Domingos 9:00 AM, 11:00 AM & 6:00 PM",
+            "path": "/",
+            "read": "2026-10-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Domingos: 9:00 AM | 11:00 AM | 6:00 PM",
+            "path": "/nuestra-iglesia",
+            "read": "2026-10-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Domingos 9:00 AM, 11:00 AM & 6:00 PM",
+            "path": "/",
+            "read": "2026-10-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Domingos: 9:00 AM | 11:00 AM | 6:00 PM",
+            "path": "/nuestra-iglesia",
+            "read": "2026-10-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Domingos 9:00 AM, 11:00 AM & 6:00 PM",
+            "path": "/",
+            "read": "2026-10-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Domingos: 9:00 AM | 11:00 AM | 6:00 PM",
+            "path": "/nuestra-iglesia",
+            "read": "2026-10-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Miércoles 7:00 PM",
+            "path": "/",
+            "read": "2026-10-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Miércoles: 7:00 PM",
+            "path": "/nuestra-iglesia",
+            "read": "2026-10-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "address": {
         "value": [
           {
@@ -52,7 +135,7 @@
       "locations": {
         "value": [
           {
-            "name": "Angelus Temple Congregación Hispana",
+            "name": "Angelus Temple",
             "address": {
               "street": "1115 Lemoyne St",
               "city": "Los Angeles",
@@ -73,15 +156,19 @@
           }
         ]
       },
-      "languages": {
-        "value": [
-          "es"
-        ],
-        "badge": "beta",
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "url": "https://youtube.com/live/UZAZ6_3BLv4?feature=share",
+          "live": true
+        },
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "Bienvenidos a la Iglesia Hispana Angelus Temple",
-            "path": "/nuestra-iglesia",
+            "quote": "Transmisión en vivo \n\nver en vivo",
+            "path": "/",
             "read": "2026-10-04",
             "basis": "stated"
           }
@@ -89,24 +176,6 @@
       }
     },
     "family": {
-      "nursery": {
-        "value": {
-          "duringService": true,
-          "ages": {
-            "min": "0 meses",
-            "max": "24 meses"
-          }
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "BEBÉS: De 0 meses a 24 mesas, los bebés son cuidados en la nursería",
-            "path": "/ath-childrens-ministries",
-            "read": "2026-10-04",
-            "basis": "stated"
-          }
-        ]
-      },
       "children": {
         "value": [
           {
@@ -125,22 +194,6 @@
             ]
           },
           {
-            "name": "Ministerio J12",
-            "ages": {
-              "min": "8",
-              "max": "11"
-            },
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "time": "19:00",
-                "frequency": "weekly"
-              }
-            ]
-          },
-          {
             "name": "Toddlers",
             "ages": {
               "min": "2 años",
@@ -151,14 +204,14 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "2do, 4to y 5to domingo de cada mes",
+            "quote": "Niños de 0 meses a 11 años de edad",
             "path": "/ath-childrens-ministries",
             "read": "2026-10-04",
             "basis": "stated"
           },
           {
-            "quote": "Ministerio J12 … Edades: 8 a 11 años … Miércoles\n   7:00 p.m. - 8:30 p.m",
-            "path": "/ministerio-j12",
+            "quote": "2do, 4to y 5to domingo de cada mes",
+            "path": "/ath-childrens-ministries",
             "read": "2026-10-04",
             "basis": "stated"
           },
@@ -221,7 +274,7 @@
       "missions": {
         "value": [
           {
-            "kind": "missionary",
+            "kind": "church_plant",
             "name": "Albert Jiménez"
           },
           {
@@ -229,7 +282,7 @@
             "name": "Armando y Floribeth"
           },
           {
-            "kind": "missionary",
+            "kind": "church_plant",
             "name": "Edwin y Adelaida Ramirez"
           },
           {
@@ -265,8 +318,12 @@
             "name": "Pablo y Alma Peña"
           },
           {
-            "kind": "missionary",
+            "kind": "church_plant",
             "name": "Rubiel y Francisca Navarro"
+          },
+          {
+            "kind": "missionary",
+            "name": "Yaseer y Monique Handall"
           }
         ],
         "badge": "beta",
@@ -342,6 +399,12 @@
             "path": "/ath-missions",
             "read": "2026-10-04",
             "basis": "stated"
+          },
+          {
+            "quote": "Tribus Nativas Norteamericanas (EEUU)\n\nYaseer y Monique Handall",
+            "path": "/ath-missions",
+            "read": "2026-10-04",
+            "basis": "stated"
           }
         ]
       },
@@ -354,7 +417,8 @@
                 "days": [
                   "sunday"
                 ],
-                "frequency": "weekly"
+                "frequency": "weekly",
+                "note": "Breakfast, bread, and coffee served every Sunday morning."
               }
             ],
             "kind": "community_meal"
@@ -363,7 +427,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Ofrecer y servir la congregación con una alternativa de comida y bebidas … cada domingo por la mañana",
+            "quote": "Ofrecer y servir la congregación con una alternativa de comida y bebidas de buen sabor, de calidad y buen precio (Donación) cada domingo por la mañana",
             "path": "/ath-missions",
             "read": "2026-10-04",
             "basis": "stated"
@@ -469,11 +533,11 @@
       },
       "coreValues": {
         "value": [
-          "guiar a las personas a Jesús",
-          "compañerismo con la familia de Dios",
-          "enseñar a adorar a Dios",
-          "crecer en madurez en Cristo",
-          "equipar para cumplir con la Gran Comisión"
+          "guiding people to Jesus",
+          "fellowship with the family of God",
+          "teaching worship",
+          "growing in maturity in Christ",
+          "equipping to fulfill the Great Commission"
         ],
         "badge": "alpha",
         "evidence": [

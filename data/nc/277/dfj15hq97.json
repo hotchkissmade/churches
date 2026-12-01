@@ -27,10 +27,17 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
           {
             "day": "sunday",
             "time": "10:00",
@@ -48,6 +55,12 @@
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Sunday Service (9am",
+            "path": "/calendar/calendar-events.html",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
           {
             "quote": "Sunday Worship Services\n   \n   10:00 AM: Attend worship in person or online",
             "path": "/",
@@ -68,13 +81,19 @@
           },
           {
             "quote": "Sunday Service 10am (Summer Schedule",
-            "path": "/calendar/next-week.html",
+            "path": "/calendar/past-events.html",
             "read": "2026-07-09",
             "basis": "stated"
           },
           {
-            "quote": "Sunday Service 10am (Summer Schedule",
-            "path": "/calendar/calendar-view.html",
+            "quote": "Sunday, July 12, 2026: 10:00 am (online and IN-PERSON",
+            "path": "/discover/visitors",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday 10:00 am (online and IN-PERSON",
+            "path": "/worship/upcoming-services",
             "read": "2026-07-09",
             "basis": "stated"
           },
@@ -111,12 +130,6 @@
             "basis": "stated"
           },
           {
-            "quote": "4907 Garrett Rd, Durham, NC 27707",
-            "path": "/calendar/this-week.html",
-            "read": "2026-07-09",
-            "basis": "stated"
-          },
-          {
             "quote": "4907 Garrett Road, Durham, NC 27707",
             "path": "/calendar/next-week.html",
             "read": "2026-07-09",
@@ -139,7 +152,7 @@
       "locations": {
         "value": [
           {
-            "name": "ERUUF",
+            "name": "Eno River Unitarian Universalist Fellowship",
             "address": {
               "street": "4907 Garrett Road",
               "city": "Durham",
@@ -171,7 +184,7 @@
             "basis": "stated"
           },
           {
-            "quote": "At Commons Room 4907 Garrett Rd, Durham, NC 27707",
+            "quote": "At Room 1/2 - CARE building 4907 Garrett Rd, Durham, NC 27707, USA",
             "path": "/calendar/this-week.html",
             "read": "2026-07-09",
             "basis": "stated"
@@ -184,12 +197,6 @@
           },
           {
             "quote": "At ERUUF Campus 4907 Garrett Rd, Durham, NC 27707",
-            "path": "/calendar/past-events.html",
-            "read": "2026-07-09",
-            "basis": "stated"
-          },
-          {
-            "quote": "At Sanctuary - ERUUF 4907 Garrett Road, Durham, NC 27707",
             "path": "/calendar/past-events.html",
             "read": "2026-07-09",
             "basis": "stated"
@@ -222,31 +229,12 @@
       },
       "musicStyle": {
         "value": [
-          "piano",
-          "choir"
+          "piano"
         ],
         "badge": "beta",
         "evidence": [
           {
             "quote": "Matt Reid – Piano",
-            "path": "/worship/past-services-and-recordings",
-            "read": "2026-07-09",
-            "basis": "stated"
-          },
-          {
-            "quote": "The musical groups include an adult choir, a Beloved Community call and response choir, two youth choirs, several small singing ensembles",
-            "path": "/worship/music",
-            "read": "2026-07-09",
-            "basis": "stated"
-          }
-        ]
-      },
-      "serviceDuration": {
-        "value": 90,
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "This service is expected to run for at least 90 minutes",
             "path": "/worship/past-services-and-recordings",
             "read": "2026-07-09",
             "basis": "stated"
@@ -272,7 +260,7 @@
         ]
       },
       "parking": {
-        "value": "Areas are in the front and back. Three designated handicap spaces (12 total) are available, with the four-space area nearest the CARE Building being the best.",
+        "value": "Areas are in the front and back. Three designated handicap spaces (12 total) are available, with the four-space handicap parking nearest the CARE Building being the best area.",
         "badge": "published",
         "evidence": [
           {
@@ -301,6 +289,24 @@
       }
     },
     "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "infant",
+            "max": "toddler"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Nursery child care is available for babies and toddlers",
+            "path": "/discover/visitors",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
       "children": {
         "value": [
           {
@@ -318,7 +324,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Children begin most Sunday mornings in the sanctuary with their family then leave for classes (for ages 3 and up) after a story for all ages",
+            "quote": "Children begin most Sunday mornings in the sanctuary with their family then leave for classes (for ages 3 and up",
             "path": "/discover/visitors",
             "read": "2026-07-09",
             "basis": "stated"
@@ -329,6 +335,14 @@
     "ministries": {
       "smallGroups": {
         "value": [
+          {
+            "name": "20's & 30's Group",
+            "ages": {
+              "min": "20",
+              "max": "39"
+            },
+            "kind": "young_adults"
+          },
           {
             "name": "ERUUF Book Club",
             "kind": "affinity"
@@ -368,13 +382,22 @@
           {
             "name": "White Antiracism Group (WAG)",
             "kind": "affinity"
-          },
-          {
-            "kind": "young_adults"
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "20's & 30's Group Meeting",
+            "path": "/calendar/calendar-events.html",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "20's & 30's Group Meeting",
+            "path": "/calendar/calendar-view.html",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
           {
             "quote": "ERUUF Book Club",
             "path": "/calendar/calendar-events.html",
@@ -448,6 +471,12 @@
             "basis": "stated"
           },
           {
+            "quote": "River Folk Rehearsal",
+            "path": "/calendar/past-events.html",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
             "quote": "Seniors Group Meeting",
             "path": "/calendar/calendar-events.html",
             "read": "2026-07-09",
@@ -470,10 +499,50 @@
             "path": "/calendar/past-events.html",
             "read": "2026-07-09",
             "basis": "stated"
-          },
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
           {
-            "quote": "20's & 30's Group Meeting",
-            "path": "/calendar/calendar-view.html",
+            "name": "Inquirers Series",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "11:15",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "class"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Inquirers Series (Summer Schedule) (Sun, Jul 12 11:15 am",
+            "path": "/",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "care": {
+        "value": [
+          {
+            "name": "Pastoral Care"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "They also coordinate Pastoral Care for the congregation, including the ways we can support one another both through presence and practical needs",
+            "path": "/eruuf-staff/ministers",
             "read": "2026-07-09",
             "basis": "stated"
           }
@@ -573,23 +642,6 @@
           {
             "quote": "River Folk",
             "path": "/worship/music",
-            "read": "2026-07-09",
-            "basis": "stated"
-          }
-        ]
-      },
-      "recurringEvents": {
-        "value": [
-          {
-            "kind": "community",
-            "name": "Eno River Fellowship Foundation grants"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Each year, the Eno River Fellowship Foundation (ERFF) awards grants from the endowment for projects that make a significant difference in supporting our ERUUF mission",
-            "path": "/blog/the-inner-workings.html",
             "read": "2026-07-09",
             "basis": "stated"
           }
@@ -717,7 +769,6 @@
       "leadPastor": {
         "value": {
           "name": "Jacqueline Brett",
-          "title": "Lead Minister",
           "role": "lead_pastor"
         },
         "badge": "beta",
@@ -727,18 +778,24 @@
             "path": "/eruuf-staff/ministers",
             "read": "2026-07-09",
             "basis": "stated"
+          },
+          {
+            "quote": "Rev. Jacqueline Brett, Lead Minister",
+            "path": "/about-us/eruuf-staff",
+            "read": "2026-07-09",
+            "basis": "stated"
           }
         ]
       },
       "leadPastorBio": {
         "value": {
-          "summary": "She is responsible for guiding the congregation in creating beloved community and in the personal and collective search for truth and meaning among its members and friends."
+          "summary": "She is responsible for guiding the congregation in creating beloved community and in the personal and collective search for truth and meaning among its members and friends. She is also responsible for the organizational and programmatic health of the congregation as Head of Staff."
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "She is responsible for guiding the congregation in creating beloved community and in the personal and collective search for truth and meaning",
-            "path": "/about-us/eruuf-staff",
+            "quote": "She is responsible for guiding the congregation in creating beloved community and in the personal and collective search for truth and meaning among its members and friends",
+            "path": "/eruuf-staff/ministers",
             "read": "2026-07-09",
             "basis": "stated"
           }
@@ -747,11 +804,7 @@
       "clergy": {
         "value": [
           {
-            "title": "Minister of Lifespan Faith Development & Pastoral Care",
             "role": "associate_pastor"
-          },
-          {
-            "role": "executive_pastor"
           },
           {
             "role": "other"
@@ -772,12 +825,6 @@
             "basis": "stated"
           },
           {
-            "quote": "Rev. [name], Executive Minister",
-            "path": "/about-us/eruuf-staff",
-            "read": "2026-07-09",
-            "basis": "stated"
-          },
-          {
             "quote": "Rev. Dr. [name], Minister Emeritus",
             "path": "/about-us/eruuf-staff",
             "read": "2026-07-09",
@@ -788,17 +835,6 @@
       "staff": {
         "value": [
           {
-            "title": "Minister of Lifespan Faith Development & Pastoral Care",
-            "role": "associate_pastor"
-          },
-          {
-            "title": "Executive Minister",
-            "role": "executive_pastor"
-          },
-          {
-            "role": "children"
-          },
-          {
             "role": "children"
           },
           {
@@ -806,6 +842,9 @@
           },
           {
             "role": "organist_pianist"
+          },
+          {
+            "role": "education_discipleship"
           },
           {
             "role": "administration"
@@ -824,28 +863,13 @@
           },
           {
             "role": "other"
+          },
+          {
+            "role": "other"
           }
         ],
         "badge": "published",
         "evidence": [
-          {
-            "quote": "Rev. [name], Minister of Lifespan Faith Development & Pastoral Care",
-            "path": "/eruuf-staff/ministers",
-            "read": "2026-07-09",
-            "basis": "stated"
-          },
-          {
-            "quote": "Rev. [name], Executive Minister",
-            "path": "/eruuf-staff/ministers",
-            "read": "2026-07-09",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name], Religious Exploration Coordinator",
-            "path": "/about-us/eruuf-staff",
-            "read": "2026-07-09",
-            "basis": "stated"
-          },
           {
             "quote": "[name], Nursery Coordinator",
             "path": "/about-us/eruuf-staff",
@@ -860,6 +884,12 @@
           },
           {
             "quote": "[name], Pianist",
+            "path": "/about-us/eruuf-staff",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Religious Exploration Coordinator",
             "path": "/about-us/eruuf-staff",
             "read": "2026-07-09",
             "basis": "stated"
@@ -885,6 +915,12 @@
           {
             "quote": "[name], Facilities Assistant",
             "path": "/about-us/eruuf-staff",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Rev. [name], Minister of Lifespan Faith Development & Pastoral Care",
+            "path": "/eruuf-staff/ministers",
             "read": "2026-07-09",
             "basis": "stated"
           },
@@ -915,22 +951,6 @@
             "basis": "denomination_default"
           }
         ]
-      },
-      "womenInLeadership": {
-        "value": {
-          "femaleLeadPastor": true,
-          "femaleClergyListed": true,
-          "femaleLeadersListed": true
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Rev. Jacqueline Brett, Lead Minister",
-            "path": "/eruuf-staff/ministers",
-            "read": "2026-07-09",
-            "basis": "stated"
-          }
-        ]
       }
     },
     "about": {
@@ -945,7 +965,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Eno River Unitarian Universalist Fellowship in Durham, North Carolina",
+            "quote": "Eno River Unitarian Universalist Fellowship",
             "path": "/eruuf-staff/ministers",
             "read": "2026-07-09",
             "basis": "stated"
@@ -1006,6 +1026,23 @@
           }
         ]
       },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "association",
+            "name": "Unitarian Universalist Association"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are a UUA “Welcoming Congregation",
+            "path": "/about-us",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
       "coreValues": {
         "value": [
           "spirit",
@@ -1040,17 +1077,16 @@
     "online": {
       "onlineGiving": {
         "value": {
-          "platform": "tithely",
           "methods": [
-            "online"
-          ],
-          "path": "/giving/ways-to-give/give-now.html"
+            "online",
+            "text"
+          ]
         },
         "badge": "published",
         "evidence": [
           {
-            "quote": "Your giving information (payment methods, recurring gifts) are stored in Tithe.ly",
-            "path": "/giving/ways-to-give/give-now.html",
+            "quote": "ERUUF has several ways that you can give your contributions for your pledge: online, text, auto-draft, check, cash, stock",
+            "path": "/giving/pledge-drive",
             "read": "2026-07-09",
             "basis": "stated"
           }

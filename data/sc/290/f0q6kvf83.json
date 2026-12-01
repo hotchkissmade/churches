@@ -31,27 +31,381 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "12:30",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We offer worship services Sunday at 8:30 AM and 11 AM",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship in the Sanctuary\n\n8:30AM",
+            "path": "/events",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "We offer worship services Sunday at 8:30 AM and 11 AM",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesdays in the Sanctuary at 12:30 PM",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical",
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Vibrant liturgical (traditional) worship that welcomes and invites people to a deeper relationship with Christ",
+            "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Click Here For Our Youtube",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "in the Sanctuary",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "preschool": {
+        "value": {
+          "name": "St. Stephen’s Preschool Ministry",
+          "ages": {
+            "min": "18 months",
+            "max": "4 years"
+          }
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "If you have a child of preschool age (18 months to 4 years), we welcome you to join our Preschool Family",
+            "path": "/st-stephens-preschool-ministry",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "You're invited to join us for worship, Sunday School",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men's Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Men's Bible Study\n\nTuesday, July 21, 2026\n9:00AM - 10:30AM",
+            "path": "/events",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "care": {
+        "value": [
+          {
+            "name": "Nurture and Outreach"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Nurture and Outreach\n   \n   Reaching out to our own in need",
+            "path": "/ministries",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "name": "Adult Choir",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              },
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "choir"
+          },
+          {
+            "name": "Handbell Choir",
+            "ages": {
+              "min": "any",
+              "max": "any"
+            },
+            "meets": [
+              {
+                "days": [
+                  "monday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "handbells"
+          },
+          {
+            "name": "Children's Choir",
+            "ages": {
+              "min": "2",
+              "max": "5th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "17:00",
+                "frequency": "weekly",
+                "note": "Cherub Choir"
+              },
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "17:25",
+                "frequency": "weekly",
+                "note": "Carol Choir"
+              },
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "17:25",
+                "frequency": "weekly",
+                "note": "Treble Choir"
+              }
+            ],
+            "kind": "choir"
+          },
+          {
+            "name": "Children’s Choir Chime Ensemble",
+            "ages": {
+              "min": "1st grade",
+              "max": "6th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:10",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "handbells"
+          },
+          {
+            "name": "Wings of Worship",
+            "ages": {
+              "min": "1st grade",
+              "max": "6th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:45",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "dance"
+          },
+          {
+            "name": "Youth Choir",
+            "ages": {
+              "min": "6th grade",
+              "max": "12th grade"
+            },
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Adult Choir is a volunteer choir for adults and high school youth … Rehearsals will normally take place on Wednesday evenings … and on Sunday mornings",
+            "path": "/ministries/music-ministry",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Handbell Choir is an ensemble that rings four and ½ octaves of handbells … Rehearsals take place on Monday evenings beginning at 6:30 p.m",
+            "path": "/ministries/music-ministry",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "For our children ages 2-5th grade we offer a comprehensive, graded choir ministry … Children come weekly on Wednesday evenings",
+            "path": "/ministries/music-ministry",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our Children’s Choir Chime Ensemble is for children in 1st -6th grade. Rehearsals are on Wednesday evenings … from 6:10 p.m. – 6:40 p.m",
+            "path": "/ministries/music-ministry",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Liturgical Dance Ensemble Wings of Worship … For children in 1st-6th grade, this ensemble meets on Wednesday evenings … They rehearse from 6:45 p.m",
+            "path": "/ministries/music-ministry",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "The youth Choir is for youth in grades 6-12",
+            "path": "/ministries/music-ministry",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are Lutheran",
+            "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "As a Lutheran church, we give central place to this gospel message in our ministry",
+            "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christians know God as the Holy Trinity: Father, Son and Holy Spirit.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
-      "salvation": {
-        "value": "grace_through_faith",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "sinners are justified by grace through faith, not works.",
-            "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/theology",
             "read": "2026-10-28",
             "basis": "denomination_default"
           }
@@ -65,7 +419,7 @@
           "book_of_concord",
           "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Concord gathers the ecumenical creeds and Lutheran confessions, including the Augsburg Confession and Small and Large Catechisms. The ELCA affirms these teachings in its constitution",
@@ -81,13 +435,89 @@
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The first female presiding bishop of the ELCA, Eaton was reelected to a second six-year term in 2019.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/elca-lutherans",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "To gather all generations to nurture Christ-like discipleship.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our mission is to gather all generations to nurture Christ-like discipleship",
+            "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are so glad you are here!",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to St. Stephen's! We are so glad you are here",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1830,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Since 1830",
+            "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "South Carolina Synod of the Evangelical Lutheran Church in America"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "St. Stephen's is a member of the South Carolina Synod of the Evangelical Lutheran Church in America",
+            "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Living out God's love through our outreach and service",
+          "Weaving the beauty and joy of our faith through music"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Living out God's love through our outreach and service",
+            "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Weaving the beauty and joy of our faith through music",
+            "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
           }
         ]
       }

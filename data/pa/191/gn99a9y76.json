@@ -27,11 +27,166 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:30",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "09:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "16:30",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday:  8:30 AM & 10:30 AM",
+            "path": "/",
+            "read": "2026-05-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday:  8:30 AM & 10:30 AM",
+            "path": "/",
+            "read": "2026-05-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday:  9:00 AM & 4:30 PM",
+            "path": "/",
+            "read": "2026-05-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday:  9:00 AM & 4:30 PM",
+            "path": "/",
+            "read": "2026-05-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "8504 Frankford Ave.",
+            "city": "Philadelphia",
+            "state": "PA",
+            "zip": "19136",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St Dominic Parish\n\n8504 Frankford Ave., Philadelphia, PA 19136",
+            "path": "/",
+            "read": "2026-05-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "St Dominic Parish",
+            "address": {
+              "street": "8504 Frankford Ave.",
+              "city": "Philadelphia",
+              "state": "PA",
+              "zip": "19136",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "St Dominic Parish\n\n8504 Frankford Ave., Philadelphia, PA 19136",
+            "path": "/",
+            "read": "2026-05-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "time": "09:00",
+            "frequency": "weekly"
+          },
+          {
+            "days": [
+              "saturday"
+            ],
+            "frequency": "by_appointment"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Monday - Friday: 9am - 5pm",
+            "path": "/",
+            "read": "2026-05-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday: By appointment",
+            "path": "/",
+            "read": "2026-05-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "chapel"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Weekdays:  8:00 AM (Chapel",
+            "path": "/",
+            "read": "2026-05-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +198,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +222,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +265,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -147,12 +302,12 @@
       "ritesOffered": {
         "value": [
           "baptism",
-          "confirmation",
           "communion",
+          "confirmation",
           "reconciliation",
           "anointing_of_sick",
-          "holy_orders",
-          "marriage"
+          "marriage",
+          "holy_orders"
         ],
         "badge": "beta",
         "evidence": [
@@ -166,7 +321,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,13 +333,33 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
             "path": "https://www.vatican.va/archive/ENG0015/__P7O.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "saturday"
+            ],
+            "time": "15:30",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Saturday3:30 to 4:00 PM and by appointment at the Rectory",
+            "path": "/",
+            "read": "2026-05-31",
+            "basis": "stated"
           }
         ]
       }
@@ -208,13 +383,39 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. Dominic Parish",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to St. Dominic Parish",
+            "path": "/",
+            "read": "2026-05-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "St. Dominic Parish envisions a welcoming, united community where every person is supported, formed, and inspired to share Christ’s love with our parish family and the wider Holmesburg neighborhood.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "St. Dominic Parish envisions a welcoming, united community where every person is supported, formed, and inspired to share Christ’s love with our parish family and the wider Holmesburg neighborhood",
+            "path": "/",
+            "read": "2026-05-31",
+            "basis": "stated"
           }
         ]
       }

@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -48,8 +48,7 @@
           {
             "day": "sunday",
             "time": "11:00",
-            "kind": "youth",
-            "name": "Red Door High School Ministry",
+            "kind": "main_worship",
             "language": "en",
             "seasonal": false
           },
@@ -57,15 +56,6 @@
             "day": "monday",
             "time": "18:00",
             "kind": "other",
-            "name": "Men's Weekly Gathering",
-            "language": "en",
-            "seasonal": false
-          },
-          {
-            "day": "monday",
-            "time": "19:00",
-            "kind": "other",
-            "name": "The Well Young Adult Ministry",
             "language": "en",
             "seasonal": false
           },
@@ -73,7 +63,13 @@
             "day": "tuesday",
             "time": "19:00",
             "kind": "other",
-            "name": "The Bridge Recovery",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "youth",
             "language": "en",
             "seasonal": false
           },
@@ -142,13 +138,19 @@
             "basis": "stated"
           },
           {
-            "quote": "The Well Young Adult Ministry\n\nMonday\n\n7:00pm",
+            "quote": "The Bridge Recovery\n\nTuesday\n\n7:00pm",
             "path": "/",
             "read": "2026-03-01",
             "basis": "stated"
           },
           {
-            "quote": "The Bridge Recovery\n\nTuesday\n\n7:00pm",
+            "quote": "Red Door High School Ministry … Wed - 7:00pm",
+            "path": "/",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Straight Up Middle School Ministry … Wed - 7:00pm",
             "path": "/",
             "read": "2026-03-01",
             "basis": "stated"
@@ -234,6 +236,20 @@
             "basis": "stated"
           }
         ]
+      },
+      "buildings": {
+        "value": [
+          "bookstore"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Bookstore Hours",
+            "path": "/",
+            "read": "2026-03-01",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "family": {
@@ -255,13 +271,49 @@
           }
         ]
       },
+      "children": {
+        "value": [
+          {
+            "name": "Capo Kid’s Church",
+            "ages": {
+              "min": "K",
+              "max": "5th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              },
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "11:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "On Sundays, we have Capo Kid’s Church for the 9:30 am and 11:00 am service. This program is for K to 5th graders",
+            "path": "/children",
+            "read": "2026-03-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "youth": {
         "value": [
           {
-            "name": "Red Door High School Ministry",
+            "name": "Straight Up Middle School Ministry",
             "ages": {
-              "min": "9th grade",
-              "max": "12th grade"
+              "min": "6th grade",
+              "max": "8th grade"
             },
             "meets": [
               {
@@ -284,7 +336,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Red Door High School Ministry\n\nSunday\n\n11:00am & Wed - 7:00pm",
+            "quote": "Straight Up Middle School Ministry\n\nSunday\n\n11:00am & Wed - 7:00pm",
             "path": "/",
             "read": "2026-03-01",
             "basis": "stated"
@@ -312,13 +364,17 @@
       "marriageFamily": {
         "value": [
           {
-            "name": "Couples Ministry"
+            "name": "Couples Ministry",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            }
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Dan Russell\n\nCare & Couples Ministry Pastor",
+            "quote": "[name]\n\nCare & Couples Ministry Pastor",
             "path": "/our-staff",
             "read": "2026-03-01",
             "basis": "stated"
@@ -488,9 +544,6 @@
                 "frequency": "weekly"
               }
             ]
-          },
-          {
-            "name": "Young Adults"
           }
         ],
         "badge": "beta",
@@ -500,18 +553,26 @@
             "path": "/the-well",
             "read": "2026-03-01",
             "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nYoung Adults Director",
-            "path": "/our-staff",
-            "read": "2026-03-01",
-            "basis": "stated"
           }
         ]
       },
       "supportRecovery": {
         "value": [
           {
+            "name": "The Bridge",
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "other"
+          },
+          {
+            "name": "GriefShare",
             "kind": "griefshare"
           },
           {
@@ -521,6 +582,12 @@
         ],
         "badge": "alpha",
         "evidence": [
+          {
+            "quote": "We encourage you to come to our 12 Step - Christ based recovery meeting, The Bridge",
+            "path": "/the-bridge",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
           {
             "quote": "GriefShare\n\nFebruary 22, 11:00 am - May 31 - 12:30 pm",
             "path": "/care",
@@ -578,7 +645,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Dan Russell\n\nCare & Couples Ministry Pastor",
+            "quote": "[name]\n\nCare & Couples Ministry Pastor",
             "path": "/our-staff",
             "read": "2026-03-01",
             "basis": "stated"
@@ -587,12 +654,17 @@
       },
       "prayer": {
         "value": {
-          "requestPath": "https://capobeachchurch.com/prayers-and-squares"
+          "requestPath": "https://capobeachchurch.com/prayers-and-squares",
+          "groups": [
+            {
+              "name": "Prayers & Squares Prayer Quilt Ministry"
+            }
+          ]
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Contact us via email\n\nEmail\n\n[email]",
+            "quote": "Know someone who would be blessed by receiving a prayer quilt from us?\n\n\nContact\n\n[name]\n[email]",
             "path": "/prayers-and-squares",
             "read": "2026-03-01",
             "basis": "stated"
@@ -602,10 +674,6 @@
       "recurringEvents": {
         "value": [
           {
-            "kind": "community",
-            "name": "Women’s Night of Worship"
-          },
-          {
             "kind": "retreat",
             "name": "Women's retreats and conferences"
           }
@@ -613,7 +681,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Women’s Night of Worship to gather and praise the Lord",
+            "quote": "retreats and conferences to allow women to connect and go deeper",
             "path": "/women",
             "read": "2026-03-01",
             "basis": "stated"
@@ -641,19 +709,19 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "[name] Barnes\n\nCommunications & Social Media",
+            "quote": "[name]\n\nCommunications & Social Media",
             "path": "/our-staff",
             "read": "2026-03-01",
             "basis": "stated"
           },
           {
-            "quote": "Zach McKinnon\n\nVideo Content Producer",
+            "quote": "[name]\n\nVideo Content Producer",
             "path": "/our-staff",
             "read": "2026-03-01",
             "basis": "stated"
           },
           {
-            "quote": "Will Stewart\n\nVisual Engineer",
+            "quote": "[name]\n\nVisual Engineer",
             "path": "/our-staff",
             "read": "2026-03-01",
             "basis": "stated"
@@ -700,13 +768,13 @@
             "basis": "stated"
           },
           {
-            "quote": "They established a life skills school, open to all children at risk throughout Latin America",
+            "quote": "Currently, Jon and Shannon live in the Dominican Republic managing the La Baliza Life Navigation School",
             "path": "/missions",
             "read": "2026-03-01",
             "basis": "stated"
           },
           {
-            "quote": "Their ministry location in Caracas, called the Lighthouse Ranch, has three homes open to kids who have been rescued off the streets",
+            "quote": "Niños de la Luz (Children of the Light), is now a nationally recognized organization committed to helping children at risk in Venezuela",
             "path": "/missions",
             "read": "2026-03-01",
             "basis": "stated"
@@ -729,11 +797,6 @@
             "kind": "partner_organization",
             "name": "Niños de la Luz",
             "place": "Dominican Republic"
-          },
-          {
-            "kind": "short_term_trip",
-            "name": "Swaziland trip",
-            "place": "Swaziland"
           }
         ],
         "badge": "beta",
@@ -755,27 +818,6 @@
             "path": "/missions",
             "read": "2026-03-01",
             "basis": "stated"
-          },
-          {
-            "quote": "We visit the Swaziland every other year",
-            "path": "/missions",
-            "read": "2026-03-01",
-            "basis": "stated"
-          }
-        ]
-      },
-      "socialJustice": {
-        "value": [
-          "poverty_hunger",
-          "creation_care"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "they got married, and were presented with the overwhelming heartache of starving and homeless children in Latin America",
-            "path": "/missions",
-            "read": "2026-03-01",
-            "basis": "stated"
           }
         ]
       }
@@ -783,17 +825,11 @@
     "beliefs": {
       "statementOfFaith": {
         "value": {
-          "summary": "The church believes in the divinity and humanity of Jesus, the authority of the Bible as God's inspired Word, and salvation as a free gift of grace through Christ's sacrifice, restoring the broken relationship between God and humanity.",
+          "summary": "The church believes in the divinity and humanity of Jesus, the authority and inspiration of the Bible, and that salvation is a free gift of God's grace through Christ's sacrifice, restoring a broken relationship with the Creator.",
           "path": "Jesus is the true son of God... the Bible is the inspired word of God... God made a way to restore our relationship with him!"
         },
         "badge": "alpha",
         "evidence": [
-          {
-            "quote": "WE BELIEVE that Jesus is the true son of God",
-            "path": "/our-beliefs",
-            "read": "2026-03-01",
-            "basis": "stated"
-          },
           {
             "quote": "the Bible is the inspired word of God … God made a way to restore our relationship with him",
             "path": "/our-beliefs",
@@ -807,7 +843,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "the bible is our plumb line … the ultimate truth without any mixture of error",
+            "quote": "the bible is our plumb line … the inspired word of God, it is the ultimate truth without any mixture of error",
             "path": "/our-beliefs",
             "read": "2026-03-01",
             "basis": "stated"
@@ -847,12 +883,57 @@
         "value": [
           {
             "role": "executive_pastor"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
           }
         ],
         "badge": "published",
         "evidence": [
           {
             "quote": "[name]\n\nExecutive Pastor",
+            "path": "/our-staff",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nWorship Pastor & Women's Ministry",
+            "path": "/our-staff",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nCare & Couples Ministry Pastor",
+            "path": "/our-staff",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nNextGen Pastor",
+            "path": "/our-staff",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nHigh School Pastor",
+            "path": "/our-staff",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nMiddle School Pastor",
             "path": "/our-staff",
             "read": "2026-03-01",
             "basis": "stated"
@@ -865,19 +946,19 @@
             "role": "administration"
           },
           {
-            "role": "administration"
-          },
-          {
-            "role": "administration"
-          },
-          {
-            "role": "administration"
-          },
-          {
             "role": "business_finance"
           },
           {
             "role": "business_finance"
+          },
+          {
+            "role": "facilities"
+          },
+          {
+            "role": "facilities"
+          },
+          {
+            "role": "facilities"
           },
           {
             "role": "facilities"
@@ -890,30 +971,60 @@
           },
           {
             "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
           }
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "[name]\n\nConnections Director",
-            "path": "/our-staff",
-            "read": "2026-03-01",
-            "basis": "stated"
-          },
-          {
             "quote": "[name]\n\nOffice Manager",
-            "path": "/our-staff",
-            "read": "2026-03-01",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nOffice Receptionist",
-            "path": "/our-staff",
-            "read": "2026-03-01",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nComputer/IT Administrator",
             "path": "/our-staff",
             "read": "2026-03-01",
             "basis": "stated"
@@ -943,13 +1054,127 @@
             "basis": "stated"
           },
           {
+            "quote": "[name]\n\nFacilites & Security",
+            "path": "/our-staff",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nFacilites & Security",
+            "path": "/our-staff",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nFacilites & Security",
+            "path": "/our-staff",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
             "quote": "[name]\n\nPreschool Director",
             "path": "/our-staff",
             "read": "2026-03-01",
             "basis": "stated"
           },
           {
+            "quote": "[name]\n\nConnections Director",
+            "path": "/our-staff",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nVideo Content Producer",
+            "path": "/our-staff",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nCommunications & Social Media",
+            "path": "/our-staff",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nVisual Engineer",
+            "path": "/our-staff",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nCapo Café & Kitchen Manager",
+            "path": "/our-staff",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nCapo Kitchen Assist. Manager",
+            "path": "/our-staff",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nCapo Café Assist. Manager",
+            "path": "/our-staff",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nBookstore Manager",
+            "path": "/our-staff",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nBookstore Associate",
+            "path": "/our-staff",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nYoung Adults Director",
+            "path": "/our-staff",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nHigh School Ministry Assistant",
+            "path": "/our-staff",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nMiddle School Ministry Assistant",
+            "path": "/our-staff",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nOffice Receptionist",
+            "path": "/our-staff",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nComputer/IT Administrator",
+            "path": "/our-staff",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
             "quote": "[name]\n\nCare Department Assistant",
+            "path": "/our-staff",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nTeacher",
+            "path": "/our-staff",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nTeacher",
             "path": "/our-staff",
             "read": "2026-03-01",
             "basis": "stated"

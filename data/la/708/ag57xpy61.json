@@ -27,14 +27,230 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "other",
+            "name": "Small Groups",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:30",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays at 9:30 am (Small Groups",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "9:30 am (small groups",
+            "path": "/i-m-new",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sundays at 10:30am (Worship",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:30 am (worship",
+            "path": "/i-m-new",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesdays at 6:30 (Mid-week",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Evenings\n\n6:30 pm",
+            "path": "/i-m-new",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 90,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A typical service will last about 90 minutes",
+            "path": "/i-m-new",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Power Hour",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly",
+                "note": "Children play and eat a light breakfast together."
+              }
+            ]
+          },
+          {
+            "name": "Children's Bible Message",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:30",
+                "frequency": "weekly",
+                "note": "Children participate in music worship then a Bible message."
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "9:30am\n\nPower Hour, a time where children have the opportunity to play and eat a light breakfast together",
+            "path": "/children",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:30am\n\nChildren participate in the music worship portion of our services, then have a Bible message tailored especially for them",
+            "path": "/children",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Catalyst Youth Ministries",
+            "ages": {
+              "min": "6th grade",
+              "max": "12th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly",
+                "note": "Small group Bible study"
+              },
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly",
+                "note": "Youth services"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Catalyst Youth Ministries is for youth 6th-12th grades.\nStudents have small group Bible study opportunity on Sundays at 9:30am.\nWednesday youth services are at 6:30pm",
+            "path": "/students",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "community_group"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Small groups help people grow in their faith and build community",
+            "path": "/small-groups",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "From small groups and Sunday school to weekend retreats, we have opportunities for people young and old to gather together in community weekly",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Holiness",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Church of the Nazarene is the largest denomination in the classical Wesleyan-Holiness tradition",
+            "path": "/what-we-believe",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "The Church of the Nazarene is the largest denomination in the classical Wesleyan-Holiness tradition",
+            "path": "/what-we-believe",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
           {
             "quote": "The Church of the Nazarene is a Protestant Christian church in the Wesleyan-Holiness tradition.",
             "path": "https://nazarene.org/what-we-believe",
@@ -43,9 +259,24 @@
           }
         ]
       },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in one God (Father, Son, and Holy Spirit), the authority of the Old and New Testaments, and the atonement of Jesus Christ for all. They emphasize entire sanctification as a second work of grace and believe in the return of Christ and final judgment.",
+          "path": "Core Beliefs"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe in one God-the Father, Son, and Holy Spirit.\n• We believe that the Old and New Testament Scriptures contain all truth",
+            "path": "/what-we-believe",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "infallible",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "given by divine inspiration, inerrantly revealing the will of God concerning us in all things necessary to our salvation",
@@ -57,8 +288,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe in one God-the Father, Son, and Holy Spirit",
+            "path": "/what-we-believe",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
           {
             "quote": "WE BELIEVE in one God—the Father, Son, and Holy Spirit.",
             "path": "https://nazarene.org/what-we-believe",
@@ -71,11 +308,11 @@
     "sacraments": {
       "baptismMode": {
         "value": [
-          "sprinkling",
+          "immersion",
           "pouring",
-          "immersion"
+          "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism may be administered by sprinkling, pouring, or immersion.",
@@ -109,15 +346,155 @@
           }
         ]
       },
+      "ritesOffered": {
+        "value": [
+          "baptism"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Baptism is an outward act representing an inward grace",
+            "path": "/what-we-believe",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "believers",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Those who have faith in Christ and love for the saints are invited by Christ to participate as often as possible.",
             "path": "https://nazarene.org/what-we-believe",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Steve Holmgren",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Steve and Michelle are excited to be a part of Baton Rouge First Church of the Nazarene",
+            "path": "/leadership",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Baton Rouge First Church of the Nazarene",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Baton Rouge First Church of the Nazarene",
+            "path": "/leadership",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "a place where people can meet Jesus, believers can engage in life-giving community, and everyone is welcome.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Baton Rouge Church of the Nazarene is a place where people can meet Jesus, believers can engage in life-giving community, and everyone is welcome",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a place where people can meet Jesus, believers can engage in life-giving community, and everyone is welcome.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Baton Rouge Church of the Nazarene is a place where people can meet Jesus, believers can engage in life-giving community, and everyone is welcome",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Baton Rouge First Church of the Nazarene was officially organized on May 29, 1929 with Rev. Claud Mayo as the pastor. The local congregation finds its genesis with two ladies who were known for ministering to the people in the margins.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Baton Rouge First Church of the Nazarene was officially organized on May 29, 1929 with Rev. Claud Mayo as the pastor",
+            "path": "/our-story",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1929,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Baton Rouge First Church of the Nazarene was officially organized on May 29, 1929",
+            "path": "/our-story",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "passionate about the presence of God",
+          "sharing the life changing impact of the Gospel",
+          "equipping individuals and families to walk in holiness",
+          "meet Jesus",
+          "engage in life-giving community",
+          "everyone is welcome",
+          "authentic encounters with Christ",
+          "discover their gifts",
+          "use them for God's glory"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are passionate about the presence of God … We are committed to making the most of every opportunity to share Jesus and the life changing impact of the Gospel … We are committed to equipping individuals and families to walk in holiness for multiple generations",
+            "path": "/our-story",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Baton Rouge Church of the Nazarene is a place where people can meet Jesus,  engage in life-giving community, and everyone is welcome",
+            "path": "/i-m-new",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "subsplash",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "All online giving has moved exclusively to SUBSPLASH",
+            "path": "/give",
+            "read": "2026-08-01",
+            "basis": "stated"
           }
         ]
       }

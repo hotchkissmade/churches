@@ -31,10 +31,17 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
+          {
+            "day": "sunday",
+            "time": "09:45",
+            "kind": "other",
+            "language": "en",
+            "seasonal": false
+          },
           {
             "day": "sunday",
             "time": "11:00",
@@ -45,6 +52,12 @@
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "9:45 a.m. | Faith Formation Classes  (Labor Day - Memorial Day",
+            "path": "/i-m-new",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
           {
             "quote": "Our in-person worship service takes place each Sunday at 11:00 a.m",
             "path": "/",
@@ -59,22 +72,6 @@
           },
           {
             "quote": "11:00 a.m. | Worship",
-            "path": "/i-m-new",
-            "read": "2026-07-15",
-            "basis": "stated"
-          }
-        ]
-      },
-      "firstVisit": {
-        "value": {
-          "steps": [
-            "Enter via the covered entrance on Vanderbilt Ave. or the large red door in the courtyard facing Horne Street."
-          ]
-        },
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "There are two main entrances on Sunday mornings—a covered entrance on Vanderbilt Ave. and a large red door in the courtyard facing Horne Street",
             "path": "/i-m-new",
             "read": "2026-07-15",
             "basis": "stated"
@@ -103,21 +100,6 @@
           },
           {
             "quote": "There is a blend of traditional and familiar with new and contemporary",
-            "path": "/worship-1",
-            "read": "2026-07-15",
-            "basis": "stated"
-          }
-        ]
-      },
-      "musicStyle": {
-        "value": [
-          "organ",
-          "piano"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "West Raleigh’s music is rooted in classical sacred music with organ and piano",
             "path": "/worship-1",
             "read": "2026-07-15",
             "basis": "stated"
@@ -184,7 +166,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "a sanctuary at the church’s current location … was built",
+            "quote": "a sanctuary at the church’s current location",
             "path": "/our-history",
             "read": "2026-07-15",
             "basis": "stated"
@@ -254,13 +236,6 @@
                 "frequency": "weekly"
               }
             ]
-          },
-          {
-            "name": "BYG Retreats",
-            "ages": {
-              "min": "3rd grade",
-              "max": "5th grade"
-            }
           }
         ],
         "badge": "alpha",
@@ -288,30 +263,56 @@
             "path": "/children",
             "read": "2026-07-15",
             "basis": "stated"
-          },
-          {
-            "quote": "3rd – 5th graders head to Camp Agape for a weekend designed just for them",
-            "path": "/children",
-            "read": "2026-07-15",
-            "basis": "stated"
           }
         ]
       },
-      "vbsCamps": {
+      "youth": {
         "value": [
           {
-            "name": "BYG Retreats",
+            "name": "Youth Group",
             "ages": {
-              "min": "3rd grade",
-              "max": "5th grade"
-            }
+              "min": "middle school",
+              "max": "high school"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "3rd – 5th graders head to Camp Agape for a weekend designed just for them",
-            "path": "/children",
+            "quote": "Middle and High School youth meet together most Sunday afternoons or evenings.Youth Group is a time for fellowship, community outreach and service, Bible study, and more",
+            "path": "/youth",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "marriageFamily": {
+        "value": [
+          {
+            "name": "Young Adults of West Raleigh",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our Young Adult Group meets weekly on Wednesdays for fun, fellowship and study",
+            "path": "/adults",
             "read": "2026-07-15",
             "basis": "stated"
           }
@@ -329,7 +330,7 @@
                   "monday"
                 ],
                 "frequency": "monthly",
-                "note": "Circles meet on the second Monday of every month, September through May."
+                "note": "Second Monday of every month, September through May"
               }
             ]
           }
@@ -344,9 +345,49 @@
           }
         ]
       },
+      "singles": {
+        "value": [
+          {
+            "name": "Young Adults of West Raleigh",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our Young Adult Group meets weekly on Wednesdays for fun, fellowship and study",
+            "path": "/adults",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "care": {
+        "value": [
+          {
+            "name": "Card Ministry"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "West Raleigh’s Card Ministry offers prayers and support via a personally written note to any member or friend",
+            "path": "/caring-ministries",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
       "prayer": {
         "value": {
-          "requestPath": "Write your prayers in the Prayer Book located at the welcome table by the Vanderbilt Ave entrance, email your prayer requests to [email], or contact Carol House or [email] for the Prayer Chain.",
+          "requestPath": "Write your prayers in the Prayer Book located at the welcome table by the Vanderbilt Ave entrance, or email your prayer requests to [email].",
           "groups": [
             {
               "name": "Prayer Chain"
@@ -356,7 +397,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Write your prayers in the Prayer Book … Email your prayer requests to [email] … If you have a prayer you’d like sent through the Prayer Chain … email Carol House or [email]",
+            "quote": "Urgent prayer requests and joyful celebrations are sent through the Prayer Chain, a group of people in the church who pray for requests of the people",
             "path": "/caring-ministries",
             "read": "2026-07-15",
             "basis": "stated"
@@ -372,6 +413,9 @@
           {
             "name": "The Sanctuary Strings",
             "kind": "band"
+          },
+          {
+            "kind": "visual_arts"
           }
         ],
         "badge": "beta",
@@ -387,13 +431,19 @@
             "path": "/music-arts",
             "read": "2026-07-15",
             "basis": "stated"
+          },
+          {
+            "quote": "The Arts Ministry sponsors 3-6 exhibitions each year showcasing art by church members and local artists",
+            "path": "/music-arts",
+            "read": "2026-07-15",
+            "basis": "stated"
           }
         ]
       },
       "volunteer": {
         "value": [
-          "outreach",
-          "care"
+          "hospitality",
+          "outreach"
         ],
         "badge": "published",
         "evidence": [
@@ -409,15 +459,20 @@
         "value": [
           {
             "kind": "retreat",
-            "name": "All-Church Retreat"
+            "name": "All-Church Retreat",
+            "when": "after Easter"
           },
           {
-            "kind": "holiday",
+            "kind": "fundraiser",
             "name": "Birthday Offering and Honorary Life Membership Recognition"
           },
           {
             "kind": "holiday",
             "name": "Christmas Tea and Holiday Program"
+          },
+          {
+            "kind": "community",
+            "name": "Community Night"
           },
           {
             "kind": "holiday",
@@ -453,6 +508,12 @@
           {
             "quote": "December: Christmas Tea and Holiday Program",
             "path": "/presbyterian-women",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Community Night",
+            "path": "/calendar",
             "read": "2026-07-15",
             "basis": "stated"
           },
@@ -495,8 +556,12 @@
             "name": "Bag Lunch Ministry"
           },
           {
-            "kind": "community_events",
+            "kind": "service_projects",
             "name": "Beeloved Community Garden"
+          },
+          {
+            "kind": "community_events",
+            "name": "Community Night"
           },
           {
             "kind": "service_projects",
@@ -504,29 +569,33 @@
           },
           {
             "kind": "service_projects",
-            "name": "Garden workdays"
-          },
-          {
-            "kind": "service_projects",
             "name": "Hearts With Haiti"
           },
           {
+            "kind": "service_projects",
+            "name": "Loaves & Fishes"
+          },
+          {
             "kind": "other",
-            "name": "Naloxone Box provision",
-            "partner": "Illuminate NC"
+            "name": "News of Hope Naloxone Box"
           },
           {
             "kind": "service_projects",
             "name": "ONE Wake"
           },
           {
-            "kind": "food",
-            "name": "Urban Ministries of Wake County"
+            "kind": "service_projects",
+            "name": "Partners in Madagascar",
+            "partner": "Elizabeth and Dan Turk"
           },
           {
             "kind": "immigrant_refugee",
-            "name": "USCRI North Carolina (Refugee Support)",
+            "name": "Refugee Support",
             "partner": "USCRI North Carolina"
+          },
+          {
+            "kind": "food",
+            "name": "Urban Ministries of Wake County"
           }
         ],
         "badge": "beta",
@@ -550,14 +619,20 @@
             "basis": "stated"
           },
           {
-            "quote": "The Friends of Oberlin Village, through preservation and education, honors Oberlin",
-            "path": "/partner-ministry",
+            "quote": "Garden workdays are held on second Saturdays from 8:00 to 10:00 AM",
+            "path": "/beeloved-community-garden",
             "read": "2026-07-15",
             "basis": "stated"
           },
           {
-            "quote": "Garden workdays are held on second Saturdays from 8:00 to 10:00 AM",
-            "path": "/beeloved-community-garden",
+            "quote": "Upcoming Events\n\n * Community Night",
+            "path": "/",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Friends of Oberlin Village, through preservation and education, honors Oberlin",
+            "path": "/partner-ministry",
             "read": "2026-07-15",
             "basis": "stated"
           },
@@ -568,25 +643,37 @@
             "basis": "stated"
           },
           {
-            "quote": "The Session agreed to provide space on WRPC property … for a “News of Hope” Naloxone Box",
+            "quote": "Loaves & Fishes empowers under resourced K-12 youth through a comprehensive after-school program",
+            "path": "/partner-ministry",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "provide space on WRPC property … for a “News of Hope” Naloxone Box",
             "path": "/",
             "read": "2026-07-15",
             "basis": "stated"
           },
           {
-            "quote": "ONE Wake is a national, non-partisan organization",
+            "quote": "ONE Wake is a national, non-partisan organization … whose purpose is to speak out for just laws",
+            "path": "/partner-ministry",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Partners in Madagascar\n\nElizabeth and Dan Turk have been mission co-workers in Madagascar",
+            "path": "/partner-ministry",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our Mission, Peace, and Justice committee helps us partner with local organizations through the giving of our financial resources and of our time.\n\nUSCRI North Carolina (Refugee Support",
             "path": "/partner-ministry",
             "read": "2026-07-15",
             "basis": "stated"
           },
           {
             "quote": "Urban Ministries of Wake County engages their community to serve those affected by poverty by providing food and nutrition",
-            "path": "/partner-ministry",
-            "read": "2026-07-15",
-            "basis": "stated"
-          },
-          {
-            "quote": "Our Mission, Peace, and Justice committee helps us partner with local organizations through the giving of our financial resources and of our time",
             "path": "/partner-ministry",
             "read": "2026-07-15",
             "basis": "stated"
@@ -597,17 +684,65 @@
         "value": [
           {
             "kind": "partner_organization",
+            "name": "A Place At The Table",
+            "place": "Raleigh"
+          },
+          {
+            "kind": "missionary",
+            "name": "Elizabeth and Dan Turk",
+            "place": "Madagascar"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "Friends of Oberlin Village",
+            "place": "North Carolina"
+          },
+          {
+            "kind": "partner_organization",
             "name": "Hearts With Haiti",
             "place": "Haiti"
           },
           {
             "kind": "partner_organization",
-            "name": "Partners in Madagascar",
-            "place": "Madagascar"
+            "name": "North Carolina Council of Churches",
+            "place": "North Carolina"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "ONE Wake",
+            "place": ""
+          },
+          {
+            "kind": "partner_organization",
+            "name": "Urban Ministries of Wake County",
+            "place": "Wake County"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "USCRI North Carolina",
+            "place": "North Carolina"
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "A Place at the Table is Raleigh’s first pay-what-you-can cafe",
+            "path": "/partner-ministry",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Elizabeth and Dan Turk have been mission co-workers in Madagascar",
+            "path": "/partner-ministry",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Friends of Oberlin Village … honors Oberlin, one of the last known surviving free and freedmen's villages in the state of North Carolina",
+            "path": "/partner-ministry",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
           {
             "quote": "Hearts with Haiti working in partnership with the St. Joseph Family of Haiti",
             "path": "/partner-ministry",
@@ -615,7 +750,25 @@
             "basis": "stated"
           },
           {
-            "quote": "Partners in Madagascar\n\nElizabeth and Dan Turk have been mission co-workers in Madagascar for 30 year",
+            "quote": "The North Carolina Council of Churches is a statewide ecumenical organization",
+            "path": "/partner-ministry",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "ONE Wake is a national, non-partisan organization",
+            "path": "/partner-ministry",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Urban Ministries of Wake County engages their community to serve those affected by poverty",
+            "path": "/partner-ministry",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "USCRI North Carolina (Refugee Support",
             "path": "/partner-ministry",
             "read": "2026-07-15",
             "basis": "stated"
@@ -626,13 +779,24 @@
         "value": [
           {
             "name": "Bag Lunch Ministry",
+            "meets": [
+              {
+                "days": [
+                  "monday",
+                  "wednesday",
+                  "friday"
+                ],
+                "time": "11:30",
+                "frequency": "weekly"
+              }
+            ],
             "kind": "community_meal"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "West Raleigh’s Feeding Ministry provides bag lunches to community members in need on Mondays, Wednesdays and Fridays",
+            "quote": "provides bag lunches to community members in need on Mondays, Wednesdays and Fridays from 11:30 a.m. to 12:30 p.m",
             "path": "/bag-lunch-ministry",
             "read": "2026-07-15",
             "basis": "stated"
@@ -665,6 +829,21 @@
           }
         ]
       },
+      "statementOfFaith": {
+        "value": {
+          "summary": "A community nurtured in the love of Jesus Christ, focused on the redeeming work of Jesus and addressing the Good News in the context of modern issues.",
+          "path": "/who-we-are"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "nurtured in the love of Jesus Christ … in response to God’s amazing love and redeeming work in Jesus Christ",
+            "path": "/who-we-are",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "apostles_creed",
@@ -692,7 +871,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "West Raleigh is a More Light Church … the mission of More Light Presbyterians is to work for the full participation of lesbian, gay, bisexual, transgender and queer (LGBTQ) people",
+            "quote": "West Raleigh is a More Light Church",
             "path": "/expansive-welcome",
             "read": "2026-07-15",
             "basis": "stated"
@@ -746,6 +925,12 @@
             "basis": "stated"
           },
           {
+            "quote": "all who come to the Table are offered the bread and cup, regardless of their age or understanding",
+            "path": "/i-m-new",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
             "quote": "All who come to the table are offered the bread and cup, regardless of their age or understanding.",
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
             "read": "2026-10-28",
@@ -787,14 +972,15 @@
         "value": {
           "education": [
             "Psychology from Wake Forest University",
-            "seminary education at Princeton Theological Seminary"
+            "seminary education at Princeton Theological Seminary",
+            "studying at Trinity Theological Seminary"
           ],
-          "summary": "Katherine received a degree in Psychology from Wake Forest University in 1997. Before starting her seminary education at Princeton Theological Seminary, she spent one year studying at Trinity Theological Seminary in Ghana..."
+          "summary": "Katherine received a degree in Psychology from Wake Forest University... Before starting her seminary education at Princeton Theological Seminary, she spent one year studying at Trinity Theological Seminary in Ghana."
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Katherine received a degree in Psychology from Wake Forest University in 1997. Before starting her seminary education at Princeton Theological Seminary",
+            "quote": "Katherine received a degree in Psychology from Wake Forest University in 1997. Before starting her seminary education at Princeton Theological Seminary, she spent one year studying at Trinity Theological Seminary in Ghana",
             "path": "/our-leadership",
             "read": "2026-07-15",
             "basis": "stated"
@@ -953,7 +1139,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "The name West Raleigh Presbyterian was true back in 1927",
+            "quote": "The name West Raleigh Presbyterian was true back in 1927 when the church was first established",
             "path": "/about",
             "read": "2026-07-15",
             "basis": "stated"
@@ -971,6 +1157,22 @@
           {
             "kind": "convention",
             "name": "Presbyterian Church (USA)"
+          },
+          {
+            "kind": "synod",
+            "name": "Synod of North Carolina"
+          },
+          {
+            "kind": "affirming_network",
+            "name": "Earth Care Congregation"
+          },
+          {
+            "kind": "affirming_network",
+            "name": "Matthew 25 Congregation"
+          },
+          {
+            "kind": "affirming_network",
+            "name": "More Light Congregation"
           }
         ],
         "badge": "beta",
@@ -980,33 +1182,53 @@
             "path": "/",
             "read": "2026-07-15",
             "basis": "stated"
+          },
+          {
+            "quote": "The Synod of North Carolina provided financial support",
+            "path": "/our-history",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "In 2014, West Raleigh became an Earth Care Congregation",
+            "path": "/our-history",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "In 2020, West Raleigh became a Matthew 25 Congregation",
+            "path": "/our-history",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "in 2021, West Raleigh became a More Light Congregation",
+            "path": "/our-history",
+            "read": "2026-07-15",
+            "basis": "stated"
           }
         ]
       },
       "coreValues": {
         "value": [
-          "inclusion",
-          "service to others",
-          "dismantling structural racism",
-          "eradicating systemic poverty",
+          "Earth Care",
+          "More Light",
+          "Dismantling racism",
           "nurtured in the love of Jesus Christ",
           "supporting each other",
           "reaching out to the campus, city and world beyond",
+          "welcoming ministry",
+          "loving mission",
           "reaching out to the campus, city, and world beyond",
+          "diverse lifestyles, ethnicity, theological orientation, and perspectives",
           "sincere faith",
           "intellectual honesty"
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Our Congregation values inclusion across faith experiences, sexual orientations, gender expressions, and cultural backgrounds",
-            "path": "/expansive-welcome",
-            "read": "2026-07-15",
-            "basis": "stated"
-          },
-          {
-            "quote": "Eradicating systemic poverty",
-            "path": "/expansive-welcome",
+            "quote": "An Earth Care congregation … A More Light\nchurch … Committed to dismantling racism",
+            "path": "/",
             "read": "2026-07-15",
             "basis": "stated"
           },
@@ -1017,7 +1239,19 @@
             "basis": "stated"
           },
           {
+            "quote": "an emphasis on welcoming ministry and loving mission",
+            "path": "/about",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
             "quote": "A community of God's people; nurtured in the love of Jesus Christ; supporting each other, and reaching out to the campus, city, and world beyond",
+            "path": "/who-we-are",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Here you will find people of diverse lifestyles, ethnicity, theological orientation, and perspectives—all bound together in the one body of Christ",
             "path": "/who-we-are",
             "read": "2026-07-15",
             "basis": "stated"

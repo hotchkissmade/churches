@@ -31,17 +31,444 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "creeds": {
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
         "value": [
-          "book_of_confessions",
-          "nicene_creed",
-          "apostles_creed",
-          "westminster_standards"
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "name": "The Early Service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "name": "Traditional Reformed Worship",
+            "language": "en",
+            "seasonal": false
+          }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "The Early Service\n\nSundays at 9am",
+            "path": "/",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Traditional Reformed Worship\n\nSundays at 11am",
+            "path": "/",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday"
+            ],
+            "time": "10:00",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Office hours Monday - Thursday 10AM - 5PM",
+            "path": "/npc-leadership-clergy",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical",
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Traditional Reformed Liturgy",
+            "path": "/",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "At 11 o’clock worship, you’ll share in a traditional service, ordered by a liturgy that has been handed down for centuries",
+            "path": "/traditional-worship",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "fellowship_hall",
+          "classrooms"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "NPC Fellowship Hall",
+            "path": "/",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "NPC Sanctuary",
+            "path": "/",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "children are greeted by their teachers at the classroom door",
+            "path": "/kids-and-youth",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "0",
+            "max": "4"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "NURSERY is available and fully staffed for those who desire a fun and safe environment for their children during Sunday School and Worship hours",
+            "path": "/kids-and-youth",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "K",
+              "max": "5"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "On Sunday mornings from 10-10:45am, children are greeted by their teachers at the classroom door",
+            "path": "/kids-and-youth",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "women": {
+        "value": [
+          {
+            "name": "Women of the Church (WOC)",
+            "meets": [
+              {
+                "days": [
+                  "monday"
+                ],
+                "time": "13:00",
+                "frequency": "monthly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Women of the Church (WOC) at NPC meet every 1st Monday of the month at 1pm",
+            "path": "/adult-discipleship",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "supportRecovery": {
+        "value": [
+          {
+            "name": "GriefShare",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "griefshare"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Join us for GriefShare - a weekly grief support group held at Newland Presbyterian Church",
+            "path": "/griefshare",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "",
+          "groups": [
+            {
+              "name": "Lectio365 Daily Prayer App",
+              "ages": {
+                "min": "adult",
+                "max": "adult"
+              },
+              "meets": [
+                {
+                  "days": [
+                    "sunday",
+                    "monday",
+                    "tuesday",
+                    "wednesday",
+                    "thursday",
+                    "friday",
+                    "saturday"
+                  ],
+                  "frequency": "weekly"
+                }
+              ]
+            }
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Daily Devotions - Lectio365",
+            "path": "/",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "disaster_relief",
+            "partner": "Arbor Dale Presbyterian Church"
+          },
+          {
+            "kind": "food",
+            "name": "Feeding Avery Families",
+            "partner": "Feeding Avery Families"
+          },
+          {
+            "kind": "service_projects",
+            "name": "Global Mission"
+          },
+          {
+            "kind": "service_projects",
+            "name": "Habitat for Humanity",
+            "partner": "Habitat for Humanity"
+          },
+          {
+            "kind": "service_projects",
+            "name": "High Country Young Life",
+            "partner": "YoungLife"
+          },
+          {
+            "kind": "other",
+            "name": "Kingdom Kids Christian Preschool",
+            "partner": "Emmanuel Baptist Church"
+          },
+          {
+            "kind": "other",
+            "name": "The Crossnore School",
+            "partner": "The Crossnore School"
+          },
+          {
+            "kind": "other",
+            "name": "The Williams YMCA of Avery County",
+            "partner": "The Williams YMCA of Avery County"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We have partnered with Arbor Dale Presbyterian Church in Banner Elk to form a joint committee tasked with sourcing needs, reviewing circumstances, and distributing these funds",
+            "path": "/hurricane-helene-relief",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Feeding Avery Families (FAF) is a non-profit Christian organization in Avery County NC dedicated to eliminating hunger",
+            "path": "/local-mission",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Newland Presbyterian Church supports and has relationships with the following global ministries and missionaries",
+            "path": "/global-mission",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "We love working with Habitat. And we receive joy from participating in a number of ways: providing food to workers, swinging hammers, and offering funds",
+            "path": "/local-mission",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are grateful to provide space for High Country Young Life",
+            "path": "/local-mission",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Kingdom Kids Daycare, a special mission of Emmanuel Baptist Church, is located on the lower level of the Newland Presbyterian Church building",
+            "path": "/local-mission",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Newland Presbyterian Church has relationships with the following local ministries, supporting them with our finances and our time",
+            "path": "/local-mission",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Williams YMCA of Avery County has a mission of putting Christian principles into practice",
+            "path": "/local-mission",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "missions": {
+        "value": [
+          {
+            "kind": "partner_organization",
+            "name": "Feeding Avery Families",
+            "place": "Avery County, NC"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "The Crossnore School",
+            "place": "Crossnore, NC"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Feeding Avery Families (FAF) is a non-profit Christian organization in Avery County NC",
+            "path": "/local-mission",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Crossnore School is a non-profit residential foster care home serving North Carolina children in crisis.  Located in Crossnore, NC",
+            "path": "/local-mission",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "As a part of the Presbyterian Church",
+            "path": "/what-we-believe",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "Belief in one God (Father, Son, and Holy Spirit), Jesus Christ as God with us who came to save sinners, and the authority of the Bible.",
+          "path": "What We Believe"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe that Jesus Christ is God with us, and that He has come, in love, to save sinners",
+            "path": "/what-we-believe",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inspired_authoritative",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We affirm the Bible, the Word of God written, as our principle rule of faith and practice",
+            "path": "/what-we-believe",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe in one God who is Father, Son and Holy Spirit",
+            "path": "/what-we-believe",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "apostles_creed",
+          "book_of_confessions"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "One basic summary of the gospel that guides our belief can be found in the Apostle’s Creed",
+            "path": "/what-we-believe",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
           {
             "quote": "The Book of Confessions contains the Nicene Creed, the Apostles’ Creed, the Scots Confession, the Heidelberg Catechism, the Second Helvetic Confession, the Westminster Confession of Faith, the Shorter Catechism, the Larger Catechism",
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
@@ -54,11 +481,11 @@
     "sacraments": {
       "baptismMode": {
         "value": [
-          "sprinkling",
+          "immersion",
           "pouring",
-          "immersion"
+          "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The water used for Baptism should be from a local source, and may be applied with the hand, by pouring, or through immersion.",
@@ -80,9 +507,24 @@
           }
         ]
       },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In worship, we will sing and pray and enter into baptism and listen to God’s Word and celebrate the Lord’s Supper",
+            "path": "/what-we-believe",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "All who come to the table are offered the bread and cup, regardless of their age or understanding.",
@@ -94,7 +536,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lord’s Supper shall be celebrated as a regular part of the Service for the Lord’s Day, preceded by the proclamation of the Word, in the gathering of the people of God.",
@@ -106,6 +548,65 @@
       }
     },
     "leadership": {
+      "clergy": {
+        "value": [
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nPastor Emeritus",
+            "path": "/npc-leadership-clergy",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "organist_pianist"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nWorship Leader",
+            "path": "/npc-leadership-clergy",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nPianist",
+            "path": "/npc-leadership-clergy",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nAdministrative Assistant",
+            "path": "/npc-leadership-clergy",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nChoir Director",
+            "path": "/npc-leadership-clergy",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "presbyterian",
@@ -125,15 +626,100 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "all_offices_open"
+          "stance": "all_offices_open",
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Christ alone rules, calls, teaches, and uses the Church as he wills, exercising his authority by the ministry of women and men for the establishment and extension of God’s new creation.",
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Newland Presbyterian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Newland Presbyterian Church",
+            "path": "/",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Newland Presbyterian Church is a growing community of believers in Jesus Christ, whose life together is shaped by the Holy Scriptures. We hope, in humility and love, to lead all people into a growing relationship with the Triune God of grace.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Newland Presbyterian Church is a growing community of believers in Jesus Christ,\nwhose life together is shaped by the Holy Scriptures",
+            "path": "/",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a growing community of believers in Jesus Christ, whose life together is shaped by the Holy Scriptures.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a growing community\nof believers in Jesus Christ,\nwhose life together is shaped by the Holy Scriptures",
+            "path": "/",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The church has been in ministry for 108 years.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "108\n\nYears in Ministry",
+            "path": "/",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "membershipProcess": {
+        "value": {
+          "steps": [
+            "class"
+          ],
+          "className": "new member classes"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We offer new member classes several times each year, led by our pastor",
+            "path": "/membership",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "The Great Commandment",
+          "The Great Commission",
+          "The Great Tradition"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "1. The Great Commandment\n2. The Great Commission and\n3. The Great Tradition",
+            "path": "/",
+            "read": "2026-07-15",
+            "basis": "stated"
           }
         ]
       }

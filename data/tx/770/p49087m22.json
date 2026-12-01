@@ -23,7 +23,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -119,7 +119,7 @@
             "day": "sunday",
             "time": "13:00",
             "kind": "main_worship",
-            "language": "spa",
+            "language": "es",
             "campus": "The Loop",
             "seasonal": false
           },
@@ -277,7 +277,19 @@
         "evidence": [
           {
             "quote": "1730 Jefferson St,\nHouston, TX 77003",
+            "path": "/",
+            "read": "2026-08-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "1730 Jefferson St,\nHouston, TX 77003",
             "path": "/locations",
+            "read": "2026-08-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "4309 Sienna Pkwy,\nMissouri City, TX 77459",
+            "path": "/",
             "read": "2026-08-03",
             "basis": "stated"
           },
@@ -296,6 +308,12 @@
           {
             "quote": "7401 Katy Fwy,\nHouston, TX 77024",
             "path": "/locations",
+            "read": "2026-08-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "11011 Mason Rd,\nCypress, TX 77433",
+            "path": "/",
             "read": "2026-08-03",
             "basis": "stated"
           },
@@ -406,20 +424,41 @@
           }
         ]
       },
+      "multisite": {
+        "value": {
+          "campusCount": 4
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "experienced tremendous growth, including the addition of four campuses in the greater Houston area",
+            "path": "/about/meet-our-team",
+            "read": "2026-08-03",
+            "basis": "stated"
+          }
+        ]
+      },
       "firstVisit": {
         "value": {
           "steps": [
-            "Arrive 15-20 minutes early",
-            "Check in kids",
-            "Be greeted by PATHMAKERS (volunteers)",
-            "Complete a Connect Card in the seating area or online"
+            "park in guest parking near the main entrances",
+            "be helped by the parking team",
+            "check in kids",
+            "find a seat",
+            "be greeted personally"
           ]
         },
         "badge": "published",
         "evidence": [
           {
-            "quote": "complete a Connect Card that is available in the seating area",
-            "path": "/about",
+            "quote": "This give you time to park, check in kids (if needed), and find a good seat",
+            "path": "/about/what-to-expect",
+            "read": "2026-08-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "we’ll be ready to greet you personally",
+            "path": "/about/what-to-expect",
             "read": "2026-08-03",
             "basis": "stated"
           }
@@ -451,8 +490,8 @@
       },
       "languages": {
         "value": [
-          "eng",
-          "spa"
+          "en",
+          "es"
         ],
         "badge": "beta",
         "evidence": [
@@ -465,12 +504,6 @@
           {
             "quote": "en Español",
             "path": "/locations",
-            "read": "2026-08-03",
-            "basis": "stated"
-          },
-          {
-            "quote": "Reúnase con esta próspera comunidad de creyentes para acercarnos más a Jesús mientras participamos en una adoración vibrante y enseñanza bíblica, ¡todo en el idioma de su corazón",
-            "path": "/ministries",
             "read": "2026-08-03",
             "basis": "stated"
           }
@@ -496,7 +529,7 @@
         ]
       },
       "parking": {
-        "value": "Each of our campuses has designated guest parking and signage",
+        "value": "Each campus has designated guest parking and signage.",
         "badge": "published",
         "evidence": [
           {
@@ -638,31 +671,8 @@
           }
         ]
       },
-      "safeguarding": {
-        "value": {
-          "program": "ministry_safe",
-          "backgroundChecks": true,
-          "secureCheckIn": true
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "All Houston’s First staff and volunteers will be accountable to our Safeguarding Protection Policy through a five-step screening process and required training … Background Check",
-            "path": "/safeguarding",
-            "read": "2026-08-03",
-            "basis": "stated"
-          }
-        ]
-      },
       "marriageFamily": {
         "value": [
-          {
-            "name": "Adoption, Foster & Orphan Care",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            }
-          },
           {
             "name": "Preparation for Marriage Program",
             "ages": {
@@ -680,12 +690,6 @@
         ],
         "badge": "alpha",
         "evidence": [
-          {
-            "quote": "Equipping families and individuals to reflect God’s heart by supporting vulnerable children through adoption, fostering, and ongoing care",
-            "path": "/ministries",
-            "read": "2026-08-03",
-            "basis": "stated"
-          },
           {
             "quote": "Celebrating God’s design for marriage through beautiful weddings, pastoral guidance, and our Preparation for Marriage Program",
             "path": "/ministries",
@@ -724,7 +728,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Find details about all campuses of Houston’s First including worship times, Life Bible Studies, childcare, parking, and more on our Plan Your Visit page",
+            "quote": "Life Bible Studies",
             "path": "/about/discover-christ",
             "read": "2026-08-03",
             "basis": "stated"
@@ -737,27 +741,17 @@
           }
         ]
       },
-      "adultEducation": {
-        "value": [
-          {
-            "name": "Life Bible Studies",
-            "kind": "bible_study"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "grow through Life Bible Studies",
-            "path": "/",
-            "read": "2026-08-03",
-            "basis": "stated"
-          }
-        ]
-      },
       "women": {
         "value": [
           {
-            "name": "Women"
+            "name": "Women",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            }
+          },
+          {
+            "name": "Women's ministry"
           }
         ],
         "badge": "beta",
@@ -767,13 +761,23 @@
             "path": "/ministries",
             "read": "2026-08-03",
             "basis": "stated"
+          },
+          {
+            "quote": "Women",
+            "path": "/calendar",
+            "read": "2026-08-03",
+            "basis": "stated"
           }
         ]
       },
       "men": {
         "value": [
           {
-            "name": "Men"
+            "name": "Men",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            }
           }
         ],
         "badge": "beta",
@@ -789,22 +793,16 @@
       "supportRecovery": {
         "value": [
           {
-            "name": "Counseling Center",
-            "kind": "other"
-          },
-          {
             "name": "Pastoral Care",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
             "kind": "other"
           }
         ],
         "badge": "alpha",
         "evidence": [
-          {
-            "quote": "Promoting emotional, psychological, and spiritual health through biblically grounded, professional counseling",
-            "path": "/ministries",
-            "read": "2026-08-03",
-            "basis": "stated"
-          },
           {
             "quote": "Providing Christ-centered support through counseling, prayer, and presence for those navigating life’s challenges, grief, or transitions",
             "path": "/ministries",
@@ -829,12 +827,11 @@
           }
         ]
       },
-      "care": {
-        "value": [
-          {
-            "name": "Pastoral Care"
-          }
-        ],
+      "prayer": {
+        "value": {
+          "requestPath": "",
+          "groups": []
+        },
         "badge": "alpha",
         "evidence": [
           {
@@ -845,17 +842,35 @@
           }
         ]
       },
-      "sportsRecreation": {
+      "musicArts": {
         "value": [
           {
-            "name": "Fitness & Recreation Center"
+            "name": "Worship Band",
+            "kind": "band"
           }
         ],
-        "badge": "published",
+        "badge": "beta",
         "evidence": [
           {
-            "quote": "Promoting whole-person wellness with programs and facilities that strengthen body, mind, and spirit",
-            "path": "/ministries",
+            "quote": "[name]\n\nWorship Band",
+            "path": "/about/meet-our-team",
+            "read": "2026-08-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Wednesdays at Houston’s First"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Each spring and fall, Wednesdays at Houston’s First bring our church family together",
+            "path": "/wednesdays",
             "read": "2026-08-03",
             "basis": "stated"
           }
@@ -866,6 +881,10 @@
       "outreach": {
         "value": [
           {
+            "kind": "other",
+            "name": "Faith Centers"
+          },
+          {
             "kind": "service_projects",
             "name": "Missions"
           }
@@ -873,7 +892,13 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Partnering locally and globally to share the hope of Christ through service, evangelism, and long-term relationships",
+            "quote": "Extending hope and help across Houston through practical resources and spiritual care in the name of Jesus",
+            "path": "/ministries",
+            "read": "2026-08-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "Partnering locally and globally to share the hope of Christ through service, evangelism, and long-term relationships that meet physical and spiritual needs",
             "path": "/ministries",
             "read": "2026-08-03",
             "basis": "stated"
@@ -907,6 +932,20 @@
         "evidence": [
           {
             "quote": "Membership is open to anyone who has placed their faith in Jesus Christ alone for the forgiveness of sins and has been baptized by immersion",
+            "path": "/about",
+            "read": "2026-08-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "ritesOffered": {
+        "value": [
+          "baptism"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "has been baptized by immersion by a body of believers of like faith and practice",
             "path": "/about",
             "read": "2026-08-03",
             "basis": "stated"
@@ -1066,7 +1105,7 @@
             "role": "administration"
           },
           {
-            "role": "communications"
+            "role": "other"
           },
           {
             "role": "other"
@@ -1084,13 +1123,13 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nWorship and Social Media Director",
+            "quote": "[name]\n\nWorship Ministry Director",
             "path": "/about/meet-our-team",
             "read": "2026-08-03",
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nWorship Ministry Director",
+            "quote": "[name]\n\nWorship and Social Media Director",
             "path": "/about/meet-our-team",
             "read": "2026-08-03",
             "basis": "stated"
@@ -1142,7 +1181,7 @@
         ]
       },
       "history": {
-        "value": "A historic church founded in 1841 that has grown to include four campuses in the greater Houston area.",
+        "value": "This historic church was founded in 1841 and has grown to include four campuses in the greater Houston area.",
         "badge": "beta",
         "evidence": [
           {
@@ -1200,23 +1239,21 @@
       },
       "coreValues": {
         "value": [
-          "authentic",
-          "involved",
-          "impacted",
-          "impactful",
+          "Gather",
+          "Grow",
+          "Give",
           "Relevant Biblical Community",
           "The Authority of Scripture",
           "The Uniqueness of Christ",
           "Salvation by Grace Alone",
           "Life in the Spirit",
           "Pray",
-          "Give",
           "Go"
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "provides a place for people to be authentic, involved, impacted, and impactful",
+            "quote": "GATHER.GROW.GIVE",
             "path": "/",
             "read": "2026-08-03",
             "basis": "stated"
@@ -1254,24 +1291,6 @@
           {
             "quote": "Browse our collection of past and current Sunday messages",
             "path": "/",
-            "read": "2026-08-03",
-            "basis": "stated"
-          }
-        ]
-      },
-      "onlineGiving": {
-        "value": {
-          "platform": "other",
-          "methods": [
-            "online"
-          ],
-          "path": "Give Online"
-        },
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Give Online",
-            "path": "/plan-your-visit",
             "read": "2026-08-03",
             "basis": "stated"
           }

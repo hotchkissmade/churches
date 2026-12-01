@@ -31,14 +31,28 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
           {
             "day": "sunday",
+            "time": "08:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
             "time": "08:45",
             "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
             "language": "en",
             "seasonal": false
           },
@@ -53,8 +67,20 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "Sunday Worship is at 8:00am and 10:30am, year around",
+            "path": "/about-us/im-new",
+            "read": "2026-03-17",
+            "basis": "stated"
+          },
+          {
             "quote": "Sunday School/Adult Bible Study: 8:45 a.m",
             "path": "/",
+            "read": "2026-03-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Worship is at 8:00am and 10:30am, year around",
+            "path": "/about-us/im-new",
             "read": "2026-03-17",
             "basis": "stated"
           },
@@ -174,7 +200,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Child care for infants through toddlers aged 5 and under is available upon request every Sunday from 8am to noon",
+            "quote": "Child care for infants through toddlers aged 5 and under is available upon request every Sunday",
             "path": "/about-us/im-new",
             "read": "2026-03-17",
             "basis": "stated"
@@ -184,18 +210,11 @@
       "children": {
         "value": [
           {
-            "name": "Childrens' Lesson",
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "frequency": "weekly"
-              }
-            ]
-          },
-          {
             "name": "Children's Sunday School",
+            "ages": {
+              "min": "child",
+              "max": "child"
+            },
             "meets": [
               {
                 "days": [
@@ -209,12 +228,6 @@
         ],
         "badge": "alpha",
         "evidence": [
-          {
-            "quote": "there is a Childrens' Lesson given each week by our Youth Minister (DCE",
-            "path": "/about-us/im-new",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
           {
             "quote": "Children's Sunday School is in the Fellowship Hall next to the church, also at 9:15",
             "path": "/about-us/im-new",
@@ -245,20 +258,25 @@
       "adultEducation": {
         "value": [
           {
+            "name": "Sunday School/Adult Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "08:45",
+                "frequency": "weekly"
+              }
+            ],
             "kind": "bible_study"
-          },
-          {
-            "kind": "sunday_school"
           }
         ],
         "badge": "alpha",
         "evidence": [
-          {
-            "quote": "Sunday School/Adult Bible Study: 8:45 a.m",
-            "path": "/",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
           {
             "quote": "Sunday School/Adult Bible Study: 8:45 a.m",
             "path": "/",
@@ -347,12 +365,6 @@
             "basis": "stated"
           },
           {
-            "quote": "Zion Evangelical Lutheran Church",
-            "path": "/about-us/our-beliefs",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
             "quote": "Zion Evangelical Lutheran Church (LCMS",
             "path": "/about-us/our-story",
             "read": "2026-03-17",
@@ -436,12 +448,6 @@
             "basis": "stated"
           },
           {
-            "quote": "The Bible is God's inerrant and infallible Word",
-            "path": "/about-us/our-beliefs",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
@@ -460,12 +466,6 @@
             "basis": "stated"
           },
           {
-            "quote": "The three persons of the Trinity are coequal and coeternal, one God",
-            "path": "/about-us/our-beliefs",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
@@ -480,12 +480,6 @@
           {
             "quote": "Grace alone - God loves the people of the world, even though they are sinful, rebel against Him, and do not deserve His love",
             "path": "/about-us",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Grace alone - God loves the people of the world, even though they are sinful, rebel against Him, and do not deserve His love",
-            "path": "/about-us/our-beliefs",
             "read": "2026-03-17",
             "basis": "stated"
           }
@@ -517,18 +511,6 @@
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
-          }
-        ]
-      },
-      "sanctityOfLife": {
-        "value": "opposes_abortion",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "We believe in the sanctity of all human life from conception to natural death",
-            "path": "/about-us/our-beliefs",
-            "read": "2026-03-17",
-            "basis": "stated"
           }
         ]
       }
@@ -639,31 +621,19 @@
     },
     "about": {
       "name": {
-        "value": "Zion Lutheran Church",
+        "value": "Zion Evangelical Lutheran Church",
         "badge": "published",
         "evidence": [
           {
-            "quote": "Welcome to Zion Lutheran Church",
-            "path": "/",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Welcome to Zion Lutheran Church",
-            "path": "/about-us/lifezion",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Welcome to Zion Lutheran Church",
-            "path": "/about-us/our-staff",
+            "quote": "Zion Evangelical Lutheran Church is dedicated to proclaiming the gospel",
+            "path": "/about-us",
             "read": "2026-03-17",
             "basis": "stated"
           }
         ]
       },
       "mission": {
-        "value": "Zion Evangelical Lutheran Church is dedicated to proclaiming the gospel to our members through Word and Sacraments, and to sharing the gospel and the love of God with our community and the world.",
+        "value": "Jesus commanded us to \"go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, and teaching them to obey everything I have commanded you.\" In response, Zion Evangelical Lutheran Church is dedicated to proclaiming the gospel to our members through Word and Sacraments, and to sharing the gospel and the love of God with our community and the world.",
         "badge": "alpha",
         "evidence": [
           {
