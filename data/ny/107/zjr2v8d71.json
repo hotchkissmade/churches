@@ -27,41 +27,8 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
-      "serviceSchedule": {
-        "value": [
-          {
-            "day": "wednesday",
-            "time": "19:00",
-            "kind": "bible_study",
-            "language": "en",
-            "seasonal": false
-          },
-          {
-            "day": "friday",
-            "time": "19:00",
-            "kind": "main_worship",
-            "language": "en",
-            "seasonal": false
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Miércoles\n\n7:00 PM Estudio Bíblico",
-            "path": "/",
-            "read": "2026-08-20",
-            "basis": "stated"
-          },
-          {
-            "quote": "Viernes\n\n7:00 PM Servicio General",
-            "path": "/",
-            "read": "2026-08-20",
-            "basis": "stated"
-          }
-        ]
-      },
       "address": {
         "value": [
           {
@@ -144,6 +111,61 @@
         ]
       }
     },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Escuela Dominical",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "17:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          },
+          {
+            "name": "Estudio Bíblico",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Domingo\n\n5:30 PM Escuela Dominical",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Miércoles\n\n7:00 PM Estudio Bíblico",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "tradition": {
         "value": "Pentecostal",
@@ -173,8 +195,8 @@
       },
       "statementOfFaith": {
         "value": {
-          "summary": "The church believes in the Bible as the final authority, Jesus as the only wise God, and salvation through the gospel, faith, grace, repentance, conversion, and baptism in the name of Jesus by immersion, followed by the baptism of the Holy Spirit with the evidence of speaking in tongues.",
-          "path": "doctrina.php"
+          "summary": "The church believes in the Bible as the final authority, Jesus as the only wise God, and salvation through the gospel, faith, grace, repentance, conversion, and baptism in the name of Jesus. They emphasize the baptism of the Holy Spirit with the evidence of speaking in tongues.",
+          "path": "Doctrina | IPUL"
         },
         "badge": "alpha",
         "evidence": [
@@ -203,7 +225,19 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Somos justificados por la fe en el Señor Jesucristo",
+            "quote": "Las doctrinas fundamentales de salvación proclamadas por esta organización corresponden al plan completo de salvación establecido en la palabra de Dios. Estas doctrinas son:\n\nEl evangelio.\nLa fe.\nLa gracia.\nEl arrepentimiento.\nLa conversión",
+            "path": "/doctrina.php",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "spiritualGifts": {
+        "value": "pentecostal_initial_evidence",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "creemos en el bautismo del Espíritu Santo y, como evidencia, en hablar en otras lenguas",
             "path": "/doctrina.php",
             "read": "2026-08-20",
             "basis": "stated"
@@ -226,6 +260,18 @@
           }
         ]
       },
+      "baptismSubjects": {
+        "value": "believers_only",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "y sólo es para aquellos que se han arrepentido, habiéndose apartado del pecado y del amor al mundo",
+            "path": "/doctrina.php",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
       "ritesOffered": {
         "value": [
           "baptism"
@@ -242,6 +288,21 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Fredy Ramirez",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Se pocesiona el Pastor: Fredy Ramirez",
+            "path": "/historia.php",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
       "leadPastorBio": {
         "value": {
           "since": 2013,
@@ -252,6 +313,31 @@
           {
             "quote": "Se pocesiona el Pastor: Fredy Ramirez … Quien fue promovido de la Iglesia de Providence, RI US",
             "path": "/historia.php",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Pastor [name]",
+            "path": "/transmisiones.php",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Pastor [name]",
+            "path": "/transmisiones.php",
             "read": "2026-08-20",
             "basis": "stated"
           }
@@ -272,11 +358,11 @@
         ]
       },
       "mission": {
-        "value": "Adoración, Comunidad y Servicio",
+        "value": "Transformando vidas por el poder del Espíritu Santo",
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Adoración, Comunidad y Servicio",
+            "quote": "TRANSFORMANDO\nVIDAS\n\nPor el poder del Espíritu Santo",
             "path": "/",
             "read": "2026-08-20",
             "basis": "stated"
@@ -284,11 +370,11 @@
         ]
       },
       "selfDescription": {
-        "value": "UNA FAMILIA EN CRISTO",
+        "value": "Una familia en Cristo: Adoración, Comunidad y Servicio",
         "badge": "published",
         "evidence": [
           {
-            "quote": "UNA FAMILIA\nEN CRISTO",
+            "quote": "UNA FAMILIA\nEN CRISTO\n\nAdoración, Comunidad y Servicio",
             "path": "/",
             "read": "2026-08-20",
             "basis": "stated"

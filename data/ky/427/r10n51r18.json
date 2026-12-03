@@ -27,13 +27,160 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "name": "Sunday Morning Worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:00",
+            "kind": "midweek",
+            "name": "Wednesday Evening Small Groups",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday Morning 10am\n\n\nCorporate Worship",
+            "path": "/",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Evening 6pm\n\n\nSmall Groups for All Ages",
+            "path": "/",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Women at the Well Group",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "womens"
+          },
+          {
+            "name": "Small Groups",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "community_group"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Tuesday Women at the Well Group 6pm",
+            "path": "/",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Evening 6pm\n\n\nSmall Groups for All Ages",
+            "path": "/",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men's Group",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "monday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Monday Men's Group 6pm",
+            "path": "/",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "supportRecovery": {
+        "value": [
+          {
+            "name": "Celebrate Recovery",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "celebrate_recovery"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Thursday Celebrate Recovery 6pm",
+            "path": "/",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Church of the Nazarene is a Protestant Christian church in the Wesleyan-Holiness tradition.",
@@ -45,7 +192,7 @@
       },
       "scriptureView": {
         "value": "infallible",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "given by divine inspiration, inerrantly revealing the will of God concerning us in all things necessary to our salvation",
@@ -57,7 +204,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "WE BELIEVE in one God—the Father, Son, and Holy Spirit.",
@@ -71,11 +218,11 @@
     "sacraments": {
       "baptismMode": {
         "value": [
-          "sprinkling",
+          "immersion",
           "pouring",
-          "immersion"
+          "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism may be administered by sprinkling, pouring, or immersion.",
@@ -111,13 +258,44 @@
       },
       "communionAccess": {
         "value": "believers",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Those who have faith in Christ and love for the saints are invited by Christ to participate as often as possible.",
             "path": "https://nazarene.org/what-we-believe",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Neal Owsley",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Senior Pastor\n\n\nNeal Owsley",
+            "path": "/",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "common people who follow an uncommon God",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "common people who follow an uncommon God",
+            "path": "/",
+            "read": "2026-08-09",
+            "basis": "stated"
           }
         ]
       }

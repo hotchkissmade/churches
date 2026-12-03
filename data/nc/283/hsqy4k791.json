@@ -27,11 +27,134 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "mass",
+            "language": "es",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "12:00",
+            "kind": "mass",
+            "language": "es",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "18:30",
+            "kind": "mass",
+            "language": "es",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:30",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "friday",
+            "time": "11:30",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "SUNDAY\n9:00 am (English",
+            "path": "/mass-times.html",
+            "read": "2026-08-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:30 am (Spanish",
+            "path": "/mass-times.html",
+            "read": "2026-08-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "12:00 noon (Spanish",
+            "path": "/mass-times.html",
+            "read": "2026-08-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "TUESDAY\n6:30 pm (Spanish",
+            "path": "/mass-times.html",
+            "read": "2026-08-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "WEDNESDAY\n6:30 pm (English",
+            "path": "/mass-times.html",
+            "read": "2026-08-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "FRIDAY\n11:30 am (English",
+            "path": "/mass-times.html",
+            "read": "2026-08-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "SAINT MARY OF THE ANGELS CATHOLIC CHURCH",
+            "address": {
+              "street": "3262 US Highway 117 N Byp",
+              "city": "Mount Olive",
+              "state": "NC",
+              "zip": "28365",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "3262 US Highway 117 N Byp\nMount Olive, NC 28365",
+            "path": "/contact.html",
+            "read": "2026-08-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Catholic",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "SAINT MARY OF THE ANGELS CATHOLIC CHURCH",
+            "path": "/",
+            "read": "2026-08-27",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +166,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +190,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +233,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -147,12 +270,12 @@
       "ritesOffered": {
         "value": [
           "baptism",
-          "confirmation",
           "communion",
+          "confirmation",
           "reconciliation",
           "anointing_of_sick",
-          "holy_orders",
-          "marriage"
+          "marriage",
+          "holy_orders"
         ],
         "badge": "beta",
         "evidence": [
@@ -166,7 +289,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,13 +301,57 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
             "path": "https://www.vatican.va/archive/ENG0015/__P7O.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "tuesday"
+            ],
+            "frequency": "weekly"
+          },
+          {
+            "days": [
+              "friday"
+            ],
+            "frequency": "weekly"
+          },
+          {
+            "days": [
+              "saturday"
+            ],
+            "time": "17:30",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Confession is available beginning one hour before Mass on Tuesday",
+            "path": "/mass-times.html",
+            "read": "2026-08-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Confession is available beginning one hour before Mass on … Friday",
+            "path": "/mass-times.html",
+            "read": "2026-08-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday at 5:30pm",
+            "path": "/mass-times.html",
+            "read": "2026-08-27",
+            "basis": "stated"
           }
         ]
       }
@@ -208,13 +375,33 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "SAINT MARY OF THE ANGELS CATHOLIC CHURCH",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "SAINT MARY OF THE ANGELS CATHOLIC CHURCH, MOUNT OLIVE, NC 28365",
+            "path": "/",
+            "read": "2026-08-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "SAINT MARY OF THE ANGELS CATHOLIC CHURCH, MOUNT OLIVE, NC 28365",
+            "path": "/contact.html",
+            "read": "2026-08-27",
+            "basis": "stated"
           }
         ]
       }

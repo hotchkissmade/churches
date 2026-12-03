@@ -27,13 +27,161 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:30",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "9:30am Sunday School",
+            "path": "/",
+            "read": "2026-07-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School 9:30am",
+            "path": "/i-m-new",
+            "read": "2026-07-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:30am Service",
+            "path": "/",
+            "read": "2026-07-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Service 10:30 am",
+            "path": "/i-m-new",
+            "read": "2026-07-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "6:30pm Wednesday Night Events",
+            "path": "/",
+            "read": "2026-07-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Evenings\n\n6:30 pm",
+            "path": "/i-m-new",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 90,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A typical service will last about 90 minutes",
+            "path": "/i-m-new",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "New Day Naz Kidz",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Kids Church 9:30am-10:30am",
+            "path": "/children",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "9:30am Sunday School",
+            "path": "/",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Join us in Bill's classroom at 6:30pm",
+            "path": "/men",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Church of the Nazarene is a Protestant Christian church in the Wesleyan-Holiness tradition.",
@@ -45,7 +193,7 @@
       },
       "scriptureView": {
         "value": "infallible",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "given by divine inspiration, inerrantly revealing the will of God concerning us in all things necessary to our salvation",
@@ -57,8 +205,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "There is one eternally existing God who has three distinct persons: God the Father, God the Son, and God the Holy Spirit",
+            "path": "/what-we-believe",
+            "read": "2026-07-07",
+            "basis": "stated"
+          },
           {
             "quote": "WE BELIEVE in one God—the Father, Son, and Holy Spirit.",
             "path": "https://nazarene.org/what-we-believe",
@@ -66,16 +220,28 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "God raised Him from the dead and now, by grace, offers eternal life as a free gift to all who follow Christ, by faith",
+            "path": "/what-we-believe",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "sacraments": {
       "baptismMode": {
         "value": [
-          "sprinkling",
+          "immersion",
           "pouring",
-          "immersion"
+          "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism may be administered by sprinkling, pouring, or immersion.",
@@ -111,13 +277,195 @@
       },
       "communionAccess": {
         "value": "believers",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Those who have faith in Christ and love for the saints are invited by Christ to participate as often as possible.",
             "path": "https://nazarene.org/what-we-believe",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Chase Buchanan",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Chase Buchanan\n\n\nSenior Pastor",
+            "path": "/our-staff",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2014,
+          "education": [
+            "BA Degree in Pastoral Leadership",
+            "Master's Degree in Mass Communications"
+          ],
+          "summary": "Pastor Chase became the Senior Pastor in December of 2014. He received a BA in Pastoral Leadership and a Master's in Mass Communications in 2015."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Chase obeyed God's call to become the Senior Pastor of New Day Church of the Nazarene in December of 2014",
+            "path": "/our-staff",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "youth"
+          },
+          {
+            "role": "children"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\n\nYouth Pastor",
+            "path": "/our-staff",
+            "read": "2026-07-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n\nChildren's Pastor",
+            "path": "/our-staff",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\n\nWorship Leader",
+            "path": "/our-staff",
+            "read": "2026-07-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n\nAdministrative Assistant",
+            "path": "/our-staff",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "New Day Church of the Nazarene",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "New Day Church of the Nazarene is a place where people can meet Jesus",
+            "path": "/",
+            "read": "2026-07-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "New Day Church of the Nazarene",
+            "path": "/our-staff",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit",
+            "path": "/mission-and-vision",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "New Day Church of the Nazarene is a place where people can meet Jesus, engage in life-giving community, and everyone is welcome.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "New Day Church of the Nazarene is a place where people can meet Jesus,  engage in life-giving community, and everyone is welcome",
+            "path": "/",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "New Day began as a plant of Lake Overholser Nazarene in 2013 with approximately 30 members and has since grown into a ministry of over 150 people.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "New Day found its beginnings as a plant of Lake Overholser Nazarene in 2013 … It all began with around 30 members and has exploded into a lively ministry of over 150",
+            "path": "/our-story",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 2013,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "New Day found its beginnings as a plant of Lake Overholser Nazarene in 2013",
+            "path": "/our-story",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "sizeBand": {
+        "value": "100_249",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "exploded into a lively ministry of over 150",
+            "path": "/our-story",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "authentic encounters with Christ",
+          "discover their gifts",
+          "use them for God's glory"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe in creating a space where people can have authentic encounters with Christ, discover their gifts and use them for God's glory",
+            "path": "/i-m-new",
+            "read": "2026-07-07",
+            "basis": "stated"
           }
         ]
       }

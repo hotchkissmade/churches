@@ -7,7 +7,7 @@
     "street": "22 S Finley Ave",
     "city": "Basking Ridge",
     "state": "NJ",
-    "zip": "07920-1423"
+    "zip": "07920"
   },
   "coordinates": {
     "latitude": 40.706045150756836,
@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -308,42 +308,12 @@
                 "frequency": "weekly"
               }
             ]
-          },
-          {
-            "name": "preschool",
-            "meets": []
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
             "quote": "During the school year, children in preschool through middle school are invited to Sunday school following the children's time in worship",
-            "path": "/ministries",
-            "read": "2026-05-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "That's why we collect food for local food pantries, operate a preschool, support mission work",
-            "path": "/about",
-            "read": "2026-05-27",
-            "basis": "stated"
-          }
-        ]
-      },
-      "youth": {
-        "value": [
-          {
-            "name": "Youth Group",
-            "ages": {
-              "min": "12",
-              "max": "17"
-            }
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "We offer youth group opportunities for ages 12-17",
             "path": "/ministries",
             "read": "2026-05-27",
             "basis": "stated"
@@ -355,10 +325,12 @@
       "smallGroups": {
         "value": [
           {
+            "name": "book study",
             "kind": "bible_study"
           },
           {
-            "kind": "prayer"
+            "name": "small group",
+            "kind": "life_group"
           }
         ],
         "badge": "beta",
@@ -381,17 +353,24 @@
         "value": [
           {
             "name": "Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:45",
+                "frequency": "weekly"
+              }
+            ],
             "kind": "sunday_school"
           }
         ],
         "badge": "alpha",
         "evidence": [
-          {
-            "quote": "Sunday School: 9:45 AM",
-            "path": "/ministries",
-            "read": "2026-05-27",
-            "basis": "stated"
-          },
           {
             "quote": "Sunday School: 9:45 AM",
             "path": "/connect",
@@ -400,43 +379,25 @@
           }
         ]
       },
-      "women": {
-        "value": [
-          {
-            "name": "United Women in Faith"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "United Women in Faith\n\nWomen nurturing faith, serving others, and advocating for justice together",
-            "path": "/ministries",
-            "read": "2026-05-27",
-            "basis": "stated"
-          }
-        ]
-      },
-      "men": {
-        "value": [
-          {
-            "name": "Tower Club"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Tower Club\n\nMen growing in faith and friendship through service, fellowship, and community",
-            "path": "/ministries",
-            "read": "2026-05-27",
-            "basis": "stated"
-          }
-        ]
-      },
       "prayer": {
         "value": {
+          "requestPath": "email us at [email]",
           "groups": [
             {
-              "name": "Daily Pause to Pray and Praise"
+              "name": "Daily Pause to Pray and Praise",
+              "meets": [
+                {
+                  "days": [
+                    "monday",
+                    "tuesday",
+                    "wednesday",
+                    "thursday",
+                    "friday"
+                  ],
+                  "time": "07:30",
+                  "frequency": "weekly"
+                }
+              ]
             }
           ]
         },
@@ -531,22 +492,23 @@
       "outreach": {
         "value": [
           {
+            "kind": "service_projects",
+            "name": "community service projects"
+          },
+          {
             "kind": "food",
             "name": "God's Co-Op Food Pantry"
           },
           {
-            "kind": "service_projects"
-          },
-          {
-            "kind": "food",
-            "name": "Weekend Backpack Program"
+            "kind": "other",
+            "name": "mission work"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "God's Co-Op Food Pantry … provides supplemental groceries twice monthly",
-            "path": "/ministries",
+            "quote": "If you're interested in volunteering with one of our community service projects, reach out",
+            "path": "/connect",
             "read": "2026-05-27",
             "basis": "stated"
           },
@@ -557,43 +519,8 @@
             "basis": "stated"
           },
           {
-            "quote": "If you're interested in volunteering with one of our community service projects, reach out",
+            "quote": "Support mission work locally and globally",
             "path": "/connect",
-            "read": "2026-05-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "Weekend Backpack Program\n\nFood Security\n\nProvides food to students",
-            "path": "/ministries",
-            "read": "2026-05-27",
-            "basis": "stated"
-          }
-        ]
-      },
-      "missions": {
-        "value": [
-          {
-            "kind": "partner_organization",
-            "name": "Red Bird Mission",
-            "place": "Appalachia"
-          },
-          {
-            "kind": "partner_organization",
-            "name": "United Methodist Communities",
-            "place": "New Jersey"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Red Bird Mission … Serving the Appalachian Mountains of southeastern Kentucky",
-            "path": "/ministries",
-            "read": "2026-05-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "United Methodist Communities has been providing compassionate senior living across New Jersey",
-            "path": "/ministries",
             "read": "2026-05-27",
             "basis": "stated"
           }
@@ -637,7 +564,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "That means blended worship, progressive theology, and a commitment to justice alongside tradition",
+            "quote": "progressive theology",
             "path": "/about",
             "read": "2026-05-27",
             "basis": "stated"
@@ -687,7 +614,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "made hard decisions to ensure LGBTQ+ individuals and families are fully welcomed, fully included, and fully valued",
+            "quote": "ensure LGBTQ+ individuals and families are fully welcomed, fully included, and fully valued",
             "path": "/about",
             "read": "2026-05-27",
             "basis": "stated"
@@ -761,43 +688,6 @@
       }
     },
     "leadership": {
-      "staff": {
-        "value": [
-          {
-            "title": "Sales Director/Cemetery Manager",
-            "role": "administration"
-          },
-          {
-            "title": "President",
-            "role": "volunteer_leader"
-          },
-          {
-            "title": "President",
-            "role": "volunteer_leader"
-          }
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "[name]\nSales Director/Cemetery Manager",
-            "path": "/ministries",
-            "read": "2026-05-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "President: [name]",
-            "path": "/ministries",
-            "read": "2026-05-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "President: [name]",
-            "path": "/ministries",
-            "read": "2026-05-27",
-            "basis": "stated"
-          }
-        ]
-      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
@@ -826,9 +716,9 @@
           }
         ]
       },
-      "selfDescription": {
+      "mission": {
         "value": "A community grounded in Christ's love, nurturing faith, and extending grace to all.",
-        "badge": "published",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "A community grounded in Christ's love, nurturing faith, and extending grace to all",
@@ -838,8 +728,20 @@
           }
         ]
       },
+      "selfDescription": {
+        "value": "A community of faith serving Basking Ridge for nearly 175 years. A community grounded in Christ's love, nurturing faith, and extending grace to all.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A community of faith serving Basking Ridge for nearly 175 years.\n\n\n\n\nWelcome to Bishop Janes UMC\n\n\nA community grounded in Christ's love",
+            "path": "/about",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
       "history": {
-        "value": "Founded in 1853 with Methodist meetings led by Reverend William Day, the congregation built its first building that same year. In 1900, a Gothic stone church was dedicated on the present site and renamed in honor of Bishop Edmund S. Janes.",
+        "value": "Founded in 1853 with Methodist meetings led by Reverend William Day. The congregation built its first building that same year and dedicated a Gothic stone church on the present site in 1900.",
         "badge": "beta",
         "evidence": [
           {
@@ -856,6 +758,22 @@
         "evidence": [
           {
             "quote": "Bishop Janes United Methodist Church was founded in 1853",
+            "path": "/about",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Grace for All",
+          "Community Focused",
+          "Thoughtful Faith"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Grace for All\n\nGod's love is freely available to everyone … Community Focused … Thoughtful Faith",
             "path": "/about",
             "read": "2026-05-27",
             "basis": "stated"

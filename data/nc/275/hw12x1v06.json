@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -588,6 +588,7 @@
       "buildings": {
         "value": [
           "chapel",
+          "classrooms",
           "library",
           "columbarium"
         ],
@@ -616,6 +617,18 @@
             "path": "/about-us",
             "read": "2026-08-06",
             "basis": "stated"
+          },
+          {
+            "quote": "St. Andrew Statue\n    * St. Andrew Columbarium",
+            "path": "/church-history",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "The parish needed 12 acres for the church, offices, and classrooms",
+            "path": "/church-history",
+            "read": "2026-08-06",
+            "basis": "stated"
           }
         ]
       }
@@ -638,39 +651,70 @@
             "basis": "stated"
           }
         ]
-      }
-    },
-    "ministries": {
-      "youngAdults": {
-        "value": [
-          {
-            "name": "Young Adult Ministry",
-            "ages": {
-              "min": "young adult",
-              "max": "young adult"
-            }
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "[name]\n         Young Adult Ministry Coordinator",
-            "path": "/religious-and-staff",
-            "read": "2026-08-06",
-            "basis": "stated"
-          }
-        ]
       },
-      "care": {
+      "children": {
         "value": [
           {
-            "name": "Pastoral Care Ministry"
+            "name": "Parish Nursery",
+            "ages": {
+              "min": "walking well",
+              "max": "5"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly",
+                "note": "Available during the 9:00 a.m. Mass each Sunday"
+              }
+            ]
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Director of Faith Formation & Pastoral Care Ministry",
+            "quote": "The nursery is available during the 9:00 a.m. Mass each Sunday",
+            "path": "/nursery",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "marriageFamily": {
+        "value": [
+          {
+            "name": "Family Catechesis",
+            "ages": {
+              "min": "children",
+              "max": "children"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "[name]\n         Family Catechesis Coordinator",
+            "path": "/religious-and-staff",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "musicArts": {
+        "value": [
+          {
+            "name": "Music Ministry",
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "[name]\n         Music Ministry Director",
             "path": "/religious-and-staff",
             "read": "2026-08-06",
             "basis": "stated"
@@ -757,13 +801,22 @@
           },
           {
             "quote": "St. Andrew Catholic Church",
-            "path": "/pastoral-finance-council",
+            "path": "/pastors-points",
             "read": "2026-08-06",
             "basis": "stated"
-          },
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "To love God and neighbor through sacrifice, serving, and stewardship; to build a welcoming fellowship of faithful worshipers of God; to raise up faithful followers of Jesus Christ, and to proclaim the Good News in our community that God loves and gave His Son for all.",
+          "path": "https://saintandrew.org"
+        },
+        "badge": "alpha",
+        "evidence": [
           {
-            "quote": "St. Andrew Catholic Church",
-            "path": "/pastors-points",
+            "quote": "to love God and neighbor through sacrifice, serving, \n         and stewardship;\n         \n         \n       * to build a welcoming fellowship of faithful worshipers of God;\n         \n         \n       * to raise up faithful followers of Jesus Christ",
+            "path": "/",
             "read": "2026-08-06",
             "basis": "stated"
           }
@@ -909,6 +962,12 @@
             "basis": "stated"
           },
           {
+            "quote": "Baptism (a copy of the Baptismal certificate is required … Preparation for First Reconciliation and First Communion",
+            "path": "/first-communion",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
             "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
             "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
             "read": "2026-10-28",
@@ -927,26 +986,6 @@
             "basis": "denomination_default"
           }
         ]
-      },
-      "confessionSchedule": {
-        "value": [
-          {
-            "days": [
-              "saturday"
-            ],
-            "time": "15:30",
-            "frequency": "weekly"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Reconciliation is available every Saturday of 3:30 – 4:30 PM",
-            "path": "/welcome-mass-schedule",
-            "read": "2026-08-06",
-            "basis": "stated"
-          }
-        ]
       }
     },
     "leadership": {
@@ -958,8 +997,8 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Our pastor is \n       * Father John Durbin",
-            "path": "/about-us",
+            "quote": "Father John Durbin\n         Pastor",
+            "path": "/religious-and-staff",
             "read": "2026-08-06",
             "basis": "stated"
           },
@@ -987,7 +1026,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Deacon [name]",
+            "quote": "Deacon [name] [name]",
             "path": "/religious-and-staff",
             "read": "2026-08-06",
             "basis": "stated"
@@ -997,79 +1036,59 @@
       "staff": {
         "value": [
           {
-            "title": "Director of Youth Ministry",
             "role": "youth"
           },
           {
-            "title": "Music Ministry Director",
             "role": "worship_music"
           },
           {
+            "title": "Director of Adult Faith Formation, OCIA Coordinator",
             "role": "education_discipleship"
           },
           {
-            "title": "Director of Faith Formation & Pastoral Care Ministry",
             "role": "education_discipleship"
           },
           {
-            "title": "Family Catechesis Coordinator",
             "role": "education_discipleship"
           },
           {
-            "title": "Parish Administrator",
             "role": "administration"
           },
           {
-            "title": "Parish Secretary",
             "role": "administration"
           },
           {
-            "title": "Receptionist",
             "role": "administration"
           },
           {
-            "title": "Technical & Administrative Support",
             "role": "administration"
           },
           {
-            "title": "Faith Formation Secretary",
             "role": "administration"
           },
           {
-            "title": "Bookkeeper",
             "role": "business_finance"
           },
           {
-            "title": "Communications Director",
             "role": "communications"
           },
           {
-            "title": "Facilities Manager",
             "role": "facilities"
           },
           {
-            "title": "Parish Maintenance",
             "role": "facilities"
           },
           {
-            "title": "Early Childhood Center Director",
             "role": "preschool_director"
           },
           {
-            "title": "Director of Ministry Resources & Hospitality",
             "role": "volunteer_leader"
           },
           {
-            "title": "Coordinator of Volunteers",
             "role": "volunteer_leader"
           },
           {
-            "title": "Liturgy Coordinator",
-            "role": "other"
-          },
-          {
-            "title": "Young Adult Ministry Coordinator",
-            "role": "other"
+            "role": "volunteer_leader"
           }
         ],
         "badge": "published",
@@ -1087,7 +1106,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Director of Adult Faith Formation, OCIA Coordinator",
+            "quote": "Deacon [name]\n         Director of Adult Faith Formation, OCIA Coordinator",
             "path": "/about-us",
             "read": "2026-08-06",
             "basis": "stated"
@@ -1171,19 +1190,13 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n         Director of Ministry Resources & Hospitality",
+            "quote": "[name]\n         Liturgy Coordinator",
             "path": "/religious-and-staff",
             "read": "2026-08-06",
             "basis": "stated"
           },
           {
             "quote": "[name]\n         Coordinator of Volunteers",
-            "path": "/religious-and-staff",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n         Liturgy Coordinator",
             "path": "/religious-and-staff",
             "read": "2026-08-06",
             "basis": "stated"
@@ -1222,6 +1235,12 @@
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          },
+          {
+            "quote": "Parish Administrator, Noelle Marino",
+            "path": "/pastoral-finance-council",
+            "read": "2026-08-06",
+            "basis": "stated"
           }
         ]
       }
@@ -1318,11 +1337,11 @@
         ]
       },
       "history": {
-        "value": "St. Andrew the Apostle Catholic Church began as a mission church meeting at Apex High School. It was officially established as a parish in August 1983 with the Franciscan Friars of the Atonement staffing the community.",
+        "value": "St. Andrew the Apostle Catholic Church originated from the Apex Mission Church. It held its first Mass at Apex High School in 1983 and was staffed by the Franciscan Friars of the Atonement.",
         "badge": "beta",
         "evidence": [
           {
-            "quote": "our mission church that met at Apex High School was to become St. Andrew the Apostle Parish",
+            "quote": "Our first mass as St. Andrew the Apostle Church would be said at Apex High School on Sunday, Sept. 4, 1983",
             "path": "/church-history",
             "read": "2026-08-06",
             "basis": "stated"

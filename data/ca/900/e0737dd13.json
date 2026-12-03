@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "buildings": {
         "value": [
@@ -57,8 +57,8 @@
           {
             "name": "Upper Elementary",
             "ages": {
-              "min": "3rd Grade",
-              "max": "5th Grade"
+              "min": "3rd grade",
+              "max": "5th grade"
             }
           }
         ],
@@ -78,18 +78,39 @@
           }
         ]
       },
+      "youth": {
+        "value": [
+          {
+            "name": "Middle School",
+            "ages": {
+              "min": "6th Grade",
+              "max": "8th Grade"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Middle School … Grades 6–8",
+            "path": "/",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      },
       "school": {
         "value": {
-          "name": "St. Paul the Apostle Catholic School",
+          "name": "St. Paul the Apostle School",
           "grades": [
-            "k_8"
+            "elementary",
+            "middle"
           ]
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "our DK through 8th grade co-ed Catholic school welcomes students of all races, backgrounds, and faiths",
-            "path": "/about",
+            "quote": "DK–Grade 2 … Grades 3–5 … Grades 6–8",
+            "path": "/",
             "read": "2026-10-05",
             "basis": "stated"
           }
@@ -97,38 +118,27 @@
       }
     },
     "ministries": {
-      "specialNeeds": {
-        "value": [
-          {
-            "name": "Learning Services Support Team",
-            "ages": {
-              "min": "DK",
-              "max": "Grade 2"
-            }
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Our Learning Services Support Team includes three Learning Resource Specialists and Student Counseling services",
-            "path": "/lower-elementary",
-            "read": "2026-10-05",
-            "basis": "stated"
-          }
-        ]
-      },
       "musicArts": {
         "value": [
           {
             "name": "Musical Theatre",
             "kind": "drama"
+          },
+          {
+            "kind": "visual_arts"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Our school-year production runs October through April/May, culminating in a full-scale theatrical experience",
+            "quote": "Musical Theatre is not just about putting on a show—it is about creating magic, building community, and watching what happens when students dare to step into the spotlight",
             "path": "/student-life/musical-theater",
+            "read": "2026-10-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Arts Council prepares materials for projects and enhances our campus with student creativity",
+            "path": "/student-life/student-council",
             "read": "2026-10-05",
             "basis": "stated"
           }
@@ -139,8 +149,20 @@
       "outreach": {
         "value": [
           {
+            "kind": "service_projects",
+            "name": "Dishes for Dollars"
+          },
+          {
             "kind": "community_events",
             "name": "L.A. Marathon water station"
+          },
+          {
+            "kind": "tutoring_school",
+            "name": "peer tutoring program"
+          },
+          {
+            "kind": "service_projects",
+            "name": "Run/Walk for St. Jude’s Research Hospital"
           },
           {
             "kind": "service_projects",
@@ -162,7 +184,25 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "our beloved Dishes for Dollars tradition turns dishwashing into philanthropy",
+            "path": "/spiritual-life/community-impact",
+            "read": "2026-10-05",
+            "basis": "stated"
+          },
+          {
             "quote": "St. Paul students and families unite at the L.A. Marathon water station",
+            "path": "/spiritual-life/community-impact",
+            "read": "2026-10-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our peer tutoring program connects older students with younger learners after school in the library",
+            "path": "/spiritual-life/community-impact",
+            "read": "2026-10-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our Run/Walk for St. Jude’s Research Hospital is a special day",
             "path": "/spiritual-life/community-impact",
             "read": "2026-10-05",
             "basis": "stated"
@@ -328,6 +368,30 @@
           }
         ]
       },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion",
+          "confirmation",
+          "first_communion",
+          "reconciliation"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Baptism … Reconciliation and First Communion … Confirmation",
+            "path": "/spiritual-life/sacramental-preparation",
+            "read": "2026-10-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
+            "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
+            "read": "2026-10-28",
+            "basis": "denomination_default"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "closed",
         "badge": "published",
@@ -387,8 +451,7 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "male_only_clergy",
-          "femaleLeadersListed": true
+          "stance": "male_only_clergy"
         },
         "badge": "alpha",
         "evidence": [
@@ -397,12 +460,6 @@
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
-          },
-          {
-            "quote": "Michelle O’Donnell\n\nDirector of Religious Education for Children",
-            "path": "/spiritual-life/sacramental-preparation",
-            "read": "2026-10-05",
-            "basis": "stated"
           }
         ]
       }
@@ -421,25 +478,19 @@
         ]
       },
       "selfDescription": {
-        "value": "A cornerstone of the Los Angeles westside community where children receive an exceptional education, genuine community, and lifelong friendships rooted in faith.",
+        "value": "a place where children grow in faith, build friendships that last a lifetime, and discover their gifts",
         "badge": "published",
         "evidence": [
           {
-            "quote": "a cornerstone of the Los Angeles westside community",
-            "path": "/about",
-            "read": "2026-10-05",
-            "basis": "stated"
-          },
-          {
-            "quote": "a place where children receive an exceptional education, genuine community, and lifelong friendships—all rooted in faith",
-            "path": "/about",
+            "quote": "a place where children grow in faith, build friendships that last a lifetime, and discover their gifts",
+            "path": "/",
             "read": "2026-10-05",
             "basis": "stated"
           }
         ]
       },
       "history": {
-        "value": "St. Paul the Apostle School has been a place for over 90 years.",
+        "value": "St. Paul the Apostle School has been operating for over 90 years.",
         "badge": "beta",
         "evidence": [
           {
@@ -507,7 +558,7 @@
             "basis": "stated"
           },
           {
-            "quote": "rooted in Saint Paul’s proud tradition of strong academic preparation, holistic personal and spiritual development of each student, and a life-long connection to a community",
+            "quote": "their journey is rooted in Saint Paul’s proud tradition of strong academic preparation, holistic personal and spiritual development of each student, and a life-long connection",
             "path": "/welcome",
             "read": "2026-10-05",
             "basis": "stated"

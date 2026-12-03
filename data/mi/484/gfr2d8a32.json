@@ -7,7 +7,7 @@
     "street": "450 E Wilson Rd",
     "city": "Otisville",
     "state": "MI",
-    "zip": "48463-9737"
+    "zip": "48463"
   },
   "coordinates": {
     "latitude": 43.16473579406738,
@@ -31,11 +31,177 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:30",
+            "kind": "main_worship",
+            "name": "Traditional Service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "name": "Blended Service",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "8:30 AM – Traditional Service",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "11:00 AM – Blended Service",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "450 E Wilson Rd",
+            "city": "Otisville",
+            "state": "MI",
+            "zip": "48463",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "450 E Wilson Rd, Otisville, MI, United States",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "St. Timothy Youtube LiveStream Page",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "nursery",
+            "ages": {
+              "min": "infant",
+              "max": "preschool"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "a nursery is available during both services",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "women": {
+        "value": [
+          {
+            "name": "Eunice Society"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Eunice Society at St. Timothy Lutheran Church is part of the Lutheran Women’s Missionary League (LWML",
+            "path": "/eunice-society",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "T.O.P.S. (Take Off Pounds Sensibly)"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "St. Timothy Lutheran Church hosts a local T.O.P.S. (Take Off Pounds Sensibly) group",
+            "path": "/t-o-p-s",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "rooted in the rich traditions of the Lutheran faith",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "A community centered on Christ, grounded in Scripture, and rooted in the traditions of the Lutheran faith.",
+          "path": "/"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "a community centered on Christ, grounded in Scripture, and rooted in the rich traditions of the Lutheran faith",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,7 +213,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -64,7 +230,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -102,7 +268,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -118,13 +284,56 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. Timothy Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to St. Timothy Lutheran Church",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a community centered on Christ, grounded in Scripture, and rooted in the rich traditions of the Lutheran faith.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "a community centered on Christ, grounded in Scripture, and rooted in the rich traditions of the Lutheran faith",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Lutheran Church—Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Lutheran Church—Missouri Synod (LCMS",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
           }
         ]
       }

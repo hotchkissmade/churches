@@ -27,11 +27,180 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "divine_liturgy",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "14:30",
+            "kind": "divine_liturgy",
+            "language": "en",
+            "campus": "Fort Collins",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "17:30",
+            "kind": "vigil_mass",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Divine Liturgy  Sun 9 am",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Divine Liturgy  Sun 2:30 pm (Fort Collins",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Vigil Divine Liturgy Sat 5:30 pm",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "1201 S Elizabeth St",
+            "city": "Denver",
+            "state": "CO",
+            "zip": "80210",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "1201 S Elizabeth St\nDenver, CO 80210",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "1201 S Elizabeth St\nDenver, CO\n80210 US",
+            "path": "/contact",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Holy Protection Denver",
+            "address": {
+              "street": "1201 S Elizabeth St",
+              "city": "Denver",
+              "state": "CO",
+              "zip": "80210",
+              "kind": "physical"
+            },
+            "kind": "main"
+          },
+          {
+            "name": "Blessed Bishop-Martyr Theodore Romzha Mission of Fort Collins",
+            "address": {
+              "street": "5450 S Lemay Ave",
+              "city": "Fort Collins",
+              "state": "CO",
+              "zip": "80525",
+              "kind": "physical"
+            },
+            "kind": "mission"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Holy Protection Denver\n1201 S Elizabeth St\nDenver, CO 80210",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Holy Protection Denver\n\n1201 S Elizabeth St\nDenver, CO\n80210 US",
+            "path": "/contact",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Blessed Bishop-Martyr Theodore Romzha Mission of Fort Collins\n\n5450 S Lemay Ave\nFort Collins, CO\n80525 USA",
+            "path": "/contact",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Catholic",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "But we are in full communion with the Pope of Rome",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are a Ruthenian Byzantine Catholic parish",
+            "path": "/about",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "catholic"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Ruthenian Byzantine Catholic parish of the Eparchy of Phoenix of the Metropolitan Byzantine Catholic Church of Pittsburgh in full communion with Rome",
+            "path": "/about",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "Eastern Catholics who are disciples of Jesus Christ under the protection of the Mother of God and in full communion with the Pope.",
+          "path": "https://holyprotection.org"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are Eastern Catholics … But we are in full communion with the Pope of Rome.\n\nMost importantly, we are disciples of Our Lord Jesus Christ",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +212,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +236,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +279,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -147,12 +316,12 @@
       "ritesOffered": {
         "value": [
           "baptism",
-          "confirmation",
           "communion",
+          "confirmation",
           "reconciliation",
           "anointing_of_sick",
-          "holy_orders",
-          "marriage"
+          "marriage",
+          "holy_orders"
         ],
         "badge": "beta",
         "evidence": [
@@ -166,7 +335,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,7 +347,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
@@ -208,13 +377,54 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "selfDescription": {
+        "value": "We are Eastern Catholics. We share our liturgy and spirituality with the Orthodox churches. But we are in full communion with the Pope of Rome.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are Eastern Catholics.\n\nWe share our liturgy and spirituality with the Orthodox churches.\n\nBut we are in full communion with the Pope of Rome",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "diocese",
+            "name": "Eparchy of Phoenix"
+          },
+          {
+            "kind": "network",
+            "name": "Metropolitan Byzantine Catholic Church of Pittsburgh"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "the Eparchy of Phoenix",
+            "path": "/about",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "the Metropolitan Byzantine Catholic Church of Pittsburgh",
+            "path": "/about",
+            "read": "2026-07-06",
+            "basis": "stated"
           }
         ]
       }

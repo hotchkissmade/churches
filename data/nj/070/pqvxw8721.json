@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -149,13 +149,13 @@
             ],
             "time": "09:00",
             "frequency": "weekly",
-            "note": "The office is open from 9:00am to 5:00pm Monday through Friday."
+            "note": "The office is open from 9:00am to 5:00pm on weekdays."
           }
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "Office Hours\n\nMonday-Friday 9:00am-5:00pm",
+            "quote": "Monday-Friday 9:00am-5:00pm",
             "path": "/",
             "read": "2026-05-28",
             "basis": "stated"
@@ -173,7 +173,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Monday-Friday 9:00am-5:00pm",
+            "quote": "Office Hours\n\nMonday-Friday 9:00am-5:00pm",
             "path": "/ministries/council",
             "read": "2026-05-28",
             "basis": "stated"
@@ -212,13 +212,20 @@
                 "days": [
                   "wednesday"
                 ],
-                "frequency": "biweekly",
-                "note": "Second and fourth Wednesdays of each month"
+                "time": "09:30",
+                "frequency": "biweekly"
               }
             ]
           },
           {
             "name": "Greek School"
+          },
+          {
+            "name": "Junior Orthodox Youth (JOY)",
+            "ages": {
+              "min": "5",
+              "max": "11"
+            }
           },
           {
             "name": "Religious Education"
@@ -238,6 +245,12 @@
           {
             "quote": "Greek School",
             "path": "/ministries",
+            "read": "2026-05-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Junior Orthodox Youth (JOY) group of the Westfield Holy Trinity Greek Orthodox church is open to children between the ages of five (5) and eleven (11",
+            "path": "/ministries/joyhope",
             "read": "2026-05-28",
             "basis": "stated"
           },
@@ -320,6 +333,25 @@
             "basis": "stated"
           }
         ]
+      },
+      "school": {
+        "value": {
+          "name": "Greek School",
+          "grades": [
+            "pre_k",
+            "kindergarten",
+            "elementary"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "2025-2026 Greek School classes will resume on:\nTuesday, September 9 for grades: Pre-K, Kindergarten, 1st Beginner and 1st Advanced, 2nd\nThursday, September 11 for grades: 3rd, 4th, 5th and 6th",
+            "path": "/ministries/greek-school",
+            "read": "2026-05-28",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "ministries": {
@@ -349,7 +381,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "A ministry providing fellowship for our retired parishioners",
+            "quote": "Gatherings for Trinity Circle are usually scheduled for the 1st Tuesday of each month",
             "path": "/ministries/trinity-circle",
             "read": "2026-05-28",
             "basis": "stated"
@@ -397,26 +429,6 @@
           }
         ]
       },
-      "youngAdults": {
-        "value": [
-          {
-            "name": "Y2AM Ministry",
-            "ages": {
-              "min": "18",
-              "max": "35"
-            }
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Since 2013, Y2AM is a national ministry of the\nGreek Orthodox Archdiocese of America for ages 18-35.\n\nHoly Trinity founded it’s own Y2AM chapter in 2014",
-            "path": "/ministries/y2am-ministry",
-            "read": "2026-05-28",
-            "basis": "stated"
-          }
-        ]
-      },
       "seniors": {
         "value": [
           {
@@ -437,6 +449,12 @@
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Trinity Circle",
+            "path": "/ministries",
+            "read": "2026-05-28",
+            "basis": "stated"
+          },
           {
             "quote": "If you are 55+ years of age, man or woman, please consider becoming a member",
             "path": "/ministries/trinity-circle",
@@ -460,6 +478,7 @@
                   "days": [
                     "wednesday"
                   ],
+                  "time": "09:30",
                   "frequency": "biweekly"
                 }
               ]
@@ -496,6 +515,31 @@
             "kind": "choir"
           },
           {
+            "name": "Greek Dance",
+            "ages": {
+              "min": "Pre-K",
+              "max": "12th"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly",
+                "note": "Hope/Joy group meets on Sundays"
+              },
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly",
+                "note": "GOYA group meets on Wednesdays"
+              }
+            ],
+            "kind": "dance"
+          },
+          {
             "name": "Adult Choir",
             "meets": [
               {
@@ -515,14 +559,6 @@
           {
             "name": "Dance Greek",
             "kind": "dance"
-          },
-          {
-            "name": "Greek Dance",
-            "ages": {
-              "min": "Pre-K",
-              "max": "12th"
-            },
-            "kind": "dance"
           }
         ],
         "badge": "beta",
@@ -530,6 +566,12 @@
           {
             "quote": "Angel Choir\n\n * For boys and girls ages 7-12.\n * Rehearse after Sunday School for 20 minutes",
             "path": "/ministries/choir",
+            "read": "2026-05-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Greek Dance lessons offered to all Holy Trinity youth in grades Pre-K – 12th",
+            "path": "/ministries/dance-greek",
             "read": "2026-05-28",
             "basis": "stated"
           },
@@ -550,10 +592,20 @@
             "path": "/ministries",
             "read": "2026-05-28",
             "basis": "stated"
-          },
+          }
+        ]
+      },
+      "sportsRecreation": {
+        "value": [
           {
-            "quote": "Greek Dance lessons offered to all Holy Trinity youth in grades Pre-K – 12th",
-            "path": "/ministries/dance-greek",
+            "name": "Scouting"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Scouting",
+            "path": "/ministries",
             "read": "2026-05-28",
             "basis": "stated"
           }
@@ -568,6 +620,9 @@
             "name": "charity projects"
           },
           {
+            "kind": "community_events"
+          },
+          {
             "kind": "service_projects",
             "name": "Ladies Philoptochos Society"
           }
@@ -577,6 +632,12 @@
           {
             "quote": "to start to plant the seeds of giving back to the community through charity projects",
             "path": "/ministries/joyhope",
+            "read": "2026-05-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Community events, Greek Fest, Golf Classic, and more",
+            "path": "/",
             "read": "2026-05-28",
             "basis": "stated"
           },
@@ -595,7 +656,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Welcome to Holy Trinity Greek Orthodox Church",
+            "quote": "Holy Trinity Greek Orthodox Church",
             "path": "/",
             "read": "2026-05-28",
             "basis": "stated"
@@ -656,12 +717,6 @@
         ],
         "badge": "published",
         "evidence": [
-          {
-            "quote": "Holy Trinity Greek Orthodox Church",
-            "path": "/parish",
-            "read": "2026-05-28",
-            "basis": "stated"
-          },
           {
             "quote": "Holy Trinity Greek Orthodox Church",
             "path": "/faith",
@@ -733,6 +788,12 @@
             "basis": "stated"
           },
           {
+            "quote": "Rev. Protopresbyter Peter Delvizis",
+            "path": "/parish/clergy",
+            "read": "2026-05-28",
+            "basis": "stated"
+          },
+          {
             "quote": "Rev. Protopresbyter Peter Delvizis",
             "path": "/ministries/cultural-committee",
             "read": "2026-05-28",
@@ -793,12 +854,6 @@
             "basis": "stated"
           },
           {
-            "quote": "Rev. Protopresbyter [name]",
-            "path": "/ministries/scouting",
-            "read": "2026-05-28",
-            "basis": "stated"
-          },
-          {
             "quote": "Office Manager\n\n[name]",
             "path": "/parish",
             "read": "2026-05-28",
@@ -843,6 +898,12 @@
           {
             "quote": "Office Manager\n\n[name]",
             "path": "/ministries/philoptochos",
+            "read": "2026-05-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Office Manager\n\n[name]",
+            "path": "/ministries/council",
             "read": "2026-05-28",
             "basis": "stated"
           },
@@ -921,6 +982,12 @@
           {
             "quote": "Administrative Assistant\n\n[name]",
             "path": "/ministries/philoptochos",
+            "read": "2026-05-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Administrative Assistant\n\n[name]",
+            "path": "/ministries/council",
             "read": "2026-05-28",
             "basis": "stated"
           },
@@ -986,12 +1053,6 @@
         },
         "badge": "alpha",
         "evidence": [
-          {
-            "quote": "Current Chair Celia Kapsomera",
-            "path": "/ministries/cultural-committee",
-            "read": "2026-05-28",
-            "basis": "stated"
-          },
           {
             "quote": "Secretary: Lauren Koniaris",
             "path": "/ministries/council",

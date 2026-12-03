@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -121,10 +121,42 @@
           }
         ]
       },
+      "address": {
+        "value": [
+          {
+            "street": "265 Lafayette Ave",
+            "city": "Brooklyn",
+            "state": "NY",
+            "zip": "11238",
+            "kind": "physical"
+          },
+          {
+            "street": "PO Box 50248",
+            "city": "Brooklyn",
+            "state": "NY",
+            "zip": "11205",
+            "kind": "mailing"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "265 Lafayette Ave Brooklyn, NY 11238",
+            "path": "/contactus.html",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mail Physical Checks To:\n\nApostolic Faith Mission\n\nPO Box 50248\n\nBrooklyn, NY 11205",
+            "path": "/contactus.html",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "locations": {
         "value": [
           {
-            "name": "AFC Brooklyn",
             "address": {
               "street": "265 Lafayette Ave",
               "city": "Brooklyn",
@@ -223,36 +255,6 @@
       }
     },
     "ministries": {
-      "smallGroups": {
-        "value": [
-          {
-            "name": "Senior Adult Ministry",
-            "ages": {
-              "min": "senior",
-              "max": "senior"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "frequency": "weekly",
-                "note": "Inferred from the context of Sunday services and the mention of small group Bible studies."
-              }
-            ],
-            "kind": "seniors"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Spiritual support is given to our senior adults through small group Bible studies",
-            "path": "/ministries.html",
-            "read": "2026-06-04",
-            "basis": "stated"
-          }
-        ]
-      },
       "adultEducation": {
         "value": [
           {
@@ -263,13 +265,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Sunday School Ministry",
-            "path": "/ministries.html",
-            "read": "2026-06-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "This ministry strives to provide a structure for teaching God’s word in small groups",
+            "quote": "Sunday School Ministry\n\nThis ministry strives to provide a structure for teaching God’s word in small groups that are geared to all age levels",
             "path": "/ministries.html",
             "read": "2026-06-04",
             "basis": "stated"
@@ -333,8 +329,43 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Nursing Home Ministry",
+            "quote": "Nursing Home Ministry\n\nThe primary purpose of this ministry is to provide worship services to the elderly that are in nursing homes",
             "path": "/ministries.html",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "groups": [
+            {
+              "name": "Prayer / Outreach Ministry"
+            }
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Prayer / Outreach Ministry\n\nThis ministry endeavors to provide intercessory prayer",
+            "path": "/ministries.html",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Queens/Bronx Connection"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "7 PM - Queens/Bronx Connection",
+            "path": "/",
             "read": "2026-06-04",
             "basis": "stated"
           }
@@ -370,32 +401,24 @@
       "outreach": {
         "value": [
           {
-            "kind": "disaster_relief"
+            "kind": "other",
+            "name": "community outreach"
           },
           {
             "kind": "other",
-            "name": "Nursing Home Ministry"
-          },
-          {
-            "kind": "prison"
+            "name": "Prayer / Outreach Ministry"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "compassionate response to those affected by crisis both locally and abroad",
+            "quote": "Your generosity helped sustain worship, pastoral care, community outreach",
             "path": "/",
             "read": "2026-06-04",
             "basis": "stated"
           },
           {
-            "quote": "provide worship services to the elderly that are in nursing homes",
-            "path": "/ministries.html",
-            "read": "2026-06-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "reaching out to share the gospel message to those that are lost, incarcerated",
+            "quote": "Prayer / Outreach Ministry\n\nThis ministry endeavors to provide intercessory prayer and outreach by lovingly reaching out to share the gospel message",
             "path": "/ministries.html",
             "read": "2026-06-04",
             "basis": "stated"
@@ -405,27 +428,11 @@
     },
     "beliefs": {
       "tradition": {
-        "value": "Holiness",
+        "value": "Pentecostal",
         "badge": "published",
         "evidence": [
           {
-            "quote": "following a tradition of Wesleyan holiness",
-            "path": "/ourfaith.html",
-            "read": "2026-06-04",
-            "basis": "stated"
-          }
-        ]
-      },
-      "theologicalTradition": {
-        "value": [
-          "wesleyan_arminian",
-          "pentecostal_charismatic",
-          "conservative"
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "The Apostolic Faith church is conservative in nature, following a tradition of Wesleyan holiness",
+            "quote": "We emphasize the original Pentecostal doctrines of salvation, sanctification, and the baptism of the Holy Spirit",
             "path": "/ourfaith.html",
             "read": "2026-06-04",
             "basis": "stated"
@@ -434,14 +441,26 @@
       },
       "statementOfFaith": {
         "value": {
-          "summary": "As a Trinitarian and fundamental church, the doctrinal beliefs are simple Bible truths.",
-          "path": "About Us"
+          "summary": "A Trinitarian and fundamental church that holds to simple Bible truths.",
+          "path": "/"
         },
         "badge": "alpha",
         "evidence": [
           {
             "quote": "As a Trinitarian and fundamental church, our doctrinal beliefs are the simple Bible truths",
             "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "infallible",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe the entire Bible is the infallible Word of God",
+            "path": "/ourfaith.html",
             "read": "2026-06-04",
             "basis": "stated"
           }
@@ -476,7 +495,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "evidenced by speaking in tongues as the Spirit gives utterance",
+            "quote": "is evidenced by speaking in tongues as the Spirit gives utterance",
             "path": "/ourfaith.html",
             "read": "2026-06-04",
             "basis": "stated"
@@ -508,7 +527,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Water Baptism … The Lord's Supper … Washing the Disciple's Feet\n\nis practiced",
+            "quote": "Water Baptism\n\nis by one immersion … The Lord's Supper\n\nis an institution ordained by Jesus … Washing the Disciple's Feet\n\nis practiced according to the example",
             "path": "/ourfaith.html",
             "read": "2026-06-04",
             "basis": "stated"
@@ -550,18 +569,6 @@
       }
     },
     "about": {
-      "name": {
-        "value": "Apostolic Faith Church",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "we thank all who supported Apostolic Faith Church throughout 2025",
-            "path": "/",
-            "read": "2026-06-04",
-            "basis": "stated"
-          }
-        ]
-      },
       "mission": {
         "value": "to grow as a grace-shaped community-rooted in the goodness of God and committed to living out faith through love, service, and solidarity.",
         "badge": "alpha",
@@ -640,18 +647,6 @@
           {
             "quote": "Click the Paypal button below to be taken to our Paypal donation page",
             "path": "/contactus.html",
-            "read": "2026-06-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "Click the Paypal button below to be taken to our Paypal donation page",
-            "path": "/livebroadcast.html",
-            "read": "2026-06-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "We also accept physical checks and Zelle",
-            "path": "/livebroadcast.html",
             "read": "2026-06-04",
             "basis": "stated"
           }

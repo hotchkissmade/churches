@@ -27,11 +27,191 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "RCIA",
+            "kind": "discipleship_course"
+          },
+          {
+            "name": "Religious Education (RE)",
+            "kind": "catechesis"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "RCIA (Adult Education",
+            "path": "/ministries",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Religious Education (RE",
+            "path": "/ministries",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "care": {
+        "value": [
+          {
+            "name": "Homebound"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Homebound",
+            "path": "/ministries",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "name": "Choir and Music",
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Choir and Music",
+            "path": "/ministries",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "volunteer": {
+        "value": [
+          "outreach",
+          "facilities"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Outreach",
+            "path": "/ministries",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mediaTech": {
+        "value": [
+          {
+            "name": "Computer/IT Committee"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Computer/IT Committee",
+            "path": "/ministries",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "food",
+            "name": "Interfaith Food Pantry"
+          },
+          {
+            "kind": "prison",
+            "name": "Prison Ministry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Interfaith Food Pantry",
+            "path": "/ministries",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Prison Ministry",
+            "path": "/ministries",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "Interfaith Food Pantry",
+            "kind": "food_pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Interfaith Food Pantry",
+            "path": "/ministries",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Catholic",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We, the people of St. Rita of Cascia, are a Eucharistic community of Catholic believers",
+            "path": "/about-our-parish",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "catholic"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We, the people of St. Rita of Cascia, are a Eucharistic community of Catholic believers",
+            "path": "/about-our-parish",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "A Eucharistic community of Catholic believers focused on proclaiming the Good News of salvation, practicing daily conversion of heart, and serving God through justice, freedom, and truth.",
+          "path": "/about-our-parish"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We, the people of St. Rita of Cascia, are a Eucharistic community of Catholic believers blessed with great cultural, economic, ethnic, and other diversities who share a bond of faith in Jesus Christ",
+            "path": "/about-our-parish",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +223,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +247,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +290,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -147,12 +327,12 @@
       "ritesOffered": {
         "value": [
           "baptism",
-          "confirmation",
           "communion",
+          "confirmation",
           "reconciliation",
           "anointing_of_sick",
-          "holy_orders",
-          "marriage"
+          "marriage",
+          "holy_orders"
         ],
         "badge": "beta",
         "evidence": [
@@ -166,7 +346,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,7 +358,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
@@ -190,6 +370,126 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Darwin A. Flores",
+          "title": "Fr.",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Fr. Darwin A. Flores – Pastor",
+            "path": "/staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "Fr.",
+            "role": "parochial_vicar"
+          },
+          {
+            "title": "Deacon",
+            "role": "deacon"
+          },
+          {
+            "title": "Deacon",
+            "role": "deacon"
+          },
+          {
+            "title": "Deacon",
+            "role": "deacon"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Fr. [name] – Parochial Vicar",
+            "path": "/staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Deacon [name] [name] Sr",
+            "path": "/staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Deacon [name]",
+            "path": "/staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Deacon [name]",
+            "path": "/staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Director of Religious Education (DRE)",
+            "role": "education_discipleship"
+          },
+          {
+            "title": "Religious Education Office Assistant",
+            "role": "education_discipleship"
+          },
+          {
+            "title": "Parish Receptionist",
+            "role": "administration"
+          },
+          {
+            "title": "Business Manager",
+            "role": "business_finance"
+          },
+          {
+            "title": "School Principal",
+            "role": "school_principal"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Mrs. [name] – Director of Religious Education (DRE",
+            "path": "/staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] – Religious Education Office Assistant",
+            "path": "/staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] – Parish Receptionist",
+            "path": "/staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mrs. [name] – Business Manager",
+            "path": "/staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mrs. [name] – School Principal",
+            "path": "/staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "hierarchical"
@@ -208,13 +508,76 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "selfDescription": {
+        "value": "a Eucharistic community of Catholic believers blessed with great cultural, economic, ethnic, and other diversities",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We, the people of St. Rita of Cascia, are a Eucharistic community of Catholic believers blessed with great cultural, economic, ethnic, and other diversities",
+            "path": "/about-our-parish",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "culturalIdentity": {
+        "value": [
+          "multiethnic"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "blessed with great cultural, economic, ethnic, and other diversities",
+            "path": "/about-our-parish",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "justice",
+          "freedom",
+          "truth"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "we affirm the primary values of justice, freedom, and truth",
+            "path": "/about-our-parish",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "osv",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "please click on the button to access the OSV website for donations",
+            "path": "/online-giving",
+            "read": "2026-06-18",
+            "basis": "stated"
           }
         ]
       }

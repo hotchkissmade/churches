@@ -27,13 +27,179 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday Services: 9:00am & 11:00am",
+            "path": "/",
+            "read": "2026-07-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Services: 9:00am & 11:00am",
+            "path": "/",
+            "read": "2026-07-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "224 New Coleman Lane",
+            "city": "Georgetown",
+            "state": "KY",
+            "zip": "40324",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "224 New Coleman Lane\nGeorgetown Ky 40324",
+            "path": "/",
+            "read": "2026-07-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Central Church",
+            "address": {
+              "street": "224 New Coleman Lane",
+              "city": "Georgetown",
+              "state": "KY",
+              "zip": "40324",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "224 New Coleman Lane\nGeorgetown Ky 40324",
+            "path": "/",
+            "read": "2026-07-25",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "Birth",
+            "max": "Pre-K"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Nursery - Birth to Pre-K",
+            "path": "/children",
+            "read": "2026-07-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Central Kids",
+            "ages": {
+              "min": "K",
+              "max": "5th Grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              },
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "11:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Central Kids - K-5th Grade",
+            "path": "/children",
+            "read": "2026-07-25",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "service_projects",
+            "name": "Serving Globally",
+            "partner": "Global Partners"
+          },
+          {
+            "kind": "service_projects",
+            "name": "Serving Scott County",
+            "partner": "local partners"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Serving Globally\nGlobal Partners",
+            "path": "/",
+            "read": "2026-07-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "Serving Scott County\nlocal partners",
+            "path": "/",
+            "read": "2026-07-25",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We are Wesleyan Holiness Arminian in our understanding that mankind has been endowed with free will",
@@ -43,15 +209,71 @@
           }
         ]
       },
+      "scriptureView": {
+        "value": "inspired_authoritative",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "All Scripture is the inspired word of God, is absolute truth and is the final authority for what we believe",
+            "path": "/what-we-believe",
+            "read": "2026-07-25",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "There is one eternally existing God who has three distinct persons: God the Father, God the Son, and God the Holy Spirit",
+            "path": "/what-we-believe",
+            "read": "2026-07-25",
+            "basis": "stated"
+          },
           {
             "quote": "The Father, Son, and Holy Spirit are distinct Persons. Each Person is fully God. There is only one God.",
             "path": "https://www.jesusisthesubject.org/mission-beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "God raised him from the dead and now, by grace, offers as a free gift eternal life to all who repent of their sin and follow Christ, by faith",
+            "path": "/what-we-believe",
+            "read": "2026-07-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "traditional"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We believe that God created marriage solely for one man and one woman and created sex only for married couples",
+            "path": "/what-we-believe",
+            "read": "2026-07-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "sanctityOfLife": {
+        "value": "opposes_abortion",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We believe that human life begins at conception and that an unborn baby is an image-bearer of God",
+            "path": "/what-we-believe",
+            "read": "2026-07-25",
+            "basis": "stated"
           }
         ]
       }
@@ -83,8 +305,8 @@
       },
       "ritesOffered": {
         "value": [
-          "communion",
           "baptism",
+          "communion",
           "foot_washing"
         ],
         "badge": "beta",
@@ -94,6 +316,38 @@
             "path": "https://www.jesusisthesubject.org/mission-beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Serving Others, Be on Mission, Serving Scott County, Serving Globally, Serving at Central",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Who are We and What is our Mission\n\n\nServing Others\n\nBe on Mission",
+            "path": "/",
+            "read": "2026-07-25",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "website"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Watch Sundays Live and Past  messages",
+            "path": "/",
+            "read": "2026-07-25",
+            "basis": "stated"
           }
         ]
       }

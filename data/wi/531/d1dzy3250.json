@@ -7,7 +7,7 @@
     "street": "420 Read St",
     "city": "Walworth",
     "state": "WI",
-    "zip": "53184-9521"
+    "zip": "53184"
   },
   "coordinates": {
     "latitude": 42.528194427490234,
@@ -31,11 +31,175 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:30",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday\n9:00 AM\nWorship Service with Holy Communion",
+            "path": "/worship-services",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday\n6:30 PM Family Worship",
+            "path": "/worship-services",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "To see other worship services, check out our Facebook",
+            "path": "/worship-services",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Lunch Bunch",
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "community_group"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Lunch Bunch … Every third Tuesday of each month",
+            "path": "/events",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "name": "Choir",
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Choir",
+            "path": "/committees",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Quilters"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The quilters meet on Wednesdays at 9:45 am to create large quilts which are donated to Lutheran World Relief (LWR",
+            "path": "/weekly-fellowhip",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mediaTech": {
+        "value": [
+          {
+            "name": "Sound Improvement Task Force"
+          },
+          {
+            "name": "Technology Task Force"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sound Improvement Task Force",
+            "path": "/committees",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Technology Task Force",
+            "path": "/committees",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Faith Evangelical Lutheran Church",
+            "path": "/our-beliefs",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Faith Evangelical Lutheran Church",
+            "path": "/our-beliefs",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christians know God as the Holy Trinity: Father, Son and Holy Spirit.",
@@ -65,7 +229,7 @@
           "book_of_concord",
           "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Concord gathers the ecumenical creeds and Lutheran confessions, including the Augsburg Confession and Small and Large Catechisms. The ELCA affirms these teachings in its constitution",
@@ -77,17 +241,104 @@
       }
     },
     "leadership": {
-      "womenInLeadership": {
+      "leadPastor": {
         "value": {
-          "stance": "all_offices_open"
+          "name": "Lily Brellenthin",
+          "title": "Pastor",
+          "role": "lead_pastor"
         },
         "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Lily Brellenthin",
+            "path": "/pastor",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2021,
+          "education": [
+            "Bachelor’s Degree in Religious Studies",
+            "Master of Divinity"
+          ],
+          "summary": "A native of Orfordville, Wisconsin, Pastor Lily Brellenthin has been serving as pastoral care for Faith since her vicarship that started in June of 2019."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "And now she was ordained and installed as pastor here in the Fall of 2021",
+            "path": "/pastor",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "stance": "all_offices_open",
+          "femaleLeadPastor": true,
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The first female presiding bishop of the ELCA, Eaton was reelected to a second six-year term in 2019.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/elca-lutherans",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          },
+          {
+            "quote": "Pastor Lily was an intern pastor for two years part time while she finished her studies, during the pandemic. And now she was ordained and installed as pastor here in the Fall of 2021",
+            "path": "/pastor",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Faith Evangelical Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Faith Evangelical Lutheran Church",
+            "path": "/committees-2",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Guided by the power of the Holy Spirit, we at Faith Evangelical Lutheran Church experience God through Worship, Learning, Service, and Fellowship.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Guided by the power of the Holy Spirit, we at Faith Evangelical Lutheran Church experience God through Worship, Learning, Service, and Fellowship",
+            "path": "/committees-2",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "South-Central Synod of Wisconsin"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Through the ELCA we are part of the South-Central Synod of Wisconsin",
+            "path": "/our-beliefs",
+            "read": "2026-10-31",
+            "basis": "stated"
           }
         ]
       }

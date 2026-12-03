@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -204,12 +204,6 @@
             "path": "/plan-your-visit",
             "read": "2026-08-04",
             "basis": "stated"
-          },
-          {
-            "quote": "3826 Wheeler Avenue\n\nHouston TX, 77004",
-            "path": "/events",
-            "read": "2026-08-04",
-            "basis": "stated"
           }
         ]
       },
@@ -243,21 +237,18 @@
           }
         ]
       },
-      "firstVisit": {
+      "livestream": {
         "value": {
-          "steps": [
-            "Look for our greeters at the main entrance of the church building.",
-            "Greeters can help with directions to the sanctuary, restrooms, and children's ministry areas.",
-            "Greeters can provide information about church programs and ministries.",
-            "Greeters can assist with checking in children for kids' programs.",
-            "Courtesy Corps members are available to assist you in locating a seat."
-          ]
+          "platforms": [
+            "zoom"
+          ],
+          "live": true
         },
-        "badge": "published",
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "Look for our greeters at the main entrance of the church building … Courtesy Corps members are available to assist you in locating a seat",
-            "path": "/plan-your-visit",
+            "quote": "Join via Zoom https://wheelerbc-org.zoom.us/j/84084116741",
+            "path": "/",
             "read": "2026-08-04",
             "basis": "stated"
           }
@@ -277,10 +268,17 @@
       },
       "buildings": {
         "value": [
-          "sanctuary"
+          "sanctuary",
+          "chapel"
         ],
         "badge": "published",
         "evidence": [
+          {
+            "quote": "a ministry complex consisting of a prayer chapel, a scout house, a sanctuary for worship",
+            "path": "/about",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
           {
             "quote": "Directions to the sanctuary",
             "path": "/plan-your-visit",
@@ -356,6 +354,27 @@
                 "frequency": "weekly"
               }
             ]
+          },
+          {
+            "name": "Acolytes",
+            "ages": {
+              "min": "child",
+              "max": "child"
+            }
+          },
+          {
+            "name": "Boy Scouts",
+            "ages": {
+              "min": "child",
+              "max": "child"
+            }
+          },
+          {
+            "name": "Girl Scouts",
+            "ages": {
+              "min": "child",
+              "max": "child"
+            }
           }
         ],
         "badge": "alpha",
@@ -367,13 +386,31 @@
             "basis": "stated"
           },
           {
-            "quote": "The [name] Ministry provides weekly learning and worship opportunities specifically designed for children ages 3 through 5th grade. Sunday School is at 7AM and Children’s Church begins at 10AM",
+            "quote": "The [name] Ministry provides weekly learning and worship opportunities specifically designed for children ages 3 through 5th grade",
             "path": "/ministries",
             "read": "2026-08-04",
             "basis": "stated"
           },
           {
             "quote": "[name] is our [name] [name] [name] program for children up to the 5th grade",
+            "path": "/ministries",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Acolyte Ministry is comprised of children that light candles",
+            "path": "/ministries",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Boy Scouts",
+            "path": "/ministries",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Girl Scouts",
             "path": "/ministries",
             "read": "2026-08-04",
             "basis": "stated"
@@ -407,19 +444,19 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "All 6th-12th graders are welcome to join the Chapel Choir as they praise God through song",
+            "quote": "All 6th-12th graders are welcome to join the Chapel Choir",
             "path": "/ministries",
             "read": "2026-08-04",
             "basis": "stated"
           },
           {
-            "quote": "The Middle School ministry at WABC is dedicated to supporting our 6th-8th grade students as they grow closer to Christ",
+            "quote": "The Middle School ministry at WABC is dedicated to supporting our 6th-8th grade students",
             "path": "/ministries",
             "read": "2026-08-04",
             "basis": "stated"
           },
           {
-            "quote": "The WABC Youth Ministry is dedicated to supporting our high school students as they grow and develop in Jesus Christ",
+            "quote": "The WABC Youth Ministry is dedicated to supporting our high school students",
             "path": "/ministries",
             "read": "2026-08-04",
             "basis": "stated"
@@ -486,8 +523,11 @@
       "adultEducation": {
         "value": [
           {
-            "name": "[name] on The Avenue",
             "kind": "bible_study"
+          },
+          {
+            "name": "[name] on The Avenue",
+            "kind": "class"
           },
           {
             "name": "Sunday School",
@@ -501,13 +541,19 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "[name] on The Avenue is a midweek opportunity for our church family to connect over a shared meal and deepen our understanding of God’s Word",
+            "quote": "2026 [name] Reading Plan",
             "path": "/",
             "read": "2026-08-04",
             "basis": "stated"
           },
           {
-            "quote": "The Christian Education Ministry helps believers grow in their knowledge of God, deepen their faith, and live out the teachings of Jesus Christ",
+            "quote": "Participants can choose from a variety of tailored classes designed for every stage of life",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Christian Education Ministry helps believers grow in their knowledge of God",
             "path": "/ministries",
             "read": "2026-08-04",
             "basis": "stated"
@@ -541,16 +587,8 @@
             "kind": "other"
           },
           {
-            "name": "Called to Change Ministry",
-            "kind": "other"
-          },
-          {
             "name": "CANCer Ministry",
             "kind": "cancer"
-          },
-          {
-            "name": "Domestic Violence Awareness",
-            "kind": "other"
           },
           {
             "name": "Monday Night Sober",
@@ -559,34 +597,18 @@
           {
             "name": "Recovery Ministry",
             "kind": "other"
-          },
-          {
-            "name": "The Waiting Room",
-            "kind": "other"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "The purpose of the Alzheimer's Ministry is to provide a forum for primary caregivers and family members who support loved ones with Alzheimer's and dementia-related illnesses",
-            "path": "/ministries",
-            "read": "2026-08-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "Called to Change Ministry is a faith-based initiative committed to the restoration and rehabilitation of both currently and formerly incarcerated individuals",
+            "quote": "The purpose of the Alzheimer's Ministry is to provide a forum for primary caregivers and family members who support loved ones with Alzheimer's",
             "path": "/ministries",
             "read": "2026-08-04",
             "basis": "stated"
           },
           {
             "quote": "The purpose of the Cancer Support Group is to deliver services to cancer patients and their family members",
-            "path": "/ministries",
-            "read": "2026-08-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "The Domestic Violence Awareness Ministry is dedicated to educating, supporting, and empowering individuals affected by domestic abuse",
             "path": "/ministries",
             "read": "2026-08-04",
             "basis": "stated"
@@ -602,23 +624,13 @@
             "path": "/ministries",
             "read": "2026-08-04",
             "basis": "stated"
-          },
-          {
-            "quote": "The Waiting Room is a ministry created for those who are experiencing/have experienced or want to learn more about infertility",
-            "path": "/ministries",
-            "read": "2026-08-04",
-            "basis": "stated"
           }
         ]
       },
       "care": {
         "value": [
           {
-            "name": "Congregational Care",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            }
+            "name": "Congregational Care"
           }
         ],
         "badge": "alpha",
@@ -679,19 +691,19 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Bells of Praise … Musical expression and praise through the use of handbells",
+            "quote": "Musical expression and praise through the use of handbells",
             "path": "/ministries",
             "read": "2026-08-04",
             "basis": "stated"
           },
           {
-            "quote": "All 6th-12th graders are welcome to join the Chapel Choir as they praise God through song",
+            "quote": "All 6th-12th graders are welcome to join the Chapel Choir",
             "path": "/ministries",
             "read": "2026-08-04",
             "basis": "stated"
           },
           {
-            "quote": "Cherub Choir … [name] choir for the youngest members of our congregation",
+            "quote": "[name] choir for the youngest members of our congregation",
             "path": "/ministries",
             "read": "2026-08-04",
             "basis": "stated"
@@ -738,14 +750,27 @@
           }
         ]
       },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "conference",
+            "name": "Wednesday Prayer Conference Call"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Wednesday Prayer Conference Call",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "mediaTech": {
         "value": [
           {
-            "name": "Communications Corps",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            }
+            "name": "Communications Corps"
           }
         ],
         "badge": "alpha",
@@ -768,11 +793,7 @@
           },
           {
             "kind": "other",
-            "name": "community outreach"
-          },
-          {
-            "kind": "other",
-            "name": "global missions"
+            "name": "educational initiatives, community outreach, and global missions"
           },
           {
             "kind": "food",
@@ -790,18 +811,6 @@
           {
             "quote": "WABC continues to be a light in the Third Ward community (and beyond) through educational initiatives, community outreach, and global missions",
             "path": "/",
-            "read": "2026-08-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "WABC continues to be a light in the Third Ward community (and beyond) through educational initiatives, community outreach, and global missions",
-            "path": "/",
-            "read": "2026-08-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "Ruth Circle is a ministry dedicated to providing food and clothing to those in need",
-            "path": "/ministries",
             "read": "2026-08-04",
             "basis": "stated"
           },
@@ -841,27 +850,6 @@
             "path": "/",
             "read": "2026-08-04",
             "basis": "stated"
-          },
-          {
-            "quote": "Wheeler Avenue Baptist Church",
-            "path": "/about",
-            "read": "2026-08-04",
-            "basis": "stated"
-          }
-        ]
-      },
-      "statementOfFaith": {
-        "value": {
-          "summary": "The church is committed to worshiping Jesus Christ, Christian education for all ages, and worldwide ministry for peace and justice through the power of the Holy Spirit.",
-          "path": "It is the mission of Wheeler Avenue Baptist Church to be a worshiping, witnessing and welcoming congregation committed to a spirit of excellence in the praise of the Almighty God through Jesus Christ; the Christian Education of children, youth and adults for the maturation in the faith; and worldwide ministry for the promotion of peace and justice in every aspect of life."
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "It is the mission of Wheeler Avenue Baptist Church to be a worshiping, witnessing and welcoming congregation committed to a spirit of excellence in the praise of the Almighty God through Jesus Christ",
-            "path": "/",
-            "read": "2026-08-04",
-            "basis": "stated"
           }
         ]
       },
@@ -881,12 +869,6 @@
         "value": "trinitarian",
         "badge": "published",
         "evidence": [
-          {
-            "quote": "He is a spiritual Trinity",
-            "path": "/about",
-            "read": "2026-08-04",
-            "basis": "stated"
-          },
           {
             "quote": "the most authoritative guide to knowing and serving the triune God: Father, Son and Holy Spirit",
             "path": "https://www.abc-usa.org/what-we-believe-the-bible",
@@ -934,7 +916,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "had served as Associate Pastor for six years",
+            "quote": "the Rev. Dr. Marcus D. Cosby, who had served as Associate Pastor for six years",
             "path": "/about",
             "read": "2026-08-04",
             "basis": "stated"
@@ -944,16 +926,11 @@
       "staff": {
         "value": [
           {
+            "title": "Senior Pastor",
+            "role": "lead_pastor"
+          },
+          {
             "role": "deacon"
-          },
-          {
-            "role": "volunteer_leader"
-          },
-          {
-            "role": "volunteer_leader"
-          },
-          {
-            "role": "volunteer_leader"
           },
           {
             "role": "volunteer_leader"
@@ -962,25 +939,13 @@
         "badge": "published",
         "evidence": [
           {
+            "quote": "Senior Pastor Cosby",
+            "path": "/about",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
             "quote": "Leader: Deacon [name] (President",
-            "path": "/ministries",
-            "read": "2026-08-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "Leader: [name], [name]",
-            "path": "/ministries",
-            "read": "2026-08-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "Leader: [name], [name]",
-            "path": "/ministries",
-            "read": "2026-08-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name] (Vice President",
             "path": "/ministries",
             "read": "2026-08-04",
             "basis": "stated"
@@ -1045,6 +1010,18 @@
           }
         ]
       },
+      "history": {
+        "value": "Founded in March 1962 by 13 worshipers at Texas Southern University's Baptist Student Union, the church has grown from its humble beginnings to a large congregation with an extensive ministry complex.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In March of 1962, 13 pioneering worshipers assembled in the lounge of Texas Southern University's Baptist Student Union",
+            "path": "/about",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "foundedYear": {
         "value": 1962,
         "badge": "published",
@@ -1073,7 +1050,7 @@
         "value": [
           "love",
           "acceptance",
-          "the transforming power of God's Word"
+          "transforming power of God's Word"
         ],
         "badge": "alpha",
         "evidence": [

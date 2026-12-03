@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -79,8 +79,16 @@
           },
           {
             "day": "wednesday",
+            "time": "05:55",
+            "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
             "time": "20:00",
             "kind": "midweek",
+            "name": "수요예배",
             "language": "en",
             "seasonal": false
           },
@@ -102,6 +110,7 @@
             "day": "saturday",
             "time": "05:55",
             "kind": "prayer",
+            "name": "토요새벽예배",
             "language": "en",
             "seasonal": false
           }
@@ -134,6 +143,12 @@
           },
           {
             "quote": "청년예배  2:00PM",
+            "path": "/",
+            "read": "2026-05-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "새벽기도 월-금 5:55AM",
             "path": "/",
             "read": "2026-05-17",
             "basis": "stated"
@@ -228,7 +243,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "EM Worship",
+            "quote": "EM Worship 11:00AM",
             "path": "/",
             "read": "2026-05-17",
             "basis": "stated"
@@ -237,13 +252,64 @@
       }
     },
     "family": {
+      "children": {
+        "value": [
+          {
+            "name": "유아유치부",
+            "ages": {
+              "min": "infant",
+              "max": "preschool"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "11:00",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "유초등부",
+            "ages": {
+              "min": "elementary",
+              "max": "elementary"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "11:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "주일학교  유아유치부 11:00AM",
+            "path": "/",
+            "read": "2026-05-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "유초등부 11:00AM",
+            "path": "/",
+            "read": "2026-05-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "youth": {
         "value": [
           {
             "name": "중고등부",
             "ages": {
-              "min": "middle",
-              "max": "high"
+              "min": "middle school",
+              "max": "high school"
             },
             "meets": [
               {
@@ -267,13 +333,23 @@
         ]
       }
     },
-    "beliefs": {
-      "tradition": {
-        "value": "Presbyterian",
-        "badge": "published",
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "효신아카데미",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [],
+            "kind": "class"
+          }
+        ],
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "뉴욕효신장로교회",
+            "quote": "효신아카데미",
             "path": "/",
             "read": "2026-05-17",
             "basis": "stated"

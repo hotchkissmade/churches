@@ -27,11 +27,142 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "mass",
+            "language": "en",
+            "campus": "St Peter's",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "mass",
+            "language": "en",
+            "campus": "St Hedwig's",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "16:00",
+            "kind": "vigil_mass",
+            "language": "en",
+            "campus": "St Peters",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "17:30",
+            "kind": "vigil_mass",
+            "language": "en",
+            "campus": "St Mary's",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday: 9:00 AM EnglishEnglishEN St Peter's",
+            "path": "/",
+            "read": "2026-05-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "11:00 AM EnglishEnglishEN St Hedwig's",
+            "path": "/",
+            "read": "2026-05-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday: 4:00 PM EnglishEnglishEN ST Peters",
+            "path": "/",
+            "read": "2026-05-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday: 5:30 PM EnglishEnglishEN St Mary's",
+            "path": "/",
+            "read": "2026-05-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "multisite": {
+        "value": {
+          "campusCount": 3
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "St. Peter’s in Lowville with our sister churches of St. Mary’s in Glenfield and St. Hedwig’s in Houseville",
+            "path": "/contacts",
+            "read": "2026-05-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "saturday"
+            ],
+            "time": "15:00",
+            "frequency": "by_appointment"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Saturday: 3:00 PM to 3:30 PM For a different time please contact parish office to set up an appointment",
+            "path": "/",
+            "read": "2026-05-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "languages": {
+        "value": [
+          "en"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "EnglishEnglishEN",
+            "path": "/",
+            "read": "2026-05-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "women": {
+        "value": [
+          {
+            "name": "Rosary & Altar Society"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rosary & Altar Society",
+            "path": "/rosary-altar-society",
+            "read": "2026-05-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +174,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +198,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +241,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -147,12 +278,12 @@
       "ritesOffered": {
         "value": [
           "baptism",
-          "confirmation",
           "communion",
+          "confirmation",
           "reconciliation",
           "anointing_of_sick",
-          "holy_orders",
-          "marriage"
+          "marriage",
+          "holy_orders"
         ],
         "badge": "beta",
         "evidence": [
@@ -166,7 +297,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,13 +309,33 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
             "path": "https://www.vatican.va/archive/ENG0015/__P7O.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "saturday"
+            ],
+            "time": "15:00",
+            "frequency": "by_appointment"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Saturday: 3:00 PM to 3:30 PM For a different time please contact parish office to set up an appointment",
+            "path": "/",
+            "read": "2026-05-23",
+            "basis": "stated"
           }
         ]
       }
@@ -208,7 +359,7 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",

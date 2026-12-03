@@ -7,7 +7,7 @@
     "street": "3151 Olive St",
     "city": "Kansas City",
     "state": "MO",
-    "zip": "64109-2156"
+    "zip": "64109"
   },
   "coordinates": {
     "latitude": 39.06857109069824,
@@ -31,16 +31,208 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "creeds": {
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
         "value": [
-          "book_of_confessions",
-          "nicene_creed",
-          "apostles_creed",
-          "westminster_standards"
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
         ],
         "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Worship Service – 9:30 AM",
+            "path": "/",
+            "read": "2026-07-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship Service – 9:30 AM",
+            "path": "/weekly-message.html",
+            "read": "2026-07-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School – 11:00 AM",
+            "path": "/weekly-message.html",
+            "read": "2026-07-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "3151 Olive",
+            "city": "Kansas City",
+            "state": "MO",
+            "zip": "64109",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Linwood United Church\n\n\n\n3151 Olive\nKansas City, MO 64109",
+            "path": "/",
+            "read": "2026-07-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "3151 Olive\nKansas City, MO 64109",
+            "path": "/facility-contact.html",
+            "read": "2026-07-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "time": "09:00",
+            "frequency": "weekly",
+            "note": "Office hours are Tuesday to Friday, 9:00 AM to 3:00 PM."
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Tuesday to Friday\n9:00 AM – 3:00 PM",
+            "path": "/",
+            "read": "2026-07-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Tuesday to Friday\n9:00 AM – 3:00 PM",
+            "path": "/facility-contact.html",
+            "read": "2026-07-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "parking": {
+        "value": "Parking is located at the back of the building and is also available on the street on Olive and Linwood Boulevard.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Parking is located at the back of the building … Parking is also available on the street on Olive and Linwood Boulevard",
+            "path": "/facility-contact.html",
+            "read": "2026-07-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "entrances to the church offices, sanctuary, and Wesley Hall",
+            "path": "/",
+            "read": "2026-07-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "11:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School – 11:00 AM",
+            "path": "/",
+            "read": "2026-07-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "food",
+            "name": "food pantry"
+          },
+          {
+            "kind": "clothing",
+            "name": "Lazarus Ministries clothing boutique"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "our mission to the neighborhood is feeding the hungry by giving sacks of food on Fridays through the food pantry",
+            "path": "/",
+            "read": "2026-07-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Lazarus Ministries offering a clothing boutique",
+            "path": "/",
+            "read": "2026-07-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Visit Our Presbyterian Church",
+            "path": "/",
+            "read": "2026-07-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "apostles_creed",
+          "nicene_creed",
+          "westminster_standards",
+          "book_of_confessions"
+        ],
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Confessions contains the Nicene Creed, the Apostles’ Creed, the Scots Confession, the Heidelberg Catechism, the Second Helvetic Confession, the Westminster Confession of Faith, the Shorter Catechism, the Larger Catechism",
@@ -54,11 +246,11 @@
     "sacraments": {
       "baptismMode": {
         "value": [
-          "sprinkling",
+          "immersion",
           "pouring",
-          "immersion"
+          "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The water used for Baptism should be from a local source, and may be applied with the hand, by pouring, or through immersion.",
@@ -82,7 +274,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "All who come to the table are offered the bread and cup, regardless of their age or understanding.",
@@ -94,7 +286,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lord’s Supper shall be celebrated as a regular part of the Service for the Lord’s Day, preceded by the proclamation of the Word, in the gathering of the people of God.",
@@ -106,6 +298,58 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Sarah Mayer",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Sarah Mayer, Pastor",
+            "path": "/",
+            "read": "2026-07-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Music Director",
+            "role": "worship_music"
+          },
+          {
+            "title": "Outreach Coordinator",
+            "role": "outreach_missions"
+          },
+          {
+            "title": "Maintenance",
+            "role": "facilities"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name], Music Director",
+            "path": "/weekly-message.html",
+            "read": "2026-07-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Outreach Coordinator",
+            "path": "/weekly-message.html",
+            "read": "2026-07-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Maintenance",
+            "path": "/weekly-message.html",
+            "read": "2026-07-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "presbyterian",
@@ -127,13 +371,66 @@
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Christ alone rules, calls, teaches, and uses the Church as he wills, exercising his authority by the ministry of women and men for the establishment and extension of God’s new creation.",
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "We are believers in Jesus Christ, a vital multi-ethnic community of faith, guided by the living Word in the Bible. In the spirit of openness and honesty, we wish to point as faithfully as we can to the signs of Christ’s redemptive presence and reconciling love.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are believers in Jesus Christ, a vital multi-ethnic community of faith, guided by the living Word in the Bible",
+            "path": "/",
+            "read": "2026-07-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a vital multi-ethnic community of faith",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "a vital multi-ethnic community of faith",
+            "path": "/",
+            "read": "2026-07-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1975,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "formed in 1975",
+            "path": "/",
+            "read": "2026-07-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Loving God",
+          "Serving People"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Loving god - Serving People",
+            "path": "/",
+            "read": "2026-07-01",
+            "basis": "stated"
           }
         ]
       }

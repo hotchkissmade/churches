@@ -7,7 +7,7 @@
     "street": "1245 El Camino Real",
     "city": "Burlingame",
     "state": "CA",
-    "zip": "94010-4815"
+    "zip": "94010"
   },
   "coordinates": {
     "latitude": 37.584964752197266,
@@ -31,11 +31,168 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:15",
+            "kind": "online_only",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:45",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "10:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday on-line Service: 9:15 am",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "please join us sunday morning at 10:45am",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "Tuesday in-person Bible Study: 10:00 am",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "1245 El Camino Real",
+            "city": "Burlingame",
+            "state": "CA",
+            "zip": "94010",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "1245 El Camino Real\n\nBurlingame, CA 94010",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "1245 El Camino Real\n\nBurlingame, CA 94010",
+            "path": "/whats-happening.html",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "1245 El Camino Real\n\nBurlingame, CA 94010",
+            "path": "/contact.html",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "zoom"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday on-line Service: 9:15 am\n(for the Zoom link, please email: [email] for more information",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Tuesday in-person Bible Study: 10:00 am",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "women": {
+        "value": [
+          {
+            "name": "Caring Hands"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Women's Group - Caring Hands",
+            "path": "/whats-happening.html",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A Local Lutheran Church (LCMS",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,7 +204,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -64,7 +221,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -102,7 +259,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -118,13 +275,115 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "TRINITY LUTHERAN CHURCH OF BURLINGAME",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "TRINITY LUTHERAN CHURCH OF BURLINGAME",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "TRINITY LUTHERAN CHURCH OF BURLINGAME",
+            "path": "/contact.html",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "to glorify God, to spread the Good News of Jesus, the Savior and to love others",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We started a congregation with the intention to glorify God, to spread the Good News of Jesus, the Savior and to love others",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A Local Lutheran Church (LCMS)",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A Local Lutheran Church (LCMS",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The congregation was established as a mission church in San Mateo in 1922. It was reorganized as Grace Evangelical Lutheran Church in 1925 and later moved to Burlingame. In 1951, the Burlingame church was reorganized as Trinity Lutheran Church.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In 1951, the Grace Congregation separated it into two congregations with the Burlingame Church being reorganized as Trinity Lutheran Church",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1922,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "holding its first service in October 1922",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "The Lutheran Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Lutheran church is a member of The Lutheran Missouri Synod",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "regular corporate worship",
+          "sacrificial giving",
+          "thankful living",
+          "sharing the Gospel of Jesus with others"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "I resolve to dedicate my life to the Lord’s service in His Unified Body, the Church, by regular corporate worship, sacrificial giving, thankful living and sharing the\n    Gospel of Jesus with others",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
           }
         ]
       }

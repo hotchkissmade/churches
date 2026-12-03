@@ -27,11 +27,175 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "mass",
+            "language": "en",
+            "campus": "St. Veronica",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "08:15",
+            "kind": "mass",
+            "language": "en",
+            "campus": "St. Veronica",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "10:30am Mass at St. Veronica",
+            "path": "/worship",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesdays\n\n8:15am Mass at St. Veronica",
+            "path": "/worship",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "women": {
+        "value": [
+          {
+            "name": "Christian Ladies Guild"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Christian Ladies Guild\n\nAll women of the parish are invited to join",
+            "path": "/our-ministries",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men’s Group",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "frequency": "monthly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Men’s Group\n\nAll gentlemen are welcome to join us every 2nd Saturday of the Month",
+            "path": "/our-ministries",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "name": "Resurrection Choir",
+            "kind": "choir"
+          },
+          {
+            "name": "Sanctus Choir",
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Resurrection Choir provides the very special service of music for funerals",
+            "path": "/our-ministries",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Sanctus Choir is open to all interested singers in high school and older",
+            "path": "/our-ministries",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "food",
+            "name": "St. Veronica's Food pantry"
+          },
+          {
+            "kind": "service_projects",
+            "name": "St. Vincent de Paul"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "St. Veronica's Food pantry provides food for parishioners and neighbors in need",
+            "path": "/our-ministries",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. Vincent de Paul is a team of parishioners who offer help and hope to individuals and families in need",
+            "path": "/our-ministries",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "St. Veronica's Food pantry",
+            "kind": "food_pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "St. Veronica's Food pantry provides food for parishioners and neighbors in need",
+            "path": "/our-ministries",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Catholic",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Veronica Parish is a vibrant and active Catholic Faith community",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +207,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +231,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +274,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -146,16 +310,33 @@
       },
       "ritesOffered": {
         "value": [
-          "baptism",
-          "confirmation",
           "communion",
+          "confirmation",
+          "first_communion",
           "reconciliation",
-          "anointing_of_sick",
-          "holy_orders",
-          "marriage"
+          "marriage",
+          "funeral"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "The Sacrament of Matrimony is a beautiful gift",
+            "path": "/weddings",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "The rituals, prayers, and the Mass of Christian Burial are witnesses to the faith of your loved one",
+            "path": "/funerals",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Children usually prepare to receive the Sacrament of Reconciliation and First Eucharist in Grade 2, and prepare to receive the Sacrament of Confirmation in Grade 11",
+            "path": "/religious-education",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
           {
             "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
             "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
@@ -166,7 +347,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,7 +359,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
@@ -187,9 +368,39 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "weddings": {
+        "value": {
+          "prepRequired": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Getting married at St. Veronica involves meeting with Fr. Carmelo for preparation and planning",
+            "path": "/weddings",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "staff": {
+        "value": [
+          {
+            "role": "worship_music"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "contact [name], Shared Director of Liturgy",
+            "path": "/our-ministries",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "hierarchical"
@@ -208,13 +419,63 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. Veronica Congregation",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Veronica Congregation",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Imaging Christ to the World",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our Mission proclaims … We are Imaging Christ to the World",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A vibrant and active Catholic Faith community that has something for everyone.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Veronica Parish is a vibrant and active Catholic Faith community that has something for everyone",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1925,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The parish of St. Veronica began in 1925",
+            "path": "/our-parish-history",
+            "read": "2026-10-30",
+            "basis": "stated"
           }
         ]
       }

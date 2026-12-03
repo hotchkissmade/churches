@@ -27,11 +27,176 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:00",
+            "kind": "mass",
+            "language": "en",
+            "campus": "St. Anthony",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "mass",
+            "language": "en",
+            "campus": "St. Anthony",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "16:00",
+            "kind": "vigil_mass",
+            "language": "en",
+            "campus": "St. Anthony",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday\n\n8:00 AM   (St. Anthony",
+            "path": "/",
+            "read": "2026-07-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:30 AM   (St. Anthony",
+            "path": "/",
+            "read": "2026-07-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday\n\n4:00 PM (St. Anthony",
+            "path": "/",
+            "read": "2026-07-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "streamed LIVE on Facebook",
+            "path": "/",
+            "read": "2026-07-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "CCD",
+            "ages": {
+              "min": "1st grade",
+              "max": "6th grade"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Parish of Nativity of Our Lord is offering early registration for the 2026-2027 Religious Education Program … 50 per child fee, 1st-6th grade",
+            "path": "/ccd",
+            "read": "2026-07-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "women": {
+        "value": [
+          {
+            "name": "Ladies of God’s Grace",
+            "ages": {
+              "min": "8",
+              "max": "118"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday",
+                  "monday",
+                  "tuesday",
+                  "wednesday",
+                  "thursday",
+                  "friday",
+                  "saturday"
+                ],
+                "frequency": "monthly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Ladies of God’s Grace\n\nFirst Thursday of Month 6:30 p.m. \n\nin Parish Hall\n\nALL women 18-118 are Welcome",
+            "path": "/news-and-events",
+            "read": "2026-07-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Parish Picnic"
+          },
+          {
+            "kind": "dinner",
+            "name": "Salad Luncheon"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The parish picnic is held annually in September",
+            "path": "/service-1",
+            "read": "2026-07-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Nativity of Our Lord hosts a salad luncheon annually in September",
+            "path": "/service-1",
+            "read": "2026-07-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Catholic",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Catholic Parish",
+            "path": "/",
+            "read": "2026-07-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +208,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +232,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,23 +275,11 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
             "path": "https://www.vatican.va/archive/ENG0015/__P3J.HTM",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
-      "baptismSubjects": {
-        "value": "infants_and_believers",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Born with a fallen human nature and tainted by original sin, children also have need of the new birth in Baptism",
-            "path": "https://www.vatican.va/archive/ENG0015/__P3K.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
           }
@@ -146,16 +299,17 @@
       },
       "ritesOffered": {
         "value": [
-          "baptism",
-          "confirmation",
           "communion",
-          "reconciliation",
-          "anointing_of_sick",
-          "holy_orders",
-          "marriage"
+          "confirmation"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "There will still be an additional $20 7th & 8th grade confirmation fee",
+            "path": "/ccd",
+            "read": "2026-07-04",
+            "basis": "stated"
+          },
           {
             "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
             "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
@@ -166,7 +320,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,13 +332,27 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
             "path": "https://www.vatican.va/archive/ENG0015/__P7O.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "weddings": {
+        "value": {
+          "prepRequired": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Diocese requires formation classes for all couple preparing for marriage",
+            "path": "/sacraments-1",
+            "read": "2026-07-04",
+            "basis": "stated"
           }
         ]
       }
@@ -208,13 +376,100 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Nativity of Our Lord",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome\nto Nativity of Our Lord",
+            "path": "/",
+            "read": "2026-07-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Catholic Parish",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Catholic Parish",
+            "path": "/",
+            "read": "2026-07-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Nativity of Our Lord Parish was formed on July 1, 2013 with the merger of Immaculate Conception, Sts. Peter and Paul, and St. Anthony parishes.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Nativity of Our Lord Parish was formed on July 1, 2013 with the merger of Immaculate Conception, Sts. Peter and Paul, and St. Anthony parishes",
+            "path": "/history",
+            "read": "2026-07-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 2013,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Nativity of Our Lord Parish was formed on July 1, 2013",
+            "path": "/history",
+            "read": "2026-07-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "membershipProcess": {
+        "value": {
+          "steps": [
+            "parish_registration"
+          ],
+          "className": "census registration form"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "It takes only a few minutes to fill out a census registration form and become an official member of the Parish of the Nativity of Our Lord",
+            "path": "/welcome-new-parishioners",
+            "read": "2026-07-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "other",
+          "methods": [
+            "online"
+          ],
+          "path": "www.cdop.org/ada"
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "online at www.cdop.org/ada",
+            "path": "/diocesan-appeal",
+            "read": "2026-07-04",
+            "basis": "stated"
           }
         ]
       }

@@ -27,11 +27,163 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "08:30",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "16:00",
+            "kind": "vigil_mass",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday\n9:00 am",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Tuesday\n8:30 am",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday Vigil\n4:00 pm",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "time": "08:30",
+            "frequency": "weekly",
+            "note": "closed from 12-12:30 pm daily"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Parish Office Hours\n\n\n\nMonday through Friday\n\n8:30 am - 4:00 pm\n\nclosed from 12-12:30 pm daily",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "St. Charles CCD/Prep",
+            "ages": {
+              "min": "Pre-K",
+              "max": "8th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Grades Pre-K through 8th grade (Confirmation prep) are offered.\n\n * Classes are Sunday mornings at 9:30 in St. Charles Hall",
+            "path": "/religious-education",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "care": {
+        "value": [
+          {
+            "name": "Anointing of the Sick",
+            "ages": {
+              "min": "any",
+              "max": "any"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Please contact the parish office to arrange visitation for any ill, injured or hospitalized members",
+            "path": "/copy-of-pastor",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Catholic",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to the web home of Saint Charles Borromeo Roman Catholic Church",
+            "path": "/amenities",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "catholic"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a parish of the Catholic Diocese of Allentown",
+            "path": "/amenities",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +195,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +219,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +262,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -146,16 +298,24 @@
       },
       "ritesOffered": {
         "value": [
-          "baptism",
-          "confirmation",
           "communion",
-          "reconciliation",
-          "anointing_of_sick",
-          "holy_orders",
-          "marriage"
+          "confirmation",
+          "funeral"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "The funeral rites of the Church are meant to comfort and console the sorrowing",
+            "path": "/funeral-planning",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Grades Pre-K through 8th grade (Confirmation prep) are offered",
+            "path": "/religious-education",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
           {
             "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
             "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
@@ -166,7 +326,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -177,19 +337,124 @@
         ]
       },
       "communionFrequency": {
-        "value": "weekly",
-        "badge": "beta",
+        "value": "daily_and_weekly",
+        "badge": "published",
         "evidence": [
           {
-            "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
-            "path": "https://www.vatican.va/archive/ENG0015/__P7O.HTM",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "Daily Mass Times",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Mass Times",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "saturday"
+            ],
+            "time": "15:30",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Saturday\n3:30 - 3:55 pm",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
           }
         ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Christopher M. Zelonis",
+          "title": "Rev.",
+          "role": "priest"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Christopher M. Zelonis\n\nPastor",
+            "path": "/amenities",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "Bachelor of Arts in Philosophy",
+            "Master of Divinity",
+            "Master of Arts in Sacred Scripture"
+          ],
+          "summary": "Educated at Saint Charles Borromeo Seminary in Philadelphia; ordained Priest in 2003 for the Diocese of Allentown."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "I received the Bachelor\nof Arts in Philosophy, Master of Divinity, and Master of Arts in Sacred. Scripture from Saint\nCharles Borromeo Seminary in Philadelphia",
+            "path": "/amenities",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "Deacon",
+            "role": "deacon"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Deacon [name]\n\nPermanent Deacon",
+            "path": "/amenities",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Business Manager",
+            "role": "administration"
+          },
+          {
+            "title": "Parish Secretary",
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nBusiness Manager - St. Charles Borromeo, Ashland & St. Patrick Church, Pottsville",
+            "path": "/amenities",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nParish Secretary",
+            "path": "/amenities",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "hierarchical"
@@ -206,15 +471,59 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "male_only_clergy"
+          "stance": "male_only_clergy",
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. Charles Borromeo Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Charles Borromeo Church",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Our parishioners strive to maintain the strong Catholic identity and cultural traditions established in our churches, while continuing to build a vibrant and spiritual community for the 21st century and beyond.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our parishioners strive to maintain the strong Catholic identity and cultural traditions established in our churches, while continuing to build a vibrant and spiritual community for the 21st century and beyond",
+            "path": "/amenities",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "diocese",
+            "name": "Catholic Diocese of Allentown"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are a parish of the Catholic Diocese of Allentown",
+            "path": "/amenities",
+            "read": "2026-10-30",
+            "basis": "stated"
           }
         ]
       }

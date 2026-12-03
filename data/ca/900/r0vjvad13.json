@@ -27,8 +27,41 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "mass",
+            "language": "yue",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:15",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "粵語 Cantonese\n\n\n9:30 am",
+            "path": "/",
+            "read": "2026-03-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "英語 English\n\n\n11:15 am",
+            "path": "/",
+            "read": "2026-03-21",
+            "basis": "stated"
+          }
+        ]
+      },
       "address": {
         "value": [
           {
@@ -97,7 +130,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Monday to Friday between 9am-12:00pm noon",
+            "quote": "Please call Church office at [phone] Monday to Friday between 9am-12:00pm noon",
             "path": "/contactus",
             "read": "2026-03-21",
             "basis": "stated"
@@ -120,8 +153,8 @@
       },
       "languages": {
         "value": [
-          "yue",
-          "eng"
+          "en",
+          "yue"
         ],
         "badge": "beta",
         "evidence": [
@@ -138,14 +171,18 @@
       "youth": {
         "value": [
           {
-            "name": "Youth Ministry 青年牧民組"
+            "name": "Boy Scouts of America Troop 168",
+            "ages": {
+              "min": "7",
+              "max": "18"
+            }
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Youth Ministry 青年牧民組",
-            "path": "/ministries-2",
+            "quote": "Its goal is to provide various exciting opportunities for young boys aged 7 to 18 in this Catholic center",
+            "path": "/boy-scouts-of-america-troop-168",
             "read": "2026-03-21",
             "basis": "stated"
           }
@@ -179,7 +216,7 @@
                 "frequency": "monthly"
               }
             ],
-            "kind": "young_adults"
+            "kind": "community_group"
           }
         ],
         "badge": "beta",
@@ -195,15 +232,23 @@
       "adultEducation": {
         "value": [
           {
-            "name": "OCIA成人慕道入門課程",
-            "kind": "catechesis"
+            "name": "Ever Young Association",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "bible_study"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "OCIA成人慕道入門課程",
-            "path": "/ministries-2",
+            "quote": "They hold their general meeting every second Saturday of the month and with bible sharing",
+            "path": "/ever-young-association",
             "read": "2026-03-21",
             "basis": "stated"
           }
@@ -234,16 +279,18 @@
             "kind": "choir"
           },
           {
-            "name": "English Choir 英文聖詠團",
-            "kind": "choir"
-          },
-          {
-            "name": "Our Lady of China Choir 中華聖母聖詠團",
+            "name": "English Choir",
             "kind": "choir"
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Our Lady of China Choir 中華聖母聖詠團",
+            "path": "/ministries-2",
+            "read": "2026-03-21",
+            "basis": "stated"
+          },
           {
             "quote": "Our Lady of China Choir is a music ministry of St. Bridget Chinese Catholic Church",
             "path": "/our-lady-of-china-choir",
@@ -255,32 +302,52 @@
             "path": "/ministries-2",
             "read": "2026-03-21",
             "basis": "stated"
-          },
-          {
-            "quote": "Our Lady of China Choir 中華聖母聖詠團",
-            "path": "/ministries-2",
-            "read": "2026-03-21",
-            "basis": "stated"
           }
         ]
       },
       "volunteer": {
         "value": [
           "hospitality",
-          "outreach",
           "liturgical"
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "Liturgy Ministry 禮儀組 … Hospitality 接待組 … Outreach Ministry 社區外展組",
-            "path": "/ministries-2",
+            "quote": "The Altar Server Society is an organization dedicated in serving at the highest form of Catholic worship, the Holy Mass",
+            "path": "/altar-server-society",
             "read": "2026-03-21",
             "basis": "stated"
           },
           {
-            "quote": "The Altar Server Society is an organization dedicated in serving at the highest form of Catholic worship, the Holy Mass",
-            "path": "/altar-server-society",
+            "quote": "Hospitality 接待組",
+            "path": "/ministries-2",
+            "read": "2026-03-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "flower arrangement"
+          },
+          {
+            "kind": "fundraiser",
+            "name": "Fundraising dinner"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "May and October will have a flower arrangement",
+            "path": "/legion-of-mary",
+            "read": "2026-03-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "We also lend our support in many ways to the annual Fundraising dinner",
+            "path": "/holy-family-society",
             "read": "2026-03-21",
             "basis": "stated"
           }
@@ -305,8 +372,8 @@
             "partner": "Partners in Care Foundation"
           },
           {
-            "kind": "community_events",
-            "name": "Outreach Ministry 社區外展組"
+            "kind": "service_projects",
+            "name": "Outreach Ministry"
           },
           {
             "kind": "community_events",
@@ -379,12 +446,6 @@
         "value": "Catholic",
         "badge": "published",
         "evidence": [
-          {
-            "quote": "St. Bridget’s Chinese Catholic Church",
-            "path": "/about",
-            "read": "2026-03-21",
-            "basis": "stated"
-          },
           {
             "quote": "ST. BRIDGET CHINESE CATHOLIC CHURCH",
             "path": "/church-history",
@@ -569,17 +630,17 @@
           }
         ]
       },
-      "polity": {
+      "leadPastorBio": {
         "value": {
-          "polity": "hierarchical"
+          "since": 2023
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The pastor (parochus) is the proper pastor (pastor) of the parish entrusted to him, exercising the pastoral care of the community committed to him under the authority of the diocesan bishop",
-            "path": "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann460-572_en.html",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "2023 May 1 Fr. Peter Pong becomes pastor of St Bridget Chinese Catholic Church",
+            "path": "/church-history",
+            "read": "2026-03-21",
+            "basis": "stated"
           }
         ]
       },
@@ -629,12 +690,12 @@
           }
         ]
       },
-      "selfDescription": {
-        "value": "Community service, youth development, and outreach become an integral part of our Center’s goals along with internal strengthening and evangelization.",
+      "foundedYear": {
+        "value": 1939,
         "badge": "published",
         "evidence": [
           {
-            "quote": "Community service, youth development, and outreach become an integral\npart of our Center’s goals along with internal strengthening and\nevangelization",
+            "quote": "1939 Father John Cowhig, a Columban priest forced to leave China, is directed to seek support for a mission for the growing number of Chinese in Los Angeles",
             "path": "/church-history",
             "read": "2026-03-21",
             "basis": "stated"
@@ -648,7 +709,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "St. Bridget’s Chinese Catholic Church\n羅省華人天主堂",
+            "quote": "羅省華人天主堂",
             "path": "/about",
             "read": "2026-03-21",
             "basis": "stated"

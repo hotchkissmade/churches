@@ -7,7 +7,7 @@
     "street": "1808 Lake Jodeco Rd",
     "city": "Jonesboro",
     "state": "GA",
-    "zip": "30236-5104"
+    "zip": "30236"
   },
   "coordinates": {
     "latitude": 33.51462745666504,
@@ -31,16 +31,206 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "creeds": {
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
         "value": [
-          "book_of_confessions",
-          "nicene_creed",
-          "apostles_creed",
-          "westminster_standards"
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:00",
+            "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          }
         ],
         "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Services each Sunday at 11am",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Prayer Services each Wednesday evening at 6pm",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "1808 Lake Jodeco Rd",
+            "city": "Jonesboro",
+            "state": "GA",
+            "zip": "30236",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "1808 Lake Jodeco Rd\n\n\nJonesboro, GA 30236",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:45",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We have Sunday School at 9:45am",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "groups": [
+            {
+              "name": "Prayer Services",
+              "ages": {
+                "min": "adult",
+                "max": "adult"
+              },
+              "meets": [
+                {
+                  "days": [
+                    "wednesday"
+                  ],
+                  "time": "18:00",
+                  "frequency": "weekly"
+                }
+              ]
+            }
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Prayer Services each Wednesday evening at 6pm",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mediaTech": {
+        "value": [
+          {
+            "name": "Audio/Video"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Daryl Stone, Audio/Video",
+            "path": "/team",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "missions": {
+        "value": [
+          {
+            "kind": "missionary",
+            "name": "Stefan and Jenny Bacioiu",
+            "place": "Romania"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Stephan and Jenny Bacioiu are missionaries to Romania",
+            "path": "/team",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "scriptureView": {
+        "value": "inerrant",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Because it is inspired by God, it is truth without any mixture of error",
+            "path": "/about",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "He has eternally existed in three persons: the Father, the Son, and the Holy Spirit",
+            "path": "/about",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Only by trusting in Jesus Christ as God’s offer of forgiveness can man be saved from sin’s penalty",
+            "path": "/about",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "apostles_creed",
+          "nicene_creed",
+          "westminster_standards",
+          "book_of_confessions"
+        ],
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Confessions contains the Nicene Creed, the Apostles’ Creed, the Scots Confession, the Heidelberg Catechism, the Second Helvetic Confession, the Westminster Confession of Faith, the Shorter Catechism, the Larger Catechism",
@@ -54,11 +244,11 @@
     "sacraments": {
       "baptismMode": {
         "value": [
-          "sprinkling",
+          "immersion",
           "pouring",
-          "immersion"
+          "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The water used for Baptism should be from a local source, and may be applied with the hand, by pouring, or through immersion.",
@@ -82,7 +272,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "All who come to the table are offered the bread and cup, regardless of their age or understanding.",
@@ -94,7 +284,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lord’s Supper shall be celebrated as a regular part of the Service for the Lord’s Day, preceded by the proclamation of the Word, in the gathering of the people of God.",
@@ -106,6 +296,46 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Martin Jones",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Martin Jones",
+            "path": "/team",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "youth"
+          },
+          {
+            "role": "worship_music"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] & Family, Youth Ministries",
+            "path": "/team",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Worship Minister",
+            "path": "/team",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "presbyterian",
@@ -127,13 +357,51 @@
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Christ alone rules, calls, teaches, and uses the Church as he wills, exercising his authority by the ministry of women and men for the establishment and extension of God’s new creation.",
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "selfDescription": {
+        "value": "We are a caring and compassionate congregation where you are always welcome.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a caring and compassionate congregation where you are always welcome",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Making new friends since 1949!",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Making new friends since 1949",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1949,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Making new friends since 1949",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
           }
         ]
       }

@@ -27,14 +27,182 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "other",
+            "name": "Sunday Morning Class",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "name": "Sunday Morning Worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:30",
+            "kind": "youth",
+            "name": "Kids Club and Youth Group",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday Morning Class | Adult & Youth\n9:00 AM",
+            "path": "/",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School\n\n\nAdults and Teens\nmeet at 9:00am",
+            "path": "/i-m-new",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Morning Worship and Wee Worship Hour\n10:00 AM",
+            "path": "/",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Service\n\n10:00 am",
+            "path": "/i-m-new",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Kids Club and Youth Group\nWednesdays 6:30 PM",
+            "path": "/",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Youth Group\n\nMeets on Wednesdays @ 6:30 pm",
+            "path": "/i-m-new",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Kids Club",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Kids Club and Youth Group\nWednesdays 6:30 PM",
+            "path": "/",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Youth Group",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Kids Club and Youth Group\nWednesdays 6:30 PM",
+            "path": "/",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes that Jesus is the divine Son of God and Savior.",
+          "path": "Jesus is truly divine and the one and only living Son of God and our Savior."
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe Jesus is truly divine and the one and only living Son of God and our Savior",
+            "path": "/what-we-practice",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inspired_authoritative",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe the Bible is the Word of God inspired by Him.\nIt is the final authority on all matters of faith and practice",
+            "path": "/what-we-believe",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe in the One God who is revealed in Scripture as: Father, Son and Holy Spirit",
+            "path": "/what-we-believe",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "sacraments": {
       "baptismMode": {
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We practice “believer’s” baptism by immersion",
+            "path": "/what-we-practice",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
           {
             "quote": "Those who founded the Disciples movement taught baptism by immersion as the accepted form.",
             "path": "https://disciples.org/our-identity/communion-and-baptism/",
@@ -55,9 +223,30 @@
           }
         ]
       },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We practice “believer’s” baptism by immersion",
+            "path": "/what-we-practice",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "We practice the weekly observance and offering of the Lord’s Supper to all believers in Christ",
+            "path": "/what-we-practice",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "believers",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lord’s Supper or Communion is celebrated in weekly worship. It is open to all who are followers of Jesus Christ.",
@@ -69,13 +258,135 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Most congregations do this by celebrating communion every Sunday.",
             "path": "https://disciples.org/our-identity/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Kody Killian",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Kody is the Head Pastor of the Community Church of Christ of Sloan",
+            "path": "/leadership",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "youth"
+          },
+          {
+            "role": "children"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] co-leads our church's youth ministry program with youth group",
+            "path": "/leadership",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] is  the wife of Dr. E. She is a blessing to all of the children in our church family",
+            "path": "/leadership",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "LOVE GOD. LOVE PEOPLE.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "LOVE GOD. LOVE PEOPLE",
+            "path": "/",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Whoever you are, wherever you are from, you are welcome here.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Whoever you are, wherever you are from, you are welcome here",
+            "path": "/",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "meet Jesus",
+          "engage in life-giving community",
+          "everyone is welcome",
+          "authentic encounters with Christ",
+          "discover their gifts",
+          "use them for God's glory"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "a place where people can meet Jesus,  engage in life-giving community, and everyone is welcome. We believe in creating a space where people can have authentic encounters with Christ",
+            "path": "/i-m-new",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "app": {
+        "value": {
+          "provider": "subsplash"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "You can use one of our apps to go to Subsplash giving",
+            "path": "/give",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "onlineGiving": {
+        "value": {
+          "platform": "subsplash",
+          "methods": [
+            "online",
+            "app"
+          ],
+          "path": "webpage"
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "You can access our online Giving Platform, Subsplash Giving, many different ways. You can use one of our apps to go to Subsplash giving or you can use our webpage",
+            "path": "/give",
+            "read": "2026-06-28",
+            "basis": "stated"
           }
         ]
       }

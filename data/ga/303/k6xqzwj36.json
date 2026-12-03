@@ -31,11 +31,189 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Join us every Sunday morning\n\nat 11:00am for worship",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our Sunday worship service is held at 11:00 a.m",
+            "path": "/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "5105 Winters Chapel Rd",
+            "city": "Atlanta",
+            "state": "GA",
+            "zip": "30360",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "5105 Winters Chapel Rd\nAtlanta, GA 30360",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Winters Chapel United Methodist Church",
+            "address": {
+              "street": "5105 Winters Chapel Rd",
+              "city": "Atlanta",
+              "state": "GA",
+              "zip": "30360",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "5105 Winters Chapel Rd\nAtlanta, GA 30360",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "parking": {
+        "value": "The upper/main lot is used for parking during our worship service and all church activities. The lower lot is reserved for the use of our Preschool.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Winters Chapel UMC has two parking lots.  The upper/main lot is used for parking during our worship service and all church activities",
+            "path": "/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Adult Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are currently holding a small group adult Sunday School class which gathers at 9:30 a.m",
+            "path": "/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "Click the button below to send a message to our office, pastor or prayer team."
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Click the button below to send a message to our office, pastor or prayer team",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "food",
+            "name": "Food Pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "donations of items needed for our Food Pantry",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Methodist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Winters Chapel\n\nUnited Methodist Church",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "As a part of the worldwide United Methodist church family",
+            "path": "/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church adheres to a set of Bible-based and God inspired beliefs set forth by the United Methodist denomination.",
+          "path": "/about-us"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "As a part of the worldwide United Methodist church family, we adhere to a set of Bible-based and God inspired set of beliefs set forth by our denomination",
+            "path": "/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -47,7 +225,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
@@ -97,11 +275,16 @@
       },
       "ritesOffered": {
         "value": [
-          "baptism",
-          "communion"
+          "baptism"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Those who have never been baptized will receive the sacrament of baptism before becoming members",
+            "path": "/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
           {
             "quote": "There are two Sacraments ordained of Christ our Lord in the Gospel; that is to say, Baptism and the Supper of the Lord.",
             "path": "https://www.umc.org/en/content/articles-of-religion",
@@ -112,7 +295,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
@@ -128,13 +311,85 @@
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Winters Chapel is committed to serving our community to help meet the needs of others.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Winters Chapel is committed to serving our community to help meet the needs of others",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Winters Chapel United Methodist Church had its beginning in the late 1860’s. The first church building was begun in October, 1871, and the church became a full time church with a parsonage and a full time pastor in 1948.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Winters Chapel United Methodist Church had its beginning in the late 1860’s",
+            "path": "/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "The church was on circuits of two to five churches until 1948, when it became a full time church",
+            "path": "/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "United Methodist Church"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "As a part of the worldwide United Methodist church family",
+            "path": "/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Experience God",
+          "Experience Community",
+          "Experience New Life",
+          "Embrace all people with the unconditional love of God"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Experience God, Experience Community, Experience New Life",
+            "path": "/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "we seek to be a community that embraces all people with the unconditional love of God",
+            "path": "/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
           }
         ]
       }

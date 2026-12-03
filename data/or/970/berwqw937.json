@@ -27,13 +27,154 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "spa",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Join us in person on Sundays at 10:00 AM",
+            "path": "/",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Servicios de Celebración\n\nDomingo 10:00 AM",
+            "path": "/esp",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "1530 Mt Hood Ave.",
+            "city": "Woodburn",
+            "state": "OR",
+            "zip": "97071",
+            "kind": "physical"
+          },
+          {
+            "street": "PO Box 606",
+            "city": "Woodburn",
+            "state": "OR",
+            "zip": "97071",
+            "kind": "mailing"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "1530 Mt Hood Ave. Woodburn, Oregon. 97071. Estados Unidos",
+            "path": "/esp",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Physical Address\n\n1530 Mt Hood Ave\nWoodburn, OR 97071",
+            "path": "/contact",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mailing Address\n\nPO Box 606\nWoodburn, OR 97071",
+            "path": "/contact",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Hoodview en Español",
+            "address": {
+              "street": "1530 Mt Hood Ave.",
+              "city": "Woodburn",
+              "state": "OR",
+              "zip": "97071",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Ubicación\n\n1530 Mt Hood Ave. Woodburn, Oregon. 97071. Estados Unidos",
+            "path": "/esp",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Physical Address\n\n1530 Mt Hood Ave\nWoodburn, OR 97071",
+            "path": "/contact",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "tuesday",
+              "wednesday",
+              "friday"
+            ],
+            "time": "09:00",
+            "frequency": "weekly",
+            "note": "The office is open from 9:00 AM to 12:00 PM on Tuesday, Wednesday, and Friday."
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "9:00 AM – 12:00 PM\nTuesday, Wednesday & Friday",
+            "path": "/contact",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "languages": {
+        "value": [
+          "spa"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Hoodview en Español",
+            "path": "/esp",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We are Wesleyan Holiness Arminian in our understanding that mankind has been endowed with free will",
@@ -43,15 +184,54 @@
           }
         ]
       },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church is a fellowship of Christians who believe God's Church is the spiritual body of Christ. They believe in spiritual rebirth through a personal relationship with Jesus Christ.",
+          "path": "https://hoodview.church/about"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Hoodview Church of God is a fellowship of Christians who believe that God’s Church is the spiritual body of Christ; and is made up of all Christian people",
+            "path": "/about",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inerrant",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "It is verbally inspired in every way, and absolutely inerrant in the original documents",
+            "path": "/about/mission",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Father, Son, and Holy Spirit are distinct Persons. Each Person is fully God. There is only one God.",
             "path": "https://www.jesusisthesubject.org/mission-beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "This salvation is of God by grace on the merit of Jesus Christ’s shed blood and not on the basis of good works",
+            "path": "/about/mission",
+            "read": "2026-08-09",
+            "basis": "stated"
           }
         ]
       }
@@ -83,8 +263,8 @@
       },
       "ritesOffered": {
         "value": [
-          "communion",
           "baptism",
+          "communion",
           "foot_washing"
         ],
         "badge": "beta",
@@ -94,6 +274,182 @@
             "path": "https://www.jesusisthesubject.org/mission-beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Alex Günter",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Alex y Naara Günter\n\nPastores de Hoodview en Español",
+            "path": "/esp",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "B.A. from Anderson University",
+            "M.Div. from Anderson University"
+          ],
+          "summary": "A fourth-generation minister who has served in full-time ministry for 37 years, including 18 years as a senior pastor."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "A fourth-generation minister, Steve enjoys golf, reading, swimming and woodworking. He has undergrad and graduate degrees (B.A. and M.Div.) from Anderson University",
+            "path": "/about/staff",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "associate_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Alex y [name]\n\nPastores de Hoodview en Español",
+            "path": "/esp",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Hoodview Church of God",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Hoodview Church of God",
+            "path": "/",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Hoodview Church of God is a fellowship of Christians",
+            "path": "/about",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Hoodview Church of God exists to LOVE God and GROW as disciples who GO in God’s love to bless our community and world.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Hoodview Church of God exists to LOVE God and GROW as disciples who GO in God’s love\nto bless our community and world",
+            "path": "/",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Hoodview Church of God exists to LOVE God and GROW as disciples who GO in God’s love to bless our community and world",
+            "path": "/about/mission",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A place where you matter! Come as you are! A loving community that becomes a family Practical teaching from the Bible Everyone is welcome!",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A place where you matter!\n * Come as you are!\n * A loving community that becomes a family\n * Practical teaching from the Bible\n * Everyone is welcome",
+            "path": "/",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "fellowship",
+            "name": "Church of God (Anderson, Indiana)"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "voluntarily associate with a group of non-denominational churches known as the Church of God (Anderson, Indiana",
+            "path": "/about",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Love",
+          "Grow",
+          "Go",
+          "Kingdom expansion",
+          "Seeking the Lord",
+          "Discipleship",
+          "Authenticity",
+          "Partnership",
+          "Serving neighbors"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Love. Grow. Go",
+            "path": "/",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "From its start, Hoodview Church of God has been about Kingdom expansion",
+            "path": "/about",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "We daily seek the Lord and grow in our love for Him",
+            "path": "/about",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "We seek to be disciples (apprentices) who are growing and living out a vivid faith",
+            "path": "/about",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "We will live authentic lives where Jesus is the focus of our hearts, not simply an add-on",
+            "path": "/about",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "We envision a community where we partner in cooperative ways with other Christians and churches",
+            "path": "/about",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "As we listen and respond to the Spirit’s promptings, we will serve our neighbors in tangible ways",
+            "path": "/about",
+            "read": "2026-08-09",
+            "basis": "stated"
           }
         ]
       }

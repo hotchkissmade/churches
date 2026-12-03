@@ -27,11 +27,206 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "18:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "11:00 a.m. - Morning Service",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "6:00 p.m. - Evening Service",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday:\n7:00 p.m. - Service or Bible Study",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "285 Sunrise Avenue",
+            "city": "Medford",
+            "state": "OR",
+            "zip": "97504",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our Location: 285 Sunrise Avenue, Medford, OR 97504",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Apostolic Faith Church - Medford, Oregon",
+            "address": {
+              "street": "285 Sunrise Avenue",
+              "city": "Medford",
+              "state": "OR",
+              "zip": "97504",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our Location: 285 Sunrise Avenue, Medford, OR 97504",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a traditional, Bible-believing church",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns",
+          "orchestra"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "During our worship services, we sing traditional hymns intermixed with some more contemporary choruses all accompanied by our orchestra musicians",
+            "path": "/music-ministry",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Wednesday:\n7:00 p.m. - Service or Bible Study",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "name": "choir",
+            "kind": "choir"
+          },
+          {
+            "name": "orchestra",
+            "kind": "orchestra"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We frequently enjoy performances by our choir and orchestra",
+            "path": "/music-ministry",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "We frequently enjoy performances by our choir and orchestra",
+            "path": "/music-ministry",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "A traditional, Bible-believing church following the Wesleyan holiness tradition, committed to the Gospel of Jesus Christ and the work of the Holy Spirit.",
+          "path": "/"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a traditional, Bible-believing church, committed to upholding the Gospel of Jesus Christ. Our church is conservative in nature, following a tradition of Wesleyan holiness",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The author of Holy Scripture is God. Human beings, whom the Holy Spirit inspired to this purpose, wrote down that which God revealed.",
@@ -43,8 +238,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "The Divine Trinity consists of three Persons: God the Father, Jesus Christ the Son, and the Holy Ghost, perfectly united as one",
+            "path": "/our-faith",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
           {
             "quote": "The New Apostolic Church professes belief in the triune God, in Jesus Christ as true God and true Man",
             "path": "https://nak.org/api/media/32685/process?attachment=1&token=4a4f77dc1e1ebdef814cf877fe01da00%3A[phone]%3A916852",
@@ -53,15 +254,59 @@
           }
         ]
       },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Salvation is the act of God's grace whereby we receive forgiveness for sins and stand before God as though we had never sinned",
+            "path": "/our-faith",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "spiritualGifts": {
+        "value": "pentecostal_initial_evidence",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "is evidenced by speaking in tongues as the Spirit gives utterance",
+            "path": "/our-faith",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "people began receiving the baptism of the Holy Spirit, with the evidence of speaking in tongues",
+            "path": "/our-motto",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "eschatology": {
         "value": "premillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "after the marriage in heaven He will return to earth with them, to establish His kingdom of peace, and that they will reign with Him as a royal priesthood. After the conclusion of the kingdom of peace, He will hold the Last Judgment.",
             "path": "https://nac-usa.org/en/about-us/faith-statement",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "traditional"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Marriage is a holy institution between one man and one woman that is binding before God",
+            "path": "/our-faith",
+            "read": "2026-11-01",
+            "basis": "stated"
           }
         ]
       },
@@ -105,7 +350,7 @@
       },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "baptised Christians may also have access to Holy Communion as guests.",
@@ -117,7 +362,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Holy Communion is celebrated in every divine service because it sustains human beings in their fellowship of life with Jesus Christ",
@@ -140,6 +385,68 @@
             "path": "https://nac-usa.org/en/about-us/faith-statement",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Apostolic Faith Church - Medford, Oregon",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Apostolic Faith Church - Medford, Oregon",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "It is our purpose corporately and individually by the grace of God to strive to embrace and preserve \"the faith\" originally delivered to the the apostles.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "It is our purpose corporately and individually by the grace of God to strive to embrace and preserve \"the faith\" originally delivered to the the apostles",
+            "path": "/our-motto",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A traditional, Bible-believing church, committed to upholding the Gospel of Jesus Christ. Our church is conservative in nature, following a tradition of Wesleyan holiness...",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a traditional, Bible-believing church, committed to upholding the Gospel of Jesus Christ. Our church is conservative in nature",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The Medford branch began in 1917, with the first location on North Central Avenue acquired in 1937. The current building at 285 Sunrise Avenue was completed in August 1986.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Medford Apostolic Faith work began in 1917 and the property for our first location on North Central Avenue was acquired in 1937. The building at our current location (285 Sunrise Avenue) was completed in August 1986",
+            "path": "/our-story",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1917,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Medford Apostolic Faith work began in 1917",
+            "path": "/our-story",
+            "read": "2026-11-01",
+            "basis": "stated"
           }
         ]
       }

@@ -27,11 +27,218 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "other",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "09:00 AM Worship Service",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:30 AM SS & Children's Church",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "925 Oakwood Drive",
+            "city": "Clarion",
+            "state": "PA",
+            "zip": "16214",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "925 Oakwood Drive\n\nClarion, PA 16214",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Epicenter",
+            "address": {
+              "street": "925 Oakwood Drive",
+              "city": "Clarion",
+              "state": "PA",
+              "zip": "16214",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "EPICENTER\n\n925 Oakwood Drive\n\nClarion, PA 16214",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Children's Ministry",
+            "ages": {
+              "min": "kindergarten",
+              "max": "5th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:30",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "[name] teach our children from kindergarten thru 5th grades",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Adult Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Join us at 10:30 AM each week for our adult Sunday School as [name] leads in the study of the Word of God",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men's Breakfast",
+            "ages": {
+              "min": "10 years old",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "frequency": "monthly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We invite our Epicenter men, ages 10 years old & up … join us from 8-9:30 AM on the 3rd Saturday morning of each month",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Men's Breakfast",
+            "when": "3rd Saturday morning of each month"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "join us from 8-9:30 AM on the 3rd Saturday morning of each month",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "community_events",
+            "name": "Community Service"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "At Epicenter we enjoy food, company, and opportunities to serve Jesus in our community",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Old and New Testaments, inerrant as originally given, were verbally inspired by God and are a complete revelation of His will for our salvation.",
@@ -43,7 +250,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "who is infinitely perfect (3), existing eternally in three persons: Father, Son, and Holy Spirit.",
@@ -67,13 +274,56 @@
       },
       "eschatology": {
         "value": "premillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The second coming of the Lord Jesus Christ is imminent (51) and will be personal, visible, and premillennial.",
             "path": "https://101.cmalliance.org/module-3/what-we-believe/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Art Dunn",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Art Dunn",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "At Epicenter we enjoy food, company, and opportunities to serve Jesus in our community.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "At Epicenter we enjoy food, company, and opportunities to serve Jesus in our community",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "At Epicenter we enjoy food, company, and opportunities to serve Jesus in our community.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "At Epicenter we enjoy food, company, and opportunities to serve Jesus in our community",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
           }
         ]
       }

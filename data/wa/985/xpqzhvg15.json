@@ -27,14 +27,123 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We will gather together in person on Sundays at 10am",
+            "path": "/",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "940 Israel Rd. SW",
+            "city": "Tumwater",
+            "state": "WA",
+            "zip": "98501",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "940 Israel Rd. SW, Tumwater, WA 98501",
+            "path": "/",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "zoom"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "continue online via Zoom for those that cannot meet in person",
+            "path": "/",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Missional Small Groups",
+            "kind": "life_group"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We call these \"Missional Small Groups",
+            "path": "/",
+            "read": "2026-07-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are small group based … Missional Small Groups … A Church OF small groups rather than a church WITH small groups",
+            "path": "/More-About-Who-We-Are",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "Join the RLCC Discussion Group on Facebook",
+          "groups": [
+            {
+              "name": "RLCC Discussion Group"
+            }
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Join the RLCC Discussion Group for updates, to gather at a distance, and pray for one another",
+            "path": "/",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "Arminian Thought: Jesus made atonement for all. By free grace each person can choose God and good",
+            "path": "/More-About-Who-We-Are",
+            "read": "2026-07-30",
+            "basis": "stated"
+          },
           {
             "quote": "The Church of the Nazarene is a Protestant Christian church in the Wesleyan-Holiness tradition.",
             "path": "https://nazarene.org/what-we-believe",
@@ -43,9 +152,30 @@
           }
         ]
       },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in a Trinitarian God (Father, Son, and Holy Spirit), the authority of the Bible as God's inspired Word, and salvation through faith in Jesus Christ. They emphasize the necessity of holiness and sanctification through the Holy Spirit.",
+          "path": "/More-About-Who-We-Are"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Bible is God’s Word to us",
+            "path": "/More-About-Who-We-Are",
+            "read": "2026-07-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "God is the Creator and Ruler of the universe. He has eternally existed in three personalities",
+            "path": "/More-About-Who-We-Are",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "infallible",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "given by divine inspiration, inerrantly revealing the will of God concerning us in all things necessary to our salvation",
@@ -57,8 +187,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "He has eternally existed in three personalities: the Father, the Son, and the Holy Spirit. These three are co-equal and are one God",
+            "path": "/More-About-Who-We-Are",
+            "read": "2026-07-30",
+            "basis": "stated"
+          },
           {
             "quote": "WE BELIEVE in one God—the Father, Son, and Holy Spirit.",
             "path": "https://nazarene.org/what-we-believe",
@@ -66,16 +202,28 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Only by trusting in Jesus Christ as God’s offer of forgiveness can anyone be saved from sin‘s penalty which is death",
+            "path": "/More-About-Who-We-Are",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "sacraments": {
       "baptismMode": {
         "value": [
-          "sprinkling",
+          "immersion",
           "pouring",
-          "immersion"
+          "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism may be administered by sprinkling, pouring, or immersion.",
@@ -111,13 +259,107 @@
       },
       "communionAccess": {
         "value": "believers",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Those who have faith in Christ and love for the saints are invited by Christ to participate as often as possible.",
             "path": "https://nazarene.org/what-we-believe",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Real Life Communities Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Real Life Communities Church",
+            "path": "/",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "This church is connected Missional Small Groups seeking and developing transformational relationship with Christ and people in our everyday lives",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "This church is connected Missional Small Groups seeking and developing transformational relationship with Christ and people in our everyday lives",
+            "path": "/More-About-Who-We-Are",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are a church of small groups, not a church with small groups.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a church of small groups, not a church with small groups",
+            "path": "/",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Real Life Communities is a new church, planted in Lacey, WA on October 5th, 2014.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Real Life Communities is a new church, planted in Lacey, WA on October 5th, 2014",
+            "path": "/More-About-Who-We-Are",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 2014,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "planted in Lacey, WA on October 5th, 2014",
+            "path": "/More-About-Who-We-Are",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "The Church of the Nazarene"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Affiliation: The Church of the Nazarene",
+            "path": "/More-About-Who-We-Are",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Missional Small Groups",
+          "Gospel Intentionality"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "This church is connected Missional Small Groups seeking and developing transformational relationship with Christ and people in our everyday lives",
+            "path": "/More-About-Who-We-Are",
+            "read": "2026-07-30",
+            "basis": "stated"
           }
         ]
       }

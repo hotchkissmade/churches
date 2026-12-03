@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -230,11 +230,29 @@
               "thursday"
             ],
             "time": "08:30",
-            "frequency": "weekly"
+            "frequency": "weekly",
+            "note": "Office hours are Monday - Thursday 8:30a - 4:00p"
+          },
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday"
+            ],
+            "time": "16:00",
+            "frequency": "weekly",
+            "note": "Office hours are Monday - Thursday 8:30a - 4:00p"
           }
         ],
         "badge": "published",
         "evidence": [
+          {
+            "quote": "Monday - Thursday 8:30a - 4:00p",
+            "path": "/contact-us",
+            "read": "2026-08-05",
+            "basis": "stated"
+          },
           {
             "quote": "Monday - Thursday 8:30a - 4:00p",
             "path": "/contact-us",
@@ -264,6 +282,7 @@
       "worshipStyle": {
         "value": [
           "liturgical",
+          "traditional",
           "contemplative"
         ],
         "badge": "published",
@@ -297,6 +316,20 @@
         "evidence": [
           {
             "quote": "Accessible parking and a ramp entrance are available",
+            "path": "/visit-us",
+            "read": "2026-08-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "parish_hall"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "next to Faith Hall (our parish center",
             "path": "/visit-us",
             "read": "2026-08-05",
             "basis": "stated"
@@ -371,18 +404,6 @@
       "women": {
         "value": [
           {
-            "name": "Daughters of the King",
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "11:30",
-                "frequency": "monthly"
-              }
-            ]
-          },
-          {
             "name": "Women's Bible Study",
             "meets": [
               {
@@ -393,19 +414,47 @@
                 "frequency": "weekly"
               }
             ]
+          },
+          {
+            "name": "Daughters of the King"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "11:30A - Daughters of the King monthly meeting",
+            "quote": "10:00A - Women's Bible Study",
             "path": "/calendar",
             "read": "2026-08-05",
             "basis": "stated"
           },
           {
-            "quote": "10:00A - Women's Bible Study",
+            "quote": "11:30A - Daughters of the King monthly meeting",
             "path": "/calendar",
+            "read": "2026-08-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "seniors": {
+        "value": [
+          {
+            "name": "Elderberries Fellowship",
+            "meets": [
+              {
+                "days": [
+                  "monday"
+                ],
+                "frequency": "monthly",
+                "note": "The text mentions a regular, monthly, full-weekday outing."
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Elderberries is a fellowship group for persons over age 55 and retired, although everyone is welcome",
+            "path": "/elderberries",
             "read": "2026-08-05",
             "basis": "stated"
           }
@@ -465,35 +514,13 @@
       },
       "prayer": {
         "value": {
-          "requestPath": "Care and Prayer Ministry",
-          "groups": []
+          "requestPath": "Care and Prayer Ministry"
         },
         "badge": "alpha",
         "evidence": [
           {
             "quote": "Care and Prayer Ministry",
             "path": "/",
-            "read": "2026-08-05",
-            "basis": "stated"
-          }
-        ]
-      },
-      "volunteer": {
-        "value": [
-          "outreach",
-          "care"
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Outreach and Mission",
-            "path": "/connections",
-            "read": "2026-08-05",
-            "basis": "stated"
-          },
-          {
-            "quote": "Care and Prayer Ministry",
-            "path": "/connections",
             "read": "2026-08-05",
             "basis": "stated"
           }
@@ -557,21 +584,6 @@
       }
     },
     "beliefs": {
-      "statementOfFaith": {
-        "value": {
-          "summary": "The church follows the way of Jesus through Holy Baptism and the Eucharist, emphasizing a community that is inclusive, diverse, and focused on loving God and neighbors.",
-          "path": "About Us"
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Through Holy Baptism and regular sharing in the Eucharist, we are formed in faith and fellowship",
-            "path": "/about-us",
-            "read": "2026-08-05",
-            "basis": "stated"
-          }
-        ]
-      },
       "creeds": {
         "value": [
           "book_of_common_prayer"
@@ -625,12 +637,6 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Our services are designed to help people encounter God through Scripture, prayer, music, and Holy Communion",
-            "path": "/about-worship",
-            "read": "2026-08-05",
-            "basis": "stated"
-          },
-          {
             "quote": "We celebrate together life’s milestones: births and baptisms, graduations and weddings, retirements and funerals",
             "path": "/about-us",
             "read": "2026-08-05",
@@ -664,17 +670,41 @@
             "role": "volunteer_leader"
           },
           {
-            "role": "volunteer_leader"
+            "role": "other"
           },
           {
-            "role": "volunteer_leader"
+            "role": "other"
           },
           {
-            "role": "volunteer_leader"
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
           }
         ],
         "badge": "published",
         "evidence": [
+          {
+            "quote": "Ministry Lead: [name]",
+            "path": "/elderberries",
+            "read": "2026-08-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Safe Area: Peer-Peer Military Support,\n[name], [name]",
+            "path": "/pastoral-care",
+            "read": "2026-08-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Safe Area: Peer-Peer Military Support,\n[name], [name]",
+            "path": "/pastoral-care",
+            "read": "2026-08-05",
+            "basis": "stated"
+          },
           {
             "quote": "Prayer Partners, [name] and [name]",
             "path": "/pastoral-care",
@@ -690,12 +720,6 @@
           {
             "quote": "Lay Eucharistic Visitation,\n[name]",
             "path": "/pastoral-care",
-            "read": "2026-08-05",
-            "basis": "stated"
-          },
-          {
-            "quote": "Ministry Lead: [name]",
-            "path": "/elderberries",
             "read": "2026-08-05",
             "basis": "stated"
           }
@@ -724,12 +748,12 @@
     },
     "about": {
       "name": {
-        "value": "St. John’s Episcopal Church",
+        "value": "St. John’s Church",
         "badge": "published",
         "evidence": [
           {
-            "quote": "At St. John’s Episcopal Church in La Porte, TX",
-            "path": "/about-worship",
+            "quote": "The people of St. John’s Church strive to follow the way of Jesus",
+            "path": "/about-us",
             "read": "2026-08-05",
             "basis": "stated"
           }
@@ -752,12 +776,6 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "We are an embracing community open to all",
-            "path": "/about-us",
-            "read": "2026-08-05",
-            "basis": "stated"
-          },
-          {
             "quote": "We seek to be a place of refuge from the stress of modern life and renewal",
             "path": "/about-us",
             "read": "2026-08-05",
@@ -765,20 +783,18 @@
           }
         ]
       },
-      "coreValues": {
+      "affiliations": {
         "value": [
-          "GOD [Focused]",
-          "GRATITUDE [Oriented]",
-          "GROW [Constantly]",
-          "GATHER [Boldly]",
-          "GIVE [Totally]",
-          "GO [Readily]"
+          {
+            "kind": "network",
+            "name": "Episcopal Church"
+          }
         ],
-        "badge": "alpha",
+        "badge": "beta",
         "evidence": [
           {
-            "quote": "St. John's Life in Community is\nGOD [Focused]\n GRATITUDE [Oriented]\nand, so we\nGROW [Constantly]\nGATHER [Boldly]\nGIVE [Totally], and \nGO [Readily",
-            "path": "/about-us",
+            "quote": "This service reflects the joyful and communal spirit of worship in the Episcopal Church",
+            "path": "/about-worship",
             "read": "2026-08-05",
             "basis": "stated"
           }
