@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -114,7 +114,7 @@
       "address": {
         "value": [
           {
-            "street": "2530 Drake Street",
+            "street": "2530 Drake St",
             "city": "Bakersfield",
             "state": "CA",
             "zip": "93301",
@@ -167,7 +167,7 @@
           {
             "name": "Ascension Anglican Church",
             "address": {
-              "street": "2530 Drake Street",
+              "street": "2530 Drake St",
               "city": "Bakersfield",
               "state": "CA",
               "zip": "93301",
@@ -207,14 +207,16 @@
       "firstVisit": {
         "value": {
           "steps": [
-            "procession with palms into the sanctuary"
+            "An usher will greet you",
+            "An usher will provide a booklet to follow throughout the service",
+            "If you have children, an usher will show you their nearby classroom"
           ]
         },
         "badge": "published",
         "evidence": [
           {
-            "quote": "Then we'll see you outside with palms to begin the procession into the sanctuary",
-            "path": "/holyweek.html",
+            "quote": "When you enter, an usher will greet you and provide a booklet to follow throughout the service. If you have children wanting to go to Sunday School, the usher will show you their nearby classroom",
+            "path": "/visit.html",
             "read": "2026-03-18",
             "basis": "stated"
           }
@@ -323,13 +325,36 @@
         ]
       }
     },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "In-person Kids Sunday School also begins at 9am",
+            "path": "/visit.html",
+            "read": "2026-03-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "ministries": {
       "smallGroups": {
         "value": [
-          {
-            "name": "Man Talk Men's Group",
-            "kind": "mens"
-          },
           {
             "name": "Women's Bible Study",
             "kind": "womens"
@@ -338,12 +363,6 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Man Talk Men's Group",
-            "path": "/",
-            "read": "2026-03-18",
-            "basis": "stated"
-          },
-          {
             "quote": "Women's Bible Study",
             "path": "/",
             "read": "2026-03-18",
@@ -351,17 +370,57 @@
           }
         ]
       },
-      "men": {
+      "adultEducation": {
         "value": [
           {
-            "name": "Man Talk Men's Group"
+            "kind": "sunday_school"
           }
         ],
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "Man Talk Men's Group",
-            "path": "/",
+            "quote": "About Us\n    * Sunday School",
+            "path": "/encountering/cost-of-discipleship",
+            "read": "2026-03-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "Need Prayer?",
+          "groups": []
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Need Prayer",
+            "path": "/encountering/prayer-of-colossians",
+            "read": "2026-03-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mediaTech": {
+        "value": [
+          {
+            "name": "Service Setup",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly",
+                "note": "Inferred from the mention of preparing for services."
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Set sound, video, lights, tables, climate in sanctuary",
+            "path": "/ministryteams.html",
             "read": "2026-03-18",
             "basis": "stated"
           }
@@ -390,6 +449,12 @@
             "path": "/ministryteams.html",
             "read": "2026-03-18",
             "basis": "stated"
+          },
+          {
+            "quote": "Ascension Anglican Church",
+            "path": "/frjackestes.html",
+            "read": "2026-03-18",
+            "basis": "stated"
           }
         ]
       },
@@ -415,17 +480,10 @@
       },
       "creeds": {
         "value": [
-          "nicene_creed",
-          "book_of_common_prayer"
+          "nicene_creed"
         ],
         "badge": "published",
         "evidence": [
-          {
-            "quote": "Our worship together is based on the Book of Common Prayer",
-            "path": "/about-us.html",
-            "read": "2026-03-18",
-            "basis": "stated"
-          },
           {
             "quote": "So it is the Trinity that we declare with confidence each time we recite the Nicene Creed",
             "path": "/2020-sermons.html",
@@ -474,12 +532,6 @@
         "evidence": [
           {
             "quote": "Fr. Jack Estes",
-            "path": "/",
-            "read": "2026-03-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "Fr. Jack Estes",
             "path": "/about-us.html",
             "read": "2026-03-18",
             "basis": "stated"
@@ -487,12 +539,6 @@
           {
             "quote": "Fr. Jack Estes",
             "path": "/watch.html",
-            "read": "2026-03-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "Fr. Jack Estes",
-            "path": "/ministryteams.html",
             "read": "2026-03-18",
             "basis": "stated"
           },
@@ -524,6 +570,23 @@
           {
             "quote": "Fr. Jack Estes has served as the rector of Ascension Anglican Church (formerly St. Luke's), in Bakersfield, CA, Diocese of San Joaquin, since 2002",
             "path": "/frjackestes.html",
+            "read": "2026-03-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "Fr.",
+            "role": "priest"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A reflection by Fr. [name]",
+            "path": "/encountering/the-rich-man-and-lazarus",
             "read": "2026-03-18",
             "basis": "stated"
           }
@@ -562,7 +625,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Meet Our Rector, Fr. Jack Estes",
+            "quote": "Ascension Anglican Church",
             "path": "/frjackestes.html",
             "read": "2026-03-18",
             "basis": "stated"
@@ -598,7 +661,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Fr. Jack Estes has served as the rector of Ascension Anglican Church (formerly St. Luke's",
+            "quote": "Ascension Anglican Church (formerly St. Luke's",
             "path": "/frjackestes.html",
             "read": "2026-03-18",
             "basis": "stated"
@@ -624,8 +687,8 @@
       },
       "coreValues": {
         "value": [
-          "To be a vibrant church family that honors and glorifies God",
-          "A place of healing, serving, and growing together in Christ"
+          "to be a vibrant church family that honors and glorifies God",
+          "a place of healing, serving, and growing together in Christ"
         ],
         "badge": "alpha",
         "evidence": [

@@ -27,12 +27,160 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "scriptureView": {
-        "value": "inspired_authoritative",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "19:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Our in-person worship service is every Sunday at 10:00 a.m",
+            "path": "/",
+            "read": "2026-05-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our worship service begins at 10:00 am",
+            "path": "/services/worship",
+            "read": "2026-05-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "FBC & Rev. Karen East Robinson welcomes you to our Sunday worship service beginning at 10:00 a.m",
+            "path": "/events",
+            "read": "2026-05-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "all are welcome to enjoy these lively sessions on Tuesday evenings at 7:00 pm., in the church Parlor",
+            "path": "/services/learning",
+            "read": "2026-05-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "An offering tray is set up near Sanctuary entrance",
+            "path": "/",
+            "read": "2026-05-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "FBC Food Pantry",
+            "when": "once a month, on a Saturday"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "FBC’s Food Pantry is held once a month, on a Saturday, from 9AM until Noon",
+            "path": "/events",
+            "read": "2026-05-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "food",
+            "name": "Food Pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Food Pantry helps over 130 households a month, providing healthy food items to our neighbors in need",
+            "path": "/services/outreach",
+            "read": "2026-05-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "Food Pantry",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "time": "09:00",
+                "frequency": "monthly",
+                "note": "except in summer months it is closed"
+              }
+            ],
+            "kind": "food_pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Pantry’s hours are 9am-12pm one Saturday a month (except in summer months it is closed",
+            "path": "/services/outreach",
+            "read": "2026-05-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in one God in three Persons, Jesus Christ as the Son of God and Savior, and the Holy Spirit. They hold the Bible as the authoritative word of God and believe salvation is a free gift from God received through trust in Jesus Christ.",
+          "path": "God, Jesus, Holy Spirit, Bible, Humanity, Salvation, Prayer, Service"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe there is only one God … We believe in Jesus Christ as our Lord and Savior … the Bible is the divinely inspired record of God’s actions",
+            "path": "/about/core-beliefs",
+            "read": "2026-05-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inspired_authoritative",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "the Bible is the divinely inspired record of God’s actions in history, and it is a trustworthy, authoritative, and all-sufficient standard of faith and practice",
+            "path": "/about/core-beliefs",
+            "read": "2026-05-18",
+            "basis": "stated"
+          },
           {
             "quote": "As the divinely-inspired word of God, the Bible for us reveals our faith and its mandated practice.",
             "path": "https://www.abc-usa.org/what-we-believe-the-bible",
@@ -43,13 +191,37 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe God reveals God’s self in three Persons – God our Creator, God our Redeemer (Jesus Christ), and God our Sustainer (the Holy Spirit",
+            "path": "/about/core-beliefs",
+            "read": "2026-05-18",
+            "basis": "stated"
+          },
           {
             "quote": "the most authoritative guide to knowing and serving the triune God: Father, Son and Holy Spirit",
             "path": "https://www.abc-usa.org/what-we-believe-the-bible",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Only by trusting in Jesus Christ as God’s offer of forgiveness and reconciliation with God can anyone be saved from sin’s penalty",
+            "path": "/about/core-beliefs",
+            "read": "2026-05-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "It is by grace you have been saved, through faith—and this not from yourselves, it is the gift of God—not by works",
+            "path": "/about/gospel-message",
+            "read": "2026-05-18",
+            "basis": "stated"
           }
         ]
       }
@@ -80,6 +252,101 @@
             "path": "https://www.abc-usa.org/what-we-believe-local-churches",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "First Baptist Church of Pawtucket",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "First Baptist Church of Pawtucket",
+            "path": "/",
+            "read": "2026-05-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "provides worship, outreach and fellowship to all",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "provides worship,\noutreach and fellowship to all",
+            "path": "/",
+            "read": "2026-05-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are a welcoming and loving Christian community that provides worship, outreach and fellowship to all.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a welcoming and loving\nChristian community that provides worship,\noutreach and fellowship to all",
+            "path": "/",
+            "read": "2026-05-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Founded in 1805, the church has helped birth other Baptist churches in the area. After the original property was destroyed by fire in 1957, the congregation moved to 91 Cottage Street, where the current colonial style building was dedicated in 1960.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "First Baptist Church of Pawtucket was founded over 200 years ago. Our church was organized and recognized on August 27, 1805 … In 1957 our original church property was destroyed in a fire",
+            "path": "/about/history",
+            "read": "2026-05-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1805,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our church was organized and recognized on August 27, 1805",
+            "path": "/about/history",
+            "read": "2026-05-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "American Baptist Churches USA"
+          },
+          {
+            "kind": "state_convention",
+            "name": "American Baptist Churches of RI"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are affiliated with American Baptist Churches USA",
+            "path": "/about/core-beliefs",
+            "read": "2026-05-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "American Baptist Churches USA",
+            "path": "/services/outreach",
+            "read": "2026-05-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "American Baptist Churches of RI",
+            "path": "/services/outreach",
+            "read": "2026-05-18",
+            "basis": "stated"
           }
         ]
       }

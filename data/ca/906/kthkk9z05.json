@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -51,7 +51,7 @@
             "day": "sunday",
             "time": "10:30",
             "kind": "main_worship",
-            "language": "en",
+            "language": "spa",
             "campus": "Español Campus",
             "seasonal": false
           },
@@ -59,7 +59,7 @@
             "day": "sunday",
             "time": "10:30",
             "kind": "main_worship",
-            "language": "en",
+            "language": "khm",
             "campus": "Khmer Campus",
             "seasonal": false
           },
@@ -75,7 +75,7 @@
             "day": "sunday",
             "time": "11:00",
             "kind": "main_worship",
-            "language": "en",
+            "language": "tel",
             "campus": "Telugu Campus",
             "seasonal": false
           }
@@ -95,13 +95,13 @@
             "basis": "stated"
           },
           {
-            "quote": "Sundays at 10:30am in Room 209",
+            "quote": "Sundays at 10:30am in Room 209\n\nEspañol Campus Page",
             "path": "/",
             "read": "2026-07-22",
             "basis": "stated"
           },
           {
-            "quote": "Sundays at 10:30am in Room 206",
+            "quote": "Sundays at 10:30am in Room 206\n\nKhmer Campus Page",
             "path": "/",
             "read": "2026-07-22",
             "basis": "stated"
@@ -113,7 +113,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Sundays at 11am in Room 208",
+            "quote": "Sundays at 11am in Room 208\n\nTelugu Campus Page",
             "path": "/",
             "read": "2026-07-22",
             "basis": "stated"
@@ -123,8 +123,8 @@
       "address": {
         "value": [
           {
-            "street": "6143 BALL RD",
-            "city": "CYPRESS",
+            "street": "6143 Ball Rd",
+            "city": "Cypress",
             "state": "CA",
             "zip": "90630",
             "kind": "physical"
@@ -132,12 +132,6 @@
         ],
         "badge": "published",
         "evidence": [
-          {
-            "quote": "6143 BALL RD, CYPRESS, CA 90630",
-            "path": "/locations/espaol",
-            "read": "2026-07-22",
-            "basis": "stated"
-          },
           {
             "quote": "Our church is located at 6143 Ball Rd. Cypress, CA 90630",
             "path": "/locations/telugu",
@@ -149,25 +143,19 @@
       "locations": {
         "value": [
           {
-            "name": "Iglesia Biblica Communidad de Cypress",
+            "name": "Neighborhood Church Cypress campus",
             "address": {
-              "street": "6143 BALL RD",
-              "city": "CYPRESS",
+              "street": "6143 Ball Rd",
+              "city": "Cypress",
               "state": "CA",
               "zip": "90630",
               "kind": "physical"
             },
-            "kind": "main"
+            "kind": "campus"
           }
         ],
         "badge": "alpha",
         "evidence": [
-          {
-            "quote": "Iglesia Biblica Communidad de Cypress es un ministerio asociado a ministerio de Neighborhood Church",
-            "path": "/locations/espaol",
-            "read": "2026-07-22",
-            "basis": "stated"
-          },
           {
             "quote": "Join us for our next service at the Neighborhood Church Cypress campus at 11:30am",
             "path": "/locations/telugu",
@@ -176,30 +164,23 @@
           }
         ]
       },
-      "dressCode": {
-        "value": "mixed",
-        "badge": "alpha",
+      "languages": {
+        "value": [
+          "khm",
+          "spa",
+          "tel"
+        ],
+        "badge": "beta",
         "evidence": [
           {
-            "quote": "Whether you feel more comfortable in a suit, in shorts, or somewhere in between, come as you are",
-            "path": "/home/im-new",
+            "quote": "español\n\nKhmer\n\n\nTelugu",
+            "path": "/",
             "read": "2026-07-22",
             "basis": "stated"
-          }
-        ]
-      },
-      "livestream": {
-        "value": {
-          "platforms": [
-            "youtube"
-          ],
-          "live": true
-        },
-        "badge": "alpha",
-        "evidence": [
+          },
           {
-            "quote": "suscribase a nuestro canal de YouTube",
-            "path": "/locations/espaol",
+            "quote": "Welcome to our Neighborhood Church Telugu",
+            "path": "/locations/telugu",
             "read": "2026-07-22",
             "basis": "stated"
           }
@@ -219,10 +200,26 @@
       }
     },
     "family": {
+      "children": {
+        "value": [
+          {
+            "name": "programs for children"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "we have awesome programs for both children and students",
+            "path": "/home/im-new",
+            "read": "2026-07-22",
+            "basis": "stated"
+          }
+        ]
+      },
       "youth": {
         "value": [
           {
-            "name": "Youth Group",
+            "name": "Tuesday Night Youth Program",
             "meets": [
               {
                 "days": [
@@ -237,7 +234,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "7:00 to 8:30 pm // Junior High & High School\n\nYouth Group // GYM",
+            "quote": "Our Tuesday Night Youth Program is indoor & in person\n\n\nat our Cypress Campus GYM: 6143 Ball Rd, Cypress",
             "path": "/connect/students",
             "read": "2026-07-22",
             "basis": "stated"
@@ -312,12 +309,6 @@
             "basis": "stated"
           },
           {
-            "quote": "Gather with men and women who love smoked bbq. Meeting weekly",
-            "path": "/connect/community-groups",
-            "read": "2026-07-22",
-            "basis": "stated"
-          },
-          {
             "quote": "Consider joining one of our Community Groups. CG is a place where you can have casual and meaningful conversations",
             "path": "/connect/community-groups",
             "read": "2026-07-22",
@@ -331,33 +322,89 @@
           }
         ]
       },
-      "men": {
+      "adultEducation": {
         "value": [
           {
-            "name": "Men's Bible Study",
+            "name": "ALPHA course",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
             "meets": [
               {
                 "days": [
-                  "monday"
+                  "sunday"
                 ],
-                "time": "18:55",
-                "frequency": "weekly"
-              },
+                "frequency": "seasonal"
+              }
+            ],
+            "kind": "discipleship_course"
+          },
+          {
+            "name": "The Real You in Christ",
+            "meets": [
               {
                 "days": [
-                  "tuesday"
+                  "thursday"
                 ],
-                "frequency": "weekly",
-                "note": "Online"
+                "time": "10:00",
+                "frequency": "seasonal"
               }
-            ]
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Twice a year we run a 4 week ALPHA course during our Sunday pickleball play",
+            "path": "/connect/pickleball-ministry",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "a life-changing study covering the powerful truths of your true identity in Christ … Taught by [name], we will go through \"The Real You in Christ",
+            "path": "/connect/community-groups",
+            "read": "2026-07-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "women": {
+        "value": [
+          {
+            "name": "Bloom"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Tuesdays - Online",
-            "path": "/connect/men",
+            "quote": "Bloom is our women's events planning group",
+            "path": "/connect/women",
+            "read": "2026-07-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "singles": {
+        "value": [
+          {
+            "name": "Widows group",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "frequency": "monthly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "If you are a widow, long-term or recent, this is a group for you … We meet one Saturday each month",
+            "path": "/connect/women",
             "read": "2026-07-22",
             "basis": "stated"
           }
@@ -365,7 +412,7 @@
       },
       "prayer": {
         "value": {
-          "requestPath": "No matter what you are going through, we would love to pray for you."
+          "requestPath": "No specific path provided, but the page invites users to reach out for prayer."
         },
         "badge": "alpha",
         "evidence": [
@@ -446,21 +493,6 @@
           {
             "quote": "Our church is part of the Evangelical Free Church of America (EFCA",
             "path": "/about-us/our-beliefs",
-            "read": "2026-07-22",
-            "basis": "stated"
-          }
-        ]
-      },
-      "statementOfFaith": {
-        "value": {
-          "summary": "We believe in Jesus!",
-          "path": "/home/im-new"
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "We believe in Jesus",
-            "path": "/home/im-new",
             "read": "2026-07-22",
             "basis": "stated"
           }
@@ -625,23 +657,6 @@
           }
         ]
       },
-      "affiliations": {
-        "value": [
-          {
-            "kind": "association",
-            "name": "Evangelical Free Church of America"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Our church is part of the Evangelical Free Church of America (EFCA",
-            "path": "/about-us/our-beliefs",
-            "read": "2026-07-22",
-            "basis": "stated"
-          }
-        ]
-      },
       "membershipProcess": {
         "value": {
           "steps": [
@@ -662,7 +677,8 @@
       "coreValues": {
         "value": [
           "engaging the local community and beyond",
-          "reaching out with the life-changing message of Jesus"
+          "reaching out with the life-changing message of Jesus",
+          "Jesus"
         ],
         "badge": "alpha",
         "evidence": [
@@ -671,24 +687,29 @@
             "path": "/about-us/who-we-are",
             "read": "2026-07-22",
             "basis": "stated"
+          },
+          {
+            "quote": "Each of our branches are unique in different ways but still have Jesus at the center",
+            "path": "/home/im-new",
+            "read": "2026-07-22",
+            "basis": "stated"
           }
         ]
       }
     },
     "online": {
-      "onlineGiving": {
+      "podcast": {
         "value": {
-          "platform": "other",
-          "methods": [
-            "online"
-          ],
-          "path": "Give Online button"
+          "name": "Revive Podcast",
+          "platforms": [
+            "website"
+          ]
         },
-        "badge": "published",
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "You can make online donations or payments to Neighborhood Church by clicking the \"Give Online\" button above",
-            "path": "/giving",
+            "quote": "listen to our weekly Revive Podcast",
+            "path": "/",
             "read": "2026-07-22",
             "basis": "stated"
           }

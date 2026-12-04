@@ -31,13 +31,212 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "saturday",
+            "time": "17:00",
+            "kind": "vigil_mass",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "5:00 PM Vigil (Vespers + Matins",
+            "path": "/calendar",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "401 Turpin Street",
+            "city": "Anchorage",
+            "state": "AK",
+            "zip": "99504",
+            "kind": "physical"
+          },
+          {
+            "street": "PO Box 210547",
+            "city": "Anchorage",
+            "state": "AK",
+            "zip": "99521",
+            "kind": "mailing"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "401 Turpin Street\nAnchorage, AK 99504",
+            "path": "/contact",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. Innocent Russian Orthodox Cathedral\nPO Box 210547\nAnchorage, AK 99521",
+            "path": "/contact",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "St. Innocent Russian Orthodox Cathedral",
+            "address": {
+              "street": "401 Turpin Street",
+              "city": "Anchorage",
+              "state": "AK",
+              "zip": "99504",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "St. Innocent Russian Orthodox Cathedral\n401 Turpin Street\nAnchorage, AK 99504",
+            "path": "/contact",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "languages": {
+        "value": [
+          "en",
+          "slv"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our divine services are offered in English",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "chapel"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "POKROV CHAPEL",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "St. Innocent Sunday School welcomes children aged four and older to attend our weekly Sunday School classes",
+            "path": "/ministry",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Teen Group",
+            "ages": {
+              "min": "7th grade",
+              "max": "12th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "frequency": "biweekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Saint Innocent Cathedral hosts a Teen Group twice a month, on the first and third Thursday of each month during the school year. This group is open to all teenagers in grades 7 to 12",
+            "path": "/ministry",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Inquirers & adult education classes",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "kind": "class"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Inquirers & adult education classes, Sunday school, and teen group gatherings are available to meet the needs of people of any age",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Orthodox",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Saint Innocent Russian Orthodox Cathedral stands as the “Bicentennial Cathedral of the Orthodox Church in America",
+            "path": "/about",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "sacraments": {
       "baptismMode": {
         "value": [
           "trine_immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the person is immersed three times in the water in the name of the Father, the Son and the Holy Spirit.",
@@ -62,11 +261,17 @@
       "ritesOffered": {
         "value": [
           "baptism",
-          "chrismation",
-          "communion"
+          "marriage",
+          "funeral"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Our Clergy are available for every life event, from baptisms and weddings to hospital visits to funerals",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
           {
             "quote": "It is also the Orthodox tradition that the mysteries of baptism and chrismation, called officially “holy illumination,” are fulfilled in the immediate reception by the “newly-enlightened” of Holy Communion in the eucharistic liturgy of the Church.",
             "path": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/chrismation",
@@ -74,9 +279,81 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "saturday"
+            ],
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Confessions are heard during evening Vespers or Vigil",
+            "path": "/calendar",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Alexei",
+          "title": "Archbishop of Sitka and Alaska",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "St. Innocent Cathedral is guided by the Cathedral Rector, The Most Rev. Alexei, Archbishop of Sitka and Alaska",
+            "path": "/about",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "Cathedral Dean",
+            "role": "priest"
+          },
+          {
+            "title": "Associate Priest",
+            "role": "priest"
+          },
+          {
+            "title": "Deacon",
+            "role": "deacon"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Cathedral Dean, Fr. [name]",
+            "path": "/about",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Associate Priest, Fr. [name]",
+            "path": "/about",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Deacon [name]",
+            "path": "/about",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "episcopal"
@@ -88,6 +365,123 @@
             "path": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/holy-orders",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. Innocent Russian Orthodox Cathedral",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to St. Innocent Russian Orthodox Cathedral",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. Innocent Russian Orthodox Cathedral",
+            "path": "/contact",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A beacon of the Orthodox Christian faith in Anchorage serving a diverse community of faithful.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Saint Innocent Russian Orthodox Cathedral has been a beacon of the Orthodox Christian faith in Anchorage since 1967, serving both residents and visitors alike",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The Cathedral has been a beacon of the Orthodox Christian faith in Anchorage since 1967.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Saint Innocent Russian Orthodox Cathedral has been a beacon of the Orthodox Christian faith in Anchorage since 1967",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1967,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "since 1967",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "culturalIdentity": {
+        "value": [
+          "slavic",
+          "native_american"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "includes Alaska Natives from the Aleut, Alutiiq, Yupik, Athabascan, and Tlingit communities and individuals of Russian, Ukrainian, Serbian, Greek, Ethiopian, and American descent",
+            "path": "/about",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "diocese",
+            "name": "Alaskan Diocese"
+          },
+          {
+            "kind": "synod",
+            "name": "Orthodox Church in America"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "focal point for many activities within the Alaskan Diocese",
+            "path": "/about",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bicentennial Cathedral of the Orthodox Church in America",
+            "path": "/about",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "paypal",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "or made here using PayPal, Venmo or with a credit card",
+            "path": "/donate",
+            "read": "2026-10-30",
+            "basis": "stated"
           }
         ]
       }

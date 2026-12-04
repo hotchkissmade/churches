@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -39,6 +39,7 @@
             "day": "sunday",
             "time": "10:00",
             "kind": "main_worship",
+            "name": "Holy Communion",
             "language": "en",
             "seasonal": false
           },
@@ -46,6 +47,7 @@
             "day": "sunday",
             "time": "11:45",
             "kind": "other",
+            "name": "LaMisa",
             "language": "en",
             "seasonal": false
           },
@@ -140,7 +142,7 @@
             ],
             "time": "09:00",
             "frequency": "weekly",
-            "note": "Ends at 12:30 pm"
+            "note": "Closes at 12:30"
           }
         ],
         "badge": "published",
@@ -188,9 +190,7 @@
       },
       "languages": {
         "value": [
-          "en",
           "eng",
-          "es",
           "spa"
         ],
         "badge": "beta",
@@ -204,6 +204,12 @@
           {
             "quote": "10:00 am in English\n\n12:00 pm in Spanish",
             "path": "/contact-usdirections",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "English at 10 am\n   \n   La Santa Misa at 12:00 pm",
+            "path": "/",
             "read": "2026-05-27",
             "basis": "stated"
           }
@@ -232,26 +238,17 @@
       "children": {
         "value": [
           {
-            "name": "Children’s Chapel",
+            "name": "Sunday School",
             "ages": {
               "min": "child",
-              "max": "teen"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "frequency": "biweekly",
-                "note": "Held on the first and third Sunday of the month"
-              }
-            ]
+              "max": "child"
+            }
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Children’s Chapel is held during the 10 am Service on the first and third Sunday of the month",
+            "quote": "St. Peter’s Episcopal Church provides for a great range of needs including Sunday school",
             "path": "/ministries",
             "read": "2026-05-27",
             "basis": "stated"
@@ -269,29 +266,26 @@
               "max": "adult"
             },
             "kind": "class"
+          },
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "kind": "sunday_school"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "St. Peter’s Episcopal Church provides for a great range of needs including … adult education",
+            "quote": "St. Peter’s Episcopal Church provides for a great range of needs including Sunday school, adult education",
             "path": "/ministries",
             "read": "2026-05-27",
             "basis": "stated"
-          }
-        ]
-      },
-      "supportRecovery": {
-        "value": [
+          },
           {
-            "name": "AA & NA",
-            "kind": "aa"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Various groups in the community use the Parish House for meetings and events, including AA & NA",
+            "quote": "St. Peter’s Episcopal Church provides for a great range of needs including Sunday school, adult education",
             "path": "/ministries",
             "read": "2026-05-27",
             "basis": "stated"
@@ -301,17 +295,31 @@
       "care": {
         "value": [
           {
-            "name": "Lay Eucharistic Visitors",
-            "ages": {
-              "min": "any",
-              "max": "any"
-            }
+            "name": "Lay Eucharistic Visitors"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
             "quote": "Lay Eucharistic Visitors take the Sacrament to those who are sick or home-bound",
+            "path": "/ministries",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "groups": [
+            {
+              "name": "Healing Ministers"
+            }
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Healing Ministers pray with parishioners for the healing of body, mind, and souls",
             "path": "/ministries",
             "read": "2026-05-27",
             "basis": "stated"
@@ -339,11 +347,43 @@
         "value": [
           {
             "kind": "community",
+            "name": "candy bar bingo"
+          },
+          {
+            "kind": "fundraiser",
+            "name": "Caribbean Night"
+          },
+          {
+            "kind": "fundraiser",
+            "name": "Fashion Show"
+          },
+          {
+            "kind": "fish_fry",
+            "name": "Fish Fry"
+          },
+          {
+            "kind": "fundraiser",
+            "name": "Flea Markets"
+          },
+          {
+            "kind": "community",
             "name": "ice cream socials"
           },
           {
             "kind": "holiday",
             "name": "Mardi Gras"
+          },
+          {
+            "kind": "community",
+            "name": "Movie Night"
+          },
+          {
+            "kind": "fundraiser",
+            "name": "Paint & Sip"
+          },
+          {
+            "kind": "dinner",
+            "name": "Pancake Dinners"
           },
           {
             "kind": "community",
@@ -361,13 +401,61 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Sunday Coffee Hour, ice cream socials, candy bar bingo, and Movie Night",
+            "quote": "ice cream socials, candy bar bingo",
+            "path": "/fellowship",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our fundraisers include a Fashion Show, Fish Fry and Pancake Dinners, Flea Markets, Paint & Sip, Caribbean Night",
+            "path": "/fellowship",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our fundraisers include a Fashion Show",
+            "path": "/fellowship",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our fundraisers include a Fashion Show, Fish Fry and Pancake Dinners",
+            "path": "/fellowship",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our fundraisers include a Fashion Show, Fish Fry and Pancake Dinners, Flea Markets",
+            "path": "/fellowship",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Coffee Hour, ice cream socials",
             "path": "/fellowship",
             "read": "2026-05-27",
             "basis": "stated"
           },
           {
             "quote": "This includes Parish Picnic, Mardi Gras and Thanksgiving Dinner",
+            "path": "/fellowship",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "and Movie Night",
+            "path": "/fellowship",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our fundraisers include a Fashion Show, Fish Fry and Pancake Dinners, Flea Markets, Paint & Sip",
+            "path": "/fellowship",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our fundraisers include a Fashion Show, Fish Fry and Pancake Dinners",
             "path": "/fellowship",
             "read": "2026-05-27",
             "basis": "stated"
@@ -387,6 +475,22 @@
           {
             "quote": "Mardi Gras and Thanksgiving Dinner",
             "path": "/fellowship",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mediaTech": {
+        "value": [
+          {
+            "name": "Communications"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Communications - Enhances the communications within the church and supports other ministries",
+            "path": "/ministries",
             "read": "2026-05-27",
             "basis": "stated"
           }
@@ -439,8 +543,8 @@
       },
       "statementOfFaith": {
         "value": {
-          "summary": "Followers of Jesus Christ, believing in the Father, Son, and Holy Spirit, seeking to work out salvation with God in a diverse, traditional, and spiritual community.",
-          "path": "What We Believe"
+          "summary": "As Episcopalians, we are followers of Jesus Christ, our Lord, and we believe in the Father, Son, and Holy Spirit. We are an open church seeking to work out our salvation with God.",
+          "path": "/new-here"
         },
         "badge": "alpha",
         "evidence": [
@@ -541,18 +645,6 @@
           }
         ]
       },
-      "mission": {
-        "value": "We are a diverse congregation responding to God through worship, fellowship, formation, and service.",
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "We are a diverse congregation responding to God through worship, fellowship, formation, and service",
-            "path": "/",
-            "read": "2026-05-27",
-            "basis": "stated"
-          }
-        ]
-      },
       "selfDescription": {
         "value": "An active congregation of saints and sinners that has been affirming Christ’s love since before there was a United States of America. We are a diverse congregation responding to God through worship, fellowship, formation, and service.",
         "badge": "published",
@@ -566,7 +658,7 @@
         ]
       },
       "history": {
-        "value": "St. Peter’s Episcopal Church has been affirming Christ’s love since before the founding of the United States of America.",
+        "value": "St. Peter’s Episcopal Church has been affirming Christ’s love since before the United States of America existed.",
         "badge": "beta",
         "evidence": [
           {
@@ -591,9 +683,10 @@
       },
       "coreValues": {
         "value": [
-          "Discipleship",
-          "Welcome",
-          "Service",
+          "worship",
+          "fellowship",
+          "formation",
+          "service",
           "traditional",
           "spiritual",
           "democratic"
@@ -601,7 +694,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Discipleship * Welcome * Service",
+            "quote": "responding to God through worship, fellowship, formation, and service",
             "path": "/",
             "read": "2026-05-27",
             "basis": "stated"

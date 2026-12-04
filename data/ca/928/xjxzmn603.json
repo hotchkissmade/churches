@@ -39,7 +39,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -60,6 +60,12 @@
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "SUNDAY SERVICES @ 10:30 AM",
+            "path": "/about-us/statement-faith",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
           {
             "quote": "SUNDAY SERVICES @ 10:30 AM",
             "path": "/events",
@@ -209,7 +215,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Early Childhood (Birth – 3 years old)\n\nOn Sundays, our Early Childhood groups support families by providing compassionate care",
+            "quote": "Early Childhood (Birth – 3 years old)\n\nOn Sundays, our Early Childhood groups support families by providing compassionate care for very young children (0-24 months",
             "path": "/ministries/kids",
             "read": "2026-03-16",
             "basis": "stated"
@@ -232,12 +238,33 @@
                 "frequency": "weekly"
               }
             ]
+          },
+          {
+            "name": "Elementary",
+            "ages": {
+              "min": "TK",
+              "max": "6th Grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
             "quote": "Early Childhood (Birth – 3 years old)\n\nOn Sundays, our Early Childhood groups support families",
+            "path": "/ministries/kids",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Kids in TK-6th grade are invited to join our Elementary kids’ ministry for a large group/small group experience on Sunday mornings",
             "path": "/ministries/kids",
             "read": "2026-03-16",
             "basis": "stated"
@@ -299,25 +326,53 @@
             "basis": "stated"
           }
         ]
-      }
-    },
-    "ministries": {
-      "smallGroups": {
+      },
+      "vbsCamps": {
         "value": [
           {
-            "kind": "life_group"
+            "name": "Vacation Bible School (VBS)",
+            "meets": [
+              {
+                "days": [
+                  "monday",
+                  "tuesday",
+                  "wednesday",
+                  "thursday",
+                  "friday"
+                ],
+                "frequency": "seasonal"
+              }
+            ]
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Small groups at Ambassador are intimate gatherings where you can develop meaningful friendships, grow in your faith and live out your purpose",
-            "path": "/ministries/groups_classes",
+            "quote": "Each summer, we devote a week to VBS, inviting kids to know and follow Jesus",
+            "path": "/ministries/kids",
             "read": "2026-03-16",
             "basis": "stated"
           }
         ]
       },
+      "safeguarding": {
+        "value": {
+          "program": "other",
+          "backgroundChecks": true,
+          "secureCheckIn": false
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our groups are led by experienced and fingerprint-screened leaders",
+            "path": "/ministries/kids",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
       "adultEducation": {
         "value": [
           {
@@ -385,56 +440,15 @@
             "basis": "stated"
           }
         ]
-      },
-      "mediaTech": {
-        "value": [
-          {
-            "name": "[name]"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "[name]\n\nWorship & Communications Director",
-            "path": "/about-us/church-staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          }
-        ]
       }
     },
     "community": {
       "outreach": {
         "value": [
           {
-            "kind": "service_projects",
-            "name": "Laundry Love",
-            "partner": "Refresh Laundromat"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Laundry Love serves low-income families in Fullerton by providing laundry, food, and prayer on the last Monday of every month at Refresh Laundromat",
-            "path": "/neighbor",
-            "read": "2026-03-16",
-            "basis": "stated"
-          }
-        ]
-      },
-      "missions": {
-        "value": [
-          {
-            "kind": "partner_organization",
-            "name": "OC Rescue Mission"
-          },
-          {
-            "kind": "partner_organization",
-            "name": "OC United"
-          },
-          {
-            "kind": "partner_organization",
-            "name": "Second Harvest Food Bank"
+            "kind": "other",
+            "name": "Support for OC United, OC Rescue Mission, and Second Harvest Food Bank",
+            "partner": "OC United"
           }
         ],
         "badge": "beta",
@@ -508,6 +522,21 @@
         "evidence": [
           {
             "quote": "As an Evangelical Free Church of America",
+            "path": "/about-us/statement-faith",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "Ambassador Church adheres to the Evangelical Free Church of America statement of faith, believing in one God in three Persons, the inerrancy of the Bible, the necessity of salvation through Jesus Christ's atoning death and resurrection, the work of the Holy Spirit, and the bodily return of Christ.",
+          "path": "/about-us/statement-faith"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "As an Evangelical Free Church of America we subscribe to the statement of faith common to all EFCA churches",
             "path": "/about-us/statement-faith",
             "read": "2026-03-16",
             "basis": "stated"
@@ -645,21 +674,6 @@
       "staff": {
         "value": [
           {
-            "role": "elder"
-          },
-          {
-            "role": "elder"
-          },
-          {
-            "role": "elder"
-          },
-          {
-            "role": "elder"
-          },
-          {
-            "role": "elder"
-          },
-          {
             "role": "youth"
           },
           {
@@ -683,36 +697,6 @@
         ],
         "badge": "published",
         "evidence": [
-          {
-            "quote": "[name]\n\nElder",
-            "path": "/about-us/church-staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nElder",
-            "path": "/about-us/church-staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nElder",
-            "path": "/about-us/church-staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nElder",
-            "path": "/about-us/church-staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nElder",
-            "path": "/about-us/church-staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
           {
             "quote": "[name]\n\nYouth Ministry Director",
             "path": "/about-us/church-staff",
@@ -772,7 +756,7 @@
         ]
       },
       "history": {
-        "value": "Ambassador Church started in 2003 as a fellowship group from First Free Church. After moving through several locations, they found a permanent home in 2017 in Anaheim, California.",
+        "value": "Ambassador Church started in 2003 as a fellowship group from First Free Church. After moving through several locations, it found a permanent home in 2017 in Anaheim, California.",
         "badge": "beta",
         "evidence": [
           {
@@ -839,24 +823,6 @@
           {
             "quote": "We have always desired to be a multiethnic church for all people, to keep multiplying churches, and to continually focus on how to live according to God’s mission",
             "path": "/about-us/history",
-            "read": "2026-03-16",
-            "basis": "stated"
-          }
-        ]
-      }
-    },
-    "online": {
-      "sermonArchive": {
-        "value": {
-          "platforms": [
-            "youtube"
-          ]
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "PAST SERMONS",
-            "path": "/watch",
             "read": "2026-03-16",
             "basis": "stated"
           }

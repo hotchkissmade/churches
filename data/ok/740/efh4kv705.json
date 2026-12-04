@@ -31,11 +31,123 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:00",
+            "kind": "divine_service",
+            "name": "Traditional Liturgical Service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:15",
+            "kind": "other",
+            "name": "Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "divine_service",
+            "name": "Blended Service",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "8:00 AM - Traditional Liturgical Service",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "9:15 AM - Sunday School",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:30 AM - Blended Service",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical",
+          "traditional",
+          "blended"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "8:00 AM - Traditional Liturgical Service\n\n9:15 AM - Sunday School\n\n10:30 AM - Blended Service",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "9:15 AM - Sunday School",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Faith Lutheran Church, LCMS",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The Lutheran Church—Missouri Synod believes Jesus is exactly who He said He is. Along with the ancient Church, we confess that Jesus is true God and true man in one person. He is the Son of God who was crucified and raised from the dead for the salvation of all who trust in Him.",
+          "path": "https://faithlutheranowasso.org"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Lutheran Church—Missouri Synod believes Jesus is exactly who He said He is. Along with the ancient Church, we confess that Jesus is true God and true man in one person. He is the Son of God who was crucified and raised from the dead for the salvation of all who trust in Him",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,7 +159,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -64,7 +176,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -102,7 +214,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -118,13 +230,27 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Faith Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Faith Lutheran Church, LCMS",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
           }
         ]
       }

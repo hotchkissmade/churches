@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -96,19 +96,12 @@
       },
       "buildings": {
         "value": [
-          "sanctuary",
-          "classrooms"
+          "sanctuary"
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "join Sunday school in our beautiful classrooms",
-            "path": "/next-gen",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Next, you head into our sanctuary",
+            "quote": "Next, you head into our sanctuary, a beautiful postmodern space",
             "path": "/new-here",
             "read": "2026-03-17",
             "basis": "stated"
@@ -135,17 +128,54 @@
           }
         ]
       },
-      "safeguarding": {
-        "value": {
-          "program": "other",
-          "backgroundChecks": true,
-          "secureCheckIn": true
-        },
+      "children": {
+        "value": [
+          {
+            "name": "Children's Ministries"
+          }
+        ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Our youngest children may check in the nursery before worship or during the service. Our childcare attendants are trained and background screened",
+            "quote": "[name]\n   \n   Director of Children’s Ministries",
+            "path": "/about",
+            "read": "2026-03-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "CUMC Youth",
+            "ages": {
+              "min": "6th grade",
+              "max": "12th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Youth Group"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "CUMC Youth is a safe and welcoming space for all young people from 6th to 12th grade.  \n\nWe meet most Sunday afternoons",
             "path": "/next-gen",
+            "read": "2026-03-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Co-Pastor\n   Leading Youth Group",
+            "path": "/about",
             "read": "2026-03-17",
             "basis": "stated"
           }
@@ -156,7 +186,7 @@
       "smallGroups": {
         "value": [
           {
-            "name": "Neighborhood Table",
+            "name": "Growing Christians",
             "ages": {
               "min": "adult",
               "max": "adult"
@@ -164,12 +194,12 @@
             "meets": [
               {
                 "days": [
-                  "tuesday"
+                  "sunday"
                 ],
-                "frequency": "monthly"
+                "frequency": "weekly"
               }
             ],
-            "kind": "community_group"
+            "kind": "bible_study"
           },
           {
             "name": "Seasonal Studies",
@@ -191,7 +221,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "On the 1st Tuesday of every month we meet at a local restaurant for dinner",
+            "quote": "This group meets on Sunday mornings following worship. They engage in topical book studies on current social issues",
             "path": "/ministries",
             "read": "2026-03-17",
             "basis": "stated"
@@ -255,33 +285,47 @@
           }
         ]
       },
-      "women": {
+      "youngAdults": {
         "value": [
           {
-            "name": "United Women in Faith"
+            "name": "Young Adults and College Students",
+            "ages": {
+              "min": "college",
+              "max": "young adult"
+            }
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "United Women in Faith … These women in these circles are moved by God’s love and united in sisterhood",
-            "path": "/ministries",
+            "quote": "We are always looking for new ways to connect with college students and young adults in Claremont",
+            "path": "/next-gen",
             "read": "2026-03-17",
             "basis": "stated"
           }
         ]
       },
-      "supportRecovery": {
-        "value": [
-          {
-            "name": "Grief Support Group",
-            "kind": "griefshare"
-          }
-        ],
+      "prayer": {
+        "value": {
+          "requestPath": "",
+          "groups": [
+            {
+              "name": "Sound Baths and Prayer Walks",
+              "meets": [
+                {
+                  "days": [
+                    "saturday"
+                  ],
+                  "frequency": "seasonal"
+                }
+              ]
+            }
+          ]
+        },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Grief Support Group\n   \n   \n   Grieving a loved one or someone who has recently passed",
+            "quote": "At least twice a year we meet on a Saturday morning for a prayer walk in the Botanical Gardens in Claremont",
             "path": "/ministries",
             "read": "2026-03-17",
             "basis": "stated"
@@ -291,17 +335,41 @@
       "musicArts": {
         "value": [
           {
-            "name": "Youth Chimes",
+            "name": "Children's Choir",
+            "ages": {
+              "min": "k",
+              "max": "5th grade"
+            },
             "meets": [
               {
                 "days": [
                   "sunday"
                 ],
-                "time": "11:30",
+                "frequency": "weekly",
+                "note": "following worship"
+              }
+            ],
+            "kind": "choir"
+          },
+          {
+            "name": "Sanctuary Choir",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              },
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "08:30",
                 "frequency": "weekly"
               }
             ],
-            "kind": "handbells"
+            "kind": "choir"
           },
           {
             "name": "Handbells",
@@ -320,7 +388,13 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The youth meet every Sunday from 11:30 to 12:00",
+            "quote": "Our children (k-5th grade … Our kids practice following worship on Sunday mornings",
+            "path": "/music",
+            "read": "2026-03-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Sanctuary Choir … has rehearsals on Thursday evenings from 7:00-8:00 pm and Sunday morning at 8:30 am",
             "path": "/music",
             "read": "2026-03-17",
             "basis": "stated"
@@ -356,20 +430,22 @@
         "value": [
           {
             "kind": "immigrant_refugee",
-            "name": "Bower House Ministry"
+            "name": "Bower House Ministry",
+            "partner": ""
           },
           {
-            "kind": "housing_homeless"
+            "kind": "service_projects",
+            "name": "Church and Society",
+            "partner": ""
           },
           {
             "kind": "food",
-            "name": "Hunger/Unhoused Committee"
+            "name": "Hunger/Unhoused",
+            "partner": ""
           },
           {
-            "kind": "immigrant_refugee"
-          },
-          {
-            "kind": "prison"
+            "kind": "service_projects",
+            "name": "summer service trips"
           }
         ],
         "badge": "beta",
@@ -381,14 +457,8 @@
             "basis": "stated"
           },
           {
-            "quote": "Everyone Deserves Housing",
-            "path": "/nativities",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Care For Our Unhoused Neighbors",
-            "path": "/nativities",
+            "quote": "They provide ways for our congregation to participate in advocacy, immigration clinics",
+            "path": "/ministries",
             "read": "2026-03-17",
             "basis": "stated"
           },
@@ -399,14 +469,37 @@
             "basis": "stated"
           },
           {
-            "quote": "Protect Our Immigrant Siblings",
-            "path": "/nativities",
+            "quote": "CUMC Youth Group has a long tradition of summer service trips",
+            "path": "/next-gen",
+            "read": "2026-03-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "missions": {
+        "value": [
+          {
+            "kind": "short_term_trip",
+            "name": "Keep Tahoe Blue",
+            "place": "Tahoe"
+          },
+          {
+            "kind": "short_term_trip",
+            "name": "Sierra Service Project",
+            "place": "Sierra"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We have participated in service with … Keep Tahoe Blue",
+            "path": "/next-gen",
             "read": "2026-03-17",
             "basis": "stated"
           },
           {
-            "quote": "I Was In Prison and You Visited Me",
-            "path": "/nativities",
+            "quote": "We have participated in service with the Sierra Service Project",
+            "path": "/next-gen",
             "read": "2026-03-17",
             "basis": "stated"
           }
@@ -415,14 +508,15 @@
       "foodAssistance": {
         "value": [
           {
-            "name": "Hunger/Unhoused Committee",
+            "name": "Hunger/Unhoused",
+            "meets": [],
             "kind": "community_meal"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "providing assistance and meals to address hunger",
+            "quote": "This committee is dedicated to serving our local community by providing assistance and meals to address hunger",
             "path": "/ministries",
             "read": "2026-03-17",
             "basis": "stated"
@@ -448,12 +542,6 @@
             "path": "/nativities",
             "read": "2026-03-17",
             "basis": "stated"
-          },
-          {
-            "quote": "I Was In Prison and You Visited Me",
-            "path": "/nativities",
-            "read": "2026-03-17",
-            "basis": "stated"
           }
         ]
       }
@@ -471,21 +559,6 @@
           },
           {
             "quote": "Claremont United Methodist Church is a member of the California-Pacific Conference, a regional body of The United Methodist Church",
-            "path": "/about",
-            "read": "2026-03-17",
-            "basis": "stated"
-          }
-        ]
-      },
-      "statementOfFaith": {
-        "value": {
-          "summary": "The church believes every person is of sacred worth and created in God's image, calling followers to respond to God's love and grace through justice, service, and inclusive love.",
-          "path": "https://claremontumc.org/about"
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "We believe every person is of sacred worth and created in God’s image",
             "path": "/about",
             "read": "2026-03-17",
             "basis": "stated"
@@ -600,32 +673,44 @@
       "staff": {
         "value": [
           {
-            "title": "Director of Choirs",
+            "title": "",
+            "role": "children"
+          },
+          {
+            "title": "",
             "role": "worship_music"
           },
           {
-            "title": "Collaborative Pianist/Organist",
+            "title": "",
             "role": "organist_pianist"
           },
           {
-            "title": "MDiv Office Administrator",
+            "title": "MDiv",
             "role": "administration"
           },
           {
-            "title": "Director of Children’s Ministries and Facilities Manager",
-            "role": "facilities"
-          },
-          {
-            "title": "Worship Tech Coordinator",
+            "title": "",
             "role": "other"
           },
           {
-            "title": "Worship Tech Assistant",
+            "title": "",
             "role": "other"
           }
         ],
         "badge": "published",
         "evidence": [
+          {
+            "quote": "[name]\n   \n   Director of Children’s Ministries and Facilities Manager",
+            "path": "/about",
+            "read": "2026-03-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Director of Children’s Ministries and Facilities Manager",
+            "path": "/about",
+            "read": "2026-03-17",
+            "basis": "stated"
+          },
           {
             "quote": "[name]\n   \n   Director of Choirs",
             "path": "/about",
@@ -640,12 +725,6 @@
           },
           {
             "quote": "[name]\n   \n   MDiv Office Administrator",
-            "path": "/about",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n   \n   Director of Children’s Ministries and Facilities Manager",
             "path": "/about",
             "read": "2026-03-17",
             "basis": "stated"
@@ -731,10 +810,6 @@
           {
             "kind": "conference",
             "name": "California-Pacific Conference"
-          },
-          {
-            "kind": "affirming_network",
-            "name": "Reconciling"
           }
         ],
         "badge": "beta",
@@ -750,12 +825,6 @@
             "path": "/about",
             "read": "2026-03-17",
             "basis": "stated"
-          },
-          {
-            "quote": "We are a reconciling congregation affirming our LGBTQIA+ siblings",
-            "path": "/",
-            "read": "2026-03-17",
-            "basis": "stated"
           }
         ]
       },
@@ -764,7 +833,7 @@
           "Inclusion",
           "Justice",
           "Service",
-          "Inclusive community",
+          "Inclusivity",
           "Nurturing spiritual journeys",
           "Working for peace and justice",
           "Serving others and God's creation"

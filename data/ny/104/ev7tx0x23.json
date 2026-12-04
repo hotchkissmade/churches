@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "address": {
         "value": [
@@ -107,24 +107,6 @@
         ]
       }
     },
-    "family": {
-      "youth": {
-        "value": [
-          {
-            "name": "Youth Ministry"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Youth Ministry\n\nInspiring the next generation through Christ-centered mentorship, activities, and worship",
-            "path": "/ministries",
-            "read": "2026-11-02",
-            "basis": "stated"
-          }
-        ]
-      }
-    },
     "ministries": {
       "smallGroups": {
         "value": [
@@ -154,7 +136,11 @@
       "men": {
         "value": [
           {
-            "name": "Men’s Ministry"
+            "name": "Men’s Ministry",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            }
           }
         ],
         "badge": "beta",
@@ -169,7 +155,7 @@
       },
       "prayer": {
         "value": {
-          "requestPath": "The website lists 'Prayer' as a section to engage with."
+          "requestPath": "The website provides a 'Prayer' link for prayer requests or engagement."
         },
         "badge": "alpha",
         "evidence": [
@@ -187,7 +173,7 @@
         "value": [
           {
             "kind": "other",
-            "name": "Benefits Assistance"
+            "name": "Benefit Guidance"
           },
           {
             "kind": "clothing",
@@ -202,16 +188,15 @@
             "name": "Food Pantry"
           },
           {
+            "kind": "other"
+          },
+          {
             "kind": "other",
             "name": "Philanthropy"
           },
           {
-            "kind": "other",
+            "kind": "community_events",
             "name": "Philanthropy Ministry"
-          },
-          {
-            "kind": "other",
-            "name": "reaching out to those in need"
           },
           {
             "kind": "food",
@@ -245,6 +230,12 @@
             "basis": "stated"
           },
           {
+            "quote": "serving one another and reaching out to those in need with compassion and grace",
+            "path": "/be-part-of-our-community",
+            "read": "2026-11-02",
+            "basis": "stated"
+          },
+          {
             "quote": "Philanthropy",
             "path": "/",
             "read": "2026-11-02",
@@ -253,12 +244,6 @@
           {
             "quote": "Philanthropy Ministry\n\nThis ministry focuses on giving back to the community. From supporting the less fortunate to organizing charitable events",
             "path": "/ministries",
-            "read": "2026-11-02",
-            "basis": "stated"
-          },
-          {
-            "quote": "serving one another and reaching out to those in need with compassion and grace",
-            "path": "/be-part-of-our-community",
             "read": "2026-11-02",
             "basis": "stated"
           },
@@ -273,10 +258,6 @@
       "foodAssistance": {
         "value": [
           {
-            "name": "Coat Drive",
-            "kind": "clothing"
-          },
-          {
             "name": "Community Outreach",
             "kind": "food_pantry"
           },
@@ -285,18 +266,24 @@
             "kind": "food_pantry"
           },
           {
+            "name": "Rental Assistance",
+            "kind": "utility_rent_help"
+          },
+          {
+            "name": "SNAP Assistance",
+            "kind": "financial_assistance"
+          },
+          {
             "name": "Soup Kitchen",
             "kind": "community_meal"
+          },
+          {
+            "name": "TANF Assistance",
+            "kind": "financial_assistance"
           }
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "Our Coat Drive collects and distributes coats, jackets, and winter accessories to those in need",
-            "path": "/community-service",
-            "read": "2026-11-02",
-            "basis": "stated"
-          },
           {
             "quote": "Community Outreach\n\nReaching out with love through food drives",
             "path": "/ministries",
@@ -310,7 +297,25 @@
             "basis": "stated"
           },
           {
+            "quote": "the One Shot Deal program provides one-time financial assistance to prevent eviction and ensure housing stability",
+            "path": "/community-service",
+            "read": "2026-11-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "We help individuals and families with low incomes access the Supplemental Nutrition Assistance Program (SNAP",
+            "path": "/community-service",
+            "read": "2026-11-02",
+            "basis": "stated"
+          },
+          {
             "quote": "Our Soup Kitchen serves freshly prepared meals to those in need",
+            "path": "/community-service",
+            "read": "2026-11-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Temporary Aid to Needy Families (TANF) program offers cash assistance to families with children facing financial hardships",
             "path": "/community-service",
             "read": "2026-11-02",
             "basis": "stated"
@@ -347,7 +352,7 @@
       },
       "statementOfFaith": {
         "value": {
-          "summary": "The church believes in the authority of the Bible as the inspired Word of God, one God in three persons (Father, Son, and Holy Spirit), and that Jesus Christ is Lord and Savior. They believe in the empowerment of the Holy Spirit, the importance of prayer, and the mission to spread the Gospel and make disciples.",
+          "summary": "The church believes in the authority of the Bible as the inspired Word of God, one God in three persons (Father, Son, and Holy Spirit), and that Jesus Christ is Lord and Savior who died for sins and rose again. They believe in the empowerment of the Holy Spirit and the necessity of prayer and spreading the Gospel.",
           "path": "Our Core Beliefs"
         },
         "badge": "alpha",
@@ -388,12 +393,19 @@
     "sacraments": {
       "ritesOffered": {
         "value": [
-          "baptism"
+          "baptism",
+          "child_dedication"
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "get baptized, host a baby dedication",
+            "quote": "Enter here if you’re looking to take our Next Steps course, get baptized, host a baby dedication",
+            "path": "/about-us",
+            "read": "2026-11-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Enter here if you’re looking to take our Next Steps course, get baptized, host a baby dedication",
             "path": "/about-us",
             "read": "2026-11-02",
             "basis": "stated"
@@ -423,12 +435,12 @@
             "Psychology",
             "Master of Divinity (M.Div)"
           ],
-          "summary": "Pastor Matos brings over a decade of pastoral and community service experience and has a deep understanding of both spiritual and emotional well-being."
+          "summary": "Pastor David Matos has over a decade of pastoral and community service experience and holds degrees in Psychology and a Master of Divinity."
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Pastor Matos brings a deep understanding of both spiritual and emotional well-being, offering guidance and support to individuals and families",
+            "quote": "Under the leadership of Pastor David Matos, who has pastoral experience and holds degrees in Psychology and a Master of Divinity (M.Div",
             "path": "/about-us",
             "read": "2026-11-02",
             "basis": "stated"
@@ -530,12 +542,6 @@
         },
         "badge": "published",
         "evidence": [
-          {
-            "quote": "To give online, click on the link below",
-            "path": "/",
-            "read": "2026-11-02",
-            "basis": "stated"
-          },
           {
             "quote": "Give Online\n\nGiving online is safe and easy. To give online, click on the link below",
             "path": "/give",

@@ -27,11 +27,110 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "17:15",
+            "kind": "other",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "17:15",
+            "kind": "other",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "17:15",
+            "kind": "other",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "16:30",
+            "kind": "vigil_mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "18:00",
+            "kind": "vigil_mass",
+            "language": "es",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday/Domingo - 10:30 AM",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Tuesday-Friday - 5:15 PM",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Tuesday-Friday - 5:15 PM",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Tuesday-Friday - 5:15 PM",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday Vigil - 4:30 PM",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday Vigil - Spanish - 6:00 PM",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Catholic",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Sacred Heart Catholic Church",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +142,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +166,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +209,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -147,12 +246,12 @@
       "ritesOffered": {
         "value": [
           "baptism",
-          "confirmation",
           "communion",
+          "confirmation",
           "reconciliation",
           "anointing_of_sick",
-          "holy_orders",
-          "marriage"
+          "marriage",
+          "holy_orders"
         ],
         "badge": "beta",
         "evidence": [
@@ -166,7 +265,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,7 +277,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
@@ -187,9 +286,45 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "saturday"
+            ],
+            "time": "15:00",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sacrament of Reconciliation/Reconciliacion (Confession): Saturday/Sabado 3:00-4:00 PM",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Jeremy Leatherby",
+          "title": "Pastor",
+          "role": "priest"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Fr. Jeremy Leatherby\n\nPastor",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "hierarchical"
@@ -208,13 +343,51 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Sacred Heart Catholic Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Sacred Heart Catholic Church",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Sacred Heart Catholic Church was established in 1883.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Est. 1883",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1883,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Est. 1883",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
           }
         ]
       }

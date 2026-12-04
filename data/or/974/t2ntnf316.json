@@ -31,13 +31,51 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "ministries": {
+      "prayer": {
+        "value": {
+          "requestPath": "Contact [name]",
+          "groups": [
+            {
+              "name": "prayer network"
+            }
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Led by [name], the prayer network covers our pastors, churches in ministries in prayer",
+            "path": "/ministries",
+            "read": "2026-08-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "retreat",
+            "name": "Equipping Retreat"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "attend the annual Equipping Retreat",
+            "path": "/ministries/credentialed-womens-network",
+            "read": "2026-08-22",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "pentecostal_charismatic"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Open Bible Churches is rooted in the authority of Scripture and historic Christian faith with a distinctly Pentecostal understanding of the present work and ministry of the Holy Spirit.",
@@ -47,9 +85,24 @@
           }
         ]
       },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in the inspired and infallible Word of God, the Trinity (Father, Son, and Holy Spirit), the deity and resurrection of Jesus Christ, and salvation by God's grace through repentance and faith. They believe in the present ministry of the Holy Spirit and the resurrection of both the saved and the lost.",
+          "path": "/about-us/our-core-beliefs"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe the Bible to be the inspired, the only infallible authoritative Word of God",
+            "path": "/about-us/our-core-beliefs",
+            "read": "2026-08-22",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "infallible",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We believe the Bible is the inspired Word of God and the only infallible guide and rule of our faith and practice.",
@@ -59,10 +112,28 @@
           }
         ]
       },
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe that there is one God eternally revealed to the world in the Father, Son and Holy Spirit",
+            "path": "/about-us/our-core-beliefs",
+            "read": "2026-08-22",
+            "basis": "stated"
+          }
+        ]
+      },
       "salvation": {
         "value": "grace_through_faith",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "salvation is by God's grace alone; is received through sincere godly repentance, and a wholehearted acceptance of Jesus Christ",
+            "path": "/about-us/our-core-beliefs",
+            "read": "2026-08-22",
+            "basis": "stated"
+          },
           {
             "quote": "salvation is by God's grace alone. It is received by faith with repentance and acceptance of Jesus Christ as personal Savior.",
             "path": "https://www.openbible.org/about/who-we-are",
@@ -89,7 +160,7 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We believe water baptism by immersion in the name of the Father, Son, and Holy Spirit is an outward sign of an inward work and is commanded by God following conversion.",
@@ -125,13 +196,68 @@
       },
       "communionAccess": {
         "value": "believers",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We celebrate an open communion for all believers regardless of church affiliation.",
             "path": "https://www.openbible.org/about/who-we-are",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "staff": {
+        "value": [
+          {
+            "role": "youth"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Contact director [name]",
+            "path": "/ministries",
+            "read": "2026-08-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] leads this team",
+            "path": "/ministries",
+            "read": "2026-08-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "Led by [name], the prayer network",
+            "path": "/ministries",
+            "read": "2026-08-22",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "affiliations": {
+        "value": [
+          {
+            "kind": "network",
+            "name": "Open Bible"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "For a detailed Open Bible statement of faith",
+            "path": "/about-us/our-core-beliefs",
+            "read": "2026-08-22",
+            "basis": "stated"
           }
         ]
       }

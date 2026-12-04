@@ -27,21 +27,47 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
           {
             "day": "sunday",
+            "time": "08:45",
+            "kind": "other",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "divine_service",
+            "name": "Orthros (Matins)",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
             "time": "10:00",
             "kind": "divine_liturgy",
-            "name": "Divine Liturgy",
             "language": "en",
             "seasonal": false
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Sundays: Orthros (Matins): 8:45 AM",
+            "path": "/",
+            "read": "2026-09-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sundays: Orthros (Matins): 9:00 AM",
+            "path": "/about/schedule",
+            "read": "2026-09-07",
+            "basis": "stated"
+          },
           {
             "quote": "Divine Liturgy: 10:00 AM",
             "path": "/",
@@ -143,44 +169,59 @@
             "basis": "stated"
           }
         ]
-      }
-    },
-    "ministries": {
-      "smallGroups": {
-        "value": [
-          {
-            "name": "bible studies",
-            "kind": "bible_study"
-          },
-          {
-            "name": "prayer groups",
-            "kind": "prayer"
-          }
-        ],
-        "badge": "beta",
+      },
+      "school": {
+        "value": {
+          "name": "St. Katherine Greek Language School",
+          "grades": [
+            "elementary"
+          ]
+        },
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "hosting prayer groups, bible studies",
-            "path": "/ministries/rr",
+            "quote": "Psaria: for children age 5-7",
+            "path": "/organizations/greekschool",
             "read": "2026-09-07",
             "basis": "stated"
           },
           {
-            "quote": "hosting prayer groups",
-            "path": "/ministries/rr",
+            "quote": "Classes for students age 8+ to Upper Lever classes",
+            "path": "/organizations/greekschool",
             "read": "2026-09-07",
             "basis": "stated"
           }
         ]
-      },
+      }
+    },
+    "ministries": {
       "adultEducation": {
         "value": [
+          {
+            "name": "Byzantine Music School",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "class"
+          },
           {
             "kind": "bible_study"
           }
         ],
         "badge": "alpha",
         "evidence": [
+          {
+            "quote": "Weekly on Thursdays from 6:30pm - 8:00pm",
+            "path": "/ministries/bms",
+            "read": "2026-09-07",
+            "basis": "stated"
+          },
           {
             "quote": "6:30 pmBible Study",
             "path": "/",
@@ -214,17 +255,28 @@
           }
         ]
       },
-      "youngAdults": {
+      "recurringEvents": {
         "value": [
           {
-            "name": "Young Adult League (YAL)"
+            "kind": "community",
+            "name": "Adult Basketball"
+          },
+          {
+            "kind": "festival",
+            "name": "South Bay Greek Festival"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Young Adult League (YAL",
-            "path": "/ministries/rr",
+            "quote": "6 pmAdult Basketball",
+            "path": "/",
+            "read": "2026-09-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "We look forward to welcoming you back next year. Please check back in the spring for information about the 2027 South Bay Greek Festival",
+            "path": "/news/sbgreekfest",
             "read": "2026-09-07",
             "basis": "stated"
           }
@@ -237,11 +289,6 @@
           {
             "kind": "other",
             "name": "missionary outreach"
-          },
-          {
-            "kind": "service_projects",
-            "name": "Philoptochos",
-            "partner": "Greek Orthodox Church in America"
           }
         ],
         "badge": "beta",
@@ -249,40 +296,6 @@
           {
             "quote": "We offer the sacraments of the Greek Orthodox Church, religious education, philanthropy and missionary outreach in service to our community",
             "path": "/",
-            "read": "2026-09-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "Philoptochos is the philanthropic organization of the Greek Orthodox Church in America. Here at Saint Katherine, we are an integral part of our parish",
-            "path": "/ministries/philoptochos",
-            "read": "2026-09-07",
-            "basis": "stated"
-          }
-        ]
-      },
-      "missions": {
-        "value": [
-          {
-            "kind": "partner_organization",
-            "name": "organizations that are involved in comprehensively supporting young women who have been trafficked"
-          },
-          {
-            "kind": "partner_organization",
-            "name": "Philoptochos",
-            "place": "locally, nationally and globally"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "raise funds for organizations that are involved in comprehensively supporting young women who have been trafficked",
-            "path": "/ministries/rr",
-            "read": "2026-09-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "we participate in philanthropic projects locally, nationally and globally",
-            "path": "/ministries/philoptochos",
             "read": "2026-09-07",
             "basis": "stated"
           }
@@ -327,20 +340,8 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "The art and design of the church not only create a distinctive atmosphere of worship, but also they reflect and embody many of the fundamental insights of Orthodoxy",
-            "path": "/our-faith/house_of_god",
-            "read": "2026-09-07",
-            "basis": "stated"
-          },
-          {
             "quote": "Orthodoxy believes that the supreme treasure which God wishes to share with us is His own life",
             "path": "/our-faith/spirituality",
-            "read": "2026-09-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "The life of the Orthodox Church perpetuates and fulfills the ministry of Jesus Christ",
-            "path": "/our-faith/the_church",
             "read": "2026-09-07",
             "basis": "stated"
           },
@@ -354,7 +355,7 @@
       },
       "statementOfFaith": {
         "value": {
-          "summary": "The church centers its faith on the Holy Eucharist as the principal celebration and means of participating in the life of the Holy Trinity. It emphasizes the presence of Christ in the lives of His people and the sanctity of all creation.",
+          "summary": "The church centers its life on the Holy Eucharist as the principal celebration and means of participating in the life of the Holy Trinity. It believes that all of life is important and that God is present in all things, including the created world and the sacraments.",
           "path": "/our-faith/special_services"
         },
         "badge": "alpha",
@@ -448,44 +449,18 @@
       "ritesOffered": {
         "value": [
           "baptism",
-          "communion",
-          "marriage",
-          "funeral"
+          "communion"
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "when the bread and wine - \"the first fruits of creation\" - are offered in the Eucharist",
-            "path": "/our-faith/house_of_god",
-            "read": "2026-09-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "We acquire the Holy Spirit through our celebration of the Eucharist and the reception of Holy Communion",
+            "quote": "theosis is a movement of love toward God which begins for each Christian with the rites of Baptism",
             "path": "/our-faith/spirituality",
             "read": "2026-09-07",
             "basis": "stated"
           },
           {
-            "quote": "Today, the beginning of the Baptismal service … begins in the narthex",
-            "path": "/our-faith/house_of_god",
-            "read": "2026-09-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "in some parishes, the Marriage service, begins in the narthex",
-            "path": "/our-faith/house_of_god",
-            "read": "2026-09-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "At the center of the life of the Church is the Holy Eucharist",
-            "path": "/our-faith/special_services",
-            "read": "2026-09-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "theosis is a movement of love toward God which begins for each Christian with the rites of Baptism",
+            "quote": "We acquire the Holy Spirit through our celebration of the Eucharist and the reception of Holy Communion",
             "path": "/our-faith/spirituality",
             "read": "2026-09-07",
             "basis": "stated"
@@ -625,21 +600,6 @@
           {
             "quote": "[name] - Corresponding Secretary",
             "path": "/ministries/philoptochos",
-            "read": "2026-09-07",
-            "basis": "stated"
-          }
-        ]
-      },
-      "polity": {
-        "value": {
-          "polity": "episcopal",
-          "bodies": []
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "the parish is not an isolated entity but is part of a diocese which the bishop heads",
-            "path": "/our-faith/house_of_god",
             "read": "2026-09-07",
             "basis": "stated"
           }

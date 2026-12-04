@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -66,7 +66,7 @@
           {
             "day": "saturday",
             "time": "17:30",
-            "kind": "vigil_mass",
+            "kind": "mass",
             "language": "en",
             "seasonal": false
           }
@@ -121,7 +121,8 @@
               "friday"
             ],
             "time": "09:00",
-            "frequency": "weekly"
+            "frequency": "weekly",
+            "note": "The office is open from 9:00 am to 2:00 pm."
           }
         ],
         "badge": "published",
@@ -192,24 +193,54 @@
         ]
       }
     },
-    "ministries": {
-      "smallGroups": {
+    "family": {
+      "children": {
         "value": [
           {
-            "name": "Virtual Book Study Group: Brother Cadfael Mystery Series",
-            "kind": "online"
+            "name": "Children's Chapel",
+            "ages": {
+              "min": "kindergarten",
+              "max": "6th Grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ]
           }
         ],
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "Virtual Book Study Group:\nBrother Cadfael Mystery Series",
-            "path": "/ministries",
+            "quote": "Children’s Chapel (K – 6th Grade)\n\n9:30am | Chapel",
+            "path": "/children",
             "read": "2026-03-12",
             "basis": "stated"
           }
         ]
       },
+      "safeguarding": {
+        "value": {
+          "program": "safeguarding_gods_children",
+          "backgroundChecks": true,
+          "secureCheckIn": false
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "All KidMin staff and volunteers must undergo a background check and complete the Safeguarding God’s Children training",
+            "path": "/children",
+            "read": "2026-03-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
       "specialNeeds": {
         "value": [
           {
@@ -272,23 +303,47 @@
           }
         ]
       },
-      "volunteer": {
+      "musicArts": {
         "value": [
-          "hospitality",
-          "kids",
-          "liturgical"
+          {
+            "name": "Renaissance Institute of Music",
+            "kind": "orchestra"
+          }
         ],
-        "badge": "published",
+        "badge": "beta",
         "evidence": [
           {
-            "quote": "Hospitality Guild",
+            "quote": "Renaissance Institute of Music, a non-profit youth orchestra",
+            "path": "/staff",
+            "read": "2026-03-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "other",
+            "name": "Community Resource Booklet"
+          },
+          {
+            "kind": "service_projects",
+            "name": "Foreign & Domestic Missions"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Community Resource Booklet",
             "path": "/ministries",
             "read": "2026-03-12",
             "basis": "stated"
           },
           {
-            "quote": "The Children’s Ministry team consists of volunteers and paid staff",
-            "path": "/children",
+            "quote": "Foreign & Domestic Missions",
+            "path": "/ministries",
             "read": "2026-03-12",
             "basis": "stated"
           }
@@ -360,7 +415,8 @@
         "value": [
           "baptism",
           "communion",
-          "confirmation"
+          "confirmation",
+          "anointing_of_sick"
         ],
         "badge": "beta",
         "evidence": [
@@ -375,18 +431,6 @@
             "path": "https://www.episcopalchurch.org/who-we-are/what-we-believe/",
             "read": "2026-10-28",
             "basis": "denomination_default"
-          }
-        ]
-      },
-      "communionFrequency": {
-        "value": "daily_and_weekly",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Mass is celebrated at 9:30am on Sundays … Daily Mass: Wed-Fri 12:00pm",
-            "path": "/about",
-            "read": "2026-03-12",
-            "basis": "stated"
           }
         ]
       },
@@ -433,12 +477,12 @@
             "Wheaton College",
             "Nashotah House Theological Seminary"
           ],
-          "summary": "Inducted as rector in 2013; graduate of Wheaton College and Nashotah House Theological Seminary."
+          "summary": "Inducted as rector in 2013. Graduate of Wheaton College and Nashotah House Theological Seminary."
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "He was inducted as rector on The Feast of the Holy Cross, 2013. Fr. Doran is a 1996 graduate of Wheaton College. He graduated cum laude with a Master of Divinity from Nashotah House Theological Seminary",
+            "quote": "He was inducted as rector on The Feast of the Holy Cross, 2013. Fr. Doran is a 1996 graduate of Wheaton College. He graduated … from Nashotah House Theological Seminary",
             "path": "/staff",
             "read": "2026-03-12",
             "basis": "stated"
@@ -448,11 +492,11 @@
       "clergy": {
         "value": [
           {
-            "title": "The Rev.",
+            "title": "Priest Not-In-Charge, Emeritus",
             "role": "priest"
           },
           {
-            "title": "The Rev.",
+            "title": "Deacon",
             "role": "deacon"
           }
         ],
@@ -475,27 +519,19 @@
       "staff": {
         "value": [
           {
+            "title": "Children’s Minister",
             "role": "children"
           },
           {
+            "title": "Organist/Choirmaster",
             "role": "organist_pianist"
           },
           {
+            "title": "Parish Administrator",
             "role": "administration"
           },
           {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
+            "title": "Registrar, Archivist",
             "role": "other"
           }
         ],
@@ -524,30 +560,6 @@
             "path": "/staff",
             "read": "2026-03-12",
             "basis": "stated"
-          },
-          {
-            "quote": "[name] (Senior Warden",
-            "path": "/staff",
-            "read": "2026-03-12",
-            "basis": "stated"
-          },
-          {
-            "quote": "Junior Warden – [name]",
-            "path": "/staff",
-            "read": "2026-03-12",
-            "basis": "stated"
-          },
-          {
-            "quote": "Treasurer – [name]",
-            "path": "/staff",
-            "read": "2026-03-12",
-            "basis": "stated"
-          },
-          {
-            "quote": "Legal Advisor – [name]",
-            "path": "/staff",
-            "read": "2026-03-12",
-            "basis": "stated"
           }
         ]
       },
@@ -564,21 +576,24 @@
             "basis": "stated"
           }
         ]
-      }
-    },
-    "about": {
-      "name": {
-        "value": "St. Michael’s by-the-Sea",
-        "badge": "published",
+      },
+      "womenInLeadership": {
+        "value": {
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "St. Michael’s by-the-Sea is an Episcopal Church",
-            "path": "/about",
+            "quote": "The Rev. Kim Stephens-Doll\n\nDeacon",
+            "path": "/staff",
             "read": "2026-03-12",
             "basis": "stated"
           }
         ]
-      },
+      }
+    },
+    "about": {
       "mission": {
         "value": "It is a beacon of God’s Truth and Love, perched on the edge of the map to illumine the pilgrim’s path with the true light that has come into the world, Our Lord Jesus Christ.",
         "badge": "alpha",
@@ -691,10 +706,11 @@
     "online": {
       "onlineGiving": {
         "value": {
-          "platform": "venmo",
+          "platform": "other",
           "methods": [
             "online"
-          ]
+          ],
+          "path": "https://stmichaelsbythesea.org/give"
         },
         "badge": "published",
         "evidence": [

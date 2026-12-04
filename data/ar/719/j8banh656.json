@@ -27,12 +27,180 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:30",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "12:00",
+            "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "10:00 A.M. - Morning Worship",
+            "path": "/worship-and-events",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday:\n\n   6:30 P.M. - In Person Bible Study",
+            "path": "/worship-and-events",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "World Mission Department meets every Saturday at 12:00 noon for In Person Prayer and Bible Study",
+            "path": "/worship-and-events",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Wednesday:\n\n   6:30 P.M. - In Person Bible Study",
+            "path": "/worship-and-events",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Adult Bible Study",
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Adult Bible Study",
+            "path": "/ministries",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "name": "Living Waters Choir",
+            "kind": "choir"
+          },
+          {
+            "name": "Music Department",
+            "kind": "band"
+          },
+          {
+            "name": "Praise Dance Team",
+            "kind": "dance"
+          },
+          {
+            "name": "Youth Choir",
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Hear the sounds of the anointed Living Waters Choir",
+            "path": "/ministries",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "As anointed singers and musicians, we endeavor to create a united sound",
+            "path": "/churchdepartments",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Learn how to express your love of God in dance by joining the Dance Ministry",
+            "path": "/ministries",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Youth Choir lets us know that even the youth can sing for Jesus",
+            "path": "/ministries",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "volunteer": {
+        "value": [
+          "hospitality",
+          "music"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Music Department",
+            "path": "/churchdepartments",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "World Mission Meeting"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "World Mission Department meets every Saturday at 12:00 noon",
+            "path": "/worship-and-events",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "infallible",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe the Bible to be the inspired and only infallible written Word of God",
+            "path": "/church-statements",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
           {
             "quote": "We believe the Bible to be the inspired and only infallible written Word of God.",
             "path": "https://www.cogic.org/about-us/statement-of-faith/",
@@ -43,13 +211,31 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe that there is One God, eternally existent in three persons; God the Father, God the Son, and God the Holy Spirit",
+            "path": "/church-statements",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
           {
             "quote": "We believe that there is only One God, eternally existent in three persons: God the Father, God the Son and, God the Holy Spirit.",
             "path": "https://www.cogic.org/about-us/statement-of-faith/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "faith_and_baptism",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "the only means of being cleansed from sin, is through repentance, faith in the precious Blood of Jesus Christ and being baptized in water",
+            "path": "/church-statements",
+            "read": "2026-10-31",
+            "basis": "stated"
           }
         ]
       },
@@ -62,6 +248,128 @@
             "path": "https://www.cogic.org/about-us/statement-of-faith/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "sacraments": {
+      "ritesOffered": {
+        "value": [
+          "baptism"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "being baptized in water",
+            "path": "/church-statements",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "David L. Withers",
+          "title": "Pastor",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor: Dr. David L. Withers",
+            "path": "/our-pastor",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 1984,
+          "summary": "He has served as the pastor since 1984, leading the church through spiritual and physical progress."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "He has served faithfully and accomplished many things as our pastor since 1984",
+            "path": "/history",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Deacon Board Chairman",
+            "role": "deacon"
+          },
+          {
+            "title": "Minister of Music",
+            "role": "worship_music"
+          },
+          {
+            "title": "First Impression Greeters Ministry",
+            "role": "volunteer_leader"
+          },
+          {
+            "title": "Mother Board President",
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nDeacon Board Chairman",
+            "path": "/churchdepartments",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nMinister of Music",
+            "path": "/churchdepartments",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nFirst Impression Greeters Ministry",
+            "path": "/churchdepartments",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nMother Board President",
+            "path": "/churchdepartments",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Living Waters Church of God in Christ",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "He has served as pastor of Living Waters Church of God in Christ in Hot Springs, Arkansas",
+            "path": "/our-pastor",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Living Waters is a Church where everyone is welcome. We strive to be a lamp light in the community.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Living Waters is a Church where everyone is welcome. We strive to be a lamp light in the community",
+            "path": "/pastors-desk",
+            "read": "2026-10-31",
+            "basis": "stated"
           }
         ]
       }
