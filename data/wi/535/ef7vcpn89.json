@@ -4,7 +4,7 @@
   "name": "Grace Lutheran Church",
   "displayName": "Grace Lutheran Church",
   "address": {
-    "street": "1105 N Bequette St",
+    "street": "1105 N Bequette Street",
     "city": "Dodgeville",
     "state": "WI",
     "zip": "53533"
@@ -31,11 +31,224 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:30",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "9:00am Sunday Morning Worship",
+            "path": "/worship-schedule",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "6:30pm Wednesday Evening Service",
+            "path": "/worship-schedule",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "overflow area of our sanctuary",
+            "path": "/children-and-worship",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Each Sunday during the Scripture reading and sermon part of worship, Toddlers and a caring adult are invited to the Nursery room",
+            "path": "/kids-and-youth",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Wiggles",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Each Sunday during the Scripture reading and sermon part of worship, Sunday School children are invited to the Grace Center room",
+            "path": "/kids-and-youth",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "Each Sunday during the Scripture reading and sermon part of worship, Toddlers and a caring adult are invited to the Nursery room",
+            "path": "/kids-and-youth",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "marriageFamily": {
+        "value": [
+          {
+            "name": "CYF Ministry",
+            "ages": {
+              "min": "birth",
+              "max": "8th grade"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "As CYF Ministry Director, [name] focuses on Christian education programs for children from birth through 8th grade, including confirmation, and nurtures a community of friendship and mutual support for Grace families",
+            "path": "/team-4",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "care": {
+        "value": [
+          {
+            "name": "Pastoral Care"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "He also visits the sick, prays with people",
+            "path": "/team-4",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "notify the office"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "If you have any prayer concerns or would like to remove someone from the list, please notify the office",
+            "path": "/in-our-prayers",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "name": "Grace Choir",
+            "kind": "choir"
+          },
+          {
+            "name": "Spirit Choir",
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We have the Grace Choir that sings September-May at our 9:00 service",
+            "path": "/team-4",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "and the Spirit Choir that sings during our summer worship",
+            "path": "/team-4",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mediaTech": {
+        "value": [
+          {
+            "name": "Worship Media"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "[name]’s duties as Worship Media Coordinator include preparing and managing visual media for worship services",
+            "path": "/team-4",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We're glad to be a congregation of the Evangelical Lutheran Church in America (ELCA",
+            "path": "/copy-of-who-we-are",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christians know God as the Holy Trinity: Father, Son and Holy Spirit.",
@@ -59,14 +272,16 @@
       },
       "creeds": {
         "value": [
-          "apostles_creed",
-          "nicene_creed",
-          "athanasian_creed",
-          "book_of_concord",
-          "augsburg_confession"
+          "nicene_creed"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "As we confess in the Nicene Creed, we believe in one holy catholic and apostolic church",
+            "path": "/copy-of-who-we-are",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
           {
             "quote": "The Book of Concord gathers the ecumenical creeds and Lutheran confessions, including the Augsburg Confession and Small and Large Catechisms. The ELCA affirms these teachings in its constitution",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/theology",
@@ -76,18 +291,251 @@
         ]
       }
     },
+    "sacraments": {
+      "baptismSubjects": {
+        "value": "infants_and_believers",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The faith and forgiveness that comes in that relationship are free gifts of God for people of all ages whether infants, older children or adults",
+            "path": "/about-baptism",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "ritesOffered": {
+        "value": [
+          "baptism"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "About Baptism at Grace",
+            "path": "/about-baptism",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "leadership": {
-      "womenInLeadership": {
+      "leadPastor": {
         "value": {
-          "stance": "all_offices_open"
+          "name": "Mark Williamson",
+          "role": "lead_pastor"
         },
         "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Mark Williamson\n\nPastor",
+            "path": "/pastor-s-welcome",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "Pastor Mark has served as Grace's lead pastor since 2015",
+            "path": "/team-4",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2015,
+          "summary": "His primary charges at Grace are preaching and teaching the holy Scriptures, and stewarding the mysteries we call baptism and holy communion."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Mark has served as Grace's lead pastor since 2015",
+            "path": "/team-4",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "children"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "business_finance"
+          },
+          {
+            "role": "communications"
+          },
+          {
+            "role": "facilities"
+          },
+          {
+            "role": "preschool_director"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Office Administrator / Director of Children, Youth, and Family Ministries\n\n[name]",
+            "path": "/team-4",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "Director of Music Ministries\n\n[name]",
+            "path": "/team-4",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "Choir Director\n\n[name]",
+            "path": "/team-4",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "Associate Organist\n\n[name]",
+            "path": "/team-4",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] also works part time as the Financial Secretary for both the church and preschool",
+            "path": "/team-4",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship Media Coordinator\n\n[name]",
+            "path": "/team-4",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "Custodian\n\n[name]",
+            "path": "/team-4",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] is currently the Director and Lead Teacher of the preschool",
+            "path": "/team-4",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "stance": "all_offices_open",
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The first female presiding bishop of the ELCA, Eaton was reelected to a second six-year term in 2019.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/elca-lutherans",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          },
+          {
+            "quote": "I am a Master of Divinity student at Wartburg Theological Seminary in Dubuque, IA.  I sensed an call to the ministry many years ago",
+            "path": "/team-4",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Grace Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Grace Lutheran Church exists for the purpose of filling Dodgeville",
+            "path": "/pastor-s-welcome",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Grace Lutheran Church exists for the purpose of filling Dodgeville and this whole corner of the Driftless region with disciples of Jesus.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Grace Lutheran Church exists for the purpose of filling Dodgeville and this whole corner of the Driftless region with disciples of Jesus",
+            "path": "/pastor-s-welcome",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The congregation has a rich and distinctive heritage as Lutherans and continues to live out of its origins as a reforming movement within the Roman Catholic Church.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "While we have a rich and distinctive heritage as Lutherans … We also continue to live out of our origins as a reforming movement within the Roman Catholic Church",
+            "path": "/who-we-are",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Evangelical Lutheran Church in America"
+          },
+          {
+            "kind": "fellowship",
+            "name": "Lutheran World Federation"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We're glad to be a congregation of the Evangelical Lutheran Church in America (ELCA",
+            "path": "/copy-of-who-we-are",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "Grace is also connected to Lutheran Christians around the world through the Lutheran World Federation",
+            "path": "/copy-of-who-we-are",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "membershipProcess": {
+        "value": {
+          "steps": [
+            "class"
+          ],
+          "className": "Inquiry Class"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Those considering membership at Grace are invited to a class with Pastor Mark",
+            "path": "/how-to-join",
+            "read": "2026-06-25",
+            "basis": "stated"
           }
         ]
       }

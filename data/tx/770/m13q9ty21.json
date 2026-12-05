@@ -4,7 +4,7 @@
   "name": "Northwoods Presbyterian Church",
   "displayName": "Northwoods Presbyterian Church",
   "address": {
-    "street": "3320 Cypress Creek Pkwy",
+    "street": "3320 Cypress Creek Parkway",
     "city": "Houston",
     "state": "TX",
     "zip": "77068"
@@ -31,16 +31,192 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "creeds": {
+    "version": "1.2",
+    "visit": {
+      "musicStyle": {
         "value": [
-          "book_of_confessions",
-          "nicene_creed",
-          "apostles_creed",
-          "westminster_standards"
+          "choir",
+          "contemporary_band",
+          "a_cappella",
+          "handbells"
         ],
         "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Sanctuary Choir (high school through adult) rehearses on Wednesdays",
+            "path": "/music",
+            "read": "2026-12-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Contemporary Worship Band leads the congregation in contemporary songs of praise",
+            "path": "/music",
+            "read": "2026-12-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "Much of the music is sung a cappella",
+            "path": "/music",
+            "read": "2026-12-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Handbell Choir (high school through adult) plays from time to time in worship throughout the year",
+            "path": "/music",
+            "read": "2026-12-03",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Children's Ministry"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "[name] – Interim Children’s Director",
+            "path": "/about",
+            "read": "2026-12-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Youth Ministries"
+          },
+          {
+            "name": "Youth Ministry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Youth Ministries",
+            "path": "/ministries",
+            "read": "2026-12-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] – Director of Youth Ministry",
+            "path": "/about",
+            "read": "2026-12-03",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "musicArts": {
+        "value": [
+          {
+            "name": "Contemporary Worship Band",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "08:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "band"
+          },
+          {
+            "name": "Sanctuary Choir",
+            "ages": {
+              "min": "high school",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "choir"
+          },
+          {
+            "name": "Sanctuary Ensemble",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The band rehearses Sundays at 8:00 a.m",
+            "path": "/music",
+            "read": "2026-12-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Sanctuary Choir (high school through adult) rehearses on Wednesdays at 7:00 p.m",
+            "path": "/music",
+            "read": "2026-12-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "Consisting of five to eight auditioned adult singers, the Sanctuary Ensemble is a chamber vocal ensemble",
+            "path": "/music",
+            "read": "2026-12-03",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "service_projects",
+            "name": "Missions Ministry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Northwoods Missions Ministry has many opportunities to serve around our community as well as globally",
+            "path": "/ministries",
+            "read": "2026-12-03",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Northwoods Presbyterian Church is Certified as a PC (USA) Earth Care Congregation",
+            "path": "/about",
+            "read": "2026-12-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "apostles_creed",
+          "nicene_creed",
+          "westminster_standards",
+          "book_of_confessions"
+        ],
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Confessions contains the Nicene Creed, the Apostles’ Creed, the Scots Confession, the Heidelberg Catechism, the Second Helvetic Confession, the Westminster Confession of Faith, the Shorter Catechism, the Larger Catechism",
@@ -54,11 +230,11 @@
     "sacraments": {
       "baptismMode": {
         "value": [
-          "sprinkling",
+          "immersion",
           "pouring",
-          "immersion"
+          "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The water used for Baptism should be from a local source, and may be applied with the hand, by pouring, or through immersion.",
@@ -82,7 +258,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "All who come to the table are offered the bread and cup, regardless of their age or understanding.",
@@ -94,7 +270,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lord’s Supper shall be celebrated as a regular part of the Service for the Lord’s Day, preceded by the proclamation of the Word, in the gathering of the people of God.",
@@ -106,20 +282,112 @@
       }
     },
     "leadership": {
-      "polity": {
+      "leadPastor": {
         "value": {
-          "polity": "presbyterian",
-          "bodies": [
-            "session"
-          ]
+          "name": "Paul Nazarian",
+          "role": "lead_pastor"
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "These councils are called the session, the presbytery, the synod, and the General Assembly.",
-            "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "The Rev. Dr. Paul Nazarian – Senior Pastor",
+            "path": "/about",
+            "read": "2026-12-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "Parish Associate",
+            "role": "associate_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Rev. [name] – Parish Associate",
+            "path": "/about",
+            "read": "2026-12-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Director of Youth Ministry",
+            "role": "youth"
+          },
+          {
+            "title": "Interim Children’s Director",
+            "role": "children"
+          },
+          {
+            "title": "Organist",
+            "role": "organist_pianist"
+          },
+          {
+            "title": "Executive Assistant",
+            "role": "administration"
+          },
+          {
+            "title": "Business Administrator",
+            "role": "administration"
+          },
+          {
+            "title": "Financial Secretary",
+            "role": "business_finance"
+          },
+          {
+            "title": "Interim Choir Director",
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] – Director of Youth Ministry",
+            "path": "/about",
+            "read": "2026-12-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] – Interim Children’s Director",
+            "path": "/about",
+            "read": "2026-12-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] – Organist",
+            "path": "/about",
+            "read": "2026-12-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] – Executive Assistant",
+            "path": "/about",
+            "read": "2026-12-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] – Business Administrator",
+            "path": "/about",
+            "read": "2026-12-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] – Financial Secretary",
+            "path": "/about",
+            "read": "2026-12-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] – Interim Choir Director",
+            "path": "/about",
+            "read": "2026-12-03",
+            "basis": "stated"
           }
         ]
       },
@@ -127,13 +395,32 @@
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Christ alone rules, calls, teaches, and uses the Church as he wills, exercising his authority by the ministry of women and men for the establishment and extension of God’s new creation.",
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "coreValues": {
+        "value": [
+          "Christ centered community",
+          "joyfully celebrating God’s grace",
+          "creating authentic relationships",
+          "making a meaningful difference in the world"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a Christ centered community, joyfully celebrating God’s grace, creating authentic relationships and making a meaningful difference in the world",
+            "path": "/about",
+            "read": "2026-12-03",
+            "basis": "stated"
           }
         ]
       }

@@ -4,7 +4,7 @@
   "name": "Holy City Church",
   "displayName": "Holy City Church",
   "address": {
-    "street": "1300 Fort Johnson Rd",
+    "street": "1300 Fort Johnson Road",
     "city": "Charleston",
     "state": "SC",
     "zip": "29412"
@@ -31,12 +31,88 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "scriptureView": {
-        "value": "inerrant",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Join Us This Sunday\n\n\n10:30am",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Gospel Community Groups (GCGs)",
+            "kind": "community_group"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Gospel Community Groups (GCGs) are one of the primary means by which our members encourage, exhort, rebuke, correct, and train one another",
+            "path": "/get-involved/groups",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "groups": []
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Given to faithful prayer",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church focuses on glorifying Jesus, the Resurrected Lord, who is the central figure of history and the focal point of all Scripture.",
+          "path": "glorifying_jesus"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Glorifying Jesus\n\nThe Resurrected Lord taught that every part of the Bible is about Him, and that he is the focal point of human history",
+            "path": "/about-us/vision-values",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inerrant",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "all Scripture is authoritative, infallible, and inerrant in its original\nautographs",
+            "path": "/about-us/what-we-believe",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
           {
             "quote": "It has God for its author, salvation for its end, and truth, without any mixture of error, for its matter.",
             "path": "https://bfm.sbc.net/bfm2000/",
@@ -47,8 +123,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "the one God eternally exists in three persons: the\nFather, the Son, and the Holy Spirit",
+            "path": "/about-us/what-we-believe",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
           {
             "quote": "The eternal triune God reveals Himself to us as Father, Son, and Holy Spirit, with distinct personal attributes, but without division of nature, essence, or being.",
             "path": "https://bfm.sbc.net/bfm2000/",
@@ -61,6 +143,12 @@
         "value": "grace_through_faith",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "accepting and resting upon Him alone for justification and\neternal life. It is wrought in the heart by the Holy Spirit",
+            "path": "/about-us/what-we-believe",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
           {
             "quote": "There is no salvation apart from personal faith in Jesus Christ as Lord.",
             "path": "https://bfm.sbc.net/bfm2000/",
@@ -76,6 +164,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "The natural and God-ordained pattern for marriage (heterosexual,\nexclusive, and monogamous), family, gender, and sexuality, therefore, are\ngrounded in the Genesis 1–2 creation account",
+            "path": "/about-us/what-we-believe",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
+          {
             "quote": "churches which act to affirm, approve, or endorse homosexual behavior would be deemed not to be in cooperation with the Convention.",
             "path": "https://www.sbc.net/about/what-we-do/legal-documentation/constitution/",
             "read": "2026-10-28",
@@ -89,8 +183,14 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "wherein he is immersed in water in the name of the Father, and of the Son, and\nof the Holy Spirit",
+            "path": "/about-us/what-we-believe",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
           {
             "quote": "Christian baptism is the immersion of a believer in water in the name of the Father, the Son, and the Holy Spirit.",
             "path": "https://bfm.sbc.net/bfm2000/",
@@ -123,24 +223,9 @@
           }
         ]
       },
-      "ritesOffered": {
-        "value": [
-          "baptism",
-          "communion"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Being a church ordinance, it is prerequisite to the privileges of church membership and to the Lord’s Supper. The Lord’s Supper is a symbolic act of obedience whereby members of the church",
-            "path": "https://bfm.sbc.net/bfm2000/",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Being a church ordinance, it is prerequisite to the privileges of church membership and to the Lord’s Supper.",
@@ -152,17 +237,111 @@
       }
     },
     "leadership": {
+      "staff": {
+        "value": [
+          {
+            "role": "deacon"
+          },
+          {
+            "role": "deacon"
+          },
+          {
+            "role": "deacon"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nDeacon",
+            "path": "/about-us/our-officers",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nDeacon",
+            "path": "/about-us/our-officers",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nDeacon",
+            "path": "/about-us/our-officers",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
-          "polity": "congregational"
+          "polity": "elder_led",
+          "bodies": [
+            "elders",
+            "deacons"
+          ]
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Each congregation operates under the Lordship of Christ through democratic processes.",
-            "path": "https://bfm.sbc.net/bfm2000/",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "The Lord has given two offices to the local church for her good—elders/pastors … and deacons",
+            "path": "/about-us/our-officers",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "We’re pursuing and proclaiming the Holy City in Charleston and to the ends of the earth.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We’re pursuing and proclaiming the Holy City in Charleston and to the ends of the earth",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "We’re pursuing and proclaiming the Holy City in Charleston and to the ends of the earth",
+            "path": "/about-us/vision-values",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Holy City Church fosters a diverse community united in Christ, centered on Scriptural teaching and the Lord's Supper in worship, emulating the early church.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Holy City Church fosters a diverse community united in Christ, centered on Scriptural teaching and the Lord's Supper in worship, emulating the early church",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Glorifying Jesus",
+          "Grounded in the Bible",
+          "Gathering to display Christ",
+          "Given to faithful prayer",
+          "Going and making disciples"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Glorifying Jesus, Grounded in the Bible, Gathering to display Christ, Given to faithful prayer, Going and making disciples",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Holy City Church is committed to be:\n\nGlorifying Jesus … Grounded in the Bible … Gathering to display Christ … Given to faithful prayer … Going and making disciples",
+            "path": "/about-us/vision-values",
+            "read": "2026-08-23",
+            "basis": "stated"
           }
         ]
       }

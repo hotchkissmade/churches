@@ -4,7 +4,7 @@
   "name": "Chula Vista Presbyterian Church",
   "displayName": "Chula Vista Presbyterian Church",
   "address": {
-    "street": "940 Hilltop Dr",
+    "street": "940 Hilltop Drive",
     "city": "Chula Vista",
     "state": "CA",
     "zip": "91911"
@@ -31,16 +31,175 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "creeds": {
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
         "value": [
-          "book_of_confessions",
-          "nicene_creed",
-          "apostles_creed",
-          "westminster_standards"
+          {
+            "day": "sunday",
+            "time": "08:30",
+            "kind": "main_worship",
+            "name": "Praise Worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "name": "Traditional Worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "12:30",
+            "kind": "main_worship",
+            "name": "Adoracion, Spanish",
+            "language": "es",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "14:00",
+            "kind": "bible_study",
+            "name": "Pastors Bible Study Class",
+            "language": "en",
+            "seasonal": false
+          }
         ],
         "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Praise Worship Family Life Center",
+            "path": "/events",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Traditional Worship and song - in Sanctuary",
+            "path": "/events",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Spanish speaking service",
+            "path": "/events",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Pastors Bible Study Class",
+            "path": "/events",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Traditional Worship and song",
+            "path": "/events",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "organ",
+          "choir",
+          "contemporary_band"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Chancel Choir provides choral music for the 10am service",
+            "path": "/music",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are very blessed to have a 28 rank Blackinton tracker pipe organ",
+            "path": "/music",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Albert Lopez leads this contemporary music band",
+            "path": "/music",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "musicArts": {
+        "value": [
+          {
+            "name": "Chancel Choir",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "17:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Chancel Choir provides choral music … People of all ages and abilities are welcome to join this group.  If you are interested, we practice every Thursday evening at 5pm",
+            "path": "/music",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "scriptureView": {
+        "value": "inspired_authoritative",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Scripture is the authentic, inspired word of God. \n\nIt reveals God’s glory and sovereign purpose. Scripture is the authoritative rule of faith and practice",
+            "path": "/what-we-believe",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe in the triune God.\n\nWe believe in the unity of one God there are three Persons of one substance, power, and eternity",
+            "path": "/what-we-believe",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "apostles_creed",
+          "nicene_creed",
+          "westminster_standards",
+          "book_of_confessions"
+        ],
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Confessions contains the Nicene Creed, the Apostles’ Creed, the Scots Confession, the Heidelberg Catechism, the Second Helvetic Confession, the Westminster Confession of Faith, the Shorter Catechism, the Larger Catechism",
@@ -54,11 +213,11 @@
     "sacraments": {
       "baptismMode": {
         "value": [
-          "sprinkling",
+          "immersion",
           "pouring",
-          "immersion"
+          "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The water used for Baptism should be from a local source, and may be applied with the hand, by pouring, or through immersion.",
@@ -80,9 +239,21 @@
           }
         ]
       },
+      "baptismMeaning": {
+        "value": "covenant_sign",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Baptism is a sign of, and a sealing in, God’s covenant of grace",
+            "path": "/what-we-believe",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "All who come to the table are offered the bread and cup, regardless of their age or understanding.",
@@ -94,7 +265,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lord’s Supper shall be celebrated as a regular part of the Service for the Lord’s Day, preceded by the proclamation of the Word, in the gathering of the people of God.",
@@ -127,7 +298,7 @@
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Christ alone rules, calls, teaches, and uses the Church as he wills, exercising his authority by the ministry of women and men for the establishment and extension of God’s new creation.",

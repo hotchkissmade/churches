@@ -4,7 +4,7 @@
   "name": "First Presbyterian Church",
   "displayName": "First Presbyterian Church",
   "address": {
-    "street": "414 Sunset Rd NW",
+    "street": "414 Sunset Road NW",
     "city": "Wilson",
     "state": "NC",
     "zip": "27893"
@@ -31,16 +31,175 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:45",
+            "kind": "main_worship",
+            "name": "Early Light Worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "name": "Traditional Worship Service",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "8:45 AM – Early Light Worship",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "11:00 AM – Worship Service",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "414 Sunset Rd. NW.",
+            "city": "Wilson",
+            "state": "NC",
+            "zip": "27893",
+            "kind": "physical"
+          },
+          {
+            "street": "P.O. Box 3184",
+            "city": "Wilson",
+            "state": "NC",
+            "zip": "27895",
+            "kind": "mailing"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Street Address:\n414 Sunset Rd. NW. Wilson, NC 27893",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mailing Address:\nP.O. Box 3184, Wilson, NC 27895",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday"
+            ],
+            "time": "08:30",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Office Hours: 8:30-5:00 Mon-Thurs, Closed Fri",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "fellowship_hall"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "held in the sanctuary",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "school": {
+        "value": {
+          "name": "Weekday School",
+          "grades": [
+            "preschool",
+            "kindergarten"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "developmental preschool program for 2, 3 and 4-year-olds, and a kindergarten program",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "dinner",
+            "name": "Pathways Dinner",
+            "when": "Wednesday evenings"
+          },
+          {
+            "kind": "dinner",
+            "name": "Sundays at Sunset Dinner",
+            "when": "Sunday evenings"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The evening begins with dinner",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "followed by a congregational dinner",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "creeds": {
         "value": [
-          "book_of_confessions",
-          "nicene_creed",
           "apostles_creed",
-          "westminster_standards"
+          "nicene_creed",
+          "westminster_standards",
+          "book_of_confessions"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Confessions contains the Nicene Creed, the Apostles’ Creed, the Scots Confession, the Heidelberg Catechism, the Second Helvetic Confession, the Westminster Confession of Faith, the Shorter Catechism, the Larger Catechism",
@@ -54,11 +213,11 @@
     "sacraments": {
       "baptismMode": {
         "value": [
-          "sprinkling",
+          "immersion",
           "pouring",
-          "immersion"
+          "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The water used for Baptism should be from a local source, and may be applied with the hand, by pouring, or through immersion.",
@@ -82,7 +241,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "All who come to the table are offered the bread and cup, regardless of their age or understanding.",
@@ -94,7 +253,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lord’s Supper shall be celebrated as a regular part of the Service for the Lord’s Day, preceded by the proclamation of the Word, in the gathering of the people of God.",
@@ -127,13 +286,39 @@
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Christ alone rules, calls, teaches, and uses the Church as he wills, exercising his authority by the ministry of women and men for the establishment and extension of God’s new creation.",
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "First Presbyterian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "First Presbyterian Church",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A Place For: Worship Fellowship Family",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "First Presbyterian Church, a Place For:\n\n\nWorship Fellowship Family",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
           }
         ]
       }

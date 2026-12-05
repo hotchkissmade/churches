@@ -14,12 +14,12 @@
 Constellation Churches Database is the largest open-source database of US churches, built to help
 people get out of unhealthy churches and into great ones.
 
-The published set holds 230,379 records, with active work to get as close as
+The published set holds 230,491 records, with active work to get as close as
 possible to the country's roughly 450,000 churches. Records are sourced from government records,
 denominational listings, and mapping datasets, assembled with a custom pipeline, and published
 only when two different kinds of source vouch that the church exists.
 
-173,266 records also carry data extracted to our custom [90-field extraction schema](https://www.constellation.church/data), suitable for building search applications or filtering the data for research. The target is 100,000.
+173,621 records also carry data extracted to our custom [90-field extraction schema](https://www.constellation.church/data), suitable for building search applications or filtering the data for research. The target is 100,000.
 
 This database was assembled over hundreds of hours of human work at a five-figure cost. Agentic
 development made a monumental amount of that work possible, but it was built with blood, sweat,
@@ -49,6 +49,9 @@ Poke around. Everything here is meant to be opened, read, and built on.
   page, website and social pages) and its public advisories. `name` is spelled exactly as the
   church's source record spells it (`POLO COMMUNITY CHURCH INC`); `displayName` is ours, the
   name we publish it under (`Polo Community Church`), and changes when our naming rules do.
+- **Addresses are as our site shows them.** A street or city a source wrote in capitals is recased,
+  street words are written out, and a ZIP code is five digits: `1707 SAN JACINTO ST`,
+  `75201-4301` becomes `1707 San Jacinto Street`, `75201`.
 - **Read its profile.** A church with extracted data has it under `profile`, by category
   (`visit`, `beliefs`, `leadership`, …). Each field holds its `value`, its `badge`
   (how reliable the field is: `published`, `beta` or `alpha`) and its `evidence`: the
@@ -91,10 +94,10 @@ of this project.
 
 ## This release
 
-Last updated with release 2026-12-04.
+Last updated with release 2026-12-05.
 
 | | |
 | --- | ---: |
-| Churches | 230,379 |
-| Churches with extracted profile data | 173,266 |
-| Retired identifiers | 1,514 |
+| Churches | 230,491 |
+| Churches with extracted profile data | 173,621 |
+| Retired identifiers | 1,524 |

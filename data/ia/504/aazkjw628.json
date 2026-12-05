@@ -4,7 +4,7 @@
   "name": "Saint John Lutheran Church",
   "displayName": "St. John Lutheran Church",
   "address": {
-    "street": "2404 260th St",
+    "street": "2404 260th Street",
     "city": "Garner",
     "state": "IA",
     "zip": "50438"
@@ -31,11 +31,171 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "16:00",
+            "kind": "youth",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Adult Bible Study-\n\n9:00-10:00am",
+            "path": "/our-services",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Children’s Sunday School-\n\n9:00-10:00am",
+            "path": "/our-services",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:00-11:00am - Worship",
+            "path": "/",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Worship Service-\n\n10:00-11:00am",
+            "path": "/our-services",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Confirmation Instruction-\n\n7th & 8th Grade\n\nWednesday: 4:00-500pm",
+            "path": "/our-services",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Hymns - selected from",
+            "path": "/our-services",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 60,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "10:00-11:00am",
+            "path": "/our-services",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "9:00-10:00am - Adult Bible Study",
+            "path": "/",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "With the universal Christian Church, The Lutheran Church—Missouri Synod teaches and responds to the love of the Triune God",
+            "path": "/our-beliefs",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "With the universal Christian Church, The Lutheran Church—Missouri Synod teaches and responds to the love of the Triune God",
+            "path": "/our-beliefs",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are: Biblical. Confessional. Lutheran",
+            "path": "/doctrine-practice",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes the Bible is the inspired, inerrant, and infallible Word of God and the sole source of doctrine. They teach that salvation is a work of God alone, received through faith in Christ alone by grace, and is bestowed through the Means of Grace (Word and Sacraments).",
+          "path": "/doctrine-practice"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We teach that the Holy Scriptures, in all their parts, are the inspired, inerrant, infallible Word of God",
+            "path": "/doctrine-practice",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,8 +207,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "The three persons of the Trinity are coequal and coeternal, one God",
+            "path": "/our-beliefs",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -57,15 +223,31 @@
           }
         ]
       },
-      "creeds": {
-        "value": [
-          "apostles_creed",
-          "nicene_creed",
-          "athanasian_creed",
-          "book_of_concord"
-        ],
+      "salvation": {
+        "value": "grace_through_faith",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "The teaching of Luther and the reformers can be summarized in three phrases: Grace alone, Faith alone, Scripture alone",
+            "path": "/our-beliefs",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "book_of_concord",
+          "augsburg_confession"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We accept as our confession the entire Book of Concord of the year 1580",
+            "path": "/doctrine-practice",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -100,10 +282,31 @@
           }
         ]
       },
-      "communionAccess": {
-        "value": "closed",
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Celebration of the Lord’s Supper",
+            "path": "/doctrine-practice",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "communionAccess": {
+        "value": "closed",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Lord’s Supper - closed communion* (reserved for LCMS members only",
+            "path": "/our-services",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -111,20 +314,104 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "communionFrequency": {
+        "value": "monthly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Holy Communion is celebrated on the 2nd Sunday of the Month",
+            "path": "/our-services",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Mark Lund",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Meet Pastor Mark Lund",
+            "path": "/",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "selfDescription": {
+        "value": "a wonderful small town country church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Johns is a wonderful small town country church",
+            "path": "/",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Missouri Synod"
+          },
+          {
+            "kind": "synod",
+            "name": "The Lutheran Church—Missouri Synod"
+          },
+          {
+            "kind": "district",
+            "name": "Iowa District West"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The doctrine followed by all Missouri Synod members",
+            "path": "/",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "With the universal Christian Church, The Lutheran Church—Missouri Synod teaches and responds to the love of the Triune God",
+            "path": "/our-beliefs",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. John Lutheran Church is a member congregation of the Lutheran Church - Missouri Synod",
+            "path": "/doctrine-practice",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are a member congregation of the Iowa District West of the LCMS",
+            "path": "/doctrine-practice",
+            "read": "2026-06-28",
+            "basis": "stated"
           }
         ]
       }

@@ -4,7 +4,7 @@
   "name": "PRECIOUS BLOOD CHURCH",
   "displayName": "Precious Blood Church",
   "address": {
-    "street": "435 S OCCIDENTAL BLVD",
+    "street": "435 S Occidental Boulevard",
     "city": "Los Angeles",
     "state": "CA",
     "zip": "90057"
@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -179,12 +179,6 @@
           },
           {
             "quote": "435 S Occidental Blvd, Los Angeles, CA, United States",
-            "path": "/calendar",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "435 S Occidental Blvd, Los Angeles, CA, United States",
             "path": "/contact",
             "read": "2026-03-16",
             "basis": "stated"
@@ -297,119 +291,45 @@
         ]
       }
     },
-    "family": {
-      "children": {
-        "value": [
-          {
-            "name": "Religious Education"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Religious Education",
-            "path": "/",
-            "read": "2026-03-16",
-            "basis": "stated"
-          }
-        ]
-      }
-    },
     "ministries": {
       "adultEducation": {
         "value": [
           {
             "name": "RCIA",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
             "kind": "discipleship_course"
-          },
-          {
-            "name": "Religious Education",
-            "kind": "class"
           }
         ],
         "badge": "alpha",
         "evidence": [
+          {
+            "quote": "RCIA",
+            "path": "/",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
           {
             "quote": "The Rite of Christian Initiation for Adults, or RCIA, is a communal process for formal initiation of new members into the Catholic Church",
             "path": "/becoming-catholic",
             "read": "2026-03-16",
             "basis": "stated"
-          },
-          {
-            "quote": "Religious Education",
-            "path": "/",
-            "read": "2026-03-16",
-            "basis": "stated"
           }
         ]
       },
-      "care": {
+      "musicArts": {
         "value": [
           {
-            "name": "Eucharistic Minister"
+            "name": "Music Ministry- Choirs",
+            "kind": "choir"
           }
         ],
-        "badge": "alpha",
+        "badge": "beta",
         "evidence": [
           {
-            "quote": "Extraordinary Ministers of Communion who serve the Body and Blood of Christ at Mass and to the sick and homebound",
-            "path": "/ministries",
-            "read": "2026-03-16",
-            "basis": "stated"
-          }
-        ]
-      },
-      "prayer": {
-        "value": {
-          "groups": [
-            {
-              "name": "Legion of Mary"
-            }
-          ]
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Prayer group meets on Sundays at the parish hall",
-            "path": "/ministries",
-            "read": "2026-03-16",
-            "basis": "stated"
-          }
-        ]
-      },
-      "volunteer": {
-        "value": [
-          "hospitality",
-          "liturgical"
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Acolytes … assist the priest at the liturgy",
-            "path": "/ministries",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "Lector … Reader who proclaim the Scriptures at Mass",
-            "path": "/ministries",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "Altar Server/ Sacristan … assist at Mass",
-            "path": "/ministries",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "Eucharistic Minister … serve the Body and Blood of Christ at Mass",
-            "path": "/ministries",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "Hospitality … warmly welcome parishioners",
+            "quote": "Join together in song, under the talented direction of our choir directors. Sing in one of our choirs either in English or Spanish on Sundays or special days",
             "path": "/ministries",
             "read": "2026-03-16",
             "basis": "stated"
@@ -461,9 +381,13 @@
       "outreach": {
         "value": [
           {
-            "kind": "other",
+            "kind": "community_events",
             "name": "Health Cabinet",
             "partner": "Queenscare"
+          },
+          {
+            "kind": "service_projects",
+            "name": "social needs"
           }
         ],
         "badge": "beta",
@@ -471,6 +395,12 @@
           {
             "quote": "Volunteer to help run events with our partners Queenscare",
             "path": "/ministries",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "serve the social needs of the people in our community",
+            "path": "/",
             "read": "2026-03-16",
             "basis": "stated"
           }
@@ -521,8 +451,20 @@
             "basis": "stated"
           },
           {
+            "quote": "The Catholic Church was founded by the person and mission of Jesus Christ",
+            "path": "/what-is-the-catholic-church",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
             "quote": "As members of the Catholic Church in today’s world",
             "path": "/being-catholic-today",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "What Do Catholics Believe",
+            "path": "/beliefs",
             "read": "2026-03-16",
             "basis": "stated"
           }
@@ -531,7 +473,7 @@
       "statementOfFaith": {
         "value": {
           "summary": "The church follows the Catholic faith handed down from Jesus Christ to the Twelve Apostles, involving specific beliefs, practices, and devotions.",
-          "path": "Our Faith"
+          "path": "Our Faith > What Do Catholics Believe?"
         },
         "badge": "alpha",
         "evidence": [
@@ -698,27 +640,23 @@
       },
       "ritesOffered": {
         "value": [
-          "baptism",
           "communion",
           "confirmation",
           "first_communion",
           "reconciliation",
-          "anointing_of_sick",
-          "marriage",
-          "holy_orders",
           "ocia"
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "we recognize the Sacrament of Reconciliation as a way to repair sin … We are nourished and fed by the real presence of Jesus Christ in the Eucharist",
+            "quote": "we recognize the Sacrament of Reconciliation as a way to repair sin and return to right relationship with God",
             "path": "/being-catholic-today",
             "read": "2026-03-16",
             "basis": "stated"
           },
           {
-            "quote": "Baptism … Eucharist … Confirmation … Penance (Reconciliation … Anointing of the Sick … Marriage … Holy Orders",
-            "path": "/sacraments",
+            "quote": "We are nourished and fed by the real presence of Jesus Christ in the Eucharist",
+            "path": "/being-catholic-today",
             "read": "2026-03-16",
             "basis": "stated"
           },
@@ -753,7 +691,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Daily Mass -Misas\n\nMonday-Saturday: 8:00am (English",
+            "quote": "Daily Mass -Misas\n\nMonday-Saturday: 8:00am",
             "path": "/",
             "read": "2026-03-16",
             "basis": "stated"
@@ -806,9 +744,6 @@
           {
             "title": "Rev.",
             "role": "associate_pastor"
-          },
-          {
-            "role": "priest"
           }
         ],
         "badge": "published",
@@ -822,12 +757,6 @@
           {
             "quote": "Rev. [name], MJ\n   \n   Associate Pastor",
             "path": "/about",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\n2022-present",
-            "path": "/about-our-parish",
             "read": "2026-03-16",
             "basis": "stated"
           }
@@ -886,8 +815,7 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "male_only_clergy",
-          "femaleLeadersListed": true
+          "stance": "male_only_clergy"
         },
         "badge": "alpha",
         "evidence": [
@@ -926,6 +854,18 @@
           {
             "quote": "OUR MISSION:  To make our vision and our dream a reality we shall identify and utilize the various gifts and cultural treasures as we fulfill together our three-fold mission: to form ourselves become true disciples, to celebrate our faith, and to serve the social needs of the people in our community",
             "path": "/",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "In 1923, Fr. Michael O'Halloran built a temporary wood frame church. The current church was constructed starting in 1925 on 150 concrete pilings and was formally dedicated in 1926.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The church was formally dedicated by Archbishop John J. Cantwell on November 25, 1926",
+            "path": "/about-our-parish",
             "read": "2026-03-16",
             "basis": "stated"
           }

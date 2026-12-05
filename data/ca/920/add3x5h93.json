@@ -4,7 +4,7 @@
   "name": "San Luis Rey Valley United Methodist Church",
   "displayName": "San Luis Rey Valley United Methodist Church",
   "address": {
-    "street": "5570 Old Ranch Rd",
+    "street": "5570 Old Ranch Road",
     "city": "Oceanside",
     "state": "CA",
     "zip": "92057"
@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "address": {
         "value": [
@@ -86,7 +86,8 @@
               "thursday"
             ],
             "time": "14:00",
-            "frequency": "weekly"
+            "frequency": "weekly",
+            "note": "The time 2-5 PM is converted to 24-hour format."
           }
         ],
         "badge": "published",
@@ -98,7 +99,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Tuesday, Wednesday, Thursday \n\n2 – 5 PM",
+            "quote": "Office Hours:\n\nTuesday, Wednesday, Thursday \n\n2 – 5 PM",
             "path": "/who-are-you",
             "read": "2026-10-30",
             "basis": "stated"
@@ -107,12 +108,13 @@
       },
       "buildings": {
         "value": [
-          "sanctuary"
+          "sanctuary",
+          "classrooms"
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "we embarked on the journey of constructing our main sanctuary",
+            "quote": "constructing our main sanctuary … adding an Education Addition to our church",
             "path": "/story-of-slrvumc",
             "read": "2026-10-30",
             "basis": "stated"
@@ -120,17 +122,43 @@
         ]
       }
     },
-    "ministries": {
-      "smallGroups": {
+    "family": {
+      "children": {
         "value": [
           {
-            "kind": "life_group"
+            "name": "Sunday school",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly",
+                "note": "Meets during worship"
+              }
+            ]
           }
         ],
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "Small Group Ministry\nSmall Groups help us live out our faith together through friendship, prayer, encouragement, and spiritual growth",
+            "quote": "We have a one room Sunday school that meets during worship at 9:30",
+            "path": "/children-and-youth",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "prayer": {
+        "value": {
+          "requestPath": "Please fill out the prayer request form to let us know how we can serve you through prayer!"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Please fill out the prayer request form to let us know how we can serve you through prayer",
             "path": "/",
             "read": "2026-10-30",
             "basis": "stated"
@@ -182,14 +210,6 @@
           {
             "kind": "tutoring_school",
             "name": "Renu Hope"
-          },
-          {
-            "kind": "service_projects",
-            "name": "rides or meals, prayers and hugs"
-          },
-          {
-            "kind": "other",
-            "name": "social justice needs"
           }
         ],
         "badge": "beta",
@@ -229,16 +249,51 @@
             "path": "/community-service",
             "read": "2026-10-30",
             "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "Operation Hope-North County",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "18:00",
+                "frequency": "monthly",
+                "note": "Every fourth Sunday night"
+              }
+            ],
+            "kind": "community_meal"
           },
           {
-            "quote": "ready to bring Godly love in the form of rides or meals, prayers and hugs",
-            "path": "/",
+            "name": "Brother Benno's",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "06:00",
+                "frequency": "monthly",
+                "note": "Every Fourth Wednesday morning"
+              }
+            ],
+            "kind": "community_meal"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We offer a meal every fourth Sunday night",
+            "path": "/community-service",
             "read": "2026-10-30",
             "basis": "stated"
           },
           {
-            "quote": "We also partner with different agencies in our larger community who serve the different social justice needs in our city",
-            "path": "/",
+            "quote": "We serve every Fourth Wednesday morning at 6am",
+            "path": "/community-service",
             "read": "2026-10-30",
             "basis": "stated"
           }
@@ -255,13 +310,25 @@
             "path": "/",
             "read": "2026-10-30",
             "basis": "stated"
+          },
+          {
+            "quote": "San Luis Rey Valley United Methodist Church",
+            "path": "/story-of-slrvumc",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "San Luis Rey Valley United Methodist Church",
+            "path": "/staff",
+            "read": "2026-10-30",
+            "basis": "stated"
           }
         ]
       },
       "statementOfFaith": {
         "value": {
-          "summary": "The church believes individuals are beautifully and wonderfully made by a creator God and are invited to grow in faith through a journey with Christ.",
-          "path": "creator God and journey with Christ"
+          "summary": "Belief that individuals are beautifully and wonderfully made by a creator God and invited to grow in faith through a journey with Christ.",
+          "path": "creator_god_and_christ"
         },
         "badge": "alpha",
         "evidence": [
@@ -416,7 +483,7 @@
             "Classics at Amherst College",
             "graduate work at Harvard"
           ],
-          "summary": "Born in Seoul and raised in Oklahoma, Arkansas, and Massachusetts since age 10... He studied Classics at Amherst College... before diving into his graduate work at Harvard, where he spent many years studying the Bible."
+          "summary": "Born in Seoul and raised in Oklahoma, Arkansas, and Massachusetts since age 10... He studied Classics at Amherst College in Massachusetts before diving into his graduate work at Harvard, where he spent many years studying the Bible."
         },
         "badge": "beta",
         "evidence": [
@@ -520,6 +587,12 @@
             "path": "/",
             "read": "2026-10-30",
             "basis": "stated"
+          },
+          {
+            "quote": "San Luis Rey Valley UMC",
+            "path": "/who-are-you",
+            "read": "2026-10-30",
+            "basis": "stated"
           }
         ]
       },
@@ -548,7 +621,7 @@
         ]
       },
       "history": {
-        "value": "The church began in the mid-1980s as a small group meeting in homes, later renting space at Mission San Luis Rey, and eventually building its own sanctuary in Jeffries Ranch in the early 1990s. In 2006, an Education Addition was added to serve children and youth.",
+        "value": "The church began in the mid-1980s as a small group meeting in homes. After renting space at Mission San Luis Rey, they purchased land in Jeffries Ranch in the early 1990s to build a sanctuary, later adding an Education Addition in 2006.",
         "badge": "beta",
         "evidence": [
           {
@@ -567,7 +640,7 @@
           "working together in service to others",
           "inclusion",
           "diversity",
-          "supportive"
+          "faith"
         ],
         "badge": "alpha",
         "evidence": [
@@ -578,7 +651,7 @@
             "basis": "stated"
           },
           {
-            "quote": "As a church body, we are able to experience ourselves in our diverse community, committed to God’s presence, the spirit of inclusion, responding in faith, with Christ within and around … We believe in not being judgmental but being supportive to diverse ideas and perspectives",
+            "quote": "As a church body, we are able to experience ourselves in our diverse community, committed to God’s presence, the spirit of inclusion, responding in faith",
             "path": "/vision-and-mission",
             "read": "2026-10-30",
             "basis": "stated"
