@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -62,6 +62,20 @@
           {
             "day": "sunday",
             "time": "17:30",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "monday",
+            "time": "08:15",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "08:15",
             "kind": "mass",
             "language": "en",
             "seasonal": false
@@ -138,6 +152,18 @@
             "basis": "stated"
           },
           {
+            "quote": "MonSat 8:15 AM EnglishEnglishEN",
+            "path": "/mass-times",
+            "read": "2026-03-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "MonSat 8:15 AM EnglishEnglishEN",
+            "path": "/mass-times",
+            "read": "2026-03-18",
+            "basis": "stated"
+          },
+          {
             "quote": "Saturday: 5:30 PM EnglishEnglishEN",
             "path": "/",
             "read": "2026-03-18",
@@ -182,7 +208,7 @@
             "basis": "stated"
           },
           {
-            "quote": "155 East Janss Road\nThousand Oaks, CA 91360",
+            "quote": "St. Paschal Baylon Catholic Community\n155 East Janss Road\nThousand Oaks, CA 91360",
             "path": "/who-we-are",
             "read": "2026-03-18",
             "basis": "stated"
@@ -192,13 +218,19 @@
             "path": "/contact-us",
             "read": "2026-03-18",
             "basis": "stated"
+          },
+          {
+            "quote": "155 East Janss Road\nThousand Oaks, CA 91360",
+            "path": "/calendar",
+            "read": "2026-03-18",
+            "basis": "stated"
           }
         ]
       },
       "locations": {
         "value": [
           {
-            "name": "St. Paschal Baylon Catholic Community",
+            "name": "Saint Paschal Baylon Catholic Community",
             "address": {
               "street": "155 East Janss Road",
               "city": "Thousand Oaks",
@@ -249,7 +281,7 @@
             ],
             "time": "09:00",
             "frequency": "weekly",
-            "note": "Closed for lunch 12-1pm"
+            "note": "Office is closed for lunch from 12pm to 1pm."
           }
         ],
         "badge": "published",
@@ -283,6 +315,24 @@
           }
         ]
       },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "url": "https://www.youtube.com/embed/Ppdosk38EAU?feature=player_detailpage&wmode=transparent&rel=0",
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "View the Livestream",
+            "path": "/mass-times",
+            "read": "2026-03-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "buildings": {
         "value": [
           "chapel"
@@ -302,7 +352,7 @@
       "children": {
         "value": [
           {
-            "name": "1st – 6th grade Faith Formation",
+            "name": "1st - 6th grade Faith Formation",
             "ages": {
               "min": "6",
               "max": "12"
@@ -339,6 +389,30 @@
                 "frequency": "weekly"
               }
             ]
+          },
+          {
+            "name": "Children's Choir",
+            "ages": {
+              "min": "1st grade",
+              "max": "8th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "15:30",
+                "frequency": "weekly",
+                "note": "Rehearsal time"
+              }
+            ]
+          },
+          {
+            "name": "Religious Education Elementary",
+            "ages": {
+              "min": "Elementary",
+              "max": "Elementary"
+            }
           }
         ],
         "badge": "alpha",
@@ -354,19 +428,36 @@
             "path": "/faith-formation",
             "read": "2026-03-18",
             "basis": "stated"
+          },
+          {
+            "quote": "Our SPBC Children’s Choir is open to all children in grades 1-8 in our Parish Community.  We rehearse every Wednesday inside the Church from 3:30 - 4:30 PM",
+            "path": "/liturgical-ministries",
+            "read": "2026-03-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Religious Education\n      \n       * Pre-School\n       * Elementary",
+            "path": "/ministries",
+            "read": "2026-03-18",
+            "basis": "stated"
           }
         ]
       },
-      "safeguarding": {
-        "value": {
-          "program": "virtus",
-          "backgroundChecks": true
-        },
-        "badge": "alpha",
+      "youth": {
+        "value": [
+          {
+            "name": "Youth Lectors",
+            "ages": {
+              "min": "junior high",
+              "max": "high school"
+            }
+          }
+        ],
+        "badge": "beta",
         "evidence": [
           {
-            "quote": "Virtus Training - August 29\n      \n   \n    * Virtus Training - September 7\n      \n   \n    * Virtus Training-September 25\n      \n   \n   \n *  * \n      ADLA Fingerprinting",
-            "path": "/safeguard-our-children",
+            "quote": "Youth Lectors (Junior high [name] high school) please contact Jennifer McGee",
+            "path": "/liturgical-ministries",
             "read": "2026-03-18",
             "basis": "stated"
           }
@@ -403,7 +494,7 @@
             "kind": "bible_study"
           },
           {
-            "name": "Thursday Morning Bible Study",
+            "name": "THURSDAY MORNING BIBLE STUDY",
             "meets": [
               {
                 "days": [
@@ -467,7 +558,7 @@
             "kind": "bible_study"
           },
           {
-            "name": "Thursday Morning Bible Study",
+            "name": "THURSDAY MORNING BIBLE STUDY",
             "meets": [
               {
                 "days": [
@@ -478,25 +569,67 @@
               }
             ],
             "kind": "bible_study"
+          },
+          {
+            "name": "Bible Studies",
+            "ages": {
+              "min": "Adult",
+              "max": "Adult"
+            },
+            "kind": "bible_study"
+          },
+          {
+            "name": "Faith Enrichment",
+            "ages": {
+              "min": "Adult",
+              "max": "Adult"
+            },
+            "kind": "class"
+          },
+          {
+            "name": "RCIA",
+            "ages": {
+              "min": "Adult",
+              "max": "Adult"
+            },
+            "kind": "discipleship_course"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Our classes are an in-depth study for all stages and levels of Bible knowledge",
+            "quote": "Come join us every Monday morning from 10-12 in Room 2 of the Parish Center for this year’s new Bible Study",
             "path": "/bible-studies",
             "read": "2026-03-18",
             "basis": "stated"
           },
           {
-            "quote": "This is an invitation to one and all to come and find out on Wednesday evenings at our Bible Study",
+            "quote": "We meet from 7:30 - 9:00 pm in the Community room of the Church",
             "path": "/bible-studies",
             "read": "2026-03-18",
             "basis": "stated"
           },
           {
-            "quote": "The Thursday Morning Bible Study is a group of men and women who read Scripture assignments and come together once a week to discuss the readings",
+            "quote": "The Thursday Morning Bible Study is a group of men [name] women who read Scripture assignments [name] come together once a week to discuss the readings",
             "path": "/bible-studies",
+            "read": "2026-03-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bible Studies",
+            "path": "/ministries",
+            "read": "2026-03-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Faith Enrichment",
+            "path": "/ministries",
+            "read": "2026-03-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "RCIA",
+            "path": "/ministries",
             "read": "2026-03-18",
             "basis": "stated"
           }
@@ -506,10 +639,6 @@
         "value": [
           {
             "name": "Knights of Columbus",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
             "meets": [
               {
                 "days": [
@@ -523,24 +652,36 @@
                 "days": [
                   "tuesday"
                 ],
-                "time": "19:00",
                 "frequency": "monthly",
                 "note": "Regular meeting on the third Tuesday"
               }
             ]
+          },
+          {
+            "name": "Men's Club",
+            "ages": {
+              "min": "Adult",
+              "max": "Adult"
+            }
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Pray the rosary with the Knights of Columbus every Tuesday at 7pm",
-            "path": "/",
+            "quote": "Knights of Columbus",
+            "path": "/ministries",
             "read": "2026-03-18",
             "basis": "stated"
           },
           {
-            "quote": "Here at St. Paschal’s, we Knights of the Mystical Rose Council #5746 serve our pastor … Join us for our weekly rosary each Tuesday night at 7 pm",
+            "quote": "Join us for our weekly rosary each Tuesday night at 7 pm … On the third Tuesday of each month, following the rosary, we Knights hold our regular meeting",
             "path": "/knights-of-columbus",
+            "read": "2026-03-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Men's Club",
+            "path": "/ministries",
             "read": "2026-03-18",
             "basis": "stated"
           }
@@ -549,15 +690,34 @@
       "youngAdults": {
         "value": [
           {
+            "name": "Grupo de Jovenes",
+            "ages": {
+              "min": "Young Adult",
+              "max": "Young Adult"
+            }
+          },
+          {
             "name": "Young Adult Ministry",
             "ages": {
-              "min": "18",
-              "max": "28"
+              "min": "Young Adult",
+              "max": "Young Adult"
             }
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Grupo de Jovenes",
+            "path": "/ministries",
+            "read": "2026-03-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Young Adult Ministry",
+            "path": "/ministries",
+            "read": "2026-03-18",
+            "basis": "stated"
+          },
           {
             "quote": "St. Paschal’s is looking to form a young adult ministry for Adults between the ages of 18-28",
             "path": "/young-adult-ministry",
@@ -579,13 +739,26 @@
                 "frequency": "monthly"
               }
             ]
+          },
+          {
+            "name": "Senior Meeting [name] BINGO",
+            "ages": {
+              "min": "Senior",
+              "max": "Senior"
+            }
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The Senior's Club is a fun loving and ecumenical ministry. We meet the Second Wednesday of every month from 11am-2pm",
+            "quote": "The Senior's Club is a fun loving [name] ecumenical ministry. We meet the Second Wednesday of every month from 11am-2pm",
             "path": "/senior-club-bingo",
+            "read": "2026-03-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Senior Meeting [name] BINGO",
+            "path": "/ministries",
             "read": "2026-03-18",
             "basis": "stated"
           }
@@ -610,7 +783,7 @@
             ]
           },
           {
-            "name": "Hospital and Home-Bound Eucharistic Ministry"
+            "name": "Hospital [name] Home-Bound Eucharistic Ministry"
           }
         ],
         "badge": "alpha",
@@ -622,7 +795,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Hospital and Home-Bound Eucharistic Ministry",
+            "quote": "Hospital [name] Home-Bound Eucharistic Ministry",
             "path": "/ministries",
             "read": "2026-03-18",
             "basis": "stated"
@@ -631,27 +804,30 @@
       },
       "prayer": {
         "value": {
-          "requestPath": "",
           "groups": [
             {
-              "name": "Divine Mercy and Rosary Groups"
-            },
-            {
-              "name": "Grupos de Oracion"
+              "name": "Pray the Rosary",
+              "ages": {
+                "min": "adult",
+                "max": "adult"
+              },
+              "meets": [
+                {
+                  "days": [
+                    "tuesday"
+                  ],
+                  "time": "19:00",
+                  "frequency": "weekly"
+                }
+              ]
             }
           ]
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Divine Mercy and Rosary Groups",
-            "path": "/ministries",
-            "read": "2026-03-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "Grupos de Oracion",
-            "path": "/ministries",
+            "quote": "Pray the rosary with the Knights of Columbus every Tuesday at 7pm",
+            "path": "/",
             "read": "2026-03-18",
             "basis": "stated"
           }
@@ -697,21 +873,6 @@
           }
         ]
       },
-      "volunteer": {
-        "value": [
-          "outreach",
-          "liturgical"
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Lectors\n    * Ushers\n    * Eucharistic Ministers\n    * Music Ministry",
-            "path": "/liturgical-ministries",
-            "read": "2026-03-18",
-            "basis": "stated"
-          }
-        ]
-      },
       "recurringEvents": {
         "value": [
           {
@@ -739,7 +900,7 @@
             "partner": "St Vincent de Paul"
           },
           {
-            "kind": "other",
+            "kind": "service_projects",
             "name": "Respect Life Ministry"
           },
           {
@@ -768,43 +929,14 @@
             "basis": "stated"
           },
           {
-            "quote": "Saint Vincent de Paul",
-            "path": "/ministries",
+            "quote": "PREGNANCY HELP HOTLINE\n      [phone]\n      Life Centers of Ventura County",
+            "path": "/respect-life-ministry",
             "read": "2026-03-18",
             "basis": "stated"
-          }
-        ]
-      },
-      "foodAssistance": {
-        "value": [
+          },
           {
-            "name": "St. Vincent de Paul pantry",
-            "meets": [
-              {
-                "days": [
-                  "saturday"
-                ],
-                "time": "09:00",
-                "frequency": "weekly",
-                "note": "Saturday mornings between 9 and 10 am"
-              },
-              {
-                "days": [
-                  "saturday"
-                ],
-                "time": "13:00",
-                "frequency": "monthly",
-                "note": "first Saturday of the month between 1 and 3 pm"
-              }
-            ],
-            "kind": "food_pantry"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Food items can be dropped off Saturday mornings between 9 and 10 am, or on the first Saturday of the month between 1 and 3 pm",
-            "path": "/project-response",
+            "quote": "Saint Vincent de Paul",
+            "path": "/ministries",
             "read": "2026-03-18",
             "basis": "stated"
           }
@@ -839,21 +971,6 @@
           {
             "quote": "St. Paschal Baylon Catholic Community",
             "path": "/who-we-are",
-            "read": "2026-03-18",
-            "basis": "stated"
-          }
-        ]
-      },
-      "statementOfFaith": {
-        "value": {
-          "summary": "A Catholic Eucharistic Community committed to ongoing spiritual renewal and evangelization, inviting all to proclaim and live the word of God.",
-          "path": "Our Mission Statement"
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "We, the members of Saint Paschal Baylon Parish, a Catholic Eucharistic Community, embraced by God’s love are committed to ongoing spiritual renewal and evangelization",
-            "path": "/",
             "read": "2026-03-18",
             "basis": "stated"
           }
@@ -1027,7 +1144,7 @@
             ],
             "time": "15:30",
             "frequency": "weekly",
-            "note": "The time 3:30 PM to 5:00 PM is provided for Saturday."
+            "note": "The time is provided as a range from 3:30 PM to 5:00 PM."
           }
         ],
         "badge": "alpha",
@@ -1115,6 +1232,10 @@
             "role": "worship_music"
           },
           {
+            "title": "Director",
+            "role": "worship_music"
+          },
+          {
             "role": "education_discipleship"
           },
           {
@@ -1124,10 +1245,10 @@
             "role": "administration"
           },
           {
-            "role": "administration"
+            "role": "business_finance"
           },
           {
-            "role": "administration"
+            "role": "business_finance"
           },
           {
             "role": "school_principal"
@@ -1137,9 +1258,11 @@
             "role": "volunteer_leader"
           },
           {
+            "title": "Lector Coordinator",
             "role": "volunteer_leader"
           },
           {
+            "title": "Lector Trainer",
             "role": "volunteer_leader"
           },
           {
@@ -1151,6 +1274,12 @@
           {
             "quote": "[name]\n         Director of Music Ministry",
             "path": "/who-we-are",
+            "read": "2026-03-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "contact the Director, [name]",
+            "path": "/liturgical-ministries",
             "read": "2026-03-18",
             "basis": "stated"
           },
@@ -1173,6 +1302,12 @@
             "basis": "stated"
           },
           {
+            "quote": "[name]\n         Parish Secretary",
+            "path": "/who-we-are",
+            "read": "2026-03-18",
+            "basis": "stated"
+          },
+          {
             "quote": "[name]\n         Business Manager",
             "path": "/who-we-are",
             "read": "2026-03-18",
@@ -1180,12 +1315,6 @@
           },
           {
             "quote": "[name]\n         Bookkeeper",
-            "path": "/who-we-are",
-            "read": "2026-03-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n         Parish Secretary",
             "path": "/who-we-are",
             "read": "2026-03-18",
             "basis": "stated"
@@ -1238,7 +1367,8 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "male_only_clergy"
+          "stance": "male_only_clergy",
+          "femaleLeadersListed": true
         },
         "badge": "alpha",
         "evidence": [
@@ -1295,7 +1425,7 @@
         ]
       },
       "history": {
-        "value": "Founded in 1960, the parish has been serving the people of the Conejo Valley for over 55 years.",
+        "value": "Founded in 1960, the community has been serving the people of the Conejo Valley for over 55 years.",
         "badge": "beta",
         "evidence": [
           {
@@ -1312,18 +1442,6 @@
         "evidence": [
           {
             "quote": "We were founded in 1960",
-            "path": "/",
-            "read": "2026-03-18",
-            "basis": "stated"
-          }
-        ]
-      },
-      "sizeBand": {
-        "value": "2000_plus",
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Saint Paschal’s is a vibrant community of nearly 4000 families",
             "path": "/",
             "read": "2026-03-18",
             "basis": "stated"

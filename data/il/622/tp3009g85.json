@@ -31,11 +31,124 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "divine_service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Divine Service is on Sundays at 9:00 am",
+            "path": "/",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "During Lent and Advent, Wednesday evening services are at 7:00 pm",
+            "path": "/",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Worship is also live streamed on Facebook",
+            "path": "/",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday Bible study",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday Bible study (10:30 am) meets in-person",
+            "path": "/",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Christ Our Savior \nLutheran Church",
+            "path": "/",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "a denominational member of the Lutheran Church - Missouri Synod",
+            "path": "/about-us",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The congregation holds the Holy Scriptures of the Old and New Testaments to be the inspired Word of God and adheres to the Lutheran Confessions as a correct exposition of the Scriptures.",
+          "path": "/about-us"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We hold the Holy Scriptures in the Old and New Testaments to be the inspired Word of God. We also hold the Lutheran Confessions to be a correct exposition of the Scriptures",
+            "path": "/about-us",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,7 +160,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -64,7 +177,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -102,7 +215,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -118,13 +231,102 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Christ Our Savior Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Christ Our Savior \nLutheran Church",
+            "path": "/",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "That faith may grow, that love may show, that more may know.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "That faith may grow, that love may show, that more may know",
+            "path": "/",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "That faith may grow, that love may show, that more may know",
+            "path": "/about-us",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are a Christian congregation, a denominational member of the Lutheran Church - Missouri Synod, located in the Southern Illinois District.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a Christian congregation, a denominational member of the Lutheran Church - Missouri Synod, located in the Southern Illinois District",
+            "path": "/about-us",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Lutheran Church - Missouri Synod"
+          },
+          {
+            "kind": "district",
+            "name": "Southern Illinois District"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "a denominational member of the Lutheran Church - Missouri Synod",
+            "path": "/about-us",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "located in the Southern Illinois District",
+            "path": "/about-us",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "facebook"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Recordings can be accessed by anyone either live or on demand via our Facebook page",
+            "path": "/",
+            "read": "2026-07-17",
+            "basis": "stated"
           }
         ]
       }

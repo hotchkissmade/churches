@@ -31,13 +31,171 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:15",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Worship Service: 10:15am Sunday Morning",
+            "path": "/",
+            "read": "2026-06-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "birth",
+              "max": "4th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "9:00 am Sunday School Classes",
+            "path": "/sunday-school",
+            "read": "2026-06-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "safeguarding": {
+        "value": {
+          "program": "other",
+          "backgroundChecks": true,
+          "secureCheckIn": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "all children from birth through fourth grade first stop at the Child Check-In … All adults involved in the children’s ministry have had background checks",
+            "path": "/sunday-school",
+            "read": "2026-06-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "couples"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Typically, these groups consist of 4-6 couples",
+            "path": "/small-group",
+            "read": "2026-06-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School: 9am Sunday Morning",
+            "path": "/",
+            "read": "2026-06-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "community_events",
+            "name": "empowering people in the ELANCO community"
+          },
+          {
+            "kind": "service_projects",
+            "name": "missionary, relief and rescue work"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "To offer help and hope in the name of Jesus Christ by empowering people in the ELANCO community",
+            "path": "/connections",
+            "read": "2026-06-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our mission is to advance the Kingdom of God through the Gospel of Jesus Christ and to do missionary, relief and rescue work of all kinds",
+            "path": "/connections",
+            "read": "2026-06-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "missions": {
+        "value": [
+          {
+            "kind": "missionary",
+            "name": "missionary work"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our mission is to advance the Kingdom of God through the Gospel of Jesus Christ and to do missionary, relief and rescue work of all kinds",
+            "path": "/connections",
+            "read": "2026-06-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "anabaptist"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The first confessional statement of about 1780 and others that followed reflect the Pietistic and Anabaptist influences that have shaped our doctrinal understandings.",
@@ -49,23 +207,17 @@
       },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We accept these divinely inspired writings as the authoritative Word of God",
+            "path": "/beliefs-and-values",
+            "read": "2026-06-02",
+            "basis": "stated"
+          },
           {
             "quote": "We believe the Bible, as composed of the Old Testament (39 books) and the New Testaments (27 books), is the divinely inspired, authoritative Word of God.",
             "path": "https://bicus.org/about/beliefs/positions/the-bible/",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
-      "trinity": {
-        "value": "trinitarian",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "The Bible proceeds to reveal the person, nature, and character of the triune God who forever is—Father, Son, and Holy Spirit.",
-            "path": "https://bicus.org/content/uploads/2025/08/BIC-Manual-of-Doctrine-and-Government-2024.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
           }
@@ -91,7 +243,7 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "baptism by immersion symbolizes the believer’s submission to Jesus Christ and identification with His death and resurrection.",
@@ -137,6 +289,50 @@
             "path": "https://bicus.org/content/uploads/2025/08/BIC-Manual-of-Doctrine-and-Government-2024.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "We pray and work together to be disciples – learning to grow up into the gospel of grace.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We pray and work together to be disciples – learning to grow up into the gospel of grace",
+            "path": "/",
+            "read": "2026-06-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Being a part of a local community of Jesus followers is a way of saying, “We cannot do this alone. We need each other to love and know and share Jesus well.”",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Being a part of a local community of Jesus followers is a way of saying, “We cannot do this alone. We need each other to love and know and share Jesus well",
+            "path": "/",
+            "read": "2026-06-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Click HERE for our YouTube page with live and recorded feeds",
+            "path": "/",
+            "read": "2026-06-02",
+            "basis": "stated"
           }
         ]
       }

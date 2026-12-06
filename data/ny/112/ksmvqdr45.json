@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -81,6 +81,16 @@
       "smallGroups": {
         "value": [
           {
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "19:30",
+                "frequency": "weekly",
+                "note": "The group meets virtually on Zoom."
+              }
+            ],
             "kind": "bible_study"
           }
         ],
@@ -97,24 +107,13 @@
       "adultEducation": {
         "value": [
           {
-            "name": "Bible Study",
-            "meets": [
-              {
-                "days": [
-                  "tuesday"
-                ],
-                "time": "19:30",
-                "frequency": "weekly",
-                "note": "Virtual via Zoom"
-              }
-            ],
             "kind": "bible_study"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Our Adult Education program is virtual. We meet on Zoom at 7.30 PM on Tuesdays",
+            "quote": "The parish comes together weekly for Bible Study; we engage in discussion and revel in the power of the Living Word",
             "path": "/education",
             "read": "2026-05-17",
             "basis": "stated"
@@ -124,7 +123,7 @@
       "women": {
         "value": [
           {
-            "name": "Women's Guild"
+            "name": "Women’s Guild"
           }
         ],
         "badge": "beta",
@@ -140,13 +139,29 @@
       "men": {
         "value": [
           {
-            "name": "Brotherhood of St. Andrew"
+            "name": "Brotherhood of St. [name]"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The Brotherhood of St. Andrew is an international lay ministry of men",
+            "quote": "The Brotherhood of St. [name] is an international lay ministry of men",
+            "path": "/ministries",
+            "read": "2026-05-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "care": {
+        "value": [
+          {
+            "name": "Women's Guild ministry"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our ministry is primarily devoted towards fellowship, worship and helping the sick and bereaved in the parish",
             "path": "/ministries",
             "read": "2026-05-17",
             "basis": "stated"
@@ -169,29 +184,21 @@
             "basis": "stated"
           }
         ]
-      },
-      "volunteer": {
-        "value": [
-          "liturgical"
-        ],
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Anglican",
         "badge": "published",
         "evidence": [
           {
-            "quote": "Usher’s Guild",
-            "path": "/ministries",
-            "read": "2026-05-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Altar Guild",
-            "path": "/ministries",
+            "quote": "through the Episcopal Church, a member of the Anglican Communion",
+            "path": "/about",
             "read": "2026-05-17",
             "basis": "stated"
           }
         ]
-      }
-    },
-    "beliefs": {
+      },
       "theologicalTradition": {
         "value": [
           "anglican"
@@ -208,13 +215,49 @@
       },
       "statementOfFaith": {
         "value": {
-          "summary": "The church believes in the inspired and infallible Word of God, the Trinity (Father, Son, and Holy Ghost), the deity and resurrection of Jesus Christ, salvation through repentance and faith in Christ, and the essential role of the Holy Spirit.",
+          "summary": "The church believes the Bible is the inspired and infallible Word of God, holds to the Trinity, and affirms the deity, death, and resurrection of Jesus Christ. They believe salvation is achieved through repentance, faith in Christ, and the work of the Holy Spirit.",
           "path": "We Believe"
         },
         "badge": "alpha",
         "evidence": [
           {
             "quote": "the Bible is the inspired and only infallible and authoritative written Word of God;\n\n * there is one God, eternally existent in three persons",
+            "path": "/about",
+            "read": "2026-05-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "infallible",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "the Bible is the inspired and only infallible and authoritative written Word of God",
+            "path": "/about",
+            "read": "2026-05-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "there is one God, eternally existent in three persons; God the Father, God the Son, and God the Holy Ghost",
+            "path": "/about",
+            "read": "2026-05-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "the only means of being cleansed from sin is through repentance and faith in the precious blood of Christ",
             "path": "/about",
             "read": "2026-05-17",
             "basis": "stated"
@@ -278,12 +321,13 @@
       },
       "ritesOffered": {
         "value": [
+          "baptism",
           "communion"
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Celebrate the Holy Eucharist with us",
+            "quote": "through our baptismal vows … Celebrate the Holy Eucharist with us",
             "path": "/",
             "read": "2026-05-17",
             "basis": "stated"
@@ -301,7 +345,7 @@
       "leadPastor": {
         "value": {
           "name": "Richard S. J. Pike",
-          "title": "Rev.",
+          "title": "The Rev. Richard S. J. Pike",
           "role": "priest"
         },
         "badge": "beta",
@@ -329,6 +373,40 @@
           }
         ]
       },
+      "staff": {
+        "value": [
+          {
+            "role": "organist_pianist"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "facilities"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name],\nOrganist & Music Director",
+            "path": "/leadership",
+            "read": "2026-05-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name],\nParish Administrator",
+            "path": "/leadership",
+            "read": "2026-05-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name],\nCustodian",
+            "path": "/leadership",
+            "read": "2026-05-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "episcopal"
@@ -338,6 +416,20 @@
           {
             "quote": "We are a part of the Episcopal Diocese of Long Island",
             "path": "/about",
+            "read": "2026-05-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Betty Barrow\n   \n   Junior Warden\n\n\n * Vilma Lacoste\n   \n   Clerk",
+            "path": "/leadership",
             "read": "2026-05-17",
             "basis": "stated"
           }
@@ -370,12 +462,12 @@
         ]
       },
       "selfDescription": {
-        "value": "A vibrant parish of diverse seekers",
+        "value": "a vibrant parish of diverse seekers who—through our baptismal vows—respect the dignity and humanity of each person.",
         "badge": "published",
         "evidence": [
           {
-            "quote": "We are a vibrant parish of diverse seekers",
-            "path": "/",
+            "quote": "St. Stephen and St. Martin’s Episcopal Church is a vibrant parish of diverse seekers who—through our baptismal vows—respect the dignity and humanity of each person",
+            "path": "/about",
             "read": "2026-05-17",
             "basis": "stated"
           }

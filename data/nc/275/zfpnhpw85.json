@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -35,13 +35,6 @@
             "day": "sunday",
             "time": "08:30",
             "kind": "main_worship",
-            "language": "en",
-            "seasonal": false
-          },
-          {
-            "day": "sunday",
-            "time": "09:15",
-            "kind": "other",
             "language": "en",
             "seasonal": false
           },
@@ -68,12 +61,6 @@
             "basis": "stated"
           },
           {
-            "quote": "Adult Formation 9:15am",
-            "path": "/",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
             "quote": "Sunday Service 10.30am",
             "path": "/",
             "read": "2026-07-18",
@@ -94,7 +81,8 @@
               "tuesday"
             ],
             "time": "10:00",
-            "frequency": "weekly"
+            "frequency": "weekly",
+            "note": "10am to 1pm"
           }
         ],
         "badge": "published",
@@ -125,6 +113,27 @@
           }
         ]
       },
+      "worshipStyle": {
+        "value": [
+          "liturgical",
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our worship is steeped in the Christian liturgical tradition found in the 1979 Book of Common Prayer",
+            "path": "/services",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "It is traditional and has a warm and inviting main worship floor",
+            "path": "/newcomers",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "serviceDuration": {
         "value": 60,
         "badge": "published",
@@ -149,6 +158,38 @@
         "evidence": [
           {
             "quote": "Watch on\n\n\nYOUTUBE … After the service, a recording is available\n\non YouTube TECFV and Facebook",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Adult Formation",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:15",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "class"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Adult Formation 9:15am",
             "path": "/",
             "read": "2026-07-18",
             "basis": "stated"
@@ -265,21 +306,6 @@
           }
         ]
       },
-      "statementOfFaith": {
-        "value": {
-          "summary": "Trinity Episcopal Church provides a place of welcome where anyone can come to know God through Jesus Christ and become energetic and vital members of a faith community.",
-          "path": "https://trinityfuquay.org"
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "We provide a place of welcome where anyone can come to know God through Jesus Christ",
-            "path": "/",
-            "read": "2026-07-18",
-            "basis": "stated"
-          }
-        ]
-      },
       "creeds": {
         "value": [
           "book_of_common_prayer"
@@ -345,6 +371,21 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Bob Henderson",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rector: Bob Henderson",
+            "path": "/about-5",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "staff": {
         "value": [
           {
@@ -462,31 +503,13 @@
           }
         ]
       },
-      "mission": {
-        "value": "We provide a place of welcome where anyone can come to know God through Jesus Christ and become energetic and vital members of a faith community.",
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "We provide a place of welcome where anyone can come to know God through Jesus Christ and become energetic and vital members of a faith community",
-            "path": "/",
-            "read": "2026-07-18",
-            "basis": "stated"
-          }
-        ]
-      },
       "selfDescription": {
-        "value": "Trinity Episcopal Church is a growing parish church... a welcoming place..informal, warm, our worship is steeped in the Christian liturgical tradition",
+        "value": "An ever increasing power for the Gospel of Jesus Christ.",
         "badge": "published",
         "evidence": [
           {
-            "quote": "Trinity Episcopal Church is a growing parish church",
-            "path": "/",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "Trinity is welcoming place..informal, warm, our worship is steeped in the Christian liturgical tradition",
-            "path": "/",
+            "quote": "With each of us Trinity Church is and will be an ever increasing power for the Gospel of Jesus Christ",
+            "path": "/stewardship",
             "read": "2026-07-18",
             "basis": "stated"
           }
@@ -503,7 +526,7 @@
             "name": "Episcopal Diocese of North Carolina"
           },
           {
-            "kind": "network",
+            "kind": "fellowship",
             "name": "Anglican Communion"
           }
         ],
@@ -538,13 +561,21 @@
       "coreValues": {
         "value": [
           "love",
-          "respect"
+          "respect",
+          "values each individual",
+          "acts and feels like a family"
         ],
         "badge": "alpha",
         "evidence": [
           {
             "quote": "We are an inclusive and diverse community bound together with love and respect for each other",
             "path": "/newcomers",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "a congregation that values each individual; people who, when they hurt one another are willing to say, \"I'm sorry, please forgive me\"; if you want to part of a congregation that acts and feels like a family",
+            "path": "/copy-of-newcomers",
             "read": "2026-07-18",
             "basis": "stated"
           }
@@ -569,18 +600,19 @@
           }
         ]
       },
-      "socialMedia": {
-        "value": [
-          {
-            "platform": "youtube",
-            "url": "https://youtube.com/@tecfv-trinityepiscopalchur8313?si=cWg58c5Haw-DeAhV"
-          }
-        ],
-        "badge": "alpha",
+      "onlineGiving": {
+        "value": {
+          "methods": [
+            "online",
+            "app",
+            "mail"
+          ]
+        },
+        "badge": "published",
         "evidence": [
           {
-            "quote": "Watch on\n\n\nYOUTUBE",
-            "path": "/",
+            "quote": "Online & Mobile Giving … Online\n\nGive Online … Mobile Giving … Install the app … USPS Mail … Mail a check to: Trinity Episcopal Church",
+            "path": "/online-mobile-giving",
             "read": "2026-07-18",
             "basis": "stated"
           }
