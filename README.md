@@ -94,7 +94,7 @@ of this project.
 
 ## This release
 
-Last updated with release 2026-12-06.
+Last updated with release 2026-12-07.
 
 | | |
 | --- | ---: |
