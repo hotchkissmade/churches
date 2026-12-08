@@ -27,14 +27,165 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "12:00",
+            "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays at 10:00am",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "where we meet each Sunday at 10:00 AM",
+            "path": "/about-us.html",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "Tuesday Noon Prayer",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "3255 N German Church Rd",
+            "city": "Indianapolis",
+            "state": "IN",
+            "zip": "46235",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "3255 N German Church Rd, Indianapolis, IN 46235",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "3255 N German Church Rd\nIndianapolis, IN 46235",
+            "path": "/about-us.html",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "The Encounter Assembly",
+            "address": {
+              "street": "3255 N German Church Rd",
+              "city": "Indianapolis",
+              "state": "IN",
+              "zip": "46235",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "3255 N German Church Rd, Indianapolis, IN 46235",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Wednesday Bible Study",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "",
+          "groups": [
+            {
+              "name": "Tuesday Noon Prayer",
+              "meets": [
+                {
+                  "days": [
+                    "tuesday"
+                  ],
+                  "time": "12:00",
+                  "frequency": "weekly"
+                }
+              ]
+            }
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Please join us at Noon each Tuesday as we pray together",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "The Encounter Assembly was launched as a Wesleyan Church plant",
+            "path": "/about-us.html",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
           {
             "quote": "This prepares for the crisis of entire sanctification which is wrought instantaneously when believers present themselves as living sacrifices",
             "path": "https://www.wesleyan.org/about/articles-of-religion",
@@ -43,9 +194,24 @@
           }
         ]
       },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in one God in three persons (Father, Son, and Holy Spirit), the inspiration and infallibility of the Bible, and that salvation is achieved through faith in the sacrificial death of Jesus Christ.",
+          "path": "God, Holy Bible, Jesus Christ, Holy Spirit"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe in Almighty God … He is one God in three persons … We believe the Holy Bible to be the inspired, infallible, eternal Word of God",
+            "path": "/beliefs.html",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "They are the inspired and infallibly written Word of God, fully inerrant in their original manuscripts and superior to all human authority",
@@ -57,13 +223,31 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "He is one God in three persons: God the Father, Son, and Holy Spirit",
+            "path": "/beliefs.html",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
           {
             "quote": "Within this unity there are three persons of one essential nature, power and eternity — the Father, the Son and the Holy Spirit.",
             "path": "https://www.wesleyan.org/about/articles-of-religion",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "mankind is only redeemed from the eternal penalty of sin by his faith in the shed blood of Jesus Christ",
+            "path": "/beliefs.html",
+            "read": "2026-08-21",
+            "basis": "stated"
           }
         ]
       },
@@ -83,6 +267,20 @@
       }
     },
     "sacraments": {
+      "baptismMode": {
+        "value": [
+          "immersion"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe in water baptism by immersion",
+            "path": "/beliefs.html",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
       "baptismMeaning": {
         "value": "means_of_grace",
         "badge": "beta",
@@ -97,16 +295,178 @@
       },
       "ritesOffered": {
         "value": [
-          "baptism",
-          "communion"
+          "baptism"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "We believe in water baptism by immersion",
+            "path": "/beliefs.html",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
           {
             "quote": "We believe that water baptism and the Lord’s Supper are the sacraments of the church commanded by Christ and ordained as a means of grace when received through faith.",
             "path": "https://www.wesleyan.org/about/articles-of-religion",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Craig Thurmon Sr.",
+          "title": "Dr.",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Dr. Craig Thurmon Sr. is the founding pastor and overseer of The Encounter Assembly",
+            "path": "/about-us.html",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2011,
+          "education": [
+            "Bachelor of Science (Summa Cum Laude) degree in Biblical Studies",
+            "Master of Divinity degree from Wesley Seminary",
+            "Doctor of Philosophy degree from Columbia International University"
+          ],
+          "summary": "Pastor Craig has been committed to serving God's people since 2011 after transitioning from an IT position at HP."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "From that time until the present, Pastor Craig has been committed to serving God’s people wherever the Lord leads him",
+            "path": "/about-us.html",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Lady",
+            "role": "volunteer_leader"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "She currently leads the women fellowship Ministry L.O.V.E.E., teaches/trains, and facilitate youth ministry",
+            "path": "/about-us.html",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "The Encounter Assembly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Encounter Assembly",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Encounter Assembly",
+            "path": "/about-us.html",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "We teach and discuss specific ways we can lovingly engage others so that they encounter Jesus.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We teach and discuss specific ways we can lovingly engage others so that they encounter Jesus",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are the Church. Every Sunday, we meet, fellowship with one another, and worship the Lord Jesus.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are the Church. Every Sunday, we meet, fellowship with one another, and worship the Lord Jesus",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The congregation began gathering in 2016 in the home of the leaders and was officially launched as a Wesleyan Church plant in August 2017.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are a fellowship of believers that began gathering in 2016 in the home of our leaders, Pastor Craig & Lady Tiffany Thurmon. Out of our \"living room experience,\" The Encounter Assembly was launched as a Wesleyan Church plant in August 2017",
+            "path": "/about-us.html",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 2017,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Encounter Assembly was launched as a Wesleyan Church plant in August 2017",
+            "path": "/about-us.html",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "The Wesleyan Church"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Encounter Assembly was launched as a Wesleyan Church plant in August 2017",
+            "path": "/about-us.html",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Prayer",
+          "Relationship",
+          "Evangelism",
+          "Discipleship"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Pillar 1 - PRAYER:\nIt is necessary to maintain a relationship with Jesus Christ as a part of His Church",
+            "path": "/about-us.html",
+            "read": "2026-08-21",
+            "basis": "stated"
           }
         ]
       }

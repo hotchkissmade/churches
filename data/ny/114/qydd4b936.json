@@ -31,13 +31,20 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
           {
             "day": "sunday",
             "time": "08:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
             "kind": "main_worship",
             "language": "en",
             "seasonal": false
@@ -59,8 +66,53 @@
             "basis": "stated"
           },
           {
+            "quote": "our live-streamed service at 10:30 am every Sunday",
+            "path": "/",
+            "read": "2026-05-17",
+            "basis": "stated"
+          },
+          {
             "quote": "Sundays starting July 5th to September 20th we will follow our Summer Schedule with ONE service at 9:30 am",
             "path": "/",
+            "read": "2026-05-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "St. David's Episcopal Church",
+            "address": {
+              "street": "117-35 235th Street",
+              "city": "Cambria Heights",
+              "state": "NY",
+              "zip": "11411",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "St. David’s Episcopal Church,\nCambria Heights, NY\n\n\n\n\n\nLocation\n\n117-35 235th Street\nCambria Heights, NY 11411",
+            "path": "/contact",
+            "read": "2026-05-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "organ",
+          "choir"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Under the Direction of Ms. Phyllis Fibleuil, Music Director & Organist",
+            "path": "/music-ministry",
             "read": "2026-05-17",
             "basis": "stated"
           }
@@ -100,10 +152,6 @@
                 "note": "Meets on the third Sunday of the month except July and August following the 10:30 am Service."
               }
             ]
-          },
-          {
-            "name": "ECW",
-            "meets": []
           }
         ],
         "badge": "beta",
@@ -113,67 +161,66 @@
             "path": "/ecw",
             "read": "2026-05-17",
             "basis": "stated"
-          },
-          {
-            "quote": "The Episcopal Church Women (ECW) of St. David’s continues its commitment to Women’s ministry",
-            "path": "/ministries",
-            "read": "2026-05-17",
-            "basis": "stated"
           }
         ]
       },
       "musicArts": {
         "value": [
           {
-            "name": "Parish Choir",
-            "kind": "choir"
-          },
-          {
-            "name": "Steel Band Ministry",
-            "kind": "band"
-          },
-          {
-            "name": "Youth Choir",
-            "ages": {
-              "min": "youth",
-              "max": "youth"
-            },
+            "name": "St. David’s Parish Choir",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "19:30",
+                "frequency": "weekly",
+                "note": "Rehearsals are Thursday evenings 7:30pm-10pm"
+              },
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly",
+                "note": "Rehearsals are Sunday mornings 9:30am -10:15am"
+              }
+            ],
             "kind": "choir"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The Parish Choir continues its faithful commitment to the music ministry of St. David’s",
-            "path": "/ministries",
-            "read": "2026-05-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Our Steel Band Ministry",
-            "path": "/ministries",
-            "read": "2026-05-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "The Youth Choir continues to flourish under the Direction of [name]",
+            "quote": "We invite and encourage singers of all ages to join us.  We are especially appealing to sopranos and tenors. Rehearsals are Thursday evenings 7:30pm-10pm and Sunday mornings 9:30am -10:15am",
             "path": "/music-ministry",
             "read": "2026-05-17",
             "basis": "stated"
           }
         ]
       },
-      "mediaTech": {
+      "recurringEvents": {
         "value": [
           {
-            "name": "Multimedia Ministry"
+            "kind": "community",
+            "name": "Meditative Prayer Breakfast"
+          },
+          {
+            "kind": "community",
+            "name": "Women’s Day"
           }
         ],
-        "badge": "alpha",
+        "badge": "beta",
         "evidence": [
           {
-            "quote": "The Multimedia Ministry provides support for various forms of media including audio, video, visual, and social",
-            "path": "/ministries",
+            "quote": "Meditative Prayer Breakfast",
+            "path": "/ecw",
+            "read": "2026-05-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Women’s Day",
+            "path": "/ecw",
             "read": "2026-05-17",
             "basis": "stated"
           }
@@ -183,20 +230,6 @@
     "beliefs": {
       "tradition": {
         "value": "Anglican",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "St. David’s Episcopal (Anglican) Church",
-            "path": "/leadership",
-            "read": "2026-05-17",
-            "basis": "stated"
-          }
-        ]
-      },
-      "theologicalTradition": {
-        "value": [
-          "anglican"
-        ],
         "badge": "published",
         "evidence": [
           {
@@ -323,7 +356,7 @@
           },
           {
             "title": "Treasurer",
-            "role": "business_finance"
+            "role": "administration"
           },
           {
             "title": "Warden",
@@ -334,45 +367,32 @@
             "role": "other"
           },
           {
-            "title": "Vestry Member",
+            "title": "Co-Coordinator",
             "role": "other"
           },
           {
-            "title": "Vestry Member",
-            "role": "other"
-          },
-          {
-            "title": "Vestry Member",
-            "role": "other"
-          },
-          {
-            "title": "Vestry Member",
-            "role": "other"
-          },
-          {
-            "title": "Vestry Member",
-            "role": "other"
-          },
-          {
-            "title": "Vestry Member",
-            "role": "other"
-          },
-          {
-            "title": "Vestry Member",
-            "role": "other"
-          },
-          {
-            "title": "Vestry Member",
-            "role": "other"
-          },
-          {
-            "title": "Vestry Member",
+            "title": "Co-Coordinator",
             "role": "other"
           },
           {
             "role": "other"
           },
           {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "title": "Jr. Staff",
+            "role": "other"
+          },
+          {
+            "title": "Jr. Staff",
+            "role": "other"
+          },
+          {
+            "title": "Jr. Staff",
             "role": "other"
           }
         ],
@@ -409,60 +429,6 @@
             "basis": "stated"
           },
           {
-            "quote": "VESTRY MEMBERS\n[name]",
-            "path": "/leadership",
-            "read": "2026-05-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]",
-            "path": "/leadership",
-            "read": "2026-05-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]",
-            "path": "/leadership",
-            "read": "2026-05-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]",
-            "path": "/leadership",
-            "read": "2026-05-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]",
-            "path": "/leadership",
-            "read": "2026-05-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]",
-            "path": "/leadership",
-            "read": "2026-05-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]",
-            "path": "/leadership",
-            "read": "2026-05-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]",
-            "path": "/leadership",
-            "read": "2026-05-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]",
-            "path": "/leadership",
-            "read": "2026-05-17",
-            "basis": "stated"
-          },
-          {
             "quote": "[name] & [name] – Co-Coordinators",
             "path": "/multimedia-ministry",
             "read": "2026-05-17",
@@ -471,6 +437,58 @@
           {
             "quote": "[name] & [name] – Co-Coordinators",
             "path": "/multimedia-ministry",
+            "read": "2026-05-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] & [name] – Co-Coordinators, Edward Dublin, Yohange Johnson, Christina Gary, [name] Llewlleyn, [name], [name], and [name]",
+            "path": "/multimedia-ministry",
+            "read": "2026-05-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] & [name] – Co-Coordinators, Edward Dublin, Yohange Johnson, Christina Gary, [name] Llewlleyn, [name], [name], and [name]",
+            "path": "/multimedia-ministry",
+            "read": "2026-05-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] & [name] – Co-Coordinators, Edward Dublin, Yohange Johnson, Christina Gary, [name] Llewlleyn, [name], [name], and [name]",
+            "path": "/multimedia-ministry",
+            "read": "2026-05-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Jr. Staff: [name], [name] [name], Jr., [name]",
+            "path": "/multimedia-ministry",
+            "read": "2026-05-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Jr. Staff: [name], [name] [name], Jr., [name]",
+            "path": "/multimedia-ministry",
+            "read": "2026-05-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Jr. Staff: [name], [name] [name], Jr., [name]",
+            "path": "/multimedia-ministry",
+            "read": "2026-05-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "femaleLeadPastor": true,
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Rev. Canon Karen Davis-Lawson, Rector",
+            "path": "/leadership",
             "read": "2026-05-17",
             "basis": "stated"
           }
@@ -483,7 +501,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "the 1st female rector of St. David’s Episcopal Church",
+            "quote": "the Rev. Canon Karen Davis-Lawson began serving as the 3rd rector and the 1st female rector of St. David’s Episcopal Church",
             "path": "/the-rector",
             "read": "2026-05-17",
             "basis": "stated"
@@ -521,23 +539,6 @@
         "evidence": [
           {
             "quote": "Catch a replay anytime afterwards directly on our YouTube Channel",
-            "path": "/",
-            "read": "2026-05-17",
-            "basis": "stated"
-          }
-        ]
-      },
-      "socialMedia": {
-        "value": [
-          {
-            "platform": "youtube",
-            "url": "https://www.youtube.com/SaintDavidsEpiscopalChurch"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Visit & Subscribe to our YouTube Channel at YouTube.com/SaintDavidsEpiscopalChurch",
             "path": "/",
             "read": "2026-05-17",
             "basis": "stated"

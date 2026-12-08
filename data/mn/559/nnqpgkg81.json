@@ -31,27 +31,201 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:30",
+            "kind": "main_worship",
+            "name": "contemporary style of worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "other",
+            "name": "Sunday School and/or fellowship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "name": "traditional style of worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Join us Sundays at 8:30 am for contemporary style of worship",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "9:30 am for Sunday School and/or fellowship with coffee and treats",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:30 am for traditional style of worship",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional",
+          "contemporary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "8:30 am for contemporary style of worship",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:30 am for traditional style of worship",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "live music in the Sanctuary",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "9:30 am for Sunday School",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "9:30 am for Sunday School",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are Lutheran",
+            "path": "/about",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "As a Lutheran church, we give central place to this gospel message in our ministry",
+            "path": "/about",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church shares a living, daring confidence in God's grace and embraces people as whole persons through faith in Christ.",
+          "path": "https://landslutheran.org"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are the church that shares a living, daring confidence in God's grace. Liberated by our faith, we embrace you as a whole person",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christians know God as the Holy Trinity: Father, Son and Holy Spirit.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
-      "salvation": {
-        "value": "grace_through_faith",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "sinners are justified by grace through faith, not works.",
-            "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/theology",
             "read": "2026-10-28",
             "basis": "denomination_default"
           }
@@ -65,7 +239,7 @@
           "book_of_concord",
           "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Concord gathers the ecumenical creeds and Lutheran confessions, including the Augsburg Confession and Small and Large Catechisms. The ELCA affirms these teachings in its constitution",
@@ -81,13 +255,71 @@
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The first female presiding bishop of the ELCA, Eaton was reelected to a second six-year term in 2019.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/elca-lutherans",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Lands Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Lands Lutheran Church",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Welcome to Lands Lutheran Church",
+            "path": "/about",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Join us as we do God's work in Christ's name for the life of the world.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Join us as we do God's work in Christ's name for the life of the world",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are the church that shares a living, daring confidence in God's grace. Liberated by our faith, we embrace you as a whole person--questions, complexities, imperfections and all.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are the church that shares a living, daring confidence in God's grace. Liberated by our faith, we embrace you as a whole person--questions, complexities, imperfections and all",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Imperfection Welcome"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Lands is driven by a simple idea that’s embedded into everything that we do: “Imperfection Welcome",
+            "path": "/about",
+            "read": "2026-06-26",
+            "basis": "stated"
           }
         ]
       }

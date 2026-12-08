@@ -31,13 +31,132 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:00",
+            "kind": "main_worship",
+            "name": "Holy Eucharist",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "main_worship",
+            "name": "Holy Eucharist",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "8:00 am - Holy Eucharist",
+            "path": "/services",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "9:30 am - Holy Eucharist",
+            "path": "/services",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical",
+          "informal"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "offers a comfortable, low-key, family oriented worship experience that is steeped in ancient Christian tradition",
+            "path": "/about-us-1",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "offers a comfortable, low-key, family oriented worship experience that is steeped in ancient Christian tradition",
+            "path": "/about-us",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "The worship style is traditional in the sense that we follow a rite of worship … it is not traditional in the sense that it is overly formal or stuffy",
+            "path": "/services",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "A Rite II Eucharistic service with hymns",
+            "path": "/services",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 45,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Service is approximately 45 min",
+            "path": "/services",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "see a drone tour of our beautiful facility, including inside the sanctuary",
+            "path": "/about-us",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "God's message and saving love are offered uniquely to every individual through the Holy Spirit, and faith is viewed as an ongoing journey.",
+          "path": "About Us"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "God's saving love and blessing come in all sizes and shapes, and we are all offered an understanding of God uniquely tailored to fit each of us through the Holy Spirit",
+            "path": "/about-us-1",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "book_of_common_prayer"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "A catechism is a set of questions and answers that teach the foundational truths of a church’s faith. The catechism of The Episcopal Church is contained in the Book of Common Prayer.",
@@ -54,7 +173,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "we believe that baptism—through immersion or the pouring of water—marks a formal entrance into the body of Christ, the church.",
@@ -78,21 +197,297 @@
       },
       "ritesOffered": {
         "value": [
-          "baptism",
-          "communion",
-          "confirmation",
-          "reconciliation",
-          "anointing_of_sick",
-          "marriage",
-          "holy_orders"
+          "communion"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "A Traditional Service of Holy Communion without music",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
           {
             "quote": "We recognize baptism and Eucharist as the two sacraments Christ gave the church. Our journey of faith and worship also commonly includes these sacramental markers: confirmation, confession, marriage, ordination, and anointing with oil those who are sick or dying.",
             "path": "https://www.episcopalchurch.org/who-we-are/what-we-believe/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "communionAccess": {
+        "value": "baptized_christians",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Any baptized Christian of any age may receive Holy Communion",
+            "path": "/services",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "clergy": {
+        "value": [
+          {
+            "title": "Deacon",
+            "role": "deacon"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Deacon:\n\nDeacon [name]",
+            "path": "/about-us-1",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Deacon:\n\nDeacon [name]",
+            "path": "/about-us",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Musician",
+            "role": "worship_music"
+          },
+          {
+            "title": "Treasurer",
+            "role": "business_finance"
+          },
+          {
+            "title": "Admin. Assistant and Sexton",
+            "role": "facilities"
+          },
+          {
+            "title": "Altar Guild Director",
+            "role": "volunteer_leader"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Musician:\n\nMr. [name] [name]",
+            "path": "/about-us-1",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Musician:\n\nMr. [name] [name]",
+            "path": "/about-us",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Treasurer:\n\nMr. [name]",
+            "path": "/about-us-1",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Treasurer:\n\nMr. [name]",
+            "path": "/about-us",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Admin.  Assistant and Sexton:\n\nMr. [name]",
+            "path": "/about-us-1",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Admin.  Assistant and Sexton:\n\nMr. [name]",
+            "path": "/about-us",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Altar Guild Director:\n\nMrs. [name]",
+            "path": "/about-us-1",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Altar Guild Director:\n\nMrs. [name]",
+            "path": "/about-us",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Holy Trinity Episcopal Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Holy Trinity Episcopal Church offers a comfortable, low-key, family oriented worship experience",
+            "path": "/about-us-1",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Holy Trinity Episcopal Church offers a comfortable, low-key, family oriented worship experience",
+            "path": "/about-us",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "to know Christ and to make Him known",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our mission is to know Christ and to make Him known",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "warm and welcoming church family who enjoy worshipping together and growing deeper in our relationships with Christ",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We hope that you will find a warm and welcoming church family who enjoy worshipping together and growing deeper in our relationships with Christ",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "culturalIdentity": {
+        "value": [
+          "multiethnic"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We have a diverse congregation that brings together different cultures and backgrounds",
+            "path": "/about-us-1",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "We have a diverse congregation that brings together different cultures and backgrounds",
+            "path": "/about-us",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "The Episcopal Church"
+          },
+          {
+            "kind": "diocese",
+            "name": "Episcopal Diocese of Central Florida"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Episcopal Church",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Episcopal Diocese of Central Florida",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "membershipProcess": {
+        "value": {
+          "steps": [
+            "baptism"
+          ],
+          "className": "Step #1 (and MOST important): Show up. Come worship with us."
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Step #1 (and MOST important):\nShow up. Come worship with us … Step #2: \nBe baptized",
+            "path": "/membership",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "comfortable, low-key, family oriented worship experience",
+          "diverse congregation",
+          "equality of men and women in church positions",
+          "faith as an ongoing journey"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Holy Trinity Episcopal Church offers a comfortable, low-key, family oriented worship experience that is steeped in ancient Christian tradition",
+            "path": "/about-us-1",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Holy Trinity Episcopal Church offers a comfortable, low-key, family oriented worship experience that is steeped in ancient Christian tradition",
+            "path": "/about-us",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "We have a diverse congregation that brings together different cultures and backgrounds",
+            "path": "/about-us-1",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "both men and women share equally in positions in the church",
+            "path": "/about-us-1",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "at Holy Trinity we believe it is more significant to view faith as an ongoing journey that does not end in this life",
+            "path": "/about-us",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube",
+            "facebook"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our online service is live streamed at 9:30 AM on both Holy Trinity's Facebook page and YouTube page",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
           }
         ]
       }

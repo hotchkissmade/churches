@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -94,12 +94,6 @@
             "basis": "stated"
           },
           {
-            "quote": "Easter Sunday | April 5 | 9am & 10:30am",
-            "path": "/events",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
             "quote": "Easter Sunday\n\nApril 5 | 9am & 10:30am",
             "path": "/easter",
             "read": "2026-03-16",
@@ -108,12 +102,6 @@
           {
             "quote": "10:30 AM Nursery & Kid Zone, Middle School Breakout",
             "path": "/",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "Easter Sunday | April 5 | 9am & 10:30am",
-            "path": "/events",
             "read": "2026-03-16",
             "basis": "stated"
           },
@@ -230,13 +218,20 @@
       },
       "buildings": {
         "value": [
-          "sanctuary"
+          "sanctuary",
+          "classrooms"
         ],
         "badge": "published",
         "evidence": [
           {
             "quote": "SUNDAY MORNINGS IN OUR SANCTUARY",
             "path": "/",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "begin worship together in the Sanctuary … head up to their classrooms",
+            "path": "/kids",
             "read": "2026-03-16",
             "basis": "stated"
           }
@@ -294,6 +289,22 @@
       "youth": {
         "value": [
           {
+            "name": "Middle School Breakout",
+            "ages": {
+              "min": "middle school",
+              "max": "middle school"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:30",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
             "name": "High School Students",
             "ages": {
               "min": "9th grade",
@@ -304,8 +315,34 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "10:30 AM Nursery & Kid Zone, Middle School Breakout",
+            "path": "/",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
             "quote": "All 9th–12th grade students are invited",
             "path": "/students",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "vbsCamps": {
+        "value": [
+          {
+            "name": "Camp 45",
+            "ages": {
+              "min": "9",
+              "max": "11"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "4th and 5th graders are invited to Camp 45",
+            "path": "/kids",
             "read": "2026-03-16",
             "basis": "stated"
           }
@@ -328,11 +365,7 @@
       "marriageFamily": {
         "value": [
           {
-            "name": "CPC Family Ministries",
-            "ages": {
-              "min": "0",
-              "max": "18"
-            }
+            "name": "Family Ministries"
           },
           {
             "name": "Students",
@@ -345,8 +378,8 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "We care about families! We value being a community who invests in the next generation through family gatherings, children’s programs, middle and high school groups",
-            "path": "/families",
+            "quote": "[name]\n\nFamily Ministries Director",
+            "path": "/leadership",
             "read": "2026-03-16",
             "basis": "stated"
           },
@@ -363,18 +396,6 @@
       "smallGroups": {
         "value": [
           {
-            "name": "Knit Together",
-            "meets": [
-              {
-                "days": [
-                  "monday"
-                ],
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "affinity"
-          },
-          {
             "name": "Ponder",
             "meets": [
               {
@@ -385,6 +406,19 @@
               }
             ],
             "kind": "mens"
+          },
+          {
+            "name": "Knit Together",
+            "meets": [
+              {
+                "days": [
+                  "monday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "affinity"
           },
           {
             "name": "Brown Bag Sermon Discussion",
@@ -412,22 +446,6 @@
             "kind": "womens"
           },
           {
-            "name": "Third Chapter",
-            "ages": {
-              "min": "post-career",
-              "max": "post-career"
-            },
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "seniors"
-          },
-          {
             "name": "Wonder",
             "meets": [
               {
@@ -438,6 +456,23 @@
               }
             ],
             "kind": "womens"
+          },
+          {
+            "name": "Third Chapter",
+            "ages": {
+              "min": "post-career",
+              "max": "senior"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "11:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "seniors"
           },
           {
             "name": "Ventura Townehouse Bible Study",
@@ -491,6 +526,19 @@
             "kind": "prayer"
           },
           {
+            "name": "Men’s Breakfast",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "time": "08:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "mens"
+          },
+          {
             "name": "Gather Groups",
             "kind": "life_group"
           }
@@ -498,13 +546,13 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Knit, crochet, stitch, etc! Whether you’ve been knitting for years or have never touched a needle, you are welcome",
+            "quote": "A social gathering for men, centered around a discussion of living out faith in real life",
             "path": "/ongoing-groups",
             "read": "2026-03-16",
             "basis": "stated"
           },
           {
-            "quote": "A social gathering for men, centered around a discussion of living out faith in real life",
+            "quote": "Knit, crochet, stitch, etc! Whether you’ve been knitting for years or have never touched a needle, you are welcome",
             "path": "/ongoing-groups",
             "read": "2026-03-16",
             "basis": "stated"
@@ -522,13 +570,13 @@
             "basis": "stated"
           },
           {
-            "quote": "This is a group for those in their “third chapter” of life (post-career) to gather for lunch and fellowship",
+            "quote": "A social gathering for women, centered around a discussion of living out faith in real life",
             "path": "/ongoing-groups",
             "read": "2026-03-16",
             "basis": "stated"
           },
           {
-            "quote": "A social gathering for women, centered around a discussion of living out faith in real life",
+            "quote": "This is a group for those in their “third chapter” of life (post-career) to gather for lunch and fellowship",
             "path": "/ongoing-groups",
             "read": "2026-03-16",
             "basis": "stated"
@@ -558,6 +606,12 @@
             "basis": "stated"
           },
           {
+            "quote": "Join other men for a time of Bible Study, breakfast, fellowship, prayer, and song",
+            "path": "/ongoing-groups",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
             "quote": "Gather Groups are intended to build community (fun, hospitality, shared meals), deepen discipleship (Bible study, Book study, prayer, meditation), and look outwards",
             "path": "/how-we-gather",
             "read": "2026-03-16",
@@ -567,19 +621,6 @@
       },
       "adultEducation": {
         "value": [
-          {
-            "name": "Brown Bag Sermon Discussion",
-            "meets": [
-              {
-                "days": [
-                  "tuesday"
-                ],
-                "time": "12:00",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "bible_study"
-          },
           {
             "name": "Ventura Townehouse Bible Study",
             "meets": [
@@ -635,19 +676,13 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Go deeper with the scripture and ideas from Sunday’s sermon during this lunchtime gathering with Pastor Jeff",
-            "path": "/ongoing-groups",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
             "quote": "Join other residents of the Ventura Townehouse for a weekly bible study and sermon discussion, prayer, and time of community",
             "path": "/ongoing-groups",
             "read": "2026-03-16",
             "basis": "stated"
           },
           {
-            "quote": "Wednesdays … during this season of Lent … have time to go deeper together around the themes of Lent",
+            "quote": "Wednesdays … have time to go deeper together around the themes of Lent",
             "path": "/",
             "read": "2026-03-16",
             "basis": "stated"
@@ -736,11 +771,22 @@
         "value": [
           {
             "kind": "community",
+            "name": "Lent gatherings",
+            "when": "Wednesdays during Lent"
+          },
+          {
+            "kind": "community",
             "name": "YAKS Club"
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Wednesdays, Feb 25-March 25 | 6-8pm … Everyone is invited to gather together on Wednesday evenings during this season of Lent",
+            "path": "/",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
           {
             "quote": "Join CPC’s YAKS Club and join us as we cheer on kids and students at their events",
             "path": "/families",
@@ -820,8 +866,8 @@
       },
       "statementOfFaith": {
         "value": {
-          "summary": "A church passionate about Jesus Christ, growing deeper in faith, and helping others know and experience the hope and transforming love of God.",
-          "path": "/"
+          "summary": "Passionate about Jesus Christ, growing deeper in faith, and helping others know and experience the hope and transforming love of God.",
+          "path": "https://cpcventura.org"
         },
         "badge": "alpha",
         "evidence": [
@@ -897,20 +943,12 @@
       "staff": {
         "value": [
           {
-            "title": "Child Care & Children's Ministries Coordinator",
-            "role": "children"
-          },
-          {
             "title": "Executive Director of Operations",
             "role": "administration"
           },
           {
             "title": "Finance & Administrative Support",
             "role": "business_finance"
-          },
-          {
-            "title": "Communications & Connections Coordinator",
-            "role": "communications"
           },
           {
             "title": "Maintenance",
@@ -929,6 +967,14 @@
             "role": "other"
           },
           {
+            "title": "Communications & Connections Coordinator",
+            "role": "other"
+          },
+          {
+            "title": "Child Care & Children's Ministries Coordinator",
+            "role": "other"
+          },
+          {
             "title": "Middle School Coordinator",
             "role": "other"
           },
@@ -940,12 +986,6 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "[name]\n\nChild Care & Children's Ministries Coordinator",
-            "path": "/leadership",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
             "quote": "[name]\n\nExecutive Director of Operations",
             "path": "/leadership",
             "read": "2026-03-16",
@@ -953,12 +993,6 @@
           },
           {
             "quote": "[name]\n\nFinance & Administrative Support",
-            "path": "/leadership",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nCommunications & Connections Coordinator",
             "path": "/leadership",
             "read": "2026-03-16",
             "basis": "stated"
@@ -988,6 +1022,18 @@
             "basis": "stated"
           },
           {
+            "quote": "[name]\n\nCommunications & Connections Coordinator",
+            "path": "/leadership",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nChild Care & Children's Ministries Coordinator",
+            "path": "/leadership",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
             "quote": "[name]\n\nMiddle School Coordinator",
             "path": "/leadership",
             "read": "2026-03-16",
@@ -1008,7 +1054,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "As part of the Protestant and Reformed tradition we hold classic Reformation statements such as Westminster Confession, The Heidelberg Catechism, and The Theological Declaration of Barmen faithfully",
+            "quote": "In the Presbyterian Church we shy away from simple statements of faith",
             "path": "/who-we-are",
             "read": "2026-03-16",
             "basis": "stated"
@@ -1042,7 +1088,7 @@
             "basis": "stated"
           },
           {
-            "quote": "so we at Community Presbyterian Church welcome and invite all",
+            "quote": "Community Presbyterian Church welcome and invite all",
             "path": "/who-we-are",
             "read": "2026-03-16",
             "basis": "stated"
@@ -1050,11 +1096,11 @@
         ]
       },
       "mission": {
-        "value": "A community of growing disciples, growing disciples.",
+        "value": "A church that is passionate about Jesus Christ, growing deeper in our faith, and helping others in our community know and experience the hope and transforming love of God.",
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "a community of growing disciples, growing disciples",
+            "quote": "We are a church that is passionate about Jesus Christ, growing deeper in our faith, and helping others in our community know and experience the hope and transforming love of God",
             "path": "/",
             "read": "2026-03-16",
             "basis": "stated"
@@ -1062,11 +1108,11 @@
         ]
       },
       "selfDescription": {
-        "value": "We are a church that is passionate about Jesus Christ, growing deeper in our faith, and helping others in our community know and experience the hope and transforming love of God.",
+        "value": "A community of growing disciples, growing disciples.",
         "badge": "published",
         "evidence": [
           {
-            "quote": "We are a church that is passionate about Jesus Christ, growing deeper in our faith, and helping others in our community know and experience the hope and transforming love of God",
+            "quote": "We are a community of growing disciples, growing disciples",
             "path": "/",
             "read": "2026-03-16",
             "basis": "stated"

@@ -27,10 +27,17 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          },
           {
             "day": "sunday",
             "time": "10:00",
@@ -50,12 +57,19 @@
             "day": "wednesday",
             "time": "18:30",
             "kind": "midweek",
+            "name": "Midweek Discussion",
             "language": "en",
             "seasonal": false
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Sunday Meditation 9:30-9:45 a.m",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
           {
             "quote": "10:00 a.m. Sunday morning In person and virtual",
             "path": "/",
@@ -65,6 +79,12 @@
           {
             "quote": "Sunday Morning Service begins at 10:00 a.m. in our sanctuary",
             "path": "/sunday-service-%26-programs",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Coffee & Conversation Tuesday 10:00a.m",
+            "path": "/",
             "read": "2026-10-31",
             "basis": "stated"
           },
@@ -160,7 +180,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Office hours: Monday - Thursday 12:00-3:00 p.m closed Friday",
+            "quote": "Office hours: Monday - Thursday 12:00-3:00 p.m",
             "path": "/contact",
             "read": "2026-10-31",
             "basis": "stated"
@@ -170,7 +190,7 @@
       "firstVisit": {
         "value": {
           "steps": [
-            "Greeted with a warm smile from friendly members and Sunday volunteers"
+            "Greeted with a warm smile from our friendly members and Sunday volunteers"
           ]
         },
         "badge": "published",
@@ -208,10 +228,24 @@
       },
       "buildings": {
         "value": [
-          "sanctuary"
+          "sanctuary",
+          "kitchen",
+          "library"
         ],
         "badge": "published",
         "evidence": [
+          {
+            "quote": "Meets in the Gathering Place\n\n(AKA the kitchen",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Meet in the library",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
           {
             "quote": "We meet in the sanctuary to connect and start the service together",
             "path": "/about-us",
@@ -225,61 +259,13 @@
       "smallGroups": {
         "value": [
           {
-            "name": "Coffee & Conversation",
-            "meets": [
-              {
-                "days": [
-                  "tuesday"
-                ],
-                "time": "10:00",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "community_group"
-          },
-          {
-            "name": "Coffee and Conversations",
-            "meets": [
-              {
-                "days": [
-                  "tuesday"
-                ],
-                "time": "10:00",
-                "frequency": "weekly"
-              }
-            ],
             "kind": "online"
-          },
-          {
-            "name": "Midweek Discussion",
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "time": "18:30",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "community_group"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Coffee & Conversation Tuesday 10:00a.m",
-            "path": "/",
-            "read": "2026-10-31",
-            "basis": "stated"
-          },
-          {
-            "quote": "Coffee and Conversations - \n\nMeets on Zoom\n\n10:00 a.m.  \n\nJoin Reverend [name] for about one hour Tuesday morning on Zoom",
-            "path": "/classes-%26-events",
-            "read": "2026-10-31",
-            "basis": "stated"
-          },
-          {
-            "quote": "Our Midweek Discussion meets each Wednesday in the office at 6:30 with Reverend [name]",
+            "quote": "Coffee and Conversations - \n\nMeets on Zoom",
             "path": "/classes-%26-events",
             "read": "2026-10-31",
             "basis": "stated"
@@ -289,23 +275,14 @@
       "adultEducation": {
         "value": [
           {
-            "name": "Midweek Discussion",
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "time": "18:30",
-                "frequency": "weekly"
-              }
-            ],
+            "name": "Accredited Science of Mind Classes",
             "kind": "class"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Our Midweek Discussion meets each Wednesday in the office at 6:30 with Reverend [name]",
+            "quote": "Workshops Accredited Science of Mind Classes",
             "path": "/",
             "read": "2026-10-31",
             "basis": "stated"
@@ -331,13 +308,17 @@
       },
       "prayer": {
         "value": {
-          "requestPath": "email rev [name]"
+          "groups": [
+            {
+              "name": "Prayer Ministry"
+            }
+          ]
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "email rev [name]",
-            "path": "/",
+            "quote": "Prayer Ministry",
+            "path": "/spiritual-practices",
             "read": "2026-10-31",
             "basis": "stated"
           }
@@ -353,11 +334,6 @@
             "kind": "community",
             "name": "Potluck and Games",
             "when": "Each 1st Sunday of the month"
-          },
-          {
-            "kind": "community",
-            "name": "Revealing Ourselves Through Healing",
-            "when": "Once a month on the 1st Saturday"
           }
         ],
         "badge": "beta",
@@ -379,10 +355,23 @@
             "path": "/classes-%26-events",
             "read": "2026-10-31",
             "basis": "stated"
-          },
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
           {
-            "quote": "Once a month on the 1st Saturday\n\n10 to 11:30 a.m.  \n\nRevealing Ourselves Through Healing",
-            "path": "/classes-%26-events",
+            "kind": "community_events",
+            "name": "Community Events"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Community Events",
+            "path": "/",
             "read": "2026-10-31",
             "basis": "stated"
           }
@@ -392,14 +381,14 @@
     "beliefs": {
       "statementOfFaith": {
         "value": {
-          "summary": "The church practices Science of Mind principles to help individuals understand themselves as spiritual beings and live as their better selves, connecting with Divine Loving Energy.",
-          "path": "https://hbcsl.org/welcome-message-1"
+          "summary": "Belief in the divinity of the individual as a Divine Idea in the Mind of God.",
+          "path": "https://hbcsl.org/"
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "The Science of Mind principles provide effective tools to increasingly live your life as your better self",
-            "path": "/welcome-message-1",
+            "quote": "Whoever you are, be proud – you are a Divine Idea in the Mind of God",
+            "path": "/",
             "read": "2026-10-31",
             "basis": "stated"
           }
@@ -582,7 +571,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Huntington Beach Center for Spiritual Living",
+            "quote": "11th Senior Minister at Huntington Beach Center for Spiritual Living",
             "path": "/ministers",
             "read": "2026-10-31",
             "basis": "stated"
@@ -608,12 +597,6 @@
           {
             "quote": "Together we are Transforming Lives, Building Dreams, and Revealing Love",
             "path": "/about-us",
-            "read": "2026-10-31",
-            "basis": "stated"
-          },
-          {
-            "quote": "Together we are Transforming Lives, Building Dreams, and Revealing Love",
-            "path": "/donate",
             "read": "2026-10-31",
             "basis": "stated"
           }
@@ -668,7 +651,7 @@
           "experiencing and expressing our interconnected life",
           "experiencing and sharing our gifts",
           "experiencing and embracing our understanding of the power of love",
-          "diversity",
+          "celebrates and welcomes diversity",
           "love",
           "joy"
         ],

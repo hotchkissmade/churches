@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -42,7 +42,6 @@
             "day": "sunday",
             "time": "10:00",
             "kind": "bible_study",
-            "name": "Sunday School",
             "language": "en",
             "seasonal": false
           },
@@ -99,7 +98,7 @@
           {
             "day": "wednesday",
             "time": "19:00",
-            "kind": "prayer",
+            "kind": "midweek",
             "language": "en",
             "seasonal": false
           },
@@ -309,11 +308,26 @@
           }
         ]
       },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "Nursery provided for infants through age three"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "a well-staffed Nursery is provided for all services to care for children (infants through age three",
+            "path": "/times-and-location",
+            "read": "2026-02-28",
+            "basis": "stated"
+          }
+        ]
+      },
       "languages": {
         "value": [
           "en",
-          "es",
-          "spa"
+          "es"
         ],
         "badge": "beta",
         "evidence": [
@@ -355,8 +369,8 @@
         "value": {
           "duringService": true,
           "ages": {
-            "min": "0",
-            "max": "3"
+            "min": "infant",
+            "max": "3 years"
           }
         },
         "badge": "beta",
@@ -368,82 +382,70 @@
             "basis": "stated"
           }
         ]
-      },
-      "children": {
+      }
+    },
+    "ministries": {
+      "smallGroups": {
         "value": [
           {
-            "name": "Children's Sunday School",
+            "name": "adult Sunday School classes",
             "ages": {
-              "min": "4",
-              "max": "12"
+              "min": "adult",
+              "max": "adult"
             },
             "meets": [
               {
                 "days": [
                   "sunday"
                 ],
-                "time": "10:00",
                 "frequency": "weekly"
               }
-            ]
-          },
-          {
-            "name": "Children's Church",
-            "ages": {
-              "min": "4",
-              "max": "12"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "11:45",
-                "frequency": "weekly"
-              }
-            ]
-          },
-          {
-            "name": "Master's Club for Kids",
-            "ages": {
-              "min": "4",
-              "max": "12"
-            },
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "time": "19:15",
-                "frequency": "weekly"
-              }
-            ]
+            ],
+            "kind": "sunday_school"
           }
         ],
-        "badge": "alpha",
+        "badge": "beta",
         "evidence": [
           {
-            "quote": "Children’s Sunday School at 10am\n\nTeacher: [name]",
-            "path": "/ministries",
-            "read": "2026-02-28",
-            "basis": "stated"
-          },
-          {
-            "quote": "Children’s Church every Sunday at 11:45am",
-            "path": "/ministries",
-            "read": "2026-02-28",
-            "basis": "stated"
-          },
-          {
-            "quote": "Master's Club for Kids every Wednesday at 7:15pm",
-            "path": "/ministries",
+            "quote": "the adult Sunday School classes have all been intentionally designed to help each of us grow spiritually",
+            "path": "/about-us",
             "read": "2026-02-28",
             "basis": "stated"
           }
         ]
-      }
-    },
-    "ministries": {
+      },
+      "women": {
+        "value": [
+          {
+            "name": "Ladies Prayer"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "6:30pm Ladies Prayer",
+            "path": "/calendar",
+            "read": "2026-02-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men's Prayer"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "9am Men's Prayer",
+            "path": "/calendar",
+            "read": "2026-02-28",
+            "basis": "stated"
+          }
+        ]
+      },
       "prayer": {
         "value": {
           "requestPath": "/request-prayer"
@@ -465,67 +467,82 @@
           {
             "kind": "missionary",
             "name": "Albright Family",
-            "place": "Europe, Salamanca, Spain"
+            "place": "Europe"
+          },
+          {
+            "kind": "missionary",
+            "name": "Aumaea Family",
+            "place": "Oceania (Asia Pacific)"
           },
           {
             "kind": "missionary",
             "name": "Beil Family",
-            "place": "Asia, Thailand"
+            "place": "Asia"
           },
           {
             "kind": "missionary",
             "name": "Bui Family",
-            "place": "Asia, Indonesia"
+            "place": "Asia"
           },
           {
             "kind": "missionary",
             "name": "Bundy Family",
-            "place": "Africa, Ethiopia"
+            "place": "Africa"
           },
           {
             "kind": "missionary",
             "name": "Cloud Family",
-            "place": "Asia, Nepal"
+            "place": "Asia"
           },
           {
             "kind": "missionary",
             "name": "DaCunha Family",
-            "place": "Europe, Portugal"
+            "place": "Europe"
           },
           {
             "kind": "missionary",
             "name": "Delhotal Family",
-            "place": "North America, Santa Barbara, California"
+            "place": "North America"
           },
           {
             "kind": "missionary",
             "name": "Esposito Family",
-            "place": "Asia, Southeast Asia"
+            "place": "Asia"
+          },
+          {
+            "kind": "missionary",
+            "name": "Evangelist Munoz Family",
+            "place": "North America"
+          },
+          {
+            "kind": "missionary",
+            "name": "Evangelist Venegas Family",
+            "place": "North America"
           },
           {
             "kind": "missionary",
             "name": "Garcia Family",
-            "place": "Asia, Kazakhstan"
+            "place": "Asia"
           },
           {
             "kind": "missionary",
             "name": "Has Family",
-            "place": "Asia, Cambodia"
+            "place": "Asia"
           },
           {
             "kind": "missionary",
             "name": "Herndon Family",
-            "place": "North America, Ramah, New Mexico"
+            "place": "North America"
           },
           {
             "kind": "missionary",
             "name": "Heselschwerdt Family",
-            "place": "Africa, Kenya"
+            "place": "Africa"
           },
           {
             "kind": "missionary",
             "name": "Hunter Family",
-            "place": "Asia, Bukidnon, Philippines"
+            "place": "Asia"
           },
           {
             "kind": "missionary",
@@ -535,83 +552,119 @@
           {
             "kind": "missionary",
             "name": "Keo Family",
-            "place": "Asia, Cambodia"
+            "place": "Asia"
           },
           {
             "kind": "missionary",
             "name": "Kim Family",
-            "place": "Asia, China"
+            "place": "Asia"
           },
           {
             "kind": "missionary",
             "name": "Kinoshita Family",
-            "place": "Asia, Tokyo, Japan"
+            "place": "Asia"
           },
           {
             "kind": "missionary",
             "name": "Kongkaw Family",
-            "place": "Asia, Thailand"
+            "place": "Asia"
           },
           {
             "kind": "missionary",
             "name": "Leake Family",
-            "place": "North America, Allen, Texas"
+            "place": "North America"
           },
           {
             "kind": "missionary",
             "name": "Medeiros Family",
-            "place": "Oceania, Oahu, Hawaii"
+            "place": "Oceania (Asia Pacific)"
+          },
+          {
+            "kind": "missionary",
+            "name": "Mershon Family",
+            "place": "North America"
           },
           {
             "kind": "missionary",
             "name": "Moses Family",
-            "place": "Asia, India"
+            "place": "Asia"
           },
           {
             "kind": "missionary",
             "name": "Navarro Family",
-            "place": "Asia, Mindoro, Philippines"
+            "place": "Asia"
           },
           {
             "kind": "missionary",
             "name": "Navato Family",
-            "place": "Asia, Yokosuka, Japan"
+            "place": "Asia"
+          },
+          {
+            "kind": "missionary",
+            "name": "Nguyen Family",
+            "place": "Asia"
           },
           {
             "kind": "missionary",
             "name": "Norris Family",
-            "place": "Africa, Mozambique"
+            "place": "Africa"
+          },
+          {
+            "kind": "missionary",
+            "name": "Pilalas Family",
+            "place": "Asia"
           },
           {
             "kind": "missionary",
             "name": "Quiles Family",
-            "place": "North America, Ensenada, Mexico"
+            "place": "North America"
           },
           {
             "kind": "missionary",
             "name": "Racicot Family",
-            "place": "North America, Tijuana, Mexico"
+            "place": "North America"
+          },
+          {
+            "kind": "missionary",
+            "name": "Reed Family",
+            "place": "Asia"
           },
           {
             "kind": "missionary",
             "name": "Strother Family",
-            "place": "Europe, London, United Kingdom"
+            "place": "Europe"
+          },
+          {
+            "kind": "missionary",
+            "name": "Thongdy Family",
+            "place": "Asia"
+          },
+          {
+            "kind": "missionary",
+            "name": "Vincent Family",
+            "place": "Asia"
           },
           {
             "kind": "missionary",
             "name": "Ward Family",
-            "place": "North America, Riverside, California"
+            "place": "North America"
           },
           {
             "kind": "missionary",
             "name": "Yetzer Family",
-            "place": "Europe, Italy"
+            "place": "Europe"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
             "quote": "Albright Family Europe Salamanca, Spain",
+            "path": "/world-missions",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Aumaea Family Oceania (Asia Pacific) Papua New Guinea",
             "path": "/world-missions",
             "read": "2026-02-28",
             "basis": "stated"
@@ -654,6 +707,18 @@
           },
           {
             "quote": "Esposito Family Asia Southeast Asia",
+            "path": "/world-missions",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Evangelist Munoz Family North America Puebla, Mexico",
+            "path": "/world-missions",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Evangelist Venegas Family North America Sonora, Mexico",
             "path": "/world-missions",
             "read": "2026-02-28",
             "basis": "stated"
@@ -731,6 +796,12 @@
             "basis": "stated"
           },
           {
+            "quote": "Mershon Family North America Evangelist Munoz Family",
+            "path": "/world-missions",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
             "quote": "Moses Family Asia India",
             "path": "/world-missions",
             "read": "2026-02-28",
@@ -749,7 +820,19 @@
             "basis": "stated"
           },
           {
+            "quote": "Nguyen Family Asia Danang, Vietnam",
+            "path": "/world-missions",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
             "quote": "Norris Family Africa Mozambique",
+            "path": "/world-missions",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Pilalas Family Asia Military in Misawa, Japan",
             "path": "/world-missions",
             "read": "2026-02-28",
             "basis": "stated"
@@ -767,7 +850,25 @@
             "basis": "stated"
           },
           {
+            "quote": "Reed Family Asia Thailand",
+            "path": "/world-missions",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
             "quote": "Strother Family Europe London, United Kingdom",
+            "path": "/world-missions",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Thongdy Family Asia Southeast Asia",
+            "path": "/world-missions",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Vincent Family Asia Negros Island, Philippines",
             "path": "/world-missions",
             "read": "2026-02-28",
             "basis": "stated"
@@ -792,12 +893,6 @@
         "value": "Baptist",
         "badge": "published",
         "evidence": [
-          {
-            "quote": "Berean Bible Baptist Church",
-            "path": "/",
-            "read": "2026-02-28",
-            "basis": "stated"
-          },
           {
             "quote": "fully subscribing to the distinctive Baptist doctrines",
             "path": "/about-us",
@@ -952,28 +1047,16 @@
             "role": "youth"
           },
           {
-            "role": "education_discipleship"
-          },
-          {
             "role": "volunteer_leader"
           },
           {
             "role": "volunteer_leader"
-          },
-          {
-            "role": "other"
           }
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "acting director of youth ministries:\n\n[name]",
-            "path": "/ministries",
-            "read": "2026-02-28",
-            "basis": "stated"
-          },
-          {
-            "quote": "Sunday School Teacher: Pastor [name]",
+            "quote": "acting director of youth ministries:\n\nBro. [name]",
             "path": "/ministries",
             "read": "2026-02-28",
             "basis": "stated"
@@ -986,12 +1069,6 @@
           },
           {
             "quote": "Sunday School Teachers … Sister [name]",
-            "path": "/ministries",
-            "read": "2026-02-28",
-            "basis": "stated"
-          },
-          {
-            "quote": "Pastor [name]\n\nLíder del Ministerio Hispano",
             "path": "/ministries",
             "read": "2026-02-28",
             "basis": "stated"

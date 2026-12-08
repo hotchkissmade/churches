@@ -27,13 +27,185 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:00",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Join Us This Sunday at 10am",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "One worship service each week, Sundays at 10am",
+            "path": "/start-here",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sundays at 10:00am",
+            "path": "/plan-your-visit",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesdays from 6–8pm we gather for connection, learning, and community",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Midweek gatherings on Wednesdays from 6–8pm for all ages",
+            "path": "/start-here",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "Parking is available on site",
+            "You’ll be greeted at the door, but interaction is optional",
+            "Feel free to grab coffee and find a seat"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Parking is available on site\n * You’ll be greeted at the door, but interaction is optional\n * Feel free to grab coffee and find a seat",
+            "path": "/plan-your-visit",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "contemporary_band"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Live worship music with a band (about 30 minutes",
+            "path": "/sunday-preview",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "casual",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Dress is casual—come as you are",
+            "path": "/start-here",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Come as you are. You’ll see everything from jeans to casual dress",
+            "path": "/plan-your-visit",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "parking": {
+        "value": "Parking is available on site",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Parking is available on site",
+            "path": "/start-here",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Parking is available on site",
+            "path": "/plan-your-visit",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Midweek gathering",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "class"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Wednesdays from 6–8pm we gather for connection, learning, and community",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "community_events",
+            "name": "MomCo"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We’re grateful to host and support organizations that serve our community, including MomCo and AA",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Church of the Nazarene is a Protestant Christian church in the Wesleyan-Holiness tradition.",
@@ -45,7 +217,7 @@
       },
       "scriptureView": {
         "value": "infallible",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "given by divine inspiration, inerrantly revealing the will of God concerning us in all things necessary to our salvation",
@@ -57,7 +229,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "WE BELIEVE in one God—the Father, Son, and Holy Spirit.",
@@ -75,7 +247,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism may be administered by sprinkling, pouring, or immersion.",
@@ -111,13 +283,69 @@
       },
       "communionAccess": {
         "value": "believers",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Those who have faith in Christ and love for the saints are invited by Christ to participate as often as possible.",
             "path": "https://nazarene.org/what-we-believe",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "communionFrequency": {
+        "value": "occasional",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Occasionally communion or baptism",
+            "path": "/start-here",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Occasionally communion or baptism",
+            "path": "/sunday-preview",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "FlagNaz is a community for people open to the way of Jesus—seeking healing, growth, and hope together.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "FlagNaz is a community for people open to the way of Jesus—seeking healing, growth, and hope together",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "A Safe Place to Heal",
+          "Faith That Changes Lives",
+          "Sharing Life’s Burdens",
+          "Safe for the Spiritually Wounded",
+          "Faith That Transforms Lives"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "A Safe Place to Heal … Faith That Changes Lives … Sharing Life’s Burdens",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Flagstaff Church of the Nazarene is shaped by a few simple commitments",
+            "path": "/start-here",
+            "read": "2026-07-06",
+            "basis": "stated"
           }
         ]
       }

@@ -31,8 +31,42 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:15",
+            "kind": "youth",
+            "name": "Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Students meet for Sunday School every second and fourth Sunday of the month from 9:15-10:15am",
+            "path": "/visit-us",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Citylife’s 10:30 a.m. service began meeting in the Josiah Quincy Elementary School auditorium",
+            "path": "/visit-us",
+            "read": "2026-05-14",
+            "basis": "stated"
+          }
+        ]
+      },
       "address": {
         "value": [
           {
@@ -47,30 +81,6 @@
         "evidence": [
           {
             "quote": "Send us mail at –\n   6 Liberty Square #334\n   Boston, MA 02109",
-            "path": "/visit-us",
-            "read": "2026-05-14",
-            "basis": "stated"
-          }
-        ]
-      },
-      "locations": {
-        "value": [
-          {
-            "name": "Josiah Quincy Elementary School",
-            "address": {
-              "street": "885 Washington St.",
-              "city": "Boston",
-              "state": "MA",
-              "zip": "02111",
-              "kind": "physical"
-            },
-            "kind": "rented_venue"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "We are now meeting at Josiah Quincy Elementary School",
             "path": "/visit-us",
             "read": "2026-05-14",
             "basis": "stated"
@@ -121,7 +131,7 @@
         ]
       },
       "parking": {
-        "value": "Validated parking is available at the Tufts Medical Center Parking Garage at 274 Tremont Street for $14.00. Validated parking will continue to be available at The Revere Hotel parking garage for $12.00. Free metered parking (on Sundays) may be available on surrounding streets.",
+        "value": "Validated parking is available at the Tufts Medical Center Parking Garage at 274 Tremont Street for $14.00. Validated parking will continue to be available at The Revere Hotel parking garage for $12.00.",
         "badge": "published",
         "evidence": [
           {
@@ -134,64 +144,37 @@
       }
     },
     "family": {
-      "children": {
-        "value": [
-          {
-            "name": "Kids Church",
-            "ages": {
-              "min": "6 months",
-              "max": "elementary"
-            }
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Kids Church\n   \n   \n    * Nursery … Toddlers - Elementary",
-            "path": "/kids-youth",
-            "read": "2026-05-14",
-            "basis": "stated"
-          }
-        ]
-      },
-      "safeguarding": {
-        "value": {
-          "program": "other",
-          "secureCheckIn": true
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Stop by the Welcome desk to pick up a sticker for your kiddo … Bring your sticker with you to pick up your child after class",
-            "path": "/kids-youth",
-            "read": "2026-05-14",
-            "basis": "stated"
-          }
-        ]
-      },
       "marriageFamily": {
         "value": [
           {
-            "name": "Men's Ministry",
+            "name": "Men's Ministry Monthly Lunch",
+            "ages": {
+              "min": "any",
+              "max": "any"
+            },
             "meets": [
               {
                 "days": [
                   "sunday"
                 ],
                 "frequency": "monthly",
-                "note": "Monthly Men's Lunch"
+                "note": "First Sunday of every month"
               }
             ]
           },
           {
-            "name": "Women's Ministry",
+            "name": "Women's Ministry Monthly Lunch",
+            "ages": {
+              "min": "any",
+              "max": "any"
+            },
             "meets": [
               {
                 "days": [
                   "sunday"
                 ],
                 "frequency": "monthly",
-                "note": "Monthly Women's Lunch"
+                "note": "First Sunday of every month"
               }
             ]
           }
@@ -199,13 +182,13 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Monthly Men's Lunch\n   \n   \n   Come meet and fellowship with other men at Citylife over lunch on [name] first Sunday of every month. Men and children are welcome",
+            "quote": "Come meet and fellowship with other men at Citylife over lunch on the first Sunday of every month. Men and children are welcome",
             "path": "/mens-womens-ministry",
             "read": "2026-05-14",
             "basis": "stated"
           },
           {
-            "quote": "Monthly Women's Lunch\n   \n   \n   Come meet and fellowship with other women at Citylife over lunch on [name] first Sunday of every month. Women and children are welcome",
+            "quote": "Come meet and fellowship with other women at Citylife over lunch on the first Sunday of every month. Women and children are welcome",
             "path": "/mens-womens-ministry",
             "read": "2026-05-14",
             "basis": "stated"
@@ -214,6 +197,90 @@
       }
     },
     "ministries": {
+      "women": {
+        "value": [
+          {
+            "name": "Monthly Women's Lunch",
+            "ages": {
+              "min": "any",
+              "max": "any"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "monthly",
+                "note": "First Sunday of every month"
+              }
+            ]
+          },
+          {
+            "name": "Women's Ministry",
+            "ages": {
+              "min": "any",
+              "max": "any"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Come meet and fellowship with other women at Citylife over lunch on the first Sunday of every month",
+            "path": "/mens-womens-ministry",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Women’s Ministry at Citylife Presbyterian Church is a place where all women—with diverse backgrounds and experiences, in every life stage and season—are welcome",
+            "path": "/mens-womens-ministry",
+            "read": "2026-05-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Monthly Men's Lunch",
+            "ages": {
+              "min": "any",
+              "max": "any"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "monthly",
+                "note": "First Sunday of every month"
+              }
+            ]
+          },
+          {
+            "name": "Men's Ministry",
+            "ages": {
+              "min": "any",
+              "max": "any"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Come meet and fellowship with other men at Citylife over lunch on the first Sunday of every month",
+            "path": "/mens-womens-ministry",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Citylife Men’s Ministry seeks to gather men of all ages and life stages",
+            "path": "/mens-womens-ministry",
+            "read": "2026-05-14",
+            "basis": "stated"
+          }
+        ]
+      },
       "youngAdults": {
         "value": [
           {
@@ -241,13 +308,21 @@
       "mentalHealth": {
         "value": [
           {
-            "name": "Pastoral Care"
+            "name": "Healing Cohort",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "biweekly"
+              }
+            ]
           }
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "[name] at Citylife are here to walk alongside you in every season of life - for counseling, spiritual guidance, or prayer",
+            "quote": "Our Cohorts have included people who brought … Other burdens—depression, anxiety, lack of spiritual flourishing",
             "path": "/member-care",
             "read": "2026-05-14",
             "basis": "stated"
@@ -261,18 +336,27 @@
           },
           {
             "name": "Meal Trains"
+          },
+          {
+            "name": "Pastoral Care"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "[name] diaconate exists to serve our church family by meeting practical needs through deeds of service and [name] ministry of mercy",
+            "quote": "The diaconate exists to serve our church family by meeting practical needs through deeds of service and the ministry of mercy",
             "path": "/member-care",
             "read": "2026-05-14",
             "basis": "stated"
           },
           {
-            "quote": "[name] diaconate coordinates care during life events like caring for a newborn, an injury or illness, etc.,  by providing meals",
+            "quote": "The diaconate coordinates care during life events like caring for a newborn, an injury or illness, etc.,  by providing meals",
+            "path": "/member-care",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "The pastors at Citylife are here to walk alongside you in every season of life - for counseling, spiritual guidance, or prayer",
             "path": "/member-care",
             "read": "2026-05-14",
             "basis": "stated"
@@ -323,12 +407,6 @@
           },
           {
             "quote": "The Meals Ministry is a way for our community to serve and love those who could use some help with meals",
-            "path": "/the-church",
-            "read": "2026-05-14",
-            "basis": "stated"
-          },
-          {
-            "quote": "Communications Team is responsible for the creative assets and digital platforms of the church",
             "path": "/the-church",
             "read": "2026-05-14",
             "basis": "stated"
@@ -424,13 +502,13 @@
             "basis": "stated"
           },
           {
-            "quote": "Monthly Men's Lunch\n   \n   \n   Come meet and fellowship with other men at Citylife over lunch on the first Sunday of every month",
+            "quote": "Come meet and fellowship with other men at Citylife over lunch on the first Sunday of every month",
             "path": "/mens-womens-ministry",
             "read": "2026-05-14",
             "basis": "stated"
           },
           {
-            "quote": "Monthly Women's Lunch\n   \n   \n   Come meet and fellowship with other women at Citylife over lunch on the first Sunday of every month",
+            "quote": "Come meet and fellowship with other women at Citylife over lunch on the first Sunday of every month",
             "path": "/mens-womens-ministry",
             "read": "2026-05-14",
             "basis": "stated"
@@ -481,13 +559,13 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Our team serves in [name] areas of music, media, and operations, which is essential for Sunday corporate worship",
+            "quote": "Our team serves in the areas of music, media, and operations, which is essential for Sunday corporate worship",
             "path": "/the-church",
             "read": "2026-05-14",
             "basis": "stated"
           },
           {
-            "quote": "Communications Team is responsible for [name] creative assets and digital platforms of [name] church",
+            "quote": "Communications Team is responsible for the creative assets and digital platforms of the church",
             "path": "/the-church",
             "read": "2026-05-14",
             "basis": "stated"
@@ -499,24 +577,36 @@
       "outreach": {
         "value": [
           {
+            "kind": "other",
+            "name": "Chinatown Respite Care"
+          },
+          {
+            "kind": "other",
+            "name": "Foster A Child support"
+          },
+          {
             "kind": "housing_homeless",
             "partner": "Pine Street Inn"
           },
           {
-            "kind": "other",
-            "partner": "Foster families"
-          },
-          {
             "kind": "prison",
             "partner": "Partakers"
-          },
-          {
-            "kind": "service_projects",
-            "partner": "Chinatown Respite Care"
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "CRC provides respite care to Chinese families with neurodivergent children",
+            "path": "/the-city",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Volunteer to support Citylife foster families with material and babysitting needs",
+            "path": "/the-city",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
           {
             "quote": "Pine Street Inn Sat 5/16 @4:30-6PM\n   \n   Volunteers needed to serve dinner for the residents of the men’s shelter",
             "path": "/the-city",
@@ -542,19 +632,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Volunteer to support Citylife foster families with material and babysitting needs",
-            "path": "/the-city",
-            "read": "2026-05-14",
-            "basis": "stated"
-          },
-          {
             "quote": "Partakers provides academic support through mentoring teams that assist those incarcerated in Massachusetts prisons",
-            "path": "/the-city",
-            "read": "2026-05-14",
-            "basis": "stated"
-          },
-          {
-            "quote": "Chinatown Respite Care\n   \n    * CRC provides respite care to Chinese families with neurodivergent children",
             "path": "/the-city",
             "read": "2026-05-14",
             "basis": "stated"
@@ -597,6 +675,18 @@
       }
     },
     "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Citylife Presbyterian Church",
+            "path": "/history-and-beliefs",
+            "read": "2026-05-14",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
         "badge": "published",
@@ -626,7 +716,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "We believe that God justifies and sanctifies those who by grace have faith in Jesus",
+            "quote": "God justifies and sanctifies those who by grace have faith in Jesus",
             "path": "/history-and-beliefs",
             "read": "2026-05-14",
             "basis": "stated"
@@ -704,7 +794,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "If you are interested in baptism, membership, or confirmation, please register to attend the two-part class",
+            "quote": "If you are interested in baptism, membership, or confirmation, please register to attend the two-part membership class",
             "path": "/membership-baptism",
             "read": "2026-05-14",
             "basis": "stated"
@@ -898,11 +988,11 @@
         ]
       },
       "selfDescription": {
-        "value": "a diverse community of grace that forms disciples of Jesus for the renewal of Boston and our neighbors",
+        "value": "a diverse community of grace that forms disciples of Jesus",
         "badge": "published",
         "evidence": [
           {
-            "quote": "Citylife seeks to be a diverse community of grace that forms disciples of Jesus for the renewal of Boston and our neighbors",
+            "quote": "Citylife seeks to be a diverse community of grace that forms disciples of Jesus",
             "path": "/",
             "read": "2026-05-14",
             "basis": "stated"

@@ -31,13 +31,223 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:00",
+            "kind": "main_worship",
+            "name": "Holy Eucharist Rite II (spoken)",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "name": "Holy Eucharist Rite II (with hymns)",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "8 am - Holy Eucharist Rite II (spoken",
+            "path": "/services",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "10 am - Holy Eucharist Rite II (with hymns",
+            "path": "/services",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our worship at All Saints' follows the beautiful liturgical rhythms of The Episcopal Church",
+            "path": "/services",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "10 am - Holy Eucharist Rite II (with hymns",
+            "path": "/services",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube",
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our 10 a.m. worship service is live-streamed on YouTube and Facebook",
+            "path": "/services",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "baby",
+            "max": "preschooler"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our nursery is open for babies, toddlers, and preschoolers during the 10 a.m. service",
+            "path": "/faith-formation/children-youth",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "child",
+              "max": "child"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Children's Sunday School happens in the Education wing during the 10 am service on Sunday mornings",
+            "path": "/faith-formation/children-youth",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "vbsCamps": {
+        "value": [
+          {
+            "name": "Summer Day Camp",
+            "ages": {
+              "min": "2nd grade",
+              "max": "6th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "monday",
+                  "tuesday",
+                  "wednesday",
+                  "thursday",
+                  "friday"
+                ],
+                "frequency": "seasonal"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Summer Day Camp, for rising 2nd through 6th graders, is held in late July or early August",
+            "path": "/faith-formation/children-youth",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "musicArts": {
+        "value": [
+          {
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "[name]\n\nOrganist/Choir Director",
+            "path": "/about/staff-vestry",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "housing_homeless",
+            "name": "Flathead Warming Center"
+          },
+          {
+            "kind": "housing_homeless",
+            "name": "Flathead Youth Home"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Flathead Warming Center",
+            "path": "/faith-formation/outreach",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Flathead Youth Home",
+            "path": "/faith-formation/outreach",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "creeds": {
         "value": [
           "book_of_common_prayer"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "A catechism is a set of questions and answers that teach the foundational truths of a church’s faith. The catechism of The Episcopal Church is contained in the Book of Common Prayer.",
@@ -54,7 +264,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "we believe that baptism—through immersion or the pouring of water—marks a formal entrance into the body of Christ, the church.",
@@ -93,6 +303,203 @@
             "path": "https://www.episcopalchurch.org/who-we-are/what-we-believe/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Gabe LePage",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Gabe LePage\n\nRector",
+            "path": "/about/staff-vestry",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "children"
+          },
+          {
+            "role": "organist_pianist"
+          },
+          {
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nNursery Attendant",
+            "path": "/about/staff-vestry",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nOrganist/Choir Director",
+            "path": "/about/staff-vestry",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nParish Administrator",
+            "path": "/about/staff-vestry",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Jenanne Solberg\n\nOrganist/Choir Director",
+            "path": "/about/staff-vestry",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "All Saints' Episcopal Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to All Saints' Episcopal Church",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "All Saints' Episcopal Church",
+            "path": "/about/staff-vestry",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "to be healthy and as such, naturally grow to the size of a parish which has a critical mass allowing us to engage in significant ministry drawing upon the combined spiritual gifts of a wider congregation.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The vision of All Saints’ Episcopal Church, Whitefish - Columbia Falls is to be healthy and as such, naturally grow to the size of a parish which has a critical mass allowing us to engage in significant ministry",
+            "path": "/about/values-vision",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The church's history dates back to 1895 when Episcopalians gathered in Columbia Falls, later uniting with a worshiping community from Whitefish into one parish.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our history goes back to 1895 with a group of Episcopalians gathering in Columbia Falls … those two families are united in one parish, All Saints' Episcopal Church",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1895,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our history goes back to 1895",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our history goes back to 1895",
+            "path": "/about",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "The Episcopal Church"
+          },
+          {
+            "kind": "diocese",
+            "name": "Episcopal Diocese of Montana"
+          },
+          {
+            "kind": "fellowship",
+            "name": "Anglican Communion"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "All Saints' is part of … The Episcopal Church",
+            "path": "/about",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "All Saints' is part of the Episcopal Diocese of Montana",
+            "path": "/about",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "All Saints' is part of … the Anglican Communion",
+            "path": "/about",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "love"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Love is at the center of who we are",
+            "path": "/about",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "paypal",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Donate via PayPal",
+            "path": "/give",
+            "read": "2026-08-20",
+            "basis": "stated"
           }
         ]
       }

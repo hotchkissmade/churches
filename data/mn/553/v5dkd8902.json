@@ -31,11 +31,156 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:55",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Every Sunday, 9:55 AM - 11:15 AM",
+            "path": "/worship/worship-live",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Join us on Sundays for worship at 10 am",
+            "path": "/worship/worship-live",
+            "read": "2026-06-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "Children will leave from the worship service for a special Children's Worship time."
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Children will leave from the worship service for a special Children's Worship time",
+            "path": "/worship/worship-live",
+            "read": "2026-06-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "church_online"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Church Online",
+            "path": "/worship/worship-live",
+            "read": "2026-06-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Cross Winds Family Movie Nights",
+            "when": "Once a month on Friday night"
+          },
+          {
+            "kind": "community",
+            "name": "Prime Timers Brunch",
+            "when": "first Tuesday of every month at 11:30 am"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Once a month on Friday night, the church will host a movie night at 6:30",
+            "path": "/resources/news-updates",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "A Prime Timers Brunch has been arranged for the first Tuesday of every month at 11:30 am",
+            "path": "/resources/events",
+            "read": "2026-06-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "other",
+            "name": "GriefShare Support Group"
+          },
+          {
+            "kind": "other",
+            "name": "Prayer Shawl Ministry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "GriefShare, a 13-week grief support group meeting seasonally at Cross Winds",
+            "path": "/community-support",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Members of Cross Winds knit prayer shawls for those in need of support and prayers from this church",
+            "path": "/community-support",
+            "read": "2026-06-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "CROSS Services",
+            "kind": "other"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Cross Winds supports CROSS Services, which provides assistance to those looking for help",
+            "path": "/community-support",
+            "read": "2026-06-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -47,7 +192,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
@@ -71,10 +216,30 @@
       }
     },
     "sacraments": {
+      "baptismMode": {
+        "value": [
+          "sprinkling"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We baptize by sprinkling Holy Water and making the sign of the cross on the forehead",
+            "path": "/worship/baptisms",
+            "read": "2026-06-27",
+            "basis": "stated"
+          }
+        ]
+      },
       "baptismSubjects": {
         "value": "infants_and_believers",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "People of all ages can be baptized at Cross Winds",
+            "path": "/worship/baptisms",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
           {
             "quote": "The Baptism of young children is to be retained in the Church.",
             "path": "https://www.umc.org/en/content/articles-of-religion",
@@ -98,10 +263,17 @@
       "ritesOffered": {
         "value": [
           "baptism",
-          "communion"
+          "marriage",
+          "funeral"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Baptisms\nWeddings\nFunerals",
+            "path": "/worship/weddings",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
           {
             "quote": "There are two Sacraments ordained of Christ our Lord in the Gospel; that is to say, Baptism and the Supper of the Lord.",
             "path": "https://www.umc.org/en/content/articles-of-religion",
@@ -112,13 +284,28 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
             "path": "https://www.umc.org/content/an-open-table-how-united-methodists-understand-communion",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "weddings": {
+        "value": {
+          "forNonMembers": true,
+          "prepRequired": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "At Cross Winds, weddings are available for our members and non-members of the congregation … All couples being married by one of our clergy attend pre-marriage counseling provided by our pastors",
+            "path": "/worship/weddings",
+            "read": "2026-06-27",
+            "basis": "stated"
           }
         ]
       }
@@ -128,13 +315,39 @@
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Doing All The Good We Can",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Doing All The Good We Can",
+            "path": "/give",
+            "read": "2026-06-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a movement of everyday generosity",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "invite you to join us in our movement of everyday generosity",
+            "path": "/give",
+            "read": "2026-06-27",
+            "basis": "stated"
           }
         ]
       }

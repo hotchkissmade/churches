@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -47,8 +47,22 @@
           },
           {
             "day": "thursday",
+            "time": "09:30",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
             "time": "10:00",
             "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "11:00",
+            "kind": "other",
             "language": "en",
             "seasonal": false
           },
@@ -69,7 +83,14 @@
           {
             "day": "friday",
             "time": "19:00",
-            "kind": "youth",
+            "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "12:30",
+            "kind": "other",
             "language": "en",
             "seasonal": false
           }
@@ -89,7 +110,19 @@
             "basis": "stated"
           },
           {
+            "quote": "月第一/三個星期四9:30AM 姊妹查經班\n",
+            "path": "/about-us",
+            "read": "2026-10-21",
+            "basis": "stated"
+          },
+          {
             "quote": "期四 10AM真理班\n",
+            "path": "/about-us",
+            "read": "2026-10-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "月第二星期四 11AM 迦勒團契\n",
             "path": "/about-us",
             "read": "2026-10-21",
             "basis": "stated"
@@ -107,7 +140,19 @@
             "basis": "stated"
           },
           {
+            "quote": "期五 7PM 網絡查經禱告會\n",
+            "path": "/about-us",
+            "read": "2026-10-21",
+            "basis": "stated"
+          },
+          {
             "quote": "期五 7PM青少年團契\n",
+            "path": "/about-us",
+            "read": "2026-10-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "月第三星期六 12:30PM 基甸團契\n",
             "path": "/about-us",
             "read": "2026-10-21",
             "basis": "stated"
@@ -195,26 +240,6 @@
       }
     },
     "family": {
-      "children": {
-        "value": [
-          {
-            "name": "兒童主日學",
-            "ages": {
-              "min": "childhood",
-              "max": "childhood"
-            }
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "童主日學\n",
-            "path": "/",
-            "read": "2026-10-21",
-            "basis": "stated"
-          }
-        ]
-      },
       "youth": {
         "value": [
           {
@@ -267,18 +292,6 @@
             "kind": "language"
           },
           {
-            "name": "迦勒團契",
-            "meets": [
-              {
-                "days": [
-                  "thursday"
-                ],
-                "frequency": "monthly"
-              }
-            ],
-            "kind": "affinity"
-          },
-          {
             "name": "姊妹團契",
             "meets": [
               {
@@ -292,10 +305,33 @@
             "kind": "womens"
           },
           {
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
+            "name": "姊妹查經班",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "09:30",
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "真理班",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "迦勒團契",
             "meets": [
               {
                 "days": [
@@ -305,25 +341,10 @@
                 "frequency": "monthly"
               }
             ],
-            "kind": "bible_study"
+            "kind": "community_group"
           },
           {
             "name": "基甸團契",
-            "meets": [
-              {
-                "days": [
-                  "saturday"
-                ],
-                "frequency": "monthly"
-              }
-            ],
-            "kind": "affinity"
-          },
-          {
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
             "meets": [
               {
                 "days": [
@@ -333,7 +354,7 @@
                 "frequency": "monthly"
               }
             ],
-            "kind": "life_group"
+            "kind": "community_group"
           }
         ],
         "badge": "beta",
@@ -345,13 +366,25 @@
             "basis": "stated"
           },
           {
-            "quote": "月第二星期四11AM迦勒團契\n",
+            "quote": "期四9:30-11AM姊妹團契\n",
             "path": "/",
             "read": "2026-10-21",
             "basis": "stated"
           },
           {
-            "quote": "期四9:30-11AM姊妹團契\n",
+            "quote": "月第一/三個星期四9:30AM 姊妹查經班\n",
+            "path": "/about-us",
+            "read": "2026-10-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "期四 10AM真理班\n",
+            "path": "/about-us",
+            "read": "2026-10-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "月第二星期四11AM迦勒團契\n",
             "path": "/",
             "read": "2026-10-21",
             "basis": "stated"
@@ -401,13 +434,31 @@
             "basis": "stated"
           }
         ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "英語會話班",
+            "when": "Friday"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "期五 9:00AM - 12:00PM 英語會話班\n",
+            "path": "/",
+            "read": "2026-10-21",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "community": {
       "outreach": {
         "value": [
           {
-            "kind": "other",
+            "kind": "community_events",
             "name": "分發福音單張"
           }
         ],
@@ -434,8 +485,8 @@
             "basis": "stated"
           },
           {
-            "quote": "琳浸信會於",
-            "path": "/%E6%96%B0%E6%95%99%E5%A0%82%E7%9A%84%E4%BF%AE%F0%A5%9B%B6%E5%B7%A5%E7%A8%8B%E5%85%A8%E9%83%A8%E5%AE%8C%E5%B7%A5",
+            "quote": "ong Island Elim Chinese Baptist Church ",
+            "path": "/about-us",
             "read": "2026-10-21",
             "basis": "stated"
           }
@@ -483,26 +534,20 @@
             "basis": "stated"
           }
         ]
-      },
-      "selfDescription": {
-        "value": "讓我們一起 敬拜又真又活的神！ Cordially welcome you to worship God with us!",
-        "badge": "published",
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ]
+        },
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "讓我們一起 敬拜又真又活的神！ Cordially welcome you to worship God with us",
+            "quote": "et to know Elim from YouTube links\n",
             "path": "/",
-            "read": "2026-10-21",
-            "basis": "stated"
-          }
-        ]
-      },
-      "history": {
-        "value": "The church purchased a commercial building on 2.4 acres in September 2018. Following renovation work that began in April 2020, the new church building was dedicated on November 20, 2022.",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "琳浸信會於2018年9月26日購買一商用建築， … 教會於2022年11月20日舉行啓用新教堂感恩儀式。",
-            "path": "/%E6%96%B0%E6%95%99%E5%A0%82%E7%9A%84%E4%BF%AE%F0%A5%9B%B6%E5%B7%A5%E7%A8%8B%E5%85%A8%E9%83%A8%E5%AE%8C%E5%B7%A5",
             "read": "2026-10-21",
             "basis": "stated"
           }

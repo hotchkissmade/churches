@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -53,22 +53,22 @@
             "seasonal": false
           },
           {
-            "day": "wednesday",
-            "time": "10:00",
-            "kind": "bible_study",
+            "day": "monday",
+            "time": "18:00",
+            "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "16:00",
+            "kind": "other",
             "language": "en",
             "seasonal": false
           },
           {
             "day": "thursday",
             "time": "17:30",
-            "kind": "bible_study",
-            "language": "en",
-            "seasonal": false
-          },
-          {
-            "day": "friday",
-            "time": "17:45",
             "kind": "bible_study",
             "language": "en",
             "seasonal": false
@@ -107,19 +107,19 @@
             "basis": "stated"
           },
           {
-            "quote": "Women's Bible Study @ 10:00 am",
+            "quote": "Prayer Group @ 6 pm",
+            "path": "/events",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Feeding Friends @ 4 pm",
             "path": "/events",
             "read": "2026-08-20",
             "basis": "stated"
           },
           {
             "quote": "Adult Bible Study\n\n@ 5:30 pm",
-            "path": "/events",
-            "read": "2026-08-20",
-            "basis": "stated"
-          },
-          {
-            "quote": "Women's Bible Study @ 5:45 pm",
             "path": "/events",
             "read": "2026-08-20",
             "basis": "stated"
@@ -166,6 +166,33 @@
         ]
       }
     },
+    "family": {
+      "marriageFamily": {
+        "value": [
+          {
+            "name": "Men's Ministry"
+          },
+          {
+            "name": "Women's Ministry"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Men's Ministry Director\n\n[name]",
+            "path": "/staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Women's\nMinistry Director\n\n[name]",
+            "path": "/staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "ministries": {
       "smallGroups": {
         "value": [
@@ -192,18 +219,15 @@
           }
         ]
       },
-      "recurringEvents": {
-        "value": [
-          {
-            "kind": "community",
-            "name": "Harvest Pantry"
-          }
-        ],
-        "badge": "beta",
+      "prayer": {
+        "value": {
+          "requestPath": "Write a message"
+        },
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "Harvest Pantry Mojave @ 11:30 am",
-            "path": "/events",
+            "quote": "Write a message",
+            "path": "/",
             "read": "2026-08-20",
             "basis": "stated"
           }
@@ -214,6 +238,7 @@
       "foodAssistance": {
         "value": [
           {
+            "name": "Harvest Pantry",
             "meets": [
               {
                 "days": [
@@ -241,7 +266,8 @@
                   "thursday"
                 ],
                 "time": "11:30",
-                "frequency": "weekly"
+                "frequency": "weekly",
+                "note": "Drive-thru food pick-up"
               },
               {
                 "days": [
@@ -266,21 +292,6 @@
       }
     },
     "beliefs": {
-      "statementOfFaith": {
-        "value": {
-          "summary": "The church believes in one God in three persons (Father, Son, and Holy Spirit), that Jesus Christ is the true God and man who died as a substitutionary sacrifice, and that the Holy Spirit indwells and empowers believers.",
-          "path": "God, Christ, and Holy Spirit"
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "There is one God … existing eternally in three persons: Father, Son, and Holy Spirit … Jesus Christ is the true God and true man",
-            "path": "/mission-statement",
-            "read": "2026-08-20",
-            "basis": "stated"
-          }
-        ]
-      },
       "scriptureView": {
         "value": "inerrant",
         "badge": "published",
@@ -452,6 +463,18 @@
           }
         ]
       },
+      "mission": {
+        "value": "to go into all the world making disciples of all peoples",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "commissioned by Him to go into all the world making disciples of all peoples",
+            "path": "/mission-statement",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
       "affiliations": {
         "value": [
           {
@@ -464,6 +487,22 @@
           {
             "quote": "Wayside Chapel is part of The Alliance Ministry",
             "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "registrationSystem": {
+        "value": {
+          "system": "other"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Find Wayside Chapel on the Church Center app",
+            "path": "/events",
             "read": "2026-08-20",
             "basis": "stated"
           }

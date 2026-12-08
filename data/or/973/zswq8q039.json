@@ -27,7 +27,170 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Service Time:\n\n10:00 am Sunday Morning",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "1234 Long Street",
+            "city": "Sweet Home",
+            "state": "OR",
+            "zip": "97386",
+            "kind": "physical"
+          },
+          {
+            "street": "PO Box 1",
+            "city": "Sweet Home",
+            "state": "OR",
+            "zip": "97386",
+            "kind": "mailing"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "1234 Long Street\n\nSweet Home, OR 97386",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Cornerstone Fellowship Church, 1234 Long Street, Sweet Home, OR 97386",
+            "path": "/about-us",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Address:\n\n1234 Long St.\n\nSweet Home, OR 97386",
+            "path": "/contact-us",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mailing Address:\n\nPO Box 1\n\nSweet Home, OR 97386",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mailing Address:\n\nPO Box 1\n\nSweet Home, OR 97386",
+            "path": "/contact-us",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Cornerstone Fellowship Church",
+            "address": {
+              "street": "1234 Long Street",
+              "city": "Sweet Home",
+              "state": "OR",
+              "zip": "97386",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Cornerstone Fellowship Church, 1234 Long Street, Sweet Home, OR 97386",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Cornerstone Fellowship Church, 1234 Long Street, Sweet Home, OR 97386",
+            "path": "/about-us",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Cornerstone Fellowship Church, 1234 Long Street, Sweet Home, OR 97386",
+            "path": "/contact-us",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "time": "09:00",
+            "frequency": "weekly",
+            "note": "The office is open from 9:00 am to 3:00 pm Tuesday through Friday."
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Office Hours:\nTuesday through Friday\n9:00 am to 3:00 pm",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Sunday school",
+            "ages": {
+              "min": "4 years old",
+              "max": "fourth grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Children ages four years old to fourth grade are dismissed for Sunday school after the worship time on Sunday mornings",
+            "path": "/kids-church",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "sacraments": {
       "baptismMeaning": {
         "value": "ordinance_symbol",
@@ -58,17 +221,267 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Kurt Schnabel",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Kurt was installed as the Senior Pastor of Cornerstone Fellowship",
+            "path": "/staff",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2021,
+          "education": [
+            "BA in Biblical Studies"
+          ],
+          "summary": "Kurt and Rachel met at Life Pacific College (now University), where they received a BA in Biblical Studies. Kurt was installed as the Senior Pastor on July 19, 2021."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "On July 19, 2021, Kurt was installed as the Senior Pastor of Cornerstone Fellowship in Sweet Home, OR",
+            "path": "/staff",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "assistant_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] [name]\nAssisting Minister",
+            "path": "/staff",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "administration"
+          },
+          {
+            "role": "facilities"
+          },
+          {
+            "role": "volunteer_leader"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] Administrator",
+            "path": "/staff",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nFacilities",
+            "path": "/staff",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nPrayer Intercession Team Leader",
+            "path": "/staff",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "we will intentionally prepare and release men and women across generations and cultures into all positions of leadership and areas of ministry.",
             "path": "https://www.foursquare.org/about/beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Cornerstone Fellowship Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to Cornerstone Fellowship\nFoursquare Church",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Cornerstone Fellowship Church",
+            "path": "/contact-us",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "We are a community of Jesus followers who seek to love God and others better everyday.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a community of Jesus followers who seek to love God and others better everyday",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are a community of Jesus followers who seek to love God and others better everyday. We love our community of Sweet Home, Oregon.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a community of Jesus followers who seek to love God and others better everyday. We love our community of Sweet Home, Oregon",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Kurt Schnabel was installed as the Senior Pastor on July 19, 2021, after serving at a previous church in Terrebonne, OR.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "On July 19, 2021, Kurt was installed as the Senior Pastor of Cornerstone Fellowship in Sweet Home, OR",
+            "path": "/staff",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "fellowship",
+            "name": "Foursquare Church"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "our church family known as the Foursquare Church",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "our church family known as the Foursquare Church",
+            "path": "/about-us",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "LOVE God and love people",
+          "WORSHIP and prioritize God’s presence",
+          "FOLLOW the prophetic voice of God",
+          "EQUIP the saints for the work of ministry",
+          "DISCIPLE people in close community",
+          "PROVIDE encounters with Holy Spirit’s power",
+          "WITNESS about Jesus to our city, state, country, and world"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "LOVE God and love people (Mt 22:37-39",
+            "path": "/about-us",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "WORSHIP and prioritize God’s presence (Ps 100:1-2; Ep 5:18-20; Co 3:16; Ja 5:13",
+            "path": "/about-us",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "FOLLOW the prophetic voice of God (Jn 10:2-3; I Ti 1:18",
+            "path": "/about-us",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "EQUIP the saints for the work of ministry (Ep 4:11-12",
+            "path": "/about-us",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "DISCIPLE people in close community (Mt 28:18-20; Ac 2:32-35; 4:42-47",
+            "path": "/about-us",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "PROVIDE encounters with Holy Spirit’s power (Ac 1:4, 8; 4:29-30; I Co 12:7; 14:1",
+            "path": "/about-us",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "WITNESS about Jesus to our city, state, country, and world (Mt 28:18-20; Ac 1:8",
+            "path": "/about-us",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "podcast": {
+        "value": {
+          "name": "Cornerstone Fellowship Church Sermon Podcasts",
+          "platforms": [
+            "apple",
+            "spotify"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Listen to our Sermon Podcasts\n\nSpotify Apple",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Listen to our Sermon Podcasts\n\nSpotify Apple",
+            "path": "/media",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Listen to our Sermon Podcasts\n\nSpotify Apple",
+            "path": "/sermons-by-series",
+            "read": "2026-08-02",
+            "basis": "stated"
           }
         ]
       }

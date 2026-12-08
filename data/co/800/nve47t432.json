@@ -31,11 +31,156 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:45",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays @ 9am + 10:45am",
+            "path": "/",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sundays @ 9am + 10:45am",
+            "path": "/",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Nursery",
+            "ages": {
+              "min": "infant",
+              "max": "toddler"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Nursery and Preschool + Kindergarten class meet for the entire service",
+            "path": "/table-kids",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Men's and Women's Bible Studies",
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "19:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Men's and Women's Bible Studies gather to encourage one another toward greater maturity in Jesus",
+            "path": "/table-groups",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "name": "Music & Arts",
+            "kind": "visual_arts"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "[name] :: Director of Music & Arts",
+            "path": "/our-team",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "sportsRecreation": {
+        "value": [
+          {
+            "name": "Table Student's Kickball game"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "joined Table Student’s Kickball game",
+            "path": "/events",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Table is a congregation of the Presbyterian Church in America",
+            "path": "/beliefs",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church follows Jesus, whom they describe as the Divine Host, and believes in being a community shaped by His grace and hospitality.",
+          "path": "The Table is a community where our cost of admission has already been paid by the Divine Host, Jesus."
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Table is a community where our cost of admission has already been paid by the Divine Host, Jesus",
+            "path": "/",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "subordinate to the Scriptures of the Old and New Testaments, the inerrant Word Of God",
@@ -45,12 +190,42 @@
           }
         ]
       },
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe in the Holy Trinity. There is one God, who exists eternally in three persons",
+            "path": "/beliefs",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We believe that salvation is by grace alone through faith in Jesus Christ",
+            "path": "/beliefs",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "westminster_standards"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "As a PCA church, we believe that the Westminster Confession of Faith (1646), is a reliable and helpful summary",
+            "path": "/beliefs",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
           {
             "quote": "consists of its doctrinal standards set forth in the Westminster Confession of Faith, together with the Larger and Shorter Catechisms, and the Book of Church Order",
             "path": "https://pcanet.org/beliefs/",
@@ -66,7 +241,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "he is to baptize the child with water, by pouring or sprinkling it on the head of the child, without adding any other ceremony",
@@ -90,7 +265,7 @@
       },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "may either invite all those who profess the true religion, and are communicants in good standing in any evangelical church, to participate in the ordinance",
@@ -102,34 +277,188 @@
       }
     },
     "leadership": {
-      "polity": {
+      "leadPastor": {
         "value": {
-          "polity": "presbyterian",
-          "bodies": [
-            "session"
-          ]
+          "name": "Brad Edwards",
+          "role": "lead_pastor"
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "These courts are church Sessions, Presbyteries, and the General Assembly.",
-            "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "Brad Edwards :: Lead Pastor",
+            "path": "/our-team",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "summary": "Brad Edwards has served as a pastor and Army Chaplain. He is the author of 'The Reason for Church'."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "serving as both a pastor and Army Chaplain along the way. Most recently, I wrote and published a book",
+            "path": "/our-team",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "associate_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] :: Pastor of Spiritual Formation",
+            "path": "/our-team",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "youth"
+          },
+          {
+            "role": "children"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "volunteer_leader"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] :: Student Ministry Coordinator",
+            "path": "/our-team",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] :: Table Kids Director",
+            "path": "/our-team",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] :: Director of Music & Arts",
+            "path": "/our-team",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] :: Executive Administrator",
+            "path": "/our-team",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] :: Hospitality & Connections",
+            "path": "/our-team",
+            "read": "2026-08-13",
+            "basis": "stated"
           }
         ]
       },
       "womenInLeadership": {
         "value": {
-          "stance": "male_clergy_and_elders"
+          "stance": "male_clergy_and_elders",
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "In accord with Scripture, these offices are open to men only.",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "The Table",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Table",
+            "path": "/",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "become the embodied hospitality of Jesus, for the glory of God and good of Neighbor.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "become the embodied hospitality of Jesus, for the glory of God and good of Neighbor",
+            "path": "/",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A broken-but-beloved family where we are not only free to ask hard questions, we are encouraged to do so.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a broken-but-beloved family where we are not only free to ask hard questions, we are encouraged to do so",
+            "path": "/",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Enjoy God",
+          "Love Courageously",
+          "Cultivate Beauty"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Enjoy God. Love Courageously. Cultivate Beauty",
+            "path": "/",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "podcast": {
+        "value": {
+          "name": "PostEverything",
+          "platforms": [
+            "website"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "About PostEverything Podcast",
+            "path": "/post-everything",
+            "read": "2026-08-13",
+            "basis": "stated"
           }
         ]
       }

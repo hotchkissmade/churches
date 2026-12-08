@@ -31,12 +31,192 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:45",
+            "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "8:45 a.m.\n\nPrayer Gathering",
+            "path": "/what-to-expect",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "9:30 a.m.\n\nWorship Service",
+            "path": "/what-to-expect",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns",
+          "piano"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "sing traditional hymns and modern songs, often accompanied by piano, guitar, violin, and drums",
+            "path": "/what-to-expect",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "mixed",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Some people will be in coats and ties, and some will be in jeans and sandals. Most dress in between",
+            "path": "/what-to-expect",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We also offer a nursery, a nursing mothers’ room",
+            "path": "/what-to-expect",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Kids Worship",
+            "ages": {
+              "min": "K",
+              "max": "1st grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "KidsWorship",
+            "ages": {
+              "min": "Kindergarten",
+              "max": "1st grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly",
+                "note": "During sermon"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Kids Worship for K-1st grade during the sermon (second half of the service",
+            "path": "/what-to-expect",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "KidsWorship for Kindergarten-1st grade during sermon",
+            "path": "/kids",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "High Life",
+            "ages": {
+              "min": "6th grade",
+              "max": "12th grade"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "[name]\n   \n   ASSISTANT PASTOR TO YOUTH AND FAMILIES",
+            "path": "/youth",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Luke Nichols\n   \n   YOUTH DIRECTOR",
+            "path": "/youth",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Grace Groups",
+            "kind": "life_group"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "A Grace Group is a group of 3–18 people intentionally in relationship with one another for the purpose of investing in their relationships with God and their neighbors",
+            "path": "/about-us",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "These priorities are intentionally shaped by the Bible — God’s inerrant Word and our only infallible rule of faith and practice",
+            "path": "/about-us",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
           {
             "quote": "subordinate to the Scriptures of the Old and New Testaments, the inerrant Word Of God",
             "path": "https://pcanet.org/beliefs/",
@@ -45,12 +225,30 @@
           }
         ]
       },
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "These relationships with others who are created in God’s image are a reflection of the relational nature of the Trinity (Father, Son, and Holy Spirit",
+            "path": "/about-us",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "westminster_standards"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We subscribe to the Westminster Confession of Faith and Westminster Catechisms, as they contain a summary of biblical truth",
+            "path": "/about-us",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
           {
             "quote": "consists of its doctrinal standards set forth in the Westminster Confession of Faith, together with the Larger and Shorter Catechisms, and the Book of Church Order",
             "path": "https://pcanet.org/beliefs/",
@@ -66,7 +264,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "he is to baptize the child with water, by pouring or sprinkling it on the head of the child, without adding any other ceremony",
@@ -90,7 +288,7 @@
       },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "may either invite all those who profess the true religion, and are communicants in good standing in any evangelical church, to participate in the ordinance",
@@ -123,13 +321,98 @@
         "value": {
           "stance": "male_clergy_and_elders"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "In accord with Scripture, these offices are open to men only.",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Experience and Express Grace in Relationships that Impact Eternity",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Mission\n\nExperience and Express Grace in Relationships that Impact Eternity",
+            "path": "/about-us",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A community where the grace of King Jesus flows to us and through us.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a community where the grace of King Jesus flows to us and through us",
+            "path": "/about-us",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Presbyterian Church in America"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Southwood is a member of the Presbyterian Church in America",
+            "path": "/about-us",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Christ-centered",
+          "dependence and need for prayer",
+          "driven by relationships",
+          "love the least, the lost, the littlest, the lonely, and the left-out",
+          "restoration of all creation"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are committed to being Christ-centered",
+            "path": "/about-us",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "We recognize our deep dependence and need for prayer",
+            "path": "/about-us",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are driven by relationships",
+            "path": "/about-us",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "We strive to love the least, the lost, the littlest, the lonely, and the left-out",
+            "path": "/about-us",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "We seek the restoration of all creation in Huntsville and beyond",
+            "path": "/about-us",
+            "read": "2026-07-27",
+            "basis": "stated"
           }
         ]
       }

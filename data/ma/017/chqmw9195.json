@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -42,15 +42,7 @@
             "day": "sunday",
             "time": "12:00",
             "kind": "other",
-            "name": "Korean Fellowship",
-            "language": "en",
-            "seasonal": false
-          },
-          {
-            "day": "sunday",
-            "time": "12:00",
-            "kind": "other",
-            "language": "ko",
+            "language": "kor",
             "seasonal": false
           },
           {
@@ -85,12 +77,6 @@
           {
             "quote": "Join us this Sunday at 10 am",
             "path": "/sermon-page",
-            "read": "2026-07-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "The Korean Fellowship service is at 12:00 noon",
-            "path": "/",
             "read": "2026-07-06",
             "basis": "stated"
           },
@@ -181,8 +167,7 @@
       },
       "musicStyle": {
         "value": [
-          "hymns",
-          "contemporary_band"
+          "hymns"
         ],
         "badge": "beta",
         "evidence": [
@@ -200,6 +185,20 @@
         "evidence": [
           {
             "quote": "Our one-hour service",
+            "path": "/new-here",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "languages": {
+        "value": [
+          "kor"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Korean Fellowship service is at 12:00 noon",
             "path": "/new-here",
             "read": "2026-07-06",
             "basis": "stated"
@@ -287,14 +286,38 @@
       "smallGroups": {
         "value": [
           {
-            "kind": "bible_study"
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "12:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "prayer"
           },
           {
-            "kind": "prayer"
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "We have a Tuesday brown bag luncheon and prayer meeting at noon",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
           {
             "quote": "a group that meets virtually on Wednesday evenings at 7:00 that alternates between prayer and Bible study on Revelation",
             "path": "/",
@@ -306,18 +329,21 @@
             "path": "/events",
             "read": "2026-07-06",
             "basis": "stated"
-          },
-          {
-            "quote": "We have a Tuesday brown bag luncheon and prayer meeting at noon",
-            "path": "/",
-            "read": "2026-07-06",
-            "basis": "stated"
           }
         ]
       },
       "adultEducation": {
         "value": [
           {
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
             "kind": "bible_study"
           }
         ],
@@ -325,6 +351,24 @@
         "evidence": [
           {
             "quote": "alternates between prayer and Bible study on Revelation",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "groups": [
+            {
+              "name": "Tuesday prayer meeting"
+            }
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We have a Tuesday brown bag luncheon and prayer meeting at noon",
             "path": "/",
             "read": "2026-07-06",
             "basis": "stated"
@@ -390,14 +434,14 @@
     "leadership": {
       "leadPastor": {
         "value": {
-          "name": "Kevin",
+          "name": "Kevin Cunningham",
           "role": "lead_pastor"
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Pastor Kevin",
-            "path": "/",
+            "quote": "Kevin Cunningham\n\nLead Pastor",
+            "path": "/about-us",
             "read": "2026-07-06",
             "basis": "stated"
           }
@@ -412,6 +456,22 @@
           {
             "quote": "His call to serve God has led him to serve in Christian radio, church planting in Milan, Italy, and pastoral ministry in Connecticut, Indiana, New Hampshire, and Mass",
             "path": "/about-us",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Pastor [name]",
+            "path": "/sermons",
             "read": "2026-07-06",
             "basis": "stated"
           }
@@ -433,6 +493,18 @@
       }
     },
     "about": {
+      "name": {
+        "value": "A CHURCH SERVING BEDFORD, MA",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A CHURCH SERVING BEDFORD, MA",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
       "mission": {
         "value": "HELPING PEOPLE FOLLOW JESUS",
         "badge": "alpha",
@@ -463,24 +535,30 @@
           }
         ]
       },
-      "history": {
-        "value": "The church began meeting in the old Bedford Library on May 27, 1956. The present site was purchased in September 1956, and the current sanctuary's first service was held in December 1962.",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "The church began meeting in the old Bedford Library on Sunday, May 27, 1956 … the first service there was held in December 1962",
-            "path": "/about-us",
-            "read": "2026-07-06",
-            "basis": "stated"
-          }
-        ]
-      },
       "foundedYear": {
         "value": 1956,
         "badge": "published",
         "evidence": [
           {
             "quote": "The church began meeting in the old Bedford Library on Sunday, May 27, 1956",
+            "path": "/about-us",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "fellowship",
+          "growing closer to God",
+          "the word of God",
+          "the leadership of the Holy Spirit",
+          "extending grace"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We highly value our relationships with one another. We look to grow through fellowship, and ultimately growing closer to God. We value the word of God, and the leadership of the Holy Spirit",
             "path": "/about-us",
             "read": "2026-07-06",
             "basis": "stated"

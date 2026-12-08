@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -39,6 +39,7 @@
             "day": "sunday",
             "time": "09:40",
             "kind": "other",
+            "name": "Preservice contemporary worship",
             "language": "en",
             "seasonal": false
           },
@@ -63,17 +64,12 @@
             "path": "/",
             "read": "2026-03-17",
             "basis": "stated"
-          },
-          {
-            "quote": "Online Services\n\n\nSundays starting at 10 am",
-            "path": "/",
-            "read": "2026-03-17",
-            "basis": "stated"
           }
         ]
       },
       "worshipStyle": {
         "value": [
+          "blended",
           "contemporary"
         ],
         "badge": "published",
@@ -100,7 +96,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Cathedral Choir meets each Thursday from 7:00 - 9:00 pm",
+            "quote": "Cathedral Choir meets each Thursday from 7:00 - 9:00 pm to prepare music for the 9:00 am worship service",
             "path": "/music",
             "read": "2026-03-17",
             "basis": "stated"
@@ -224,26 +220,6 @@
           }
         ]
       },
-      "youth": {
-        "value": [
-          {
-            "name": "Middle & High School",
-            "ages": {
-              "min": "6th grade",
-              "max": "12th grade"
-            }
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Middle & High School",
-            "path": "/",
-            "read": "2026-03-17",
-            "basis": "stated"
-          }
-        ]
-      },
       "safeguarding": {
         "value": {
           "program": "other",
@@ -254,12 +230,6 @@
         "evidence": [
           {
             "quote": "We check the background of all Sunday school teachers via LiveScan",
-            "path": "/childrens",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "they will be checked in digitally",
             "path": "/childrens",
             "read": "2026-03-17",
             "basis": "stated"
@@ -296,6 +266,9 @@
             ]
           },
           {
+            "name": "Dinners of 8"
+          },
+          {
             "name": "Family Ministry"
           },
           {
@@ -315,14 +288,14 @@
             "basis": "stated"
           },
           {
-            "quote": "Young Adults\n\nMeets [name] Tuesday at 8:00 pm online, hosted by [name] Uhri Vashchenko",
+            "quote": "Young Adults\n\nMeets [name] Tuesday at 8:00 pm online",
             "path": "/adult",
             "read": "2026-03-17",
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nElder of Family Ministry",
-            "path": "/lay-leadership",
+            "quote": "Are you interested in having a time of fellowship with FPCGH family and friends",
+            "path": "/family",
             "read": "2026-03-17",
             "basis": "stated"
           },
@@ -404,12 +377,6 @@
             "basis": "stated"
           },
           {
-            "quote": "Adult Discipleship Ministries provides a variety of Bible studies, small groups, seminars, and fellowship events",
-            "path": "/ministries",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
             "quote": "Women's Bible Studies",
             "path": "/",
             "read": "2026-03-17",
@@ -420,6 +387,10 @@
       "adultEducation": {
         "value": [
           {
+            "name": "Adult Discipleship Ministries",
+            "kind": "bible_study"
+          },
+          {
             "name": "Bible Studies",
             "kind": "bible_study"
           }
@@ -427,8 +398,8 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Bible Studies",
-            "path": "/get-connected",
+            "quote": "Adult Discipleship Ministries provides a variety of Bible studies, small groups, seminars, and fellowship events",
+            "path": "/ministries",
             "read": "2026-03-17",
             "basis": "stated"
           },
@@ -451,8 +422,8 @@
             "basis": "stated"
           },
           {
-            "quote": "Adult Discipleship Ministries provides a variety of Bible studies, small groups, seminars, and fellowship events",
-            "path": "/ministries",
+            "quote": "Bible Studies",
+            "path": "/get-connected",
             "read": "2026-03-17",
             "basis": "stated"
           }
@@ -494,13 +465,13 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "MomCo welcomes Moms of all ages, from pregnancy through school aged years and beyond … MomCo meets [name] other Tuesday morning, [name] month",
+            "quote": "MomCo welcomes Moms of all ages, from pregnancy through school aged years and beyond",
             "path": "/family",
             "read": "2026-03-17",
             "basis": "stated"
           },
           {
-            "quote": "Women’s Bible Studies\n\nThursday Morning Bible Study\n\n9:00 am in the church library, hosted\n\nby [name]",
+            "quote": "Thursday Morning Bible Study\n\n9:00 am in the church library, hosted\n\nby [name]",
             "path": "/adult",
             "read": "2026-03-17",
             "basis": "stated"
@@ -524,6 +495,22 @@
           {
             "quote": "men's Bible Studies",
             "path": "/",
+            "read": "2026-03-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "singles": {
+        "value": [
+          {
+            "name": "Family Ministry"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "whether you are retired, single, married and your kids are grown, think of Family Ministry as a place where you can connect",
+            "path": "/family",
             "read": "2026-03-17",
             "basis": "stated"
           }
@@ -559,7 +546,18 @@
       "care": {
         "value": [
           {
-            "name": "Care & Support Ministries"
+            "name": "Visitation Ministry",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Deacon Ministry"
           },
           {
             "name": "Deacons"
@@ -571,8 +569,14 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Care and Support Ministries at First Presbyterian Church of Granada Hills are available in a wide variety of ways",
-            "path": "/ministries",
+            "quote": "The Visitation Ministry of First Pres. extends a caring hand to those members and individuals who are hospitalized or homebound. [name] week, members reach out",
+            "path": "/care-support-ministry",
+            "read": "2026-03-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "visiting homebound members, or attending to physical needs such as food or shelter",
+            "path": "/care-support-ministry",
             "read": "2026-03-17",
             "basis": "stated"
           },
@@ -658,16 +662,35 @@
           }
         ]
       },
+      "volunteer": {
+        "value": [
+          "hospitality",
+          "kids",
+          "youth",
+          "outreach",
+          "administration",
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Youth ages 12 to 17 years old can volunteer in Sunday School each weekend",
+            "path": "/childrens",
+            "read": "2026-03-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "recurringEvents": {
         "value": [
           {
             "kind": "retreat",
-            "name": "All-Church Retreat"
+            "name": "All-Church Retreat",
+            "when": "Memorial Day weekend"
           },
           {
             "kind": "community",
-            "name": "Men's Breakfast (BaconDay)",
-            "when": "once a month on Saturday mornings"
+            "name": "Men's Breakfast (BaconDay)"
           }
         ],
         "badge": "beta",
@@ -730,7 +753,7 @@
             "basis": "stated"
           },
           {
-            "quote": "involvement with Habitat for Humanity and Hope of the Valley Rescue Mission",
+            "quote": "Hope of the Valley Rescue Mission-where church members reach out to homeless men, women, and children every Thursday night",
             "path": "/outreach",
             "read": "2026-03-17",
             "basis": "stated"
@@ -738,23 +761,6 @@
           {
             "quote": "Little Dresses for Africa (sewing dresses for children in need",
             "path": "/get-connected",
-            "read": "2026-03-17",
-            "basis": "stated"
-          }
-        ]
-      },
-      "missions": {
-        "value": [
-          {
-            "kind": "short_term_trip",
-            "name": "high school youth group spring break mission"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "each year our high school youth group spends their spring break in Mexico building houses",
-            "path": "/outreach",
             "read": "2026-03-17",
             "basis": "stated"
           }
@@ -774,7 +780,7 @@
             "basis": "stated"
           },
           {
-            "quote": "focus our resources and efforts on the issue of understanding and alleviating hunger and malnutrition",
+            "quote": "focus our resources and efforts on the issue of understanding and alleviating hunger and malnutrition in the San Fernando Valley",
             "path": "/outreach",
             "read": "2026-03-17",
             "basis": "stated"
@@ -928,7 +934,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Rev. Dr. Lance Allen\n\nHead Of Staff",
+            "quote": "Rev. Dr. Lance Allen\n\nHead Of Staff [email]",
             "path": "/staff",
             "read": "2026-03-17",
             "basis": "stated"
@@ -938,14 +944,14 @@
       "clergy": {
         "value": [
           {
-            "title": "Rev.",
+            "title": "Associate [name]",
             "role": "associate_pastor"
           }
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "Rev. [name]\n\nAssociate [name]",
+            "quote": "Rev. [name]\n\nAssociate [name] [email]",
             "path": "/staff",
             "read": "2026-03-17",
             "basis": "stated"
@@ -1151,19 +1157,19 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nDirector of Youth Ministry",
+            "quote": "[name]\n\nDirector of Youth Ministry [email]",
             "path": "/staff",
             "read": "2026-03-17",
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nDir. of Children's Ministry",
+            "quote": "[name]\n\nDir. of Children's Ministry [email]",
             "path": "/staff",
             "read": "2026-03-17",
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nMinister of Music",
+            "quote": "[name]\n\nMinister of Music [email]",
             "path": "/staff",
             "read": "2026-03-17",
             "basis": "stated"
@@ -1181,25 +1187,25 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nDirector of Administration",
+            "quote": "[name]\n\nDirector of Administration [email]",
             "path": "/staff",
             "read": "2026-03-17",
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nController",
+            "quote": "[name]\n\nController [email]",
             "path": "/staff",
             "read": "2026-03-17",
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nFinancial Assistant",
+            "quote": "[name]\n\nFinancial Assistant [email]",
             "path": "/staff",
             "read": "2026-03-17",
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nDirector of Communications",
+            "quote": "[name]\n\nDirector of Communications [email]",
             "path": "/staff",
             "read": "2026-03-17",
             "basis": "stated"
@@ -1242,6 +1248,12 @@
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          },
+          {
+            "quote": "Rev. Niki Rodas\n\nAssociate Pastor [email]",
+            "path": "/staff",
+            "read": "2026-03-17",
+            "basis": "stated"
           }
         ]
       }
@@ -1264,7 +1276,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "To worship regularly;\n\nTo grow in our faith;\n\nTo find a place to serve",
+            "quote": "OUR VISION\n\nTo worship regularly;\n\nTo grow in our faith;\n\nTo find a place to serve",
             "path": "/about-us",
             "read": "2026-03-17",
             "basis": "stated"
@@ -1288,9 +1300,9 @@
           "making regular worship of God a priority",
           "committing to grow in our walk with the Lord",
           "using our unique gifts to serve others in the name of Jesus",
-          "To worship regularly",
-          "To grow in our faith",
-          "To find a place to serve"
+          "worship regularly",
+          "grow in our faith",
+          "find a place to serve"
         ],
         "badge": "alpha",
         "evidence": [
@@ -1301,7 +1313,7 @@
             "basis": "stated"
           },
           {
-            "quote": "OUR VISION\n\nTo worship regularly;\n\nTo grow in our faith;\n\nTo find a place to serve",
+            "quote": "To worship regularly;\n\nTo grow in our faith;\n\nTo find a place to serve",
             "path": "/about-us",
             "read": "2026-03-17",
             "basis": "stated"

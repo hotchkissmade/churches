@@ -27,17 +27,343 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "sacraments": {
-      "communionFrequency": {
-        "value": "weekly",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "11:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "10:00",
+            "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Holy Communion – 10:30 AM",
+            "path": "/",
+            "read": "2026-05-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Holy Communion - 11:00 AM",
+            "path": "/",
+            "read": "2026-05-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Lectio Divina (third Saturdays) - 10:00 AM",
+            "path": "/",
+            "read": "2026-05-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical",
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A traditional Anglican parish … In our worship, we profess the orthodox Christian Faith by joyfully proclaiming the timeless Gospel",
+            "path": "/",
+            "read": "2026-05-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "parish_hall"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "you are welcome to use the children’s play area in the parish hall downstairs",
+            "path": "/children",
+            "read": "2026-05-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Nursery",
+            "ages": {
+              "min": "0",
+              "max": "5"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "A nursery is also available for children ages 0 to 5 on Sundays",
+            "path": "/children",
+            "read": "2026-05-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "socialJustice": {
+        "value": [
+          "pro_life_advocacy"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We also believe and teach that God has made all human life sacred from the moment of conception",
+            "path": "/what-we-believe",
+            "read": "2026-05-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Anglican",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Holy Cross Anglican Church, a Traditional church worshipping in the historical Anglican Way",
+            "path": "/",
+            "read": "2026-05-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "We maintain the historic Catholic faith in the Anglican tradition",
+            "path": "/what-we-believe",
+            "read": "2026-05-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church professes the orthodox Christian faith through the Holy Scriptures, the three ancient creeds, the Seven Ecumenical Councils, the Church Fathers, and Holy Tradition. They believe in the Triune God, the divinity and humanity of Jesus Christ, and the indwelling work of the Holy Spirit. They observe seven sacraments as means of God's grace and follow the 1928 Book of Common Prayer.",
+          "path": "theological_tradition"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We profess the orthodox Christian Faith as received in the canonical Holy Scriptures, the three ancient Creeds, the Seven Ecumenical Councils, the consensus of the Church Fathers, and the Holy Tradition",
+            "path": "/what-we-believe",
+            "read": "2026-05-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inspired_authoritative",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We uphold the Divine inspiration of the Holy Scriptures and believe the Bible contains all things necessary for salvation",
+            "path": "/",
+            "read": "2026-05-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "We believe and teach that the Bible is the inspired Word of God and the authoritative source and norm of our proclamation, faith, and life",
+            "path": "/what-we-believe",
+            "read": "2026-05-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "One God in Three Persons: the Father, Son, and Holy Spirit",
+            "path": "/what-we-believe",
+            "read": "2026-05-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "apostles_creed",
+          "nicene_creed",
+          "athanasian_creed",
+          "thirty_nine_articles"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "the three historic creeds – the Apostles’, the Nicene and Athanasian – and the Book of Common Prayer",
+            "path": "/what-we-believe",
+            "read": "2026-05-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "traditional"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We affirm that the sacrament of Holy Matrimony, the lifelong union of fidelity between one man and one woman, is the only relationship God has ordained",
+            "path": "/what-we-believe",
+            "read": "2026-05-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "sanctityOfLife": {
+        "value": "opposes_abortion",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We also believe and teach that God has made all human life sacred from the moment of conception",
+            "path": "/what-we-believe",
+            "read": "2026-05-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "sacraments": {
+      "baptismMeaning": {
+        "value": "means_of_grace",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Each sacrament serves as an effectual sign of God’s grace and goodwill towards us",
+            "path": "/what-we-believe",
+            "read": "2026-05-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion",
+          "confirmation",
+          "first_communion",
+          "reconciliation",
+          "marriage",
+          "holy_orders"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "celebrating the seven Holy Sacraments as received in the canonical Holy Scriptures … children are given Catechism and Confirmation instruction, after which they receive the Sacrament of Confirmation … and their first communion",
+            "path": "/",
+            "read": "2026-05-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Holy Baptism and Holy Communion … there are Confirmation, Penance (also called Confession), Holy Matrimony, Holy Orders",
+            "path": "/what-we-believe",
+            "read": "2026-05-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "fulfills the requirement for adults to be baptized and/or confirmed",
+            "path": "/spiritual-formation",
+            "read": "2026-05-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Sunday … Holy Communion – 10:30 AM",
+            "path": "/",
+            "read": "2026-05-02",
+            "basis": "stated"
+          },
           {
             "quote": "Weekly, if not more often, we meet our Lord in the Holy Eucharist, where He allows us to feed on His Body and Blood, His Real Presence",
             "path": "https://www.anglicancatholic.org/about-us/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "sunday"
+            ],
+            "time": "09:30",
+            "frequency": "weekly"
+          },
+          {
+            "days": [
+              "wednesday"
+            ],
+            "time": "10:00",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday … Confession* – 9:30 AM",
+            "path": "/",
+            "read": "2026-05-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Confession* – 9:30 AM",
+            "path": "/kalendar",
+            "read": "2026-05-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday … Confession* - 10:00 AM",
+            "path": "/",
+            "read": "2026-05-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Confession* - 10:00 AM",
+            "path": "/kalendar",
+            "read": "2026-05-02",
+            "basis": "stated"
           }
         ]
       }
@@ -54,6 +380,75 @@
             "path": "https://www.anglicancatholic.org/about-us/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "We seek to follow Christ in word and deed by adhering to Scripture, Tradition, & Reason.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We seek to follow Christ in word and deed by adhering to Scripture, Tradition, & Reason",
+            "path": "/",
+            "read": "2026-05-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A traditional Anglican parish of the One, Holy, Catholic, and Apostolic Church instituted by Our Lord Jesus Christ.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A traditional Anglican parish of the One, Holy, Catholic, and Apostolic Church instituted by Our Lord Jesus Christ",
+            "path": "/",
+            "read": "2026-05-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "diocese",
+            "name": "Diocese of The Eastern United States (DEUS)"
+          },
+          {
+            "kind": "network",
+            "name": "Anglican Province of America (APA)"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Holy Cross is a parish of the Diocese of The Eastern United States (DEUS",
+            "path": "/",
+            "read": "2026-05-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "within the Anglican Province of America (APA",
+            "path": "/",
+            "read": "2026-05-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Scripture",
+          "Tradition",
+          "Reason"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "adhering to Scripture, Tradition, & Reason",
+            "path": "/",
+            "read": "2026-05-02",
+            "basis": "stated"
           }
         ]
       }

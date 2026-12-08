@@ -31,11 +31,169 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Join us for worship Sunday at 11 AM",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Worship\n\n11:00AM",
+            "path": "/events",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Watch on Youtube",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Children",
+            "ages": {
+              "min": "2",
+              "max": "11"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Children ages 2 to 11",
+            "path": "/ministries",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Youth",
+            "ages": {
+              "min": "middle school",
+              "max": "high school"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Youth\n   \n   Middle & High School",
+            "path": "/ministries",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "prayer"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Prayer Group (in person and online",
+            "path": "/events",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "11:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School\nJul\n19\n11:00AM",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Methodist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a member of the Reconciling Ministries Network whose mission is to equip and mobilize United Methodists",
+            "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in a theology of abundance where the love of Christ is unconditional and all people are made in the image of God. They emphasize solidarity, abundance, and liberation, seeking to resist injustice and oppression.",
+          "path": "Our Vision"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Ours is a theology of abundance: the love of Christ is unconditional, and Jesus brings freely-given spiritual and material abundance to all",
+            "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -47,7 +205,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
@@ -66,6 +224,23 @@
             "path": "https://www.umc.org/en/content/articles-of-religion",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "affirming",
+          "networks": [
+            "reconciling_ministries_umc"
+          ]
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Wesley Memorial Church is an affirming, welcoming and reconciling congregation. We are a member of the Reconciling Ministries Network",
+            "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
           }
         ]
       }
@@ -95,24 +270,9 @@
           }
         ]
       },
-      "ritesOffered": {
-        "value": [
-          "baptism",
-          "communion"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "There are two Sacraments ordained of Christ our Lord in the Gospel; that is to say, Baptism and the Supper of the Lord.",
-            "path": "https://www.umc.org/en/content/articles-of-religion",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
@@ -124,17 +284,146 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Matt Seaton",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Matt Seaton (He, Him, His)\n * Pastor",
+            "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "children"
+          },
+          {
+            "role": "organist_pianist"
+          },
+          {
+            "role": "education_discipleship"
+          },
+          {
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] (They, Them, Theirs)\n * Childcare Provider",
+            "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] (She, Her, Hers)\n * Organist and Interim Director of Music",
+            "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] (She, Her, Hers)\n * Director of Christian Education",
+            "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n * Childcare Provider/Office Manager",
+            "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Wesley Memorial Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Wesley Memorial Church is an affirming, welcoming and reconciling congregation",
+            "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Sharing Christ’s Love with our Neighbors. No Exceptions.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our Mission\n\nSharing Christ’s Love with our Neighbors.  No Exceptions",
+            "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "All God’s people, of every age, race, marital status, immigration status, sexual orientation, gender identity (cis, trans, non binary, or questioning), financial means, ability or disability, and spiritual tradition are welcome here",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "All God’s people, of every age, race, marital status, immigration status, sexual orientation, gender identity (cis, trans, non binary, or questioning), financial means, ability or disability, and spiritual tradition are welcome here",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "affirming_network",
+            "name": "Reconciling Ministries Network"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are a member of the Reconciling Ministries Network",
+            "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Solidarity",
+          "Abundance",
+          "Liberation"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "At Wesley Memorial, we are called by Jesus into a new life of  Solidarity, Abundance, and Liberation",
+            "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
           }
         ]
       }
