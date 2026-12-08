@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "family": {
       "nursery": {
         "value": {
@@ -54,21 +54,6 @@
       "children": {
         "value": [
           {
-            "name": "Sunday Children’s Ministry",
-            "ages": {
-              "min": "Preschool",
-              "max": "Grade 5"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "frequency": "weekly"
-              }
-            ]
-          },
-          {
             "name": "Sunday School",
             "ages": {
               "min": "3",
@@ -87,12 +72,6 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "TCC’s Current Season of Children’s Sunday Ministry offers options for Preschool – Grade 5",
-            "path": "/sundaykidsmin",
-            "read": "2026-05-14",
-            "basis": "stated"
-          },
-          {
             "quote": "Kids age 3-grade 6 are invited to participate in our Kids Min programming every Sunday morning",
             "path": "/tcckids",
             "read": "2026-05-14",
@@ -103,19 +82,18 @@
       "youth": {
         "value": [
           {
-            "name": "High School Small Group",
+            "name": "Inside/Out",
             "ages": {
-              "min": "9th grade",
+              "min": "6th grade",
               "max": "12th grade"
             },
             "meets": [
               {
                 "days": [
-                  "tuesday"
+                  "sunday"
                 ],
-                "time": "18:30",
-                "frequency": "weekly",
-                "note": "Tuesday Evenings from 6:30PM-7:45PM"
+                "time": "17:00",
+                "frequency": "weekly"
               }
             ]
           },
@@ -131,23 +109,40 @@
                   "tuesday"
                 ],
                 "time": "18:30",
-                "frequency": "weekly",
-                "note": "Tuesday Evenings from 6:30-7:45PM"
+                "frequency": "weekly"
               }
             ]
+          },
+          {
+            "name": "High School Ministry"
+          },
+          {
+            "name": "Middle School Ministry"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "High School Small Group\n\nTuesday Evenings from 6:30PM-7:45PM … Led by [name]",
-            "path": "/youthsmallgroups",
+            "quote": "Inside/Out meets for Youth Group every Sunday night from 5-7:30pm … connecting them to other students in grades 6 -12",
+            "path": "/youth-group",
             "read": "2026-05-14",
             "basis": "stated"
           },
           {
             "quote": "Middle School Small Group\n\n\n Tuesday Evenings from 6:30-7:45PM … Led by [name]",
             "path": "/youthsmallgroups",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Contact [name], Director of High School Ministry",
+            "path": "/youth-group",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "or [name], Director of Middle School Ministry",
+            "path": "/youth-group",
             "read": "2026-05-14",
             "basis": "stated"
           }
@@ -180,12 +175,12 @@
                 ],
                 "time": "10:00",
                 "frequency": "seasonal",
-                "note": "Kids are welcome at this Thursday morning coffee group."
+                "note": "kids welcome"
               }
             ]
           },
           {
-            "name": "Children and youth ministries",
+            "name": "Children [name] youth ministries",
             "ages": {
               "min": "child",
               "max": "youth"
@@ -211,19 +206,19 @@
             "basis": "stated"
           },
           {
-            "quote": "Our ministries to children and youth strive to equip and empower students while also supporting and resourcing their parents/guardians",
+            "quote": "Our ministries to children [name] youth strive to equip [name] empower students while also supporting [name] resourcing their parents/guardians",
             "path": "/family-resources",
             "read": "2026-05-14",
             "basis": "stated"
           },
           {
-            "quote": "Resources for families who want to raise their kids and youth with a Biblical perspective",
+            "quote": "Resources for families who want to raise their kids [name] youth with a Biblical perspective",
             "path": "/ministries",
             "read": "2026-05-14",
             "basis": "stated"
           },
           {
-            "quote": "We have an awesome library full of Christian Children’s books as well as books for teens and adults",
+            "quote": "We have an awesome library full of Christian Children’s books as well as books for teens [name] adults",
             "path": "/family-resources",
             "read": "2026-05-14",
             "basis": "stated"
@@ -235,53 +230,203 @@
       "smallGroups": {
         "value": [
           {
-            "kind": "life_group"
+            "name": "Women’s Daytime group",
+            "meets": [
+              {
+                "days": [
+                  "monday"
+                ],
+                "time": "09:45",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "womens"
           },
           {
+            "name": "Antioch Evening group",
+            "meets": [
+              {
+                "days": [
+                  "monday"
+                ],
+                "time": "20:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "community_group"
+          },
+          {
+            "name": "Women’s Evening group",
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "womens"
+          },
+          {
+            "name": "Men’s Evening group",
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
             "kind": "mens"
           },
           {
+            "name": "Antioch",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "community_group"
+          },
+          {
+            "name": "Mixed Evening group",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "community_group"
+          },
+          {
+            "name": "Seniors Mixed Group",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "13:00",
+                "frequency": "weekly"
+              }
+            ],
             "kind": "seniors"
           },
           {
+            "name": "Seniors Evening group",
+            "meets": [
+              {
+                "days": [
+                  "friday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "seniors"
+          },
+          {
+            "name": "Women’s Saturday morning group",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "time": "08:00",
+                "frequency": "weekly"
+              }
+            ],
             "kind": "womens"
+          },
+          {
+            "kind": "life_group"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Small Groups A great place to connect with others in the church",
-            "path": "/ministries",
-            "read": "2026-05-14",
-            "basis": "stated"
-          },
-          {
-            "quote": "men’s Bible studies, Small Groups, and special events",
-            "path": "/ministries",
-            "read": "2026-05-14",
-            "basis": "stated"
-          },
-          {
-            "quote": "Mens Groups",
+            "quote": "Daytime group\nMondays 9:45-11:15AM (weekly, includes childcare)\nLed by [name]",
             "path": "/small-groups",
             "read": "2026-05-14",
             "basis": "stated"
           },
           {
-            "quote": "Seniors Mixed Group",
-            "path": "/small-groups",
-            "read": "2026-05-14",
-            "basis": "stated"
-          },
-          {
-            "quote": "Women’s Bible studies, Small Groups, and special events",
+            "quote": "Women’s Bible studies, Small Groups, [name] special events",
             "path": "/ministries",
             "read": "2026-05-14",
             "basis": "stated"
           },
           {
-            "quote": "Women’s Groups",
+            "quote": "Evening group\nMondays 8-9:15PM\nLed by [name]",
             "path": "/small-groups",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Evening group\nTuesdays 6:30-8:00PM\nLed by [name]",
+            "path": "/small-groups",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Evening group\nTuesdays 7-9PM\nLed by Norma Eures & Christine Burke",
+            "path": "/small-groups",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Evening group\nTuesdays 7-9PM\nLed by [name]",
+            "path": "/small-groups",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "men’s Bible studies, Small Groups, [name] special events",
+            "path": "/ministries",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Antioch\nWednesdays 7-9PM\nLed by [name]",
+            "path": "/small-groups",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Evening group\nWednesdays 7-8:30PM\nLed by [name]",
+            "path": "/small-groups",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Seniors Mixed Group\nThursdays 1-2:30PM\nLed by [name]",
+            "path": "/small-groups",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Evening group\nFridays 6-7:30pm\nLed by [name]",
+            "path": "/small-groups",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday morning\nSaturdays 8-10AM\nLed by [name]",
+            "path": "/small-groups",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Small Groups A great place to connect with [name] in the church",
+            "path": "/ministries",
             "read": "2026-05-14",
             "basis": "stated"
           }
@@ -290,19 +435,24 @@
       "adultEducation": {
         "value": [
           {
+            "name": "Men's Bible studies",
+            "kind": "bible_study"
+          },
+          {
+            "name": "Women's Bible studies",
             "kind": "bible_study"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Women’s Bible studies, Small Groups, and special events",
+            "quote": "men’s Bible studies",
             "path": "/ministries",
             "read": "2026-05-14",
             "basis": "stated"
           },
           {
-            "quote": "men’s Bible studies, Small Groups, and special events",
+            "quote": "Women’s Bible studies",
             "path": "/ministries",
             "read": "2026-05-14",
             "basis": "stated"
@@ -321,13 +471,13 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Women’s Ministries Women’s Bible studies, Small Groups, and special events",
+            "quote": "Women’s Ministries Women’s Bible studies, Small Groups, [name] special events",
             "path": "/ministries",
             "read": "2026-05-14",
             "basis": "stated"
           },
           {
-            "quote": "Events for other ministries such a women’s, men’s, griefshare and more can be found on their respective ministry pages",
+            "quote": "Events for other ministries such a women’s, men’s, griefshare [name] more can be found on their respective ministry pages",
             "path": "/upcoming-events",
             "read": "2026-05-14",
             "basis": "stated"
@@ -346,13 +496,13 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Men’s Ministries Men’s Bible studies, Small Groups, and special events",
+            "quote": "Men’s Ministries Men’s Bible studies, Small Groups, [name] special events",
             "path": "/ministries",
             "read": "2026-05-14",
             "basis": "stated"
           },
           {
-            "quote": "Events for other ministries such a women’s, men’s, griefshare and more can be found on their respective ministry pages",
+            "quote": "Events for other ministries such a women’s, men’s, griefshare [name] more can be found on their respective ministry pages",
             "path": "/upcoming-events",
             "read": "2026-05-14",
             "basis": "stated"
@@ -374,10 +524,6 @@
             "kind": "divorcecare"
           },
           {
-            "name": "Friends For Life",
-            "kind": "other"
-          },
-          {
             "name": "Grief Share",
             "kind": "griefshare"
           }
@@ -391,25 +537,19 @@
             "basis": "stated"
           },
           {
-            "quote": "Divorce Care– Help for those recovering from the pain of separation and divorce",
+            "quote": "Divorce Care– Help for those recovering from the pain of separation [name] divorce",
             "path": "/hope-for-the-hurting",
             "read": "2026-05-14",
             "basis": "stated"
           },
           {
-            "quote": "Our DivorceCare group is led by people who have been through divorce and successfully rebuilt their lives",
+            "quote": "Our DivorceCare group is led by people who have been through divorce [name] successfully rebuilt their lives",
             "path": "/divorce-care",
             "read": "2026-05-14",
             "basis": "stated"
           },
           {
-            "quote": "Friends For Life – A gathering of friends with and without disabilities",
-            "path": "/ministries",
-            "read": "2026-05-14",
-            "basis": "stated"
-          },
-          {
-            "quote": "Grief Share– is a grief recovery support group where you can find help and healing for the hurt of losing a loved one",
+            "quote": "Grief Share– is a grief recovery support group where you can find help [name] healing for the hurt of losing a loved one",
             "path": "/hope-for-the-hurting",
             "read": "2026-05-14",
             "basis": "stated"
@@ -438,10 +578,6 @@
         "value": [
           {
             "kind": "service_projects",
-            "name": "Missions"
-          },
-          {
-            "kind": "service_projects",
             "name": "providing chicken coops for each of the 30 homes in the village",
             "partner": "Praying Pelicans Missions"
           },
@@ -453,12 +589,6 @@
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "Missions – TCC supports variety of gospel ministries in our region and through the world",
-            "path": "/ministries",
-            "read": "2026-05-14",
-            "basis": "stated"
-          },
           {
             "quote": "providing chicken coops for each of the 30 homes in the village",
             "path": "/dr-partnership",
@@ -530,6 +660,18 @@
             "path": "https://converge.org/who-we-are/vision-mission-and-beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "only as an individual repents and accepts the Lord Jesus Christ as his Savior and Lord is that person justified before God",
+            "path": "/statement-of-faith",
+            "read": "2026-05-14",
+            "basis": "stated"
           }
         ]
       }

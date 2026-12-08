@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -112,11 +112,27 @@
             "seasonal": false
           },
           {
+            "day": "tuesday",
+            "time": "18:00",
+            "kind": "mass",
+            "language": "spa",
+            "campus": "Valencia Site",
+            "seasonal": false
+          },
+          {
             "day": "thursday",
             "time": "18:00",
             "kind": "mass",
             "language": "en",
             "campus": "Valencia",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "18:00",
+            "kind": "mass",
+            "language": "spa",
+            "campus": "Valencia Site",
             "seasonal": false
           }
         ],
@@ -183,8 +199,20 @@
             "basis": "stated"
           },
           {
+            "quote": "6 PM (Spanish | Español",
+            "path": "/mass-times",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
             "quote": "Mass on Tuesdays and Thursdays at Valencia will began at 6pm",
             "path": "/events-news",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "6 PM (Spanish | Español",
+            "path": "/mass-times",
             "read": "2026-02-28",
             "basis": "stated"
           }
@@ -304,7 +332,6 @@
               "tuesday",
               "thursday"
             ],
-            "time": "09:00",
             "frequency": "weekly",
             "note": "9 am – 12 pm & 1:15 – 5 pm"
           },
@@ -312,7 +339,6 @@
             "days": [
               "saturday"
             ],
-            "time": "09:00",
             "frequency": "weekly",
             "note": "9 am – 12 pm"
           }
@@ -335,18 +361,27 @@
       },
       "languages": {
         "value": [
-          "en",
           "eng",
           "spa",
-          "es",
-          "vie",
-          "vi"
+          "vie"
         ],
         "badge": "beta",
         "evidence": [
           {
             "quote": "We celebrate Mass\nin English, Spanish, and Vietnamese",
             "path": "/",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Spanish Masses",
+            "path": "/ministries/liturgical-ministries",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "English Masses",
+            "path": "/ministries/liturgical-ministries",
             "read": "2026-02-28",
             "basis": "stated"
           }
@@ -356,10 +391,6 @@
     "ministries": {
       "adultEducation": {
         "value": [
-          {
-            "name": "Confirmation",
-            "kind": "class"
-          },
           {
             "name": "RCIA",
             "kind": "discipleship_course"
@@ -375,12 +406,6 @@
         ],
         "badge": "alpha",
         "evidence": [
-          {
-            "quote": "Confirmation",
-            "path": "/faith-formation",
-            "read": "2026-02-28",
-            "basis": "stated"
-          },
           {
             "quote": "The Rite of Christian Initiation for adults, or RCIA, is the process in which non-Catholic adults learn more about the Catholic faith",
             "path": "/faith-formation",
@@ -420,36 +445,16 @@
       "musicArts": {
         "value": [
           {
-            "name": "Choirs",
-            "kind": "choir"
-          },
-          {
             "name": "Choirs at Del Rosa",
-            "ages": {
-              "min": "any",
-              "max": "any"
-            },
-            "meets": [],
             "kind": "choir"
           },
           {
             "name": "Choirs at Valencia",
-            "ages": {
-              "min": "any",
-              "max": "any"
-            },
-            "meets": [],
             "kind": "choir"
           }
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "Choirs",
-            "path": "/ministries",
-            "read": "2026-02-28",
-            "basis": "stated"
-          },
           {
             "quote": "Choirs at Del Rosa",
             "path": "/ministries/liturgical-ministries",
@@ -459,6 +464,27 @@
           {
             "quote": "Choirs at Valencia",
             "path": "/ministries/liturgical-ministries",
+            "read": "2026-02-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "volunteer": {
+        "value": [
+          "outreach",
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Liturgical Ministries",
+            "path": "/ministries/liturgical-ministries",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Social Outreach",
+            "path": "/ministries",
             "read": "2026-02-28",
             "basis": "stated"
           }
@@ -600,6 +626,26 @@
           }
         ]
       },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion",
+          "confirmation",
+          "reconciliation",
+          "anointing_of_sick",
+          "marriage",
+          "holy_orders"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
+            "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
+            "read": "2026-10-28",
+            "basis": "denomination_default"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "closed",
         "badge": "published",
@@ -628,18 +674,7 @@
         "value": [
           {
             "days": [
-              "sunday",
-              "monday",
               "tuesday",
-              "wednesday",
-              "thursday",
-              "friday",
-              "saturday"
-            ],
-            "frequency": "by_appointment"
-          },
-          {
-            "days": [
               "thursday"
             ],
             "time": "17:00",
@@ -656,13 +691,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Or by appointment, call the Office",
-            "path": "/mass-times",
-            "read": "2026-02-28",
-            "basis": "stated"
-          },
-          {
-            "quote": "Thursday | Jueves\n\n5:00 – 5:45 PM",
+            "quote": "Tuesday | Martes\n\nThursday | Jueves\n\n5:00 – 5:45 PM",
             "path": "/mass-times",
             "read": "2026-02-28",
             "basis": "stated"
@@ -687,6 +716,28 @@
           {
             "quote": "Fr. Roberto C. Flores\n\nPastor",
             "path": "/",
+            "read": "2026-02-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "trường Tiểu học Vĩnh Hải 1",
+            "trường Trung học Cơ sở Mai Xuân Thưởng",
+            "trường Trung học Phổ thông Hoàng Văn Thụ",
+            "chuyên ngành Cử nhân tiếng Anh, trường Cao đẳng Sư phạm Nha Trang",
+            "chuyên ngành Intercultural Studies, tại Chủng viện Ngôi Lời",
+            "Catholic Theological Union"
+          ],
+          "summary": "Born in Nha Trang, Vietnam. Studied in Vietnam, Mexico, and Canada before completing theology at Catholic Theological Union in Chicago."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Thần học viện: 4 tháng 9, 2017 đến 25 tháng 5, 2023 tại Catholic Theological Union, Chicago, IL",
+            "path": "/lm-quan-nhiem-priests",
             "read": "2026-02-28",
             "basis": "stated"
           }
@@ -729,9 +780,6 @@
       "staff": {
         "value": [
           {
-            "role": "youth"
-          },
-          {
             "role": "administration"
           },
           {
@@ -745,9 +793,6 @@
           },
           {
             "role": "facilities"
-          },
-          {
-            "role": "volunteer_leader"
           },
           {
             "role": "volunteer_leader"
@@ -758,12 +803,6 @@
         ],
         "badge": "published",
         "evidence": [
-          {
-            "quote": "Youth/Confirmation Core Team Coordinator: [name]",
-            "path": "/contact-us/staff",
-            "read": "2026-02-28",
-            "basis": "stated"
-          },
           {
             "quote": "Bulletin Editor/Secretary: [name]",
             "path": "/contact-us/staff",
@@ -802,12 +841,6 @@
           },
           {
             "quote": "1st Communion Coordinators: [name] and [name]",
-            "path": "/contact-us/staff",
-            "read": "2026-02-28",
-            "basis": "stated"
-          },
-          {
-            "quote": "1st Communion Assistant: [name]",
             "path": "/contact-us/staff",
             "read": "2026-02-28",
             "basis": "stated"
@@ -903,12 +936,13 @@
           "methods": [
             "online",
             "mail"
-          ]
+          ],
+          "path": "Our Sunday Visitor Online Giving"
         },
         "badge": "published",
         "evidence": [
           {
-            "quote": "You can now help support the parish and its ministries through our partnership with\nOur Sunday Visitor Online Giving.\n\nOr mail donations to",
+            "quote": "You can now help support the parish and its ministries through our partnership with\nOur Sunday Visitor Online Giving",
             "path": "/",
             "read": "2026-02-28",
             "basis": "stated"

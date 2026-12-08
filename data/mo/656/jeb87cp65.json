@@ -27,13 +27,414 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "name": "Contemporary Service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:25",
+            "kind": "other",
+            "name": "Adult Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "name": "Traditional Service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:00",
+            "kind": "youth",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "9:00 am - Contemporary Service in Upper Room",
+            "path": "/",
+            "read": "2026-06-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Adult Sunday School – 9:25 AM",
+            "path": "/",
+            "read": "2026-06-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:30 am - Traditional Service in the Sanctuary",
+            "path": "/",
+            "read": "2026-06-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Foundation Youth Service\n\nWednesday | 6:00 PM",
+            "path": "/recurring-events",
+            "read": "2026-06-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional",
+          "contemporary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Contemporary Worship",
+            "path": "/",
+            "read": "2026-06-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Traditional Worship",
+            "path": "/",
+            "read": "2026-06-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Traditional Service in the Sanctuary",
+            "path": "/",
+            "read": "2026-06-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "vbsCamps": {
+        "value": [
+          {
+            "name": "Church Camp"
+          },
+          {
+            "name": "Vacation Bible School"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Children can also attend … Church Camp",
+            "path": "/children-ministries",
+            "read": "2026-06-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Children can also attend Vacation Bible School",
+            "path": "/children-ministries",
+            "read": "2026-06-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Adult Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Education function directs Adult Sunday School",
+            "path": "/christian-education-and-youth",
+            "read": "2026-06-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "women": {
+        "value": [
+          {
+            "name": "Christian Women's Fellowship Meeting",
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "frequency": "seasonal"
+              }
+            ]
+          },
+          {
+            "name": "Christian Women’s Fellowship",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Christian Women's Fellowship Meeting\n\nThird Tuesday of the month | 1:30 PM\n\nFour meeting per year in February, May, August and October",
+            "path": "/recurring-events",
+            "read": "2026-06-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Disciples Women / Christian Women’s Fellowship (DW/CWF) includes all women in the Church family",
+            "path": "/get-connected",
+            "read": "2026-06-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Christian Men's Fellowship Meeting",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "frequency": "monthly"
+              }
+            ]
+          },
+          {
+            "name": "Christian Men’s Fellowship",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Christian Men's Fellowship Meeting\n\nThird Saturday of the month | 8:00 AM",
+            "path": "/recurring-events",
+            "read": "2026-06-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Christian Men’s Fellowship (CMF) includes all men in the Church family",
+            "path": "/get-connected",
+            "read": "2026-06-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "/prayer-requests"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Please enter your prayer request, we would love to pray for you",
+            "path": "/prayer-requests",
+            "read": "2026-06-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "volunteer": {
+        "value": [
+          "facilities"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Property Ministry Team is responsible for maintaining the Church building and property",
+            "path": "/property-and-grounds",
+            "read": "2026-06-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "holiday",
+            "name": "adopting boys from the Good Samaritan Boys Ranch at Christmas"
+          },
+          {
+            "kind": "fundraiser",
+            "name": "Christmas Bazaar"
+          },
+          {
+            "kind": "dinner",
+            "name": "Fellowship Supper",
+            "when": "Fourth Wednesday of the month"
+          },
+          {
+            "kind": "festival",
+            "name": "Festival of Sharing"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "adopting boys from the Good Samaritan Boys Ranch at Christmas",
+            "path": "/christian-mens-fellowship",
+            "read": "2026-06-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "It conducts the annual Christmas Bazaar as its primary fundraiser",
+            "path": "/christian-womens-fellowship",
+            "read": "2026-06-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Fellowship Supper\n\nFourth Wednesday of the month | 6:30 PM",
+            "path": "/recurring-events",
+            "read": "2026-06-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "prepares health kits for the annual Festival of Sharing",
+            "path": "/christian-womens-fellowship",
+            "read": "2026-06-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "service_projects",
+            "name": "Car Care Ministry"
+          },
+          {
+            "kind": "clothing",
+            "partner": "Polk County Social Ministries clothing center"
+          },
+          {
+            "kind": "food",
+            "name": "Food Pantry",
+            "partner": "Ozarks Food Harvest"
+          },
+          {
+            "kind": "housing_homeless",
+            "name": "Life House transitional housing facility"
+          },
+          {
+            "kind": "service_projects"
+          },
+          {
+            "kind": "other",
+            "name": "Thrift Store"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Car Care Ministry",
+            "path": "/community-ministries",
+            "read": "2026-06-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "coordinates Church member volunteer efforts at the Polk County Social Ministries clothing center",
+            "path": "/membership-and-outreach",
+            "read": "2026-06-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "and the Community Outreach Ministries thrift shop",
+            "path": "/membership-and-outreach",
+            "read": "2026-06-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Food Pantry affiliated with Ozarks Food Harvest",
+            "path": "/community-ministries",
+            "read": "2026-06-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Life House transitional housing facility",
+            "path": "/community-ministries",
+            "read": "2026-06-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "works with the CWF to prepare health kits for the annual Festival of Sharing",
+            "path": "/membership-and-outreach",
+            "read": "2026-06-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "coordinates the collection and wrapping of gifts for Share Your Christmas",
+            "path": "/membership-and-outreach",
+            "read": "2026-06-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Thrift Store",
+            "path": "/community-ministries",
+            "read": "2026-06-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "Food Pantry",
+            "kind": "food_pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Food Pantry affiliated with Ozarks Food Harvest",
+            "path": "/community-ministries",
+            "read": "2026-06-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "sacraments": {
       "baptismMode": {
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Those who founded the Disciples movement taught baptism by immersion as the accepted form.",
@@ -56,26 +457,199 @@
         ]
       },
       "communionAccess": {
-        "value": "believers",
-        "badge": "beta",
+        "value": "open_to_all",
+        "badge": "published",
         "evidence": [
           {
-            "quote": "The Lord’s Supper or Communion is celebrated in weekly worship. It is open to all who are followers of Jesus Christ.",
-            "path": "https://disciples.org/our-identity/communion-and-baptism/",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "we welcome all to the Lord's Table as God has welcomed us",
+            "path": "/who-we-are",
+            "read": "2026-06-30",
+            "basis": "stated"
           }
         ]
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Most congregations do this by celebrating communion every Sunday.",
             "path": "https://disciples.org/our-identity/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Lee Sandwell",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "He accepted the position of Senior Pastor at Bolivar First Christian Church",
+            "path": "/about-us",
+            "read": "2026-06-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "He accepted the position of Senior Pastor at Bolivar First Christian Church",
+            "path": "/message-from-pastor",
+            "read": "2026-06-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Lee Sandwell\n\nSenior Minister",
+            "path": "/our-staff",
+            "read": "2026-06-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "Missouri State University"
+          ],
+          "summary": "Lee Sandwell is a native southwest Missourian, growing up on a dairy farm near Elkland and graduating from Fair Grove schools."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Lee Sandwell is a native southwest Missourian, growing up on a dairy farm near Elkland and graduating from Fair Grove schools. After graduating from Missouri State University, Lee worked in",
+            "path": "/our-staff",
+            "read": "2026-06-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "youth"
+          },
+          {
+            "role": "children"
+          },
+          {
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Youth Director ~ [name]",
+            "path": "/about-us",
+            "read": "2026-06-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nYouth Director",
+            "path": "/our-staff",
+            "read": "2026-06-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Children's Director ~ [name]",
+            "path": "/about-us",
+            "read": "2026-06-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nChildren's Director",
+            "path": "/our-staff",
+            "read": "2026-06-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nChurch Secretary",
+            "path": "/our-staff",
+            "read": "2026-06-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Cindi York\n\nChildren's Director",
+            "path": "/our-staff",
+            "read": "2026-06-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Bolivar First Christian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "He accepted the position of Senior Pastor at Bolivar First Christian Church",
+            "path": "/about-us",
+            "read": "2026-06-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bolivar First Christian Church",
+            "path": "/message-from-pastor",
+            "read": "2026-06-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Join us for powerful worship, dynamic speaking, and great adult, children, and youth programs.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Join us for powerful worship, dynamic speaking, and great adult, children, and youth programs",
+            "path": "/",
+            "read": "2026-06-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "witnessing",
+          "loving",
+          "serving"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "witnessing, loving and serving from our doorsteps \"to the ends of the earth",
+            "path": "/who-we-are",
+            "read": "2026-06-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "breeze",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our Breeze Church Management Software makes it easy for you to donate on your computer or on your phone",
+            "path": "/donate",
+            "read": "2026-06-30",
+            "basis": "stated"
           }
         ]
       }

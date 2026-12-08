@@ -27,14 +27,14 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
           {
             "day": "sunday",
             "time": "09:00",
-            "kind": "youth",
+            "kind": "bible_study",
             "language": "en",
             "seasonal": false
           },
@@ -210,20 +210,6 @@
             "basis": "stated"
           }
         ]
-      },
-      "buildings": {
-        "value": [
-          "classrooms"
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "To find the appropriate classroom for your children head over to the Baycities Kids building",
-            "path": "/whattoexpect",
-            "read": "2026-02-28",
-            "basis": "stated"
-          }
-        ]
       }
     },
     "family": {
@@ -246,14 +232,15 @@
           {
             "name": "Baycities Kids",
             "ages": {
-              "min": "birth",
-              "max": "5th Grade"
+              "min": "infant",
+              "max": "5th grade"
             },
             "meets": [
               {
                 "days": [
                   "sunday"
                 ],
+                "time": "10:00",
                 "frequency": "weekly"
               }
             ]
@@ -273,6 +260,12 @@
         ],
         "badge": "alpha",
         "evidence": [
+          {
+            "quote": "At our weekend service we offer a BAYCITIES KIDS service for children Infant-5th grade",
+            "path": "/ministries",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
           {
             "quote": "Baycities Kids is the Children’s Ministry of Baycities Lomita that meets every Sunday during our weekend services",
             "path": "/baycitieskids",
@@ -315,7 +308,7 @@
           {
             "name": "Ignite Middle School",
             "ages": {
-              "min": "6th grade",
+              "min": "middle school",
               "max": "8th grade"
             },
             "meets": [
@@ -339,8 +332,20 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "Ignite High School meets Tuesday evenings this Fall 2023, from 6:30 to 8:30",
+            "path": "/ministries",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
             "quote": "Ignite High School meets Tuesday evenings from 6:30 to 8:30pm, and Sundays at 9:00am",
             "path": "/studentministries",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Ignite Middle School meets Tuesday evenings this Fall 2023, from 6:30 to 8:30pm",
+            "path": "/ministries",
             "read": "2026-02-28",
             "basis": "stated"
           },
@@ -355,30 +360,42 @@
       "vbsCamps": {
         "value": [
           {
-            "name": "VBS 2025",
-            "ages": {
-              "min": "child",
-              "max": "child"
-            },
-            "meets": [
-              {
-                "days": [
-                  "monday",
-                  "tuesday",
-                  "wednesday",
-                  "thursday",
-                  "friday"
-                ],
-                "frequency": "seasonal"
-              }
-            ]
+            "name": "Vacation Bible School (VBS)"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Sign Up For VBS 2025, June 23-27",
-            "path": "/",
+            "quote": "Vacation Bible School (VBS",
+            "path": "/baycitieskids",
+            "read": "2026-02-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "marriageFamily": {
+        "value": [
+          {
+            "name": "Growth Groups",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our NEW COMMUNITY ministry on Tues. nights every winter/spring and fall seasons is the highlight for our small group ministry time. Dinner, child care, Youth and Kid's Ministry are all included",
+            "path": "/ministries",
             "read": "2026-02-28",
             "basis": "stated"
           }
@@ -389,16 +406,36 @@
       "smallGroups": {
         "value": [
           {
-            "name": "Care Communities",
+            "name": "Growth Groups",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
             "kind": "community_group"
           },
           {
-            "name": "Growth Groups",
+            "name": "Care Communities",
             "kind": "community_group"
           },
           {
             "name": "Married People Small Groups",
             "kind": "couples"
+          },
+          {
+            "name": "Men's Ministry",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "kind": "mens"
           },
           {
             "name": "Men's Small Groups",
@@ -413,6 +450,14 @@
             "kind": "affinity"
           },
           {
+            "name": "Women's Ministry",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "kind": "womens"
+          },
+          {
             "name": "Women's Small Groups",
             "kind": "womens"
           }
@@ -420,14 +465,14 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Our groups consist of our Care Communities",
-            "path": "/adultministries",
+            "quote": "Growth Groups are key to building significant Christian relationships, equipping for service and growing closer to God",
+            "path": "/ministries",
             "read": "2026-02-28",
             "basis": "stated"
           },
           {
-            "quote": "Growth Groups are key to building significant Christian relationships",
-            "path": "/",
+            "quote": "Our groups consist of our Care Communities",
+            "path": "/adultministries",
             "read": "2026-02-28",
             "basis": "stated"
           },
@@ -438,14 +483,20 @@
             "basis": "stated"
           },
           {
-            "quote": "Our groups consist of our Care Communities, Men's & Women's Small Groups",
-            "path": "/adultministries",
+            "quote": "So, our Menls MInistry here at Baycities Lomita, is designed to bring men and encouraging times together",
+            "path": "/ministries",
             "read": "2026-02-28",
             "basis": "stated"
           },
           {
             "quote": "We meet in men's group",
             "path": "/",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our groups consist of our Care Communities, Men's & Women's Small Groups",
+            "path": "/adultministries",
             "read": "2026-02-28",
             "basis": "stated"
           },
@@ -462,14 +513,20 @@
             "basis": "stated"
           },
           {
-            "quote": "Our groups consist of our Care Communities, Men's & Women's Small Groups",
-            "path": "/adultministries",
+            "quote": "We have many events and small groups to help women engage in community with one another",
+            "path": "/ministries",
             "read": "2026-02-28",
             "basis": "stated"
           },
           {
             "quote": "women;s groups",
             "path": "/",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our groups consist of our Care Communities, Men's & Women's Small Groups",
+            "path": "/adultministries",
             "read": "2026-02-28",
             "basis": "stated"
           }
@@ -483,6 +540,12 @@
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Welcome to Women's Ministry - a refreshing getaway from your hectic schedule",
+            "path": "/ministries",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
           {
             "quote": "Welcome to Women's Ministry",
             "path": "/adultministries",
@@ -509,7 +572,50 @@
             "basis": "stated"
           },
           {
+            "quote": "So, our Menls MInistry here at Baycities Lomita, is designed to bring men and encouraging times together",
+            "path": "/ministries",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
             "quote": "For more information on Men's Ministry",
+            "path": "/adultministries",
+            "read": "2026-02-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youngAdults": {
+        "value": [
+          {
+            "name": "Growth Groups",
+            "ages": {
+              "min": "young adult",
+              "max": "young adult"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our groups include couples, young adults, men, and women",
+            "path": "/ministries",
+            "read": "2026-02-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "supportRecovery": {
+        "value": [
+          {
+            "name": "Special Needs Groups",
+            "kind": "special_needs_families"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "and Special Needs Groups",
             "path": "/adultministries",
             "read": "2026-02-28",
             "basis": "stated"
@@ -518,17 +624,13 @@
       },
       "prayer": {
         "value": {
-          "requestPath": "/pray",
-          "groups": [
-            {
-              "name": "prayer team"
-            }
-          ]
+          "requestPath": "https://baycitieslomita.com/pray",
+          "groups": []
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "If you have a prayer request, we encourage you to submit it below. Our church leadership and/or prayer team will pray for you",
+            "quote": "If you have a prayer request, we encourage you to submit it below",
             "path": "/pray",
             "read": "2026-02-28",
             "basis": "stated"
@@ -597,14 +699,14 @@
     "beliefs": {
       "statementOfFaith": {
         "value": {
-          "summary": "The church teaches that all people are sinners in need of a Savior, and that Jesus Christ is the perfect mediator who offers forgiveness and eternal life to those who believe in Him.",
-          "path": "/aboutus"
+          "summary": "The church exists to help people find, follow, and love Jesus, emphasizing salvation, forgiveness, and eternal life.",
+          "path": "https://baycitieslomita.com/"
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Our hope is every person finds Him and believes in Him as Savior from their sin!  He offers forgiveness and eternal life to all who do",
-            "path": "/aboutus",
+            "quote": "We exist to help people Find, Follow & Love Jesus!  He calls His followers to love one another, to grow in their faith, to become more like Jesus and to tell others of the Good News of the Salvation,  forgiveness & eternal LIfe He offers",
+            "path": "/",
             "read": "2026-02-28",
             "basis": "stated"
           }
@@ -739,12 +841,6 @@
             "path": "/aboutus",
             "read": "2026-02-28",
             "basis": "stated"
-          },
-          {
-            "quote": "Ben is a graduate of the U.S Naval Academy, and holds a Master’s Degree in Pastoral Ministry from Trinity Theological Seminary",
-            "path": "/ourteam",
-            "read": "2026-02-28",
-            "basis": "stated"
           }
         ]
       },
@@ -773,7 +869,10 @@
       "staff": {
         "value": [
           {
-            "role": "other"
+            "role": "lead_pastor"
+          },
+          {
+            "role": "children"
           },
           {
             "role": "other"
@@ -782,13 +881,25 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "[name]\n\nWomen's Min. Director",
-            "path": "/aboutus",
+            "quote": "Pastor [name]",
+            "path": "/ministries",
             "read": "2026-02-28",
             "basis": "stated"
           },
           {
             "quote": "[name] is our Baycities Kid's Coordinator",
+            "path": "/aboutus",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], our Baycities Kid's Coordinator",
+            "path": "/ministries",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nWomen's Min. Director",
             "path": "/aboutus",
             "read": "2026-02-28",
             "basis": "stated"
@@ -846,7 +957,7 @@
         ]
       },
       "history": {
-        "value": "Baycities Lomita was launched in 2005 at the 2043 Lomita Blvd. site, which had been home to a Missionary Church for over 80 years. Baycities Community Church in Torrance took over the site to remodel and re-energize it, holding its first services there in 2006.",
+        "value": "Baycities Lomita was launched in 2005 at the 2043 Lomita Blvd. site, which had been home to a Missionary Church for over 80 years. Baycities Community Church in Torrance took over the site to remodel and re-energize it, holding first services in 2006.",
         "badge": "beta",
         "evidence": [
           {
@@ -871,36 +982,27 @@
       },
       "coreValues": {
         "value": [
-          "Finding Jesus",
-          "Following Jesus",
-          "Loving Jesus",
-          "Find Jesus",
-          "Follow Jesus",
-          "Love Jesus"
+          "find Jesus",
+          "follow Jesus",
+          "love Jesus",
+          "Focus on Finding Jesus",
+          "Focus on Following Jesus",
+          "Focus on Loving Jesus",
+          "Focus on the Word",
+          "Focus on God",
+          "Focus on Each Other"
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "FOCUS ON FINDING JESUS … FOCUS ON FOLLOWING JESUS … FOCUS ON LOVING JESUS",
-            "path": "/aboutus",
-            "read": "2026-02-28",
-            "basis": "stated"
-          },
-          {
-            "quote": "FINDING JESUS … FOLLOWING JESUS … LOVING JESUS",
-            "path": "/missionandvision",
-            "read": "2026-02-28",
-            "basis": "stated"
-          },
-          {
-            "quote": "We exist to help people Find, Follow & Love Jesus",
-            "path": "/",
-            "read": "2026-02-28",
-            "basis": "stated"
-          },
-          {
             "quote": "We exist to engage every person to find, follow, and love Jesus",
             "path": "/welcomehome",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "OUR MISSION … FOCUS ON FINDING JESUS … FOCUS ON FOLLOWING JESUS … FOCUS ON LOVING JESUS … OUR VISION … FOCUS ON THE WORD … FOCUS ON GOD … FOCUS ON EACH OTHER",
+            "path": "/missionandvision",
             "read": "2026-02-28",
             "basis": "stated"
           }

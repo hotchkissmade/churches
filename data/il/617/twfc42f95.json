@@ -27,13 +27,191 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday Morning Worship at 10 a.m",
+            "path": "/",
+            "read": "2026-06-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "fellowship_hall"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "conversation in the Fellowship Hall",
+            "path": "/",
+            "read": "2026-06-21",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "6 weeks",
+            "max": "4 years"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Nursery/Toddler Time – For babies 6 weeks through age 4, a nursery attendant is provided during the worship service",
+            "path": "/ministries",
+            "read": "2026-06-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Children’s Time",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Children’s Time – A special time for children during each Sunday morning Worship",
+            "path": "/ministries",
+            "read": "2026-06-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "vbsCamps": {
+        "value": [
+          {
+            "name": "Vacation Bible School",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "frequency": "seasonal"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Vacation Bible School – Held at Carlock Christian Church for a weekend over the summer",
+            "path": "/ministries",
+            "read": "2026-06-21",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "care": {
+        "value": [
+          {
+            "name": "Caring Companions"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Caring Companions – Provides support to seniors and individuals with limitations in Carlock with such things as rides, friendly visits, light home repair, or snow removal",
+            "path": "/ministries",
+            "read": "2026-06-21",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "missions": {
+        "value": [
+          {
+            "kind": "partner_organization",
+            "name": "Food Resource Bank"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "prison ministries"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Food Resource Bank – FRB is a Christian response to world hunger",
+            "path": "/ministries",
+            "read": "2026-06-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "Special Projects – Donations are collected and shared for special projects such as disaster relief and prison ministries",
+            "path": "/ministries",
+            "read": "2026-06-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "Back Pack Program",
+            "kind": "other"
+          },
+          {
+            "name": "Local Food Pantry",
+            "kind": "food_pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Back Pack Program – Provides a needed meal to elementary children over the weekend",
+            "path": "/ministries",
+            "read": "2026-06-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "Local Food Pantry – The local food pantry is supported by the Carlock and Danvers churches",
+            "path": "/ministries",
+            "read": "2026-06-21",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "sacraments": {
       "baptismMode": {
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Those who founded the Disciples movement taught baptism by immersion as the accepted form.",
@@ -57,7 +235,7 @@
       },
       "communionAccess": {
         "value": "believers",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lord’s Supper or Communion is celebrated in weekly worship. It is open to all who are followers of Jesus Christ.",
@@ -69,13 +247,97 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Most congregations do this by celebrating communion every Sunday.",
             "path": "https://disciples.org/our-identity/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Leslie Thomas",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "PASTOR LESLIE THOMAS",
+            "path": "/",
+            "read": "2026-06-21",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Carlock Christian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to Carlock Christian Church",
+            "path": "/",
+            "read": "2026-06-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Our church is dedicated to building a loving, supportive environment where all people can connect, learn, and grow in their faith.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our church is dedicated to building a loving, supportive environment where all people can connect, learn, and grow in their faith",
+            "path": "/",
+            "read": "2026-06-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A loving, supportive environment where all people can connect, learn, and grow in their faith.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our church is dedicated to building a loving, supportive environment where all people can connect, learn, and grow in their faith",
+            "path": "/",
+            "read": "2026-06-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1836,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "roots tracing back to August 13, 1836",
+            "path": "/history",
+            "read": "2026-06-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "religious_order",
+            "name": "Disciples of Christ"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "one of the oldest Disciples of Christ congregations",
+            "path": "/history",
+            "read": "2026-06-21",
+            "basis": "stated"
           }
         ]
       }

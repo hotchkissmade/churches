@@ -24,11 +24,129 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We meet at 10AM",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "We meet at 10AM",
+            "path": "/sundays",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "10AM | 4325 N Ravenswood Ave",
+            "path": "/im-new",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "informal"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our services are casual and friendly",
+            "path": "/sundays",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 75,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our Sunday services last about 75 minutes",
+            "path": "/sundays",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "casual",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Come as you are",
+            "path": "/im-new",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "url": "https://www.youtube.com/@EpiphanyChurchChicago",
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Watch Online",
+            "path": "/im-new",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "parking": {
+        "value": "Free parking on Ravenswood Ave.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Free parking on Ravenswood Ave",
+            "path": "/sundays",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "accessibility": {
+        "value": [
+          "wheelchair_access",
+          "elevator",
+          "accessible_parking"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are ADA accessible … we have a blocked off parking spot at the entry doors. We also have ADA elevators available",
+            "path": "/im-new",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -40,7 +158,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -62,9 +180,24 @@
           }
         ]
       },
+      "creeds": {
+        "value": [
+          "apostles_creed",
+          "nicene_creed"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are rooted in the historic creeds of the Church (Apostle’s & Nicene",
+            "path": "/aboutus",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -107,7 +240,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -141,29 +274,9 @@
           }
         ]
       },
-      "ritesOffered": {
-        "value": [
-          "baptism",
-          "communion",
-          "confirmation",
-          "reconciliation",
-          "anointing_of_sick",
-          "marriage",
-          "holy_orders"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
-            "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -175,7 +288,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
@@ -205,13 +318,124 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Epiphany Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Epiphany Church is a community striving to love God deeply",
+            "path": "/aboutus",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Loving God deeply & loving neighbor wholeheartedly.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Loving God deeply & loving neighbor wholeheartedly",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "whether you are exploring faith or looking for a home, we look forward to seeing you!",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "whether you are exploring faith or looking for a home, we look forward to seeing you",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Curiosity",
+          "Presence",
+          "Belonging",
+          "Liberation",
+          "Generosity",
+          "Unity & Diversity",
+          "Flourishing Community",
+          "Christ at the Center",
+          "being different is celebrated",
+          "inclusive",
+          "accessible"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Curiousity. Presence. Belonging. Liberation. Generosity",
+            "path": "/aboutus",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Flourishing Community … Christ at the Center",
+            "path": "/aboutus",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "We strive to make Epiphany Church inclusive and accessible to all",
+            "path": "/im-new",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "podcast": {
+        "value": {
+          "name": "Latest teachings from Chicago",
+          "platforms": [
+            "apple",
+            "spotify"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Latest teachings from Chicago.\n\nListen on Spotify\nListen on Apple Music",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "onlineGiving": {
+        "value": {
+          "platform": "zelle",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Give by Zelle",
+            "path": "/give",
+            "read": "2026-10-31",
+            "basis": "stated"
           }
         ]
       }

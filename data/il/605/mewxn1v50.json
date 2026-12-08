@@ -31,12 +31,178 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "scriptureView": {
-        "value": "inerrant",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": true
+          },
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "The Easter service will be at 10:00 AM",
+            "path": "/worship",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "During the season of Lent … and Advent … services are held Wednesday evenings at 7 PM",
+            "path": "/worship",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "4101 Wolf Road",
+            "city": "Western Springs",
+            "state": "IL",
+            "zip": "60558",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "4101 Wolf Road\nWestern Springs, IL  60558",
+            "path": "/contact",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical",
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The form of the service is based on historic liturgical formats of the Lutheran Church and is filled with music with a traditional, “classical feel",
+            "path": "/worship",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "organ"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "lead by our pipe organ",
+            "path": "/worship",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "fellowship_hall",
+          "classrooms"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Children meet together each Sunday from September through May in the church Fellowship Hall classrooms",
+            "path": "/sunday-school-and-adult-bible-study",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Children's Sunday Study",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:15",
+                "frequency": "seasonal",
+                "note": "Meets September through May"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Children's Sunday Study\nSundays at 10:15AM\n\nChildren meet together each Sunday from September through May",
+            "path": "/sunday-school-and-adult-bible-study",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a Lutheran Church Missouri Synod Christian congregation",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "flourishing Lutheran congregation",
+            "path": "/about",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church follows the teachings of the Lutheran Church-Missouri Synod, emphasizing Grace alone, Faith alone, and Scripture alone. They believe in the Triune God (Father, Son, and Holy Spirit), the inerrant authority of the Bible, and that salvation is achieved through the sacrificial death of Jesus Christ.",
+          "path": "OUR BELIEFS"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We follow the teachings of The Lutheran Church-Missouri Synod",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inerrant",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Bible is God's inerrant and infallible Word",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -47,7 +213,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -64,7 +230,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -102,13 +268,25 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Lord’s Supper is celebrated weekly",
+            "path": "/worship",
+            "read": "2026-06-18",
+            "basis": "stated"
           }
         ]
       }
@@ -118,13 +296,124 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Grace Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Grace Lutheran",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Grace Lutheran exists to lead people to a life-changing relationship with Jesus.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Grace Lutheran exists to lead people to a life-changing relationship with Jesus",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a place where you’ll find the grace, mercy, and forgiveness Jesus gives to everyone.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "our church is a place where you’ll find the grace, mercy, and forgiveness Jesus gives to everyone",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Since 1925, the mission of Grace has been singularly focused on one message: 'We preach Christ crucified...'",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Since 1925, the mission of Grace has been singularly focused on one message",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1925,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Since 1925",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Grace Lutheran Church was officially organized on November 15, 1925",
+            "path": "/about",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Missouri Synod"
+          },
+          {
+            "kind": "synod",
+            "name": "The Lutheran Church-Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "On March 12, 1928 a resolution was adopted the Grace officially join the Missouri Synod",
+            "path": "/about",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are a Lutheran Church Missouri Synod Christian congregation",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Grace alone",
+          "Faith alone",
+          "Scripture alone"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The teachings of Luther and the reformers can be summarized in three phrases:  Grace alone, Faith alone, Scripture alone",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
           }
         ]
       }

@@ -31,11 +31,193 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:45",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:30",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Worship at 9:45 a.m",
+            "path": "/",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship with us on Sundays.\n\nSundays at 9:45 a.m",
+            "path": "/visit",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesdays at 6:30 p.m.\n\nWe value community Bible study and prayer so each week we gather",
+            "path": "/visit",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our worship service begins with Scripture, traditional worship music, and prayer",
+            "path": "/visit",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 75,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "In total, a service at New Harmony usually lasts about 75 minutes",
+            "path": "/visit",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "infant",
+            "max": "toddler"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Children classes are available for kids from 1st grade to 5th grade while a nursery is provided for younger kids",
+            "path": "/visit",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "1st grade",
+              "max": "5th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "11:10",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Children classes are available for kids from 1st grade to 5th grade",
+            "path": "/visit",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School at 11:10 a.m",
+            "path": "/",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to New Harmony Presbyterian Church",
+            "path": "/",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "New Harmony is an evangelical Christian church in the reformed Presbyterian tradition",
+            "path": "/about",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "evangelical",
+          "reformed"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "New Harmony is an evangelical Christian church in the reformed Presbyterian tradition",
+            "path": "/about",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "New Harmony is an evangelical Christian church in the reformed Presbyterian tradition focused on glorifying God by winning the lost to faith in Jesus Christ and equipping believers.",
+          "path": "/about"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The mission of New Harmony Presbyterian Church is to glorify God by winning the lost to faith in the Lord Jesus Christ and to build up and equip believers",
+            "path": "/about",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "subordinate to the Scriptures of the Old and New Testaments, the inerrant Word Of God",
@@ -49,7 +231,7 @@
         "value": [
           "westminster_standards"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "consists of its doctrinal standards set forth in the Westminster Confession of Faith, together with the Larger and Shorter Catechisms, and the Book of Church Order",
@@ -66,7 +248,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "he is to baptize the child with water, by pouring or sprinkling it on the head of the child, without adding any other ceremony",
@@ -90,7 +272,7 @@
       },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "may either invite all those who profess the true religion, and are communicants in good standing in any evangelical church, to participate in the ordinance",
@@ -104,13 +286,16 @@
     "leadership": {
       "polity": {
         "value": {
-          "polity": "presbyterian",
-          "bodies": [
-            "session"
-          ]
+          "polity": "presbyterian"
         },
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "As a Presbyterian church, New Harmony maintains the church government set forth in the scriptures and its Book of Church Order",
+            "path": "/about",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
           {
             "quote": "These courts are church Sessions, Presbyteries, and the General Assembly.",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
@@ -123,13 +308,121 @@
         "value": {
           "stance": "male_clergy_and_elders"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "In accord with Scripture, these offices are open to men only.",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "New Harmony Presbyterian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to New Harmony Presbyterian Church",
+            "path": "/",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "The mission of New Harmony Presbyterian Church is to glorify God by winning the lost to faith in the Lord Jesus Christ and to build up and equip believers to live holy lives in worship and service to our Lord.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The mission of New Harmony Presbyterian Church is to glorify God by winning the lost to faith in the Lord Jesus Christ and to build up and equip believers to live holy lives in worship and service to our Lord",
+            "path": "/about",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A friendly church, who loves the good news of Christ and who desires to love others as we have been so loved.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A friendly church, who loves the good news of Christ and who desires to love others as we have been so loved",
+            "path": "/",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "New Harmony has a long and rich history in our community of serving the Lord and reaching out to our community.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "New Harmony has a long and rich history in our community of serving the Lord and reaching out to our community",
+            "path": "/about",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "presbytery",
+            "name": "Pee Dee Presbytery"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are in association and active participation with the regional Pee Dee Presbytery",
+            "path": "/about",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Christ-Centered",
+          "Word-Driven",
+          "Reformed-Minded",
+          "community Bible study and prayer"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a Christ-Centered, Word-Driven, and Reformed-Minded church committed to worship, community, and mission",
+            "path": "/about",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "We value community Bible study and prayer",
+            "path": "/visit",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "website"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Listen to past sermons",
+            "path": "/sermons",
+            "read": "2026-07-17",
+            "basis": "stated"
           }
         ]
       }

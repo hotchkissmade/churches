@@ -31,11 +31,201 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Worship with us at 10:30am on Sundays",
+            "path": "/",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Sunday school",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Every week we offer a fun VBS style Sunday school",
+            "path": "/about-us",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "SAY",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "18:00",
+                "frequency": "biweekly"
+              }
+            ]
+          },
+          {
+            "name": "Children and Youth Ministry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Youth Group (SAY) gets together every other week from 6-7:15pm on Sunday night",
+            "path": "/about-us",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Children and Youth Ministry",
+            "path": "/our-ministries",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Adult Sunday School",
+            "path": "/events",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Adult Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Adult Sunday School",
+            "path": "/",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "women": {
+        "value": [
+          {
+            "name": "United Women In Faith"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "United Women In Faith",
+            "path": "/our-ministries",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Unite Methodist Men (UMM)",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "frequency": "monthly"
+              }
+            ]
+          },
+          {
+            "name": "UMM Men’s Breakfast"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The men of the church meet monthly (3rd Saturday of the month",
+            "path": "/our-ministries",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "UMM Men’s Breakfast",
+            "path": "/events",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Methodist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Andrew’s United Methodist Church of Cherry Hill",
+            "path": "/about-us",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -47,7 +237,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
@@ -97,11 +287,16 @@
       },
       "ritesOffered": {
         "value": [
-          "baptism",
           "communion"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "On the first Sunday of each month, we celebrate Holy Communion",
+            "path": "/about-us",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
           {
             "quote": "There are two Sacraments ordained of Christ our Lord in the Gospel; that is to say, Baptism and the Supper of the Lord.",
             "path": "https://www.umc.org/en/content/articles-of-religion",
@@ -112,13 +307,31 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "All are welcome at the Lord’s Table",
+            "path": "/about-us",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
             "path": "https://www.umc.org/content/an-open-table-how-united-methodists-understand-communion",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "communionFrequency": {
+        "value": "monthly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "On the first Sunday of each month, we celebrate Holy Communion",
+            "path": "/about-us",
+            "read": "2026-05-27",
+            "basis": "stated"
           }
         ]
       }
@@ -128,13 +341,82 @@
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. Andrew’s United Methodist Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Andrew’s United Methodist Church of Cherry Hill welcomes you",
+            "path": "/about-us",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "A church of mission and a church that loves to help others.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a church of mission and a church that loves to help others",
+            "path": "/donate",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "ONE BIG FAMILY",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "ONE\n\n\nBIG\n\n\nFAMILY",
+            "path": "/",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "peace",
+          "Christian love",
+          "friendship",
+          "diversity",
+          "energy",
+          "service"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "welcomes you in the spirit of peace and Christian love, and we extend the hand of friendship to all",
+            "path": "/about-us",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "you’ll discover that we’re a diverse and energetic congregation",
+            "path": "/about-us",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "strives to serve God and community",
+            "path": "/about-us",
+            "read": "2026-05-27",
+            "basis": "stated"
           }
         ]
       }

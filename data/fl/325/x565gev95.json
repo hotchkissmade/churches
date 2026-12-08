@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -64,14 +64,21 @@
       },
       "buildings": {
         "value": [
+          "sanctuary",
           "fellowship_hall",
           "kitchen"
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "Our newly renovated fellowship hall … The Fellowship hall features a state-of-the-art kitchen",
+            "quote": "Our newly renovated fellowship hall is now available for public event rentals … The Fellowship hall features a state-of-the-art kitchen",
             "path": "/",
+            "read": "2026-07-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "alert the parent in the sanctuary if we need any assistance",
+            "path": "/kids-youth",
             "read": "2026-07-21",
             "basis": "stated"
           }
@@ -214,7 +221,7 @@
       "smallGroups": {
         "value": [
           {
-            "name": "Care Group led by [name]",
+            "name": "Care Group at 826 Valparaiso Boulevard",
             "meets": [
               {
                 "days": [
@@ -227,7 +234,7 @@
             "kind": "life_group"
           },
           {
-            "name": "Care Group led by [name]",
+            "name": "Care Group at 908 Rue de Palm",
             "meets": [
               {
                 "days": [
@@ -238,19 +245,29 @@
               }
             ],
             "kind": "life_group"
+          },
+          {
+            "name": "C.A.R.E. groups",
+            "kind": "life_group"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "[name] … Meet at 826 Valparaiso Boulevard\n\nNiceville, FL\n\nSundays @ 5pm",
+            "quote": "Meet at 826 Valparaiso Boulevard\n\nNiceville, FL\n\nSundays @ 5pm",
             "path": "/care-groups",
             "read": "2026-07-21",
             "basis": "stated"
           },
           {
-            "quote": "[name] … Meet at 908 Rue de Palm\n\nNiceville, FL\n\nSundays@ 6:30 pm",
+            "quote": "Meet at 908 Rue de Palm\n\nNiceville, FL\n\nSundays@ 6:30 pm",
             "path": "/care-groups",
+            "read": "2026-07-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "To find out more about our small group program (C.A.R.E. groups",
+            "path": "/ministries",
             "read": "2026-07-21",
             "basis": "stated"
           }
@@ -288,29 +305,16 @@
           }
         ]
       },
-      "musicArts": {
+      "mediaTech": {
         "value": [
           {
-            "name": "Praise and Worship Team",
-            "kind": "band"
+            "name": "audio/visual"
           }
         ],
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "PRAISE AND WORSHIP TEAM",
-            "path": "/praise-worship",
-            "read": "2026-07-21",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name] is an Elder and the Worship Leader",
-            "path": "/leadership",
-            "read": "2026-07-21",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name] … serves on the worship team",
+            "quote": "serving in various ministries such as audio/visual",
             "path": "/leadership",
             "read": "2026-07-21",
             "basis": "stated"
@@ -328,6 +332,10 @@
           {
             "kind": "clothing",
             "name": "Clothes for the naked"
+          },
+          {
+            "kind": "community_events",
+            "name": "Fellowship Hall Rentals"
           },
           {
             "kind": "other",
@@ -349,6 +357,12 @@
             "basis": "stated"
           },
           {
+            "quote": "Our newly renovated fellowship hall is now available for public event rentals",
+            "path": "/",
+            "read": "2026-07-21",
+            "basis": "stated"
+          },
+          {
             "quote": "Current Uganda Mission's Fundraiser",
             "path": "/",
             "read": "2026-07-21",
@@ -360,13 +374,15 @@
         "value": [
           {
             "kind": "partner_organization",
-            "name": "Imani Milele Children's Choir",
-            "place": "Uganda"
+            "name": "Imani Milele Children's Choir"
           },
           {
             "kind": "missionary",
-            "name": "Jacob Beera",
-            "place": "India"
+            "name": "Jacob Beera"
+          },
+          {
+            "kind": "missionary",
+            "name": "Jay and Heather Lucey"
           }
         ],
         "badge": "beta",
@@ -379,6 +395,12 @@
           },
           {
             "quote": "For the lost souls in India, Jacob Beera",
+            "path": "/missions",
+            "read": "2026-07-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "JAY AND HEATHER LUCEY\n\nForest Springs Camp and Conference Center",
             "path": "/missions",
             "read": "2026-07-21",
             "basis": "stated"
@@ -477,23 +499,7 @@
       "leadPastor": {
         "value": {
           "name": "Robbie Bailey",
-          "title": "Senior Pastor",
           "role": "lead_pastor"
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "ROBBIE & KALA BAILEY\nSenior Pastor",
-            "path": "/leadership",
-            "read": "2026-07-21",
-            "basis": "stated"
-          }
-        ]
-      },
-      "leadPastorBio": {
-        "value": {
-          "since": 2023,
-          "summary": "Robbie has served as Assistant Administrator, Youth Pastor, Administrator, Interim Senior Pastor and, since March 2023, Senior Pastor."
         },
         "badge": "beta",
         "evidence": [
@@ -505,17 +511,40 @@
           }
         ]
       },
+      "leadPastorBio": {
+        "value": {
+          "since": 2023,
+          "summary": "Robbie has served in various roles including Assistant Administrator, Youth Pastor, Administrator, and Interim Senior Pastor before becoming Senior Pastor in March 2023. He also served in the Coast Guard."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Since December 2019 Robbie has served as Assistant Administrator, Youth Pastor, Administrator, Interim Senior Pastor and, since March 2023, Senior Pastor",
+            "path": "/leadership",
+            "read": "2026-07-21",
+            "basis": "stated"
+          }
+        ]
+      },
       "clergy": {
         "value": [
           {
-            "title": "Associate [name]",
             "role": "associate_pastor"
+          },
+          {
+            "role": "elder"
           }
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "[name] … functions as the Associate [name]/Evangelist",
+            "quote": "[name] joined the staff in 1995 and functions as the Associate [name]/Evangelist",
+            "path": "/leadership",
+            "read": "2026-07-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] is an Elder",
             "path": "/leadership",
             "read": "2026-07-21",
             "basis": "stated"
@@ -526,15 +555,6 @@
         "value": [
           {
             "role": "deacon"
-          },
-          {
-            "role": "elder"
-          },
-          {
-            "role": "volunteer_leader"
-          },
-          {
-            "role": "volunteer_leader"
           },
           {
             "role": "volunteer_leader"
@@ -555,18 +575,6 @@
             "basis": "stated"
           },
           {
-            "quote": "[name] is an Elder",
-            "path": "/leadership",
-            "read": "2026-07-21",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name] serves in nursery, worship team",
-            "path": "/leadership",
-            "read": "2026-07-21",
-            "basis": "stated"
-          },
-          {
             "quote": "[name] and [name] serve as Care Group Leaders",
             "path": "/leadership",
             "read": "2026-07-21",
@@ -574,12 +582,6 @@
           },
           {
             "quote": "[name] and [name] serve as Care Group Leaders",
-            "path": "/leadership",
-            "read": "2026-07-21",
-            "basis": "stated"
-          },
-          {
-            "quote": "serving in various ministries such as audio/visual, children’s, women’s, family life, worship, and more",
             "path": "/leadership",
             "read": "2026-07-21",
             "basis": "stated"
@@ -619,7 +621,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Ozzie Bloxson has been with Covenant Community Church",
+            "quote": "Ozzie Bloxson has been with Covenant Community Church since 1976",
             "path": "/leadership",
             "read": "2026-07-21",
             "basis": "stated"

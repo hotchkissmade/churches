@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -207,6 +207,29 @@
             "basis": "stated"
           }
         ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Watch a Sermon - Follow to our YouTube site",
+            "path": "/",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "OSLCMA YouTube Channel",
+            "path": "/sermons",
+            "read": "2026-05-13",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "family": {
@@ -353,20 +376,36 @@
           }
         ]
       },
+      "safeguarding": {
+        "value": {
+          "program": "other",
+          "backgroundChecks": true,
+          "secureCheckIn": false
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "staffed by CORI checked nursery nannies",
+            "path": "/childrens-ministry",
+            "read": "2026-05-13",
+            "basis": "stated"
+          }
+        ]
+      },
       "marriageFamily": {
         "value": [
           {
             "name": "Children's Ministry",
             "ages": {
-              "min": "child",
-              "max": "child"
+              "min": "children",
+              "max": "children"
             }
           },
           {
             "name": "Family Life",
             "ages": {
-              "min": "any",
-              "max": "any"
+              "min": "children",
+              "max": "youth"
             }
           },
           {
@@ -374,6 +413,13 @@
             "ages": {
               "min": "0",
               "max": "18"
+            }
+          },
+          {
+            "name": "Youth Ministry",
+            "ages": {
+              "min": "youth",
+              "max": "youth"
             }
           }
         ],
@@ -400,6 +446,12 @@
           {
             "quote": "Our Family Life Ministry not only plans special fun events for kids, youth, and parents, but also provides resources to help with the adventure of parenting and grandparenting",
             "path": "/family-life",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Youth Ministry",
+            "path": "/ministry-leaders",
             "read": "2026-05-13",
             "basis": "stated"
           }
@@ -552,7 +604,7 @@
           {
             "kind": "food",
             "name": "Central Food Ministry",
-            "partner": "Central Food Ministry"
+            "partner": "Central Food Ministry in Lowell, Massachusetts"
           },
           {
             "kind": "service_projects",
@@ -562,7 +614,12 @@
           {
             "kind": "other",
             "name": "Operation Troop Support",
-            "partner": "Operation Troop Support"
+            "partner": "Operation Troop Support in Danvers, Massachusetts"
+          },
+          {
+            "kind": "tutoring_school",
+            "name": "The Root Cellar",
+            "partner": "The Root Cellar in Portland, Maine"
           },
           {
             "kind": "food",
@@ -577,7 +634,7 @@
           {
             "kind": "health_clinic",
             "name": "Your Options Pregnancy Center",
-            "partner": "Your Options Pregnancy Center"
+            "partner": "Your Options Pregnancy Center in Revere, Massachusetts"
           }
         ],
         "badge": "beta",
@@ -596,6 +653,12 @@
           },
           {
             "quote": "Operation Troop Support in Danvers, Massachusetts",
+            "path": "/local-outreach",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Each summer, volunteers run a school store for children and teens to get free school supplies",
             "path": "/local-outreach",
             "read": "2026-05-13",
             "basis": "stated"
@@ -628,10 +691,6 @@
             "place": "Endicott College"
           },
           {
-            "kind": "partner_organization",
-            "name": "Lutheran Women in Mission League"
-          },
-          {
             "kind": "short_term_trip",
             "name": "Madagascar Mission Trip"
           },
@@ -644,12 +703,6 @@
         "evidence": [
           {
             "quote": "We support missionaries on the campuses of Endicott College",
-            "path": "/local-outreach",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "Lutheran Women in Mission League",
             "path": "/local-outreach",
             "read": "2026-05-13",
             "basis": "stated"
@@ -721,21 +774,6 @@
           }
         ]
       },
-      "statementOfFaith": {
-        "value": {
-          "summary": "The church is an evangelical, confessional Christian church that holds to the Lutheran Confessions and the inspired and inerrant Word of God.",
-          "path": "/about-lutheran"
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "We are an evangelical, confessional Christian church",
-            "path": "/about-lutheran",
-            "read": "2026-05-13",
-            "basis": "stated"
-          }
-        ]
-      },
       "scriptureView": {
         "value": "inerrant",
         "badge": "published",
@@ -753,12 +791,6 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "we believe in One God and three persons. God the Father, Son and Holy Spirit",
-            "path": "/about-lutheran",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
@@ -770,7 +802,8 @@
         "value": [
           "apostles_creed",
           "nicene_creed",
-          "athanasian_creed"
+          "athanasian_creed",
+          "book_of_concord"
         ],
         "badge": "published",
         "evidence": [
@@ -843,25 +876,6 @@
           }
         ]
       },
-      "leadPastorBio": {
-        "value": {
-          "education": [
-            "Salem State",
-            "TCNJ",
-            "Concordia Theological Seminary FW"
-          ],
-          "summary": "Joe Nollet attended Salem State, TCNJ, and Concordia Theological Seminary FW. He previously served churches in UConn campus and Scituate, MA."
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "After St. Mary’s High in Lynn, I got my undergrad at Salem State, and then a Master’s at TCNJ in NJ … attending seminary at Concordia Theological Seminary FW",
-            "path": "/ministry-leaders",
-            "read": "2026-05-13",
-            "basis": "stated"
-          }
-        ]
-      },
       "staff": {
         "value": [
           {
@@ -901,19 +915,19 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nDirector of Children, Youth and Family Life Ministries",
+            "quote": "Director of Children, Youth and Family Life Ministries",
             "path": "/ministry-leaders",
             "read": "2026-05-13",
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nDirector of Praise Band",
+            "quote": "Director of Praise Band",
             "path": "/ministry-leaders",
             "read": "2026-05-13",
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nDirector of Music Arts, Organist",
+            "quote": "[name] is Organist and Director of Music Arts",
             "path": "/ministry-leaders",
             "read": "2026-05-13",
             "basis": "stated"

@@ -27,13 +27,161 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:45",
+            "kind": "other",
+            "name": "Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:45",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "18:00",
+            "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:30",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "9:45 am - Sunday School",
+            "path": "/i-m-new",
+            "read": "2026-07-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:45 am - Worship Service",
+            "path": "/i-m-new",
+            "read": "2026-07-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "6:00 pm - Prayer Meeting",
+            "path": "/i-m-new",
+            "read": "2026-07-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Night Bible Study\n\n6:30pm in Person",
+            "path": "/",
+            "read": "2026-07-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "6:30 pm - Bible Study",
+            "path": "/i-m-new",
+            "read": "2026-07-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "Our regulars may greet you with a warm handshake and help you find where you're going"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our regulars may greet you with a warm handshake and  help you find where you're going",
+            "path": "/i-m-new",
+            "read": "2026-07-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "mixed",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Come casual.  Come dressed in your Sunday best.  Our people do both all the time, and anywhere in between",
+            "path": "/i-m-new",
+            "read": "2026-07-24",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "Infant",
+            "max": "Preschool"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "there is childcare for little ones (Infant to Preschool",
+            "path": "/i-m-new",
+            "read": "2026-07-24",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Wednesday Night Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Wednesday Night Bible Study\n\n6:30pm in Person",
+            "path": "/",
+            "read": "2026-07-24",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Church of the Nazarene is a Protestant Christian church in the Wesleyan-Holiness tradition.",
@@ -43,9 +191,24 @@
           }
         ]
       },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in salvation available to all through Christ Jesus, a life of victory over sin, and a mission of reconciliation and restoration.",
+          "path": "https://lgcnaz.com"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe in salvation made available for all through Christ Jesus.  We believe in a life of victory over sin, life abundant in the joy and peace of Christ, and a mission of reconciliation and restoration for our neighbors",
+            "path": "/",
+            "read": "2026-07-24",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "infallible",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "given by divine inspiration, inerrantly revealing the will of God concerning us in all things necessary to our salvation",
@@ -57,7 +220,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "WE BELIEVE in one God—the Father, Son, and Holy Spirit.",
@@ -75,7 +238,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism may be administered by sprinkling, pouring, or immersion.",
@@ -111,13 +274,58 @@
       },
       "communionAccess": {
         "value": "believers",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Those who have faith in Christ and love for the saints are invited by Christ to participate as often as possible.",
             "path": "https://nazarene.org/what-we-believe",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "clergy": {
+        "value": [
+          {
+            "title": "Discipleship Pastor",
+            "role": "associate_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\n\nDiscipleship Pastor",
+            "path": "/leadership",
+            "read": "2026-07-24",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "a mission of reconciliation and restoration for our neighbors.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "a mission of reconciliation and restoration for our neighbors",
+            "path": "/",
+            "read": "2026-07-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a community passionate about worship! People who approach a broken world with God's Truth covered in God's Grace.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "a community passionate about worship!  People who approach a broken world with God's Truth covered in God's Grace",
+            "path": "/",
+            "read": "2026-07-24",
+            "basis": "stated"
           }
         ]
       }

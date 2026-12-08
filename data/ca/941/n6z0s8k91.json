@@ -31,11 +31,215 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Worship with Holy Communion is offered every Sunday at 11 am",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "152 Church Street",
+            "city": "San Francisco",
+            "state": "CA",
+            "zip": "94114",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "152 Church Street, San Francisco, CA 94114",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "St. Francis Lutheran Church",
+            "address": {
+              "street": "152 Church Street",
+              "city": "San Francisco",
+              "state": "CA",
+              "zip": "94114",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Where are you located?\n\n152 Church Street, San Francisco, CA 94114",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "time": "09:00",
+            "frequency": "weekly",
+            "note": "Office hours are 9:00 AM - 3:30 PM"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Parish Office Hours Mon-Fri, 9:00 AM - 3:30 PM",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "If you love liturgy, St. Francis is the place for you",
+            "path": "/home/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Summer Adult Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "seasonal"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Summer Adult Study: Honoring Our Neighbors' Faith … Sundays, July 5 – August 30, at 9:30 AM",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Senior Lunch Program",
+            "when": "Wednesdays"
+          },
+          {
+            "kind": "community",
+            "name": "Weekly Food Pantry",
+            "when": "Tuesday morning"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Senior Lunch takes place year-round on Wednesdays in the parish hall",
+            "path": "/news",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "We work closely with the San Francisco-Marin Food Bank to host one of their distribution locations every Tuesday morning",
+            "path": "/news",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "distinctly Lutheran way",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "ST. FRANCIS LUTHERAN CHURCH",
+            "path": "/home/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. Francis Lutheran Church",
+            "path": "/home/our-history",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The congregation believes all people are children of God and the creator of life. They believe the church is composed of those baptized who believe Jesus Christ is the son of God and savior of the world.",
+          "path": "https://sflcsf.org/about-us"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe all people are children of God, who is the creator of life. We believe the Christian church is made up of those who have been baptized and believe Jesus Christ is the son of God and savior of the world",
+            "path": "/home/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christians know God as the Holy Trinity: Father, Son and Holy Spirit.",
@@ -65,7 +269,7 @@
           "book_of_concord",
           "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Concord gathers the ecumenical creeds and Lutheran confessions, including the Augsburg Confession and Small and Large Catechisms. The ELCA affirms these teachings in its constitution",
@@ -74,20 +278,292 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "affirming"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "we celebrate and embrace diversity of households, faith expression, race, gender identity and expression, class, culture, age, sexual orientation, ability, and immigration status",
+            "path": "/home/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "sacraments": {
+      "baptismSubjects": {
+        "value": "infants_and_believers",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "At St. Francis, infants, children, and adults are welcome to be baptized",
+            "path": "/home/sacraments-and-celebrations",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "ritesOffered": {
+        "value": [
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Worship with Holy Communion is offered every Sunday at 11 am",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Worship with Holy Communion is offered every Sunday at 11 am",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "theology at PLTS",
+            "Graduate Theological Union"
+          ],
+          "summary": "Originally from Germany, Christian came to the US in 1999 to study theology. He has served three congregations in the Bay Area."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Originally from a village just north of Hanover in Lower Saxony, Germany, Christian came to the US in 1999 to study theology at PLTS and the Graduate Theological Union",
+            "path": "/home/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "children"
+          },
+          {
+            "role": "organist_pianist"
+          },
+          {
+            "role": "outreach_missions"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "facilities"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Sunday Nursery Attendant\n\n[name]",
+            "path": "/home/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Director of Music\n\n[name]",
+            "path": "/home/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Outreach Coordinator\n\n[name]",
+            "path": "/home/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Parish Administrator\n\n[name]",
+            "path": "/home/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Food Programs and Property Administrator\n\n[name]",
+            "path": "/home/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Currently, she serves as the Senior Program Director",
+            "path": "/home/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Senior Center Chef\n\n[name]",
+            "path": "/home/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Senior Center Chef\n\n[name]",
+            "path": "/home/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The first female presiding bishop of the ELCA, Eaton was reelected to a second six-year term in 2019.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/elca-lutherans",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. Francis Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to St. Francis Lutheran Church",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "ST. FRANCIS LUTHERAN CHURCH",
+            "path": "/home/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are a blessed, inclusive, multigenerational congregation warmly welcoming all with respect and without judgment to share in our hospitality and talents.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a blessed, inclusive, multigenerational congregation warmly welcoming all with respect and without judgment to share in our hospitality and talents",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1899,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "1899      The First Finnish Evangelical Lutheran Congregation is organized",
+            "path": "/home/our-history",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Evangelical Lutheran Church in America"
+          },
+          {
+            "kind": "synod",
+            "name": "Sierra Pacific Synod"
+          },
+          {
+            "kind": "affirming_network",
+            "name": "Reconciling in Christ"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The ELCA Synod (Evangelical Lutheran Church in America",
+            "path": "/home/our-history",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "the Sierra Pacific Synod invites St. Francis to return",
+            "path": "/home/our-history",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "As a Reconciling in Christ congregation, we joyfully welcome people of all sexual orientations and gender identities",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "advocate for lesbian, gay, bisexual, and transgender people",
+          "healing and wholeness to all human beings and all creation"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "In addition, we particularly feel called to advocate for lesbian, gay, bisexual, and transgender people",
+            "path": "/home/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our congregation believes that God’s deepest longing is to bring healing and wholeness to all human beings and all creation",
+            "path": "/home/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "socialMedia": {
+        "value": [
+          {
+            "platform": "facebook",
+            "url": "https://www.facebook.com/stfrancissf"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "FACEBOOK:\n\nhttps://www.facebook.com/stfrancissf",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
           }
         ]
       }

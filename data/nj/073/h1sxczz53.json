@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -38,6 +38,14 @@
             "name": "Breaking of Bread",
             "language": "en",
             "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:45",
+            "kind": "bible_study",
+            "name": "Family Bible Hour",
+            "language": "en",
+            "seasonal": false
           }
         ],
         "badge": "beta",
@@ -45,6 +53,53 @@
           {
             "quote": "Breaking of Bread for believers is Sunday mornings from 9:30 a.m. to 10:30 a.m",
             "path": "/worship-service",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Family Bible Hour is on Sundays from 11:45 a.m. to 1:00 p.m",
+            "path": "/bible-service",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our traditional service includes gospel hymns with piano accompaniment",
+            "path": "/bible-service",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns",
+          "piano"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our traditional service includes gospel hymns with piano accompaniment",
+            "path": "/bible-service",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "preachingStyle": {
+        "value": "expository",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Bible Hour is a dedicated time of consistent, expositional teaching of the Holy Scriptures",
+            "path": "/bible-service",
             "read": "2026-05-27",
             "basis": "stated"
           }
@@ -93,7 +148,7 @@
                 ],
                 "time": "19:30",
                 "frequency": "weekly",
-                "note": "The group meets on Friday evenings from 7:30 to 10 p.m."
+                "note": "The text states they meet on Friday evenings from 7:30 to 10 p.m."
               }
             ]
           }
@@ -124,8 +179,8 @@
                   "sunday"
                 ],
                 "time": "14:00",
-                "frequency": "seasonal",
-                "note": "Meets every fourth Sunday from February to June, and in September and October."
+                "frequency": "monthly",
+                "note": "Meets every fourth Sunday during specific months."
               }
             ]
           }
@@ -137,37 +192,17 @@
             "path": "/marriage-support",
             "read": "2026-05-27",
             "basis": "stated"
+          },
+          {
+            "quote": "married couples meet every fourth Sunday",
+            "path": "/marriage-support",
+            "read": "2026-05-27",
+            "basis": "stated"
           }
         ]
       }
     },
     "ministries": {
-      "adultEducation": {
-        "value": [
-          {
-            "name": "Family Bible Hour",
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "11:45",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "bible_study"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Family Bible Hour is on Sundays from 11:45 a.m. to 1:00 p.m",
-            "path": "/bible-service",
-            "read": "2026-05-27",
-            "basis": "stated"
-          }
-        ]
-      },
       "women": {
         "value": [
           {
@@ -179,7 +214,7 @@
                 ],
                 "time": "09:00",
                 "frequency": "monthly",
-                "note": "Meets every first Saturday of the month during specific months."
+                "note": "Meetings occur every first Saturday of the month during specific months."
               }
             ]
           },
@@ -190,13 +225,13 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The ladies meet every first Saturday of the month from 9 to 10:30 a.m. during the months of March to June and from September to December",
+            "quote": "The ladies meet every first Saturday of the month from 9 to 10:30 a.m",
             "path": "/ladies-meeting",
             "read": "2026-05-27",
             "basis": "stated"
           },
           {
-            "quote": "Some of the highlights of the meetings are guest speakers from other assemblies, the Apples of Gold ministry",
+            "quote": "Some of the highlights of the meetings are … the Apples of Gold ministry",
             "path": "/ladies-meeting",
             "read": "2026-05-27",
             "basis": "stated"
@@ -223,6 +258,35 @@
           {
             "quote": "Our men’s group meets every third Saturday of the month at 9:00 a.m",
             "path": "/mens-meeting",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "Personal prayer requests cards are distributed for everyone to fill out and then collected for group prayer over those concerns.",
+          "groups": [
+            {
+              "name": "Prayer Service",
+              "meets": [
+                {
+                  "days": [
+                    "sunday"
+                  ],
+                  "time": "10:30",
+                  "frequency": "weekly",
+                  "note": "10:30 a.m. to 11:15 a.m."
+                }
+              ]
+            }
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Prayer Service for believers is on Sunday mornings from 10:30 a.m. to 11:15 a.m",
+            "path": "/prayer-meeting",
             "read": "2026-05-27",
             "basis": "stated"
           }
@@ -260,70 +324,22 @@
       "outreach": {
         "value": [
           {
-            "kind": "community_events"
+            "kind": "community_events",
+            "name": "gospel meetings in the nearby park"
           },
           {
-            "kind": "housing_homeless",
-            "partner": "New York City Rescue Mission"
+            "kind": "service_projects",
+            "name": "rescue missions"
           },
           {
-            "kind": "service_projects"
+            "kind": "community_events",
+            "name": "special seasonal programs"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "engage our neighbors with gospel meetings in the nearby park or invite them for special seasonal programs",
-            "path": "/outreach",
-            "read": "2026-05-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "We are also involved with two homeless shelters in the New York area: the New York City Rescue Mission and Yonkers Gospel Mission",
-            "path": "/missions",
-            "read": "2026-05-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "We are also involved with two homeless shelters in the New York area: the New York City Rescue Mission and Yonkers Gospel Mission",
-            "path": "/missions",
-            "read": "2026-05-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "We also participate in rescue missions in New York City and Yonkers, NY",
-            "path": "/outreach",
-            "read": "2026-05-27",
-            "basis": "stated"
-          }
-        ]
-      },
-      "missions": {
-        "value": [
-          {
-            "kind": "partner_organization",
-            "name": "Christian Missions in Many Lands"
-          },
-          {
-            "kind": "partner_organization",
-            "name": "rescue missions",
-            "place": "New York City"
-          },
-          {
-            "kind": "missionary",
-            "name": "various full-time missionaries"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "We are an active member and supporter of Christian Missions in Many Lands",
-            "path": "/missions",
-            "read": "2026-05-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "We also participate in rescue missions in New York City and Yonkers, NY",
+            "quote": "engage our neighbors with gospel meetings in the nearby park",
             "path": "/outreach",
             "read": "2026-05-27",
             "basis": "stated"
@@ -335,8 +351,8 @@
             "basis": "stated"
           },
           {
-            "quote": "we support various full-time missionaries who are serving the Lord both domestically and abroad",
-            "path": "/missions",
+            "quote": "invite them for special seasonal programs",
+            "path": "/outreach",
             "read": "2026-05-27",
             "basis": "stated"
           }
@@ -358,7 +374,7 @@
       },
       "statementOfFaith": {
         "value": {
-          "summary": "The church is a fellowship of believers in Jesus Christ, composed of all those who have received Him by faith as Lord and Savior and have been joined by the Holy Spirit.",
+          "summary": "The church is a fellowship of believers in Jesus Christ, joined by the Holy Spirit at conversion, who gather locally to worship Him.",
           "path": "/about-us"
         },
         "badge": "alpha",
@@ -370,9 +386,75 @@
             "basis": "stated"
           }
         ]
+      },
+      "scriptureView": {
+        "value": "inspired_authoritative",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Bible is the uniquely inspired Word of God. It is entirely reliable and is the final authority in all matters of faith and life",
+            "path": "/what-we-believe",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We worship one God who manifest Himself as three co-equal, co-eternal person; Father, Son and Holy Spirit",
+            "path": "/what-we-believe",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "those who have received the Lord Jesus Christ by faith as Lord and Savior",
+            "path": "/about-us",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Any person who, in faith, rests upon Christ’s finished work (John 19:30) immediately enters into its benefit to the present and eternal salvation of his soul",
+            "path": "/what-we-believe",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "eschatology": {
+        "value": "premillennial",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Christ will return to set up His Kingdom … in which He will personally, literally reign over this earth for a thousand years",
+            "path": "/what-we-believe",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "sacraments": {
+      "baptismMeaning": {
+        "value": "ordinance_symbol",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "the baptism of believers in water as an outward public testimony of an inward conversion",
+            "path": "/what-we-believe",
+            "read": "2026-05-27",
+            "basis": "stated"
+          }
+        ]
+      },
       "ritesOffered": {
         "value": [
           "baptism",
@@ -393,7 +475,13 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Breaking of Bread for believers is Sunday mornings from 9:30 a.m. to 10:30 a.m",
+            "quote": "the Lord’s Supper for believers which is a remembrance of the Lord’s death for us",
+            "path": "/what-we-believe",
+            "read": "2026-05-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Breaking of Bread for believers is Sunday mornings",
             "path": "/worship-service",
             "read": "2026-05-27",
             "basis": "stated"
@@ -415,11 +503,11 @@
         ]
       },
       "mission": {
-        "value": "Go into all the world and preach the gospel to every creature.",
+        "value": "everyone in our community should have the chance to see, hear and experience the love of Christ",
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Go into all the world and preach the gospel to every creature. Mark 16:15",
+            "quote": "We believe that everyone in our community should have the chance to see, hear and experience the love of Christ",
             "path": "/outreach",
             "read": "2026-05-27",
             "basis": "stated"

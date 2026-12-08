@@ -27,11 +27,131 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "17:30",
+            "kind": "vigil_mass",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday Mass\n8:00 AM",
+            "path": "/",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Vigil on Saturday\n5:30 PM",
+            "path": "/",
+            "read": "2026-03-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "9136 Riverside Drive",
+            "city": "Descanso",
+            "state": "CA",
+            "zip": "91916",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our Lady Of Light Catholic Parish\n9136 Riverside Drive\nDescanso, CA 91916",
+            "path": "/",
+            "read": "2026-03-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Our Lady Of Light Catholic Parish",
+            "address": {
+              "street": "9136 Riverside Drive",
+              "city": "Descanso",
+              "state": "CA",
+              "zip": "91916",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our Lady Of Light Catholic Parish\n9136 Riverside Drive\nDescanso, CA 91916",
+            "path": "/",
+            "read": "2026-03-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "40 Days for Life Lenten Campaign"
+          },
+          {
+            "kind": "festival",
+            "name": "Annual BBQ"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "all who participated\nin our 40 Days for Life\nLenten Campaign",
+            "path": "/prolife",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Countdown to the 88th Annual BBQ",
+            "path": "/bbq",
+            "read": "2026-03-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Catholic",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our Lady Of Light Catholic Parish",
+            "path": "/",
+            "read": "2026-03-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +163,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +187,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +230,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -147,15 +267,42 @@
       "ritesOffered": {
         "value": [
           "baptism",
-          "communion",
           "confirmation",
-          "reconciliation",
-          "anointing_of_sick",
-          "marriage",
-          "holy_orders"
+          "first_communion",
+          "reconciliation"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Reconciliation",
+            "path": "/reconciliation",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "culminates in the 2nd grade with the celebration of Reconciliation and First Eucharist",
+            "path": "/first-communion",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Confirmation",
+            "path": "/confirmation",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "the candidate should already have received the Sacrament of Baptism",
+            "path": "/confirmation",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "the candidate should already have received the Sacrament of Baptism and First Holy Communion",
+            "path": "/confirmation",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
           {
             "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
             "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
@@ -166,7 +313,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,13 +325,45 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
             "path": "https://www.vatican.va/archive/ENG0015/__P7O.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "thursday"
+            ],
+            "frequency": "by_appointment"
+          },
+          {
+            "days": [
+              "saturday"
+            ],
+            "time": "16:00",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Thursday following 8:00 AM Mass\n\nDuring Adoration/Exposition\nor by appointment",
+            "path": "/",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Confessions\nSaturday, 4:00 – 5:00 PM",
+            "path": "/",
+            "read": "2026-03-01",
+            "basis": "stated"
           }
         ]
       }
@@ -208,13 +387,46 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Our Lady Of Light Catholic Parish",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our Lady Of Light Catholic Parish",
+            "path": "/",
+            "read": "2026-03-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "website"
+          ],
+          "path": "/mass-videos"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Mass Videos for 2020",
+            "path": "/mass-videos",
+            "read": "2026-03-01",
+            "basis": "stated"
           }
         ]
       }

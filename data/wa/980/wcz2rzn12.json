@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -60,26 +60,32 @@
             "day": "sunday",
             "time": "13:00",
             "kind": "main_worship",
-            "language": "afr",
+            "language": "en",
             "seasonal": false
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Bible Study\n\n\nSundays @ 9:00am",
+            "quote": "Sundays @ 9:00am",
             "path": "/",
             "read": "2026-08-17",
             "basis": "stated"
           },
           {
-            "quote": "Preservice\n\nPrayer & Praise … Sundays from\n10am - 10:25am",
+            "quote": "Sundays from\n10am - 10:25am",
             "path": "/",
             "read": "2026-08-17",
             "basis": "stated"
           },
           {
             "quote": "First Service 10:30am",
+            "path": "/",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "WORSHIP\n\n& THE WORD\n\n\n\nSundays @ 10:30am",
             "path": "/",
             "read": "2026-08-17",
             "basis": "stated"
@@ -195,20 +201,6 @@
           }
         ]
       },
-      "worshipStyle": {
-        "value": [
-          "informal"
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "This is an informal time to come and worship in prayer and praise",
-            "path": "/",
-            "read": "2026-08-17",
-            "basis": "stated"
-          }
-        ]
-      },
       "livestream": {
         "value": {
           "platforms": [
@@ -279,88 +271,6 @@
       "smallGroups": {
         "value": [
           {
-            "name": "Sunday Bible Studies",
-            "ages": {
-              "min": "kids",
-              "max": "adult"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "09:00",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "bible_study"
-          },
-          {
-            "name": "The Gospel of John Bible Study",
-            "meets": [
-              {
-                "days": [
-                  "tuesday"
-                ],
-                "time": "18:00",
-                "frequency": "biweekly"
-              }
-            ],
-            "kind": "bible_study"
-          },
-          {
-            "name": "Community Groups",
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "community_group"
-          },
-          {
-            "kind": "recovery"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Sunday Bible Studies … Every Sunday from 9:00am-10:00am … Who : Kids, Youth/YA & Adult separate classes",
-            "path": "/services-7",
-            "read": "2026-08-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "The Gospel of John Bible Study … Every Other Tuesday from 6:00pm to 7:30pm … Who : All ages welcome",
-            "path": "/services-7",
-            "read": "2026-08-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Small group examples:\n\n- Bible study",
-            "path": "/copy-of-small-groups",
-            "read": "2026-08-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Our community groups meet every Wednesday night covering various topics about the bible and faith in Christ",
-            "path": "/ministries",
-            "read": "2026-08-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Celebrate Recovery Group",
-            "path": "/copy-of-small-groups",
-            "read": "2026-08-17",
-            "basis": "stated"
-          }
-        ]
-      },
-      "adultEducation": {
-        "value": [
-          {
             "name": "Adult Bible Study",
             "ages": {
               "min": "adult",
@@ -398,13 +308,26 @@
                   "tuesday"
                 ],
                 "time": "18:00",
-                "frequency": "biweekly"
+                "frequency": "biweekly",
+                "note": "6:00pm to 7:30pm"
               }
             ],
             "kind": "bible_study"
+          },
+          {
+            "name": "Community Groups",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "community_group"
           }
         ],
-        "badge": "alpha",
+        "badge": "beta",
         "evidence": [
           {
             "quote": "Adult Bible Study … Sundays @ 9:00am",
@@ -419,7 +342,58 @@
             "basis": "stated"
           },
           {
-            "quote": "Sunday Bible Studies … Every Sunday from 9:00am-10:00am … Who : Kids, Youth/YA & Adult separate classes",
+            "quote": "Sunday Bible Studies … Every Sunday from 9:00am-10:00am … Kids, Youth/YA & Adult separate classes",
+            "path": "/services-7",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Gospel of John Bible Study … Every Other Tuesday from 6:00pm to 7:30pm … Who : All ages welcome",
+            "path": "/services-7",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our community groups meet every Wednesday night covering various topics about the bible and faith in Christ",
+            "path": "/ministries",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday Bible Studies",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "The Gospel of John Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "18:00",
+                "frequency": "biweekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday Bible Studies … Every Sunday from 9:00am-10:00am … Kids, Youth/YA & Adult separate classes",
             "path": "/services-7",
             "read": "2026-08-17",
             "basis": "stated"
@@ -427,6 +401,12 @@
           {
             "quote": "The Gospel of John Bible Study … Every Other Tuesday from 6:00pm to 7:30pm",
             "path": "/services-7",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Small group examples:\n\n- Bible study",
+            "path": "/copy-of-small-groups",
             "read": "2026-08-17",
             "basis": "stated"
           }
@@ -621,6 +601,24 @@
         "evidence": [
           {
             "quote": "The goal of our Sunday service each week is to be empowered by the Holy Spirit and have worship, prayer, testimonies, gifts of the Spirit (body ministry), and a message given by our\n\npastoral team",
+            "path": "/",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Check our Facebook, Instagram,\n& Youtube pages for service times,\nlifestreams, & archived videos",
             "path": "/",
             "read": "2026-08-17",
             "basis": "stated"

@@ -31,11 +31,109 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "16:30",
+            "kind": "main_worship",
+            "name": "Holy Eucharist",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "19:30",
+            "kind": "other",
+            "name": "Evensong",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Holy Eucharist | Sundays 4:30p",
+            "path": "/",
+            "read": "2026-04-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Evensong | Thursdays 7:30p",
+            "path": "/",
+            "read": "2026-04-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Anglican & Liturgical",
+            "path": "/",
+            "read": "2026-04-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our worship adopts the Anglican form which provides us with a rich tradition that engages our entire being, body and soul",
+            "path": "/welcome",
+            "read": "2026-04-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Anglican",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Anglican & Liturgical",
+            "path": "/",
+            "read": "2026-04-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "anglican"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our worship adopts the Anglican form",
+            "path": "/welcome",
+            "read": "2026-04-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes Jesus is God himself, fully God and fully man, who redeems the world and provides redemption from sin and idolatry.",
+          "path": "/what-we-believe"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Jesus who is not merely a rabbi but is God himself, fully God and fully man",
+            "path": "/welcome",
+            "read": "2026-04-02",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We confess the canonical books of the Old and New Testaments to be the inspired Word of God, containing all things necessary for salvation, and to be the final authority and unchangeable standard for Christian faith and life.",
@@ -53,7 +151,7 @@
           "thirty_nine_articles",
           "book_of_common_prayer"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We confess as proved by most certain warrants of Holy Scripture the historic faith of the undivided church as declared in the three Catholic Creeds: the Apostles’, the Nicene, and the Athanasian. Concerning the seven Councils of the undivided Church, we affirm the teaching of the first four Councils and the Christological clarifications of the fifth, sixth and seventh Councils, in so far as they are agreeable to the Holy Scriptures. We receive The Book of Common Prayer as set forth by the Church of England in 1662, together with the Ordinal attached to the same, as a standard for Anglican doctrine and discipline, and, with the Books which preceded it, as the standard for the Anglican tradition of worship. We receive the Thirty-Nine Articles of Religion of 1571",
@@ -100,13 +198,85 @@
         "value": {
           "stance": "local_option"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The Province shall make no canon abridging the authority of any member dioceses, clusters or networks (whether regional or affinity-based) and those dioceses banded together as jurisdictions with respect to its practice regarding the ordination of women to the diaconate or presbyterate",
             "path": "https://anglicanchurch.net/about/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "We are a people rooted in the life-transforming love of Jesus, empowered by the Holy Spirit, in order to be a faithful and fruitful presence in our community and world.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a people rooted in the life-transforming love of Jesus, empowered by the Holy Spirit, in order to be a faithful and fruitful presence in our community and world",
+            "path": "/",
+            "read": "2026-04-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a people following in the way of the Crucified One",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "a people following in the way of the Crucified One",
+            "path": "/",
+            "read": "2026-04-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Gospel & Scripture",
+          "Anglican & Liturgical",
+          "Hospitality & Rest",
+          "Generous & Sent",
+          "hands of healing",
+          "voices of truth",
+          "arms of compassion",
+          "the presence of Jesus to those around us"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Gospel & Scripture | Anglican & Liturgical | Hospitality & Rest | Generous & Sent",
+            "path": "/",
+            "read": "2026-04-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our parish seeks ways to draw into deeper communion with God that we might be hands of healing, voices of truth, arms of compassion, and the presence of Jesus to those around us",
+            "path": "/welcome",
+            "read": "2026-04-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "paypal",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We also accept contributions online through PayPal with a debit card, credit card, or PayPal account",
+            "path": "/give",
+            "read": "2026-04-02",
+            "basis": "stated"
           }
         ]
       }

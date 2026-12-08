@@ -27,14 +27,28 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
           {
             "day": "sunday",
+            "time": "08:15",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:45",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
             "time": "11:15",
-            "kind": "youth",
+            "kind": "main_worship",
             "language": "en",
             "seasonal": false
           },
@@ -45,24 +59,40 @@
             "name": "Adult Bible Study",
             "language": "en",
             "seasonal": false
-          },
-          {
-            "day": "sunday",
-            "time": "08:15",
-            "kind": "main_worship",
-            "language": "en",
-            "seasonal": true
-          },
-          {
-            "day": "sunday",
-            "time": "09:45",
-            "kind": "main_worship",
-            "language": "en",
-            "seasonal": true
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Sunday services are at 8:15am, 9:45am and 11:15am every Sunday",
+            "path": "/new",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sundays in December\n\n8:15AM | 9:45AM | 11:15",
+            "path": "/christmas",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday services are at 8:15am, 9:45am and 11:15am every Sunday",
+            "path": "/new",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sundays in December\n\n8:15AM | 9:45AM | 11:15",
+            "path": "/christmas",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday services are at 8:15am, 9:45am and 11:15am every Sunday",
+            "path": "/new",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
           {
             "quote": "RSM Worship Service … Sunday, November 1, 2026\n * 11:15 AM 12:15 PM",
             "path": "/calendar",
@@ -88,20 +118,8 @@
             "basis": "stated"
           },
           {
-            "quote": "RSM Wednesday Night Bible Study runs during the school year and meets from 6:30-8pm in the new 56ers Room",
+            "quote": "RSM Wednesday Night Bible Study runs during the school year and meets from 6:30-8pm",
             "path": "/wnl",
-            "read": "2026-10-31",
-            "basis": "stated"
-          },
-          {
-            "quote": "Sundays in December\n\n8:15AM | 9:45AM | 11:15",
-            "path": "/christmas",
-            "read": "2026-10-31",
-            "basis": "stated"
-          },
-          {
-            "quote": "Sundays in December\n\n8:15AM | 9:45AM | 11:15",
-            "path": "/christmas",
             "read": "2026-10-31",
             "basis": "stated"
           }
@@ -150,6 +168,37 @@
             "basis": "stated"
           }
         ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "volunteers will meet you at the door to help you get oriented",
+            "arrive a few minutes early to get your kids checked in and situated",
+            "visit our welcome desk",
+            "enjoy a hot cup of coffee"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "If you’re joining us in person, volunteers will meet you at the door to help you get oriented. We recommend you arrive a few minutes early to get your kids checked in and situated, visit our welcome desk, and to enjoy a hot cup of coffee before heading into worship",
+            "path": "/new",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "mixed",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "you will find people dressed in a wide variety of styles - many as casual as jeans or shorts, and a smaller number dressed more formally",
+            "path": "/new",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "family": {
@@ -157,15 +206,15 @@
         "value": {
           "duringService": true,
           "ages": {
-            "min": "8 weeks",
-            "max": "PreK 4"
+            "min": "birth",
+            "max": "preschool"
           }
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "RedeemerKIDS Nursery is our children's programming available for ages 8 weeks through PreK 4 for the duration of each service",
-            "path": "/kids",
+            "quote": "RedeemerKIDS nursery is available for ages birth through preschool for the duration of each service",
+            "path": "/new",
             "read": "2026-10-31",
             "basis": "stated"
           }
@@ -174,10 +223,10 @@
       "children": {
         "value": [
           {
-            "name": "RedeemerKIDS Nursery",
+            "name": "56ers",
             "ages": {
-              "min": "8 weeks",
-              "max": "PreK 4"
+              "min": "5th grade",
+              "max": "6th grade"
             },
             "meets": [
               {
@@ -191,7 +240,7 @@
           {
             "name": "RedeemerKIDS Sermon Session",
             "ages": {
-              "min": "Kinder",
+              "min": "preK",
               "max": "4th grade"
             },
             "meets": [
@@ -204,13 +253,6 @@
             ]
           },
           {
-            "name": "Nursery",
-            "ages": {
-              "min": "infant",
-              "max": "toddler"
-            }
-          },
-          {
             "name": "Redeemer Early Childhood Center",
             "ages": {
               "min": "birth",
@@ -220,28 +262,28 @@
           {
             "name": "RedeemerKIDS",
             "ages": {
-              "min": "preschool",
-              "max": "elementary"
+              "min": "child",
+              "max": "child"
             }
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "RedeemerKIDS Nursery is our children's programming available for ages 8 weeks through PreK 4 for the duration of each service",
-            "path": "/kids",
+            "quote": "We also have a separate sermon session designed for our 5th and 6th grade students, who we call our 56ers",
+            "path": "/new",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "During all of our services we have a time specially designed for the children ages preK-4th grade called RedeemerKIDS Sermon Session",
+            "path": "/new",
             "read": "2026-10-31",
             "basis": "stated"
           },
           {
             "quote": "Each Sunday during all of our worship services we offer a time specially designed for the children ages Kinder - 4th grade called RedeemerKIDS Sermon Session",
             "path": "/kids",
-            "read": "2026-10-31",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n   \n   Nursery Coordinator",
-            "path": "/aboutus",
             "read": "2026-10-31",
             "basis": "stated"
           },
@@ -279,33 +321,10 @@
             ]
           },
           {
-            "name": "Wednesday Bible Study",
-            "ages": {
-              "min": "7th Grade",
-              "max": "12th Grade"
-            },
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "time": "18:30",
-                "frequency": "weekly"
-              }
-            ]
-          },
-          {
             "name": "56ers",
             "ages": {
               "min": "5th Grade",
               "max": "6th Grade"
-            }
-          },
-          {
-            "name": "Redeemer Student Ministries",
-            "ages": {
-              "min": "middle school",
-              "max": "high school"
             }
           }
         ],
@@ -318,20 +337,24 @@
             "basis": "stated"
           },
           {
-            "quote": "All students are invited to join our Wednesday evening bible study",
-            "path": "/rsm",
-            "read": "2026-10-31",
-            "basis": "stated"
-          },
-          {
             "quote": "introducing a dedicated program for our 5th and 6th graders called the 56ers",
             "path": "/rsm",
             "read": "2026-10-31",
             "basis": "stated"
-          },
+          }
+        ]
+      },
+      "safeguarding": {
+        "value": {
+          "program": "other",
+          "backgroundChecks": true,
+          "secureCheckIn": false
+        },
+        "badge": "alpha",
+        "evidence": [
           {
-            "quote": "[name]\n   \n   Redeemer Student Ministries Director",
-            "path": "/aboutus",
+            "quote": "Our nursery is staffed with trained employees that meet our background check requirements, have obtained their CPR certification and follow Child Safety Training guidelines",
+            "path": "/kids",
             "read": "2026-10-31",
             "basis": "stated"
           }
@@ -342,16 +365,41 @@
       "smallGroups": {
         "value": [
           {
+            "name": "growth groups",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
             "name": "Cornerstone",
             "kind": "seniors"
           },
           {
-            "name": "growth groups",
-            "kind": "bible_study"
+            "kind": "life_group"
+          },
+          {
+            "name": "MomCo",
+            "kind": "womens"
+          },
+          {
+            "name": "Sisters of the Thread",
+            "kind": "affinity"
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Growth Groups are small, regular gatherings of people meeting together to grow in faith and friendship",
+            "path": "/groups",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
           {
             "quote": "Cornerstone is a fellowship group for empty nesters and beyond",
             "path": "/groups",
@@ -359,8 +407,36 @@
             "basis": "stated"
           },
           {
-            "quote": "growth groups scheduled to meet on site",
-            "path": "/wnl",
+            "quote": "Growth Groups",
+            "path": "/events",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "MomCo exists to support and equip mothers of young children in the challenging years of pre-school and beyond",
+            "path": "/groups",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sisters of the Thread is a knitting/crochet group that meets weekly",
+            "path": "/groups",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our Bible Studies provide opportunities to dig into God’s Word",
+            "path": "/groups",
             "read": "2026-10-31",
             "basis": "stated"
           }
@@ -505,11 +581,6 @@
       "missions": {
         "value": [
           {
-            "kind": "partner_organization",
-            "name": "OMF International",
-            "place": "Southeast Asia"
-          },
-          {
             "kind": "missionary",
             "name": "Steve and Angie",
             "place": "Southeast Asia"
@@ -522,12 +593,6 @@
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "OMF (Overseas Missionary Fellowship) was started in 1865 as the China Inland Mission by the missionary Hudson Taylor, and now serves all of east Asia",
-            "path": "/dogood",
-            "read": "2026-10-31",
-            "basis": "stated"
-          },
           {
             "quote": "while Redeemer is providing financial support for Steve and Angie, the best kind of support they can receive is prayer",
             "path": "/dogood",
@@ -572,7 +637,7 @@
       },
       "statementOfFaith": {
         "value": {
-          "summary": "The church adheres to historic, orthodox Christian doctrines as articulated in the Apostles' Creed, believing in God the Father, Jesus Christ, and the Holy Spirit.",
+          "summary": "The church is committed to historic, orthodox Christian doctrines, specifically following the Apostles' Creed. They believe in God the Father, Jesus Christ (his incarnation, death, and resurrection), and the Holy Spirit.",
           "path": "/aboutus"
         },
         "badge": "alpha",
@@ -591,24 +656,6 @@
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
-            "path": "https://irp.cdn-website.com/1876eae9/files/uploaded/25.09.12+BDD+Text+and+Cover.pdf",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
-      "trinity": {
-        "value": "trinitarian",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "We believe in God, the father almighty … And in Jesus Christ, his only son … We believe in the Holy Spirit",
-            "path": "/aboutus",
-            "read": "2026-10-31",
-            "basis": "stated"
-          },
-          {
-            "quote": "And in unity of this Godhead there are three persons",
             "path": "https://irp.cdn-website.com/1876eae9/files/uploaded/25.09.12+BDD+Text+and+Cover.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
@@ -689,16 +736,11 @@
       },
       "ritesOffered": {
         "value": [
-          "baptism"
+          "baptism",
+          "communion"
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "At Redeemer, Baptisms are one of our favorite things",
-            "path": "/baptism",
-            "read": "2026-10-31",
-            "basis": "stated"
-          },
           {
             "quote": "There are two Sacraments ordained of Christ our Lord in the Gospel; that is to say, Baptism and the Supper of the Lord.",
             "path": "https://irp.cdn-website.com/1876eae9/files/uploaded/25.09.12+BDD+Text+and+Cover.pdf",
@@ -895,23 +937,6 @@
           {
             "quote": "Join us this Sunday in-person or online for an uplifting, encouraging worship experience",
             "path": "/",
-            "read": "2026-10-31",
-            "basis": "stated"
-          }
-        ]
-      },
-      "affiliations": {
-        "value": [
-          {
-            "kind": "conference",
-            "name": "Global Methodist Church"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "we are theologically Wesleyan and a part of Global Methodist Church",
-            "path": "/aboutus",
             "read": "2026-10-31",
             "basis": "stated"
           }

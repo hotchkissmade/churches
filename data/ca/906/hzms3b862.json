@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -334,20 +334,6 @@
           }
         ]
       },
-      "worshipStyle": {
-        "value": [
-          "contemporary"
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Our services offers great contemporary music, a relevant message, a welcoming, loving atmosphere, and friendly people",
-            "path": "/visit",
-            "read": "2026-02-28",
-            "basis": "stated"
-          }
-        ]
-      },
       "musicStyle": {
         "value": [
           "contemporary_band",
@@ -497,21 +483,24 @@
       "smallGroups": {
         "value": [
           {
-            "name": "Small Groups",
             "kind": "life_group"
+          },
+          {
+            "name": "Small Groups",
+            "kind": "community_group"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
             "quote": "We are excited to invite you to be a part of one of our Small Groups",
-            "path": "/",
+            "path": "/events/announcements-events",
             "read": "2026-02-28",
             "basis": "stated"
           },
           {
             "quote": "We are excited to invite you to be a part of one of our Small Groups",
-            "path": "/events/announcements-events",
+            "path": "/",
             "read": "2026-02-28",
             "basis": "stated"
           }
@@ -659,35 +648,37 @@
           }
         ]
       },
-      "mentalHealth": {
+      "specialNeeds": {
         "value": [
           {
-            "name": "Counseling Ministry"
-          },
-          {
-            "name": "General family counseling"
-          },
-          {
-            "name": "Pre-Marital/engaged couples course"
+            "name": "Zoe Kids special needs care",
+            "ages": {
+              "min": "toddler",
+              "max": "grade 6"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "08:30",
+                "frequency": "weekly"
+              },
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:30",
+                "frequency": "weekly"
+              }
+            ]
           }
         ],
-        "badge": "published",
+        "badge": "beta",
         "evidence": [
           {
-            "quote": "Counseling has always been an integral part of the ministry here at Zoe Center",
-            "path": "/care/counseling",
-            "read": "2026-02-28",
-            "basis": "stated"
-          },
-          {
-            "quote": "He also is experienced in general family counseling",
-            "path": "/care/counseling",
-            "read": "2026-02-28",
-            "basis": "stated"
-          },
-          {
-            "quote": "Pre-Marital/engaged couples required to complete an eight-week course",
-            "path": "/care/counseling",
+            "quote": "We also provide care for special needs for toddlers to grade 6",
+            "path": "/ministries/zoekids",
             "read": "2026-02-28",
             "basis": "stated"
           }
@@ -704,6 +695,20 @@
           {
             "quote": "[name]\nElder/Member Care",
             "path": "/about/our-staff",
+            "read": "2026-02-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "/care/prayer"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Submit a Prayer Request",
+            "path": "/care/prayer",
             "read": "2026-02-28",
             "basis": "stated"
           }
@@ -730,6 +735,12 @@
         "evidence": [
           {
             "quote": "Baby Dedication\nFirst Sundays | 10:30am",
+            "path": "/",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Baby Dedication\nFirst Sundays | 10:30am",
             "path": "/events/announcements-events",
             "read": "2026-02-28",
             "basis": "stated"
@@ -749,22 +760,6 @@
           {
             "quote": "We engage with the men primarily through our Man Cave events",
             "path": "/ministries/men",
-            "read": "2026-02-28",
-            "basis": "stated"
-          }
-        ]
-      },
-      "mediaTech": {
-        "value": [
-          {
-            "name": "Media"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "[name]\nMedia Designer/Web Manager",
-            "path": "/about/our-staff",
             "read": "2026-02-28",
             "basis": "stated"
           }
@@ -803,13 +798,25 @@
     "beliefs": {
       "statementOfFaith": {
         "value": {
-          "summary": "Zoe Center is a non-denominational, congregational church founded upon God’s Word.",
-          "path": "/visit"
+          "summary": "The church believes in one God in three persons, the deity and resurrection of Jesus Christ, and that salvation is by grace through faith. They hold the Bible to be infallible, believe in the imminent return of Christ, and emphasize the Spirit-filled life including the gift of tongues.",
+          "path": "What We Believe"
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Zoe Center is a non-denominational, congregational church founded upon God’s Word",
+            "quote": "We believe that there is one God, eternally existent in three persons: God the Father, God the Son, and God the Holy Spirit",
+            "path": "/about/what-we-believe",
+            "read": "2026-02-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "spiritualGifts": {
+        "value": "open",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "the Pastor will invite those who are in need of healing to stand or come forward and be prayed for to receive their healing",
             "path": "/visit",
             "read": "2026-02-28",
             "basis": "stated"
@@ -825,12 +832,6 @@
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "We believe in water baptism, and observance of the Lord’s Supper",
-            "path": "/about/what-we-believe",
-            "read": "2026-02-28",
-            "basis": "stated"
-          },
           {
             "quote": "We believe in water baptism, and observance of the Lord’s Supper",
             "path": "/about/what-we-believe",
@@ -954,40 +955,34 @@
       "staff": {
         "value": [
           {
-            "role": "youth"
+            "role": "other"
           },
           {
-            "role": "children"
+            "role": "other"
           },
           {
-            "role": "administration"
+            "role": "other"
           },
           {
-            "role": "administration"
+            "role": "other"
           },
           {
-            "role": "administration"
+            "role": "other"
           },
           {
-            "role": "administration"
+            "role": "other"
           },
           {
-            "role": "business_finance"
+            "role": "other"
           },
           {
-            "role": "communications"
+            "role": "other"
           }
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "[name]\nStudent Ministry Director",
-            "path": "/about/our-staff",
-            "read": "2026-02-28",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\nChildren's Ministry Manager",
+            "quote": "[name]\nMedia Designer/Web Manager",
             "path": "/about/our-staff",
             "read": "2026-02-28",
             "basis": "stated"
@@ -1011,6 +1006,18 @@
             "basis": "stated"
           },
           {
+            "quote": "[name]\nChildren's Ministry Manager",
+            "path": "/about/our-staff",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nStudent Ministry Director",
+            "path": "/about/our-staff",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
             "quote": "[name]\nAdministration",
             "path": "/about/our-staff",
             "read": "2026-02-28",
@@ -1018,12 +1025,6 @@
           },
           {
             "quote": "[name]\nFinance/Service Coordinator",
-            "path": "/about/our-staff",
-            "read": "2026-02-28",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\nMedia Designer/Web Manager",
             "path": "/about/our-staff",
             "read": "2026-02-28",
             "basis": "stated"

@@ -31,35 +31,338 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "theologicalTradition": {
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
         "value": [
-          "reformed"
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "other",
+            "name": "Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "name": "Sunday Morning Worship",
+            "language": "en",
+            "seasonal": false
+          }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The strength of our faith is how we live out our Reformed beliefs in a relentlessly contextual way.",
-            "path": "https://eco-pres.org/about-eco/",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "Sunday School\n\n10:00 AM",
+            "path": "/",
+            "read": "2026-06-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Morning Worship\n\n11:00 AM",
+            "path": "/",
+            "read": "2026-06-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "402 Oak Mountain Road",
+            "city": "Carrollton",
+            "state": "GA",
+            "zip": "30116",
+            "kind": "physical"
+          },
+          {
+            "street": "P.O. Box 771",
+            "city": "Carrollton",
+            "state": "GA",
+            "zip": "30112",
+            "kind": "mailing"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "402 Oak Mountain Road\nCarrollton, GA 30116",
+            "path": "/",
+            "read": "2026-06-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "402 Oak Mountain Road\nCarrollton, Georgia 30116",
+            "path": "/visit-us",
+            "read": "2026-06-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mailing Address:\nP.O. Box 771\nCarrollton, GA 30112",
+            "path": "/",
+            "read": "2026-06-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Oak Mountain Presyterian Church",
+            "address": {
+              "street": "402 Oak Mountain Road",
+              "city": "Carrollton",
+              "state": "GA",
+              "zip": "30116",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "402 Oak Mountain Road\nCarrollton, Georgia 30116",
+            "path": "/visit-us",
+            "read": "2026-06-13",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School\n\n10:00 AM",
+            "path": "/",
+            "read": "2026-06-13",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Oak Mountain Presbyterian Church",
+            "path": "/",
+            "read": "2026-06-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Oak Mountain Presbyterian Church is a member congregation of ECO: A Covenant Order of Evangelical Presbyterians",
+            "path": "/about-us",
+            "read": "2026-06-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "evangelical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Oak Mountain Presbyterian Church is a member congregation of ECO: A Covenant Order of Evangelical Presbyterians",
+            "path": "/about-us",
+            "read": "2026-06-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in the open door to salvation and is devoted to Jesus by sharing the light of Christ and showing God's love through charity.",
+          "path": "Our Mission"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe that the door to salvation is always open … Our mission is to be God's loving people, sharing the light of Christ on the mountain and beyond",
+            "path": "/",
+            "read": "2026-06-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inspired_authoritative",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "the Scriptures of the Old and New Testaments are, by the Holy Spirit, the unique and authoritative witness to Jesus Christ",
+            "path": "/about-us",
+            "read": "2026-06-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "traditional"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "This includes honoring the sanctity of marriage between a man and a woman, the only relationship within which sexual activity is appropriate",
+            "path": "/about-us",
+            "read": "2026-06-13",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "sacraments": {
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion",
+          "anointing_of_sick"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Baptism of Believers and their children\n\"Open\" Communion\nAnointing the sick with oil",
+            "path": "/beliefs-and-practices",
+            "read": "2026-06-13",
+            "basis": "stated"
           }
         ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Donald C. Jones",
+          "title": "Rev.",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Donald C. Jones",
+            "path": "/staff",
+            "read": "2026-06-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2017,
+          "education": [
+            "Gordon-Conwell Theological Seminary",
+            "Harvard Divinity School",
+            "Jerusalem Center for Biblical Studies"
+          ],
+          "summary": "Donnie was called to pastor Oak Mountain Presbyterian in the fall of 2017. He attended Gordon-Conwell Theological Seminary and studied at Harvard Divinity School and the Jerusalem Center for Biblical Studies."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "until he was called to pastor Oak Mountain Presbyterian in the fall of 2017",
+            "path": "/staff",
+            "read": "2026-06-13",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "We affirm that men and women alike are called to all the ministries of the Church, and that every member is called to share in all of Christ’s offices within the world beyond the church.",
             "path": "https://eco-pres.org/egalitarian/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Oak Mountain Presbyterian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Oak Mountain Presbyterian Church",
+            "path": "/",
+            "read": "2026-06-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Oak Mountain Presbyterian Church is a member congregation",
+            "path": "/about-us",
+            "read": "2026-06-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Our mission is to be God's loving people, sharing the light of Christ on the mountain and beyond, We are fully devoted to Jesus by opening our arms to those in search of the truth.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our mission is to be God's loving people, sharing the light of Christ on the mountain and beyond, We are fully devoted to Jesus by opening our arms to those in search of the truth",
+            "path": "/",
+            "read": "2026-06-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Come worship in a casual environment where all are welcome and invited to meet Jesus Christ.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Come worship in a casual environment where all are welcome and invited to meet Jesus Christ",
+            "path": "/",
+            "read": "2026-06-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Jesus Christ alone is Lord of all",
+          "the Scriptures are the unique and authoritative witness to Jesus Christ",
+          "reliance on the continual work of the Holy Spirit",
+          "God's people are called to holiness in all aspects of life",
+          "honoring the sanctity of marriage between a man and a woman"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We afirm that Jesus Christ alone is Lord of all and the way of salvation. That \"the Scriptures of the Old and New Testaments are",
+            "path": "/about-us",
+            "read": "2026-06-13",
+            "basis": "stated"
           }
         ]
       }
