@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -61,27 +61,10 @@
           },
           {
             "day": "sunday",
-            "time": "09:00",
-            "kind": "main_worship",
-            "language": "spa",
-            "campus": "Mt. Vernon Campus",
-            "seasonal": false
-          },
-          {
-            "day": "sunday",
             "time": "09:30",
             "kind": "main_worship",
             "language": "en",
             "campus": "Fruitvale Campus",
-            "seasonal": false
-          },
-          {
-            "day": "sunday",
-            "time": "10:30",
-            "kind": "other",
-            "name": "Español Life Group",
-            "language": "en",
-            "campus": "Mt. Vernon Campus",
             "seasonal": false
           },
           {
@@ -98,6 +81,14 @@
             "kind": "main_worship",
             "language": "en",
             "campus": "Olive Drive Campus",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "es",
+            "campus": "Fruitvale Campus",
             "seasonal": false
           },
           {
@@ -138,20 +129,8 @@
             "basis": "stated"
           },
           {
-            "quote": "9:00 AM - Español Service",
-            "path": "/easter",
-            "read": "2026-03-12",
-            "basis": "stated"
-          },
-          {
             "quote": "Sunday\n8:00am | 9:30am | 11:00am",
             "path": "/servicetimes",
-            "read": "2026-03-12",
-            "basis": "stated"
-          },
-          {
-            "quote": "10:30 AM - Español Life Group",
-            "path": "/easter",
             "read": "2026-03-12",
             "basis": "stated"
           },
@@ -163,6 +142,12 @@
           },
           {
             "quote": "Sunday\n8:00am | 11:00am",
+            "path": "/servicetimes",
+            "read": "2026-03-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Domingo\n11:00am",
             "path": "/servicetimes",
             "read": "2026-03-12",
             "basis": "stated"
@@ -183,7 +168,8 @@
       },
       "musicStyle": {
         "value": [
-          "hymns"
+          "hymns",
+          "contemporary_band"
         ],
         "badge": "beta",
         "evidence": [
@@ -192,25 +178,24 @@
             "path": "/servicetimes",
             "read": "2026-03-12",
             "basis": "stated"
+          },
+          {
+            "quote": "11:00am • Worship Band",
+            "path": "/servicetimes",
+            "read": "2026-03-12",
+            "basis": "stated"
           }
         ]
       },
       "languages": {
         "value": [
-          "spa",
-          "es"
+          "spa"
         ],
         "badge": "beta",
         "evidence": [
           {
             "quote": "Español",
             "path": "/",
-            "read": "2026-03-12",
-            "basis": "stated"
-          },
-          {
-            "quote": "Español Service",
-            "path": "/easter",
             "read": "2026-03-12",
             "basis": "stated"
           },
@@ -336,23 +321,13 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nVocal Director",
-            "path": "/meetourteam",
+            "quote": "serving on the worship team",
+            "path": "/teams",
             "read": "2026-03-12",
             "basis": "stated"
-          }
-        ]
-      },
-      "mediaTech": {
-        "value": [
+          },
           {
-            "name": "Creative Arts"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "[name]\n\nCreative Arts Pastor",
+            "quote": "[name]\n\nVocal Director",
             "path": "/meetourteam",
             "read": "2026-03-12",
             "basis": "stated"
@@ -381,45 +356,24 @@
       "missions": {
         "value": [
           {
-            "kind": "missionary",
-            "name": "Karen Watson",
-            "place": "Iraq"
-          },
-          {
-            "kind": "missionary",
-            "name": "Papua New Guinea Missionaries"
+            "kind": "church_plant",
+            "name": "plant more churches"
           },
           {
             "kind": "short_term_trip",
             "name": "Short-Term Mission Trips"
-          },
-          {
-            "kind": "church_plant",
-            "name": "unnamed church plants"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "a woman named Karen Watson was sent out from Valley Baptist Church to be a missionary in Iraq",
-            "path": "/missions",
-            "read": "2026-03-12",
-            "basis": "stated"
-          },
-          {
-            "quote": "Papua New Guinea Missionaries",
+            "quote": "These resources will allow us to send more missionaries, plant more churches",
             "path": "/missions",
             "read": "2026-03-12",
             "basis": "stated"
           },
           {
             "quote": "Short-Term Mission Trips",
-            "path": "/missions",
-            "read": "2026-03-12",
-            "basis": "stated"
-          },
-          {
-            "quote": "These resources will allow us to send more missionaries, plant more churches",
             "path": "/missions",
             "read": "2026-03-12",
             "basis": "stated"
@@ -574,32 +528,19 @@
             "basis": "denomination_default"
           }
         ]
-      },
-      "communionAccess": {
-        "value": "baptized_christians",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Being a church ordinance, it is prerequisite to the privileges of church membership and to the Lord’s Supper.",
-            "path": "https://bfm.sbc.net/bfm2000/",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
       }
     },
     "leadership": {
       "leadPastor": {
         "value": {
           "name": "Andrew Spradlin",
-          "title": "Co-Senior Pastor",
           "role": "lead_pastor"
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "inaugurated Pastor Andrew Spradlin and Pastor Brian Busby as Co-Senior Pastors",
-            "path": "/transition",
+            "quote": "Andrew Spradlin\n\nCO-Senior Pastor",
+            "path": "/meetourteam",
             "read": "2026-03-12",
             "basis": "stated"
           }
@@ -611,7 +552,7 @@
             "Bachelor of Applied Theology from California Baptist University",
             "Master of Divinity from The Southern Baptist Theological Seminary"
           ],
-          "summary": "Andrew is thrilled to help lead the ministry of the church as a Co-Senior Pastor!"
+          "summary": "Andrew was raised at Valley Baptist his entire childhood."
         },
         "badge": "beta",
         "evidence": [
@@ -630,6 +571,15 @@
           },
           {
             "role": "youth"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
           },
           {
             "role": "other"
@@ -704,7 +654,25 @@
             "basis": "stated"
           },
           {
+            "quote": "[name]\n\nCARE Pastor",
+            "path": "/meetourteam",
+            "read": "2026-03-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nYoung adults pastor",
+            "path": "/meetourteam",
+            "read": "2026-03-12",
+            "basis": "stated"
+          },
+          {
             "quote": "[name]\n\nMissions Pastor",
+            "path": "/meetourteam",
+            "read": "2026-03-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nCollege Pastor",
             "path": "/meetourteam",
             "read": "2026-03-12",
             "basis": "stated"
@@ -717,6 +685,18 @@
             "role": "children"
           },
           {
+            "role": "children"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "administration"
+          },
+          {
             "role": "communications"
           },
           {
@@ -726,10 +706,10 @@
             "role": "facilities"
           },
           {
-            "role": "other"
+            "role": "facilities"
           },
           {
-            "role": "other"
+            "role": "preschool_director"
           },
           {
             "role": "other"
@@ -762,6 +742,30 @@
             "basis": "stated"
           },
           {
+            "quote": "[name]\n\nOlive Drive Kids director",
+            "path": "/meetourteam",
+            "read": "2026-03-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nKids’ worship Choir Director",
+            "path": "/meetourteam",
+            "read": "2026-03-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nMusic Director",
+            "path": "/meetourteam",
+            "read": "2026-03-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nAdministrator",
+            "path": "/meetourteam",
+            "read": "2026-03-12",
+            "basis": "stated"
+          },
+          {
             "quote": "[name]\n\nCOMMUNICATION DIRECTOR",
             "path": "/meetourteam",
             "read": "2026-03-12",
@@ -780,25 +784,19 @@
             "basis": "stated"
           },
           {
+            "quote": "[name]\n\nASSISTANT Facilities Manager",
+            "path": "/meetourteam",
+            "read": "2026-03-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nSmall Wonders Director",
+            "path": "/meetourteam",
+            "read": "2026-03-12",
+            "basis": "stated"
+          },
+          {
             "quote": "[name]\n\nMEDIan ADULT DIRECTOR",
-            "path": "/meetourteam",
-            "read": "2026-03-12",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nYoung Families Director",
-            "path": "/meetourteam",
-            "read": "2026-03-12",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nVocal Director",
-            "path": "/meetourteam",
-            "read": "2026-03-12",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nThe Rock co-director",
             "path": "/meetourteam",
             "read": "2026-03-12",
             "basis": "stated"
@@ -817,6 +815,12 @@
           },
           {
             "quote": "[name]\n\nSafety Team Director",
+            "path": "/meetourteam",
+            "read": "2026-03-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nInformation technology director",
             "path": "/meetourteam",
             "read": "2026-03-12",
             "basis": "stated"
@@ -842,7 +846,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Each congregation operates under the Lordship of Christ through democratic processes",
+            "quote": "A New Testament church of the Lord Jesus Christ is an autonomous local congregation",
             "path": "/ourbeliefs",
             "read": "2026-03-12",
             "basis": "stated"
@@ -895,30 +899,6 @@
           }
         ]
       },
-      "selfDescription": {
-        "value": "it takes hundreds of volunteers each week to serve our church family and share the love of Jesus.",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "it takes hundreds of volunteers each week to serve our church family and share the love of Jesus",
-            "path": "/teams",
-            "read": "2026-03-12",
-            "basis": "stated"
-          }
-        ]
-      },
-      "history": {
-        "value": "Pastor Roger Spradlin served as Senior Pastor for almost 40 years before retiring in 2023. The church has recently undergone a leadership transition to a co-senior pastor model.",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Pastor Roger retired as Senior Pastor of Valley Baptist Church after almost 40 years of faithful service",
-            "path": "/transition",
-            "read": "2026-03-12",
-            "basis": "stated"
-          }
-        ]
-      },
       "affiliations": {
         "value": [
           {
@@ -951,7 +931,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Text “Give” to 88988 … To give cash or write a check … mail your gift directly to us",
+            "quote": "Text “Give” to 88988 … To give cash or write a check, place your gift in the offering basket during Sunday services … mail your gift directly to us",
             "path": "/give",
             "read": "2026-03-12",
             "basis": "stated"

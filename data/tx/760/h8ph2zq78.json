@@ -31,11 +31,129 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "other",
+            "name": "Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:45",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday School: Sundays at 9:30am",
+            "path": "/plan-a-visit",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship Service: Sundays at 10:45am",
+            "path": "/plan-a-visit",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 60,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "In total, a Grace church service is about 60 minutes in length",
+            "path": "/plan-a-visit",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "casual",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday’s at Grace Baptist are exciting, casual, and relaxed. Come as you are",
+            "path": "/plan-a-visit",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Kids ministry is offered at every Grace service for kids ages infant through Grade 12",
+            "path": "/plan-a-visit",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "prayer": {
+        "value": {
+          "requestPath": "Submit a Prayer Request"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Submit a Prayer Request",
+            "path": "/prayer",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Baptist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are participants of the national Southern Baptist Convention",
+            "path": "/about",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "conservative"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "4. Conservative ~ we have a “classical” feel in modern “packaging",
+            "path": "/about",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "It has God for its author, salvation for its end, and truth, without any mixture of error, for its matter.",
@@ -47,7 +165,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The eternal triune God reveals Himself to us as Father, Son, and Holy Spirit, with distinct personal attributes, but without division of nature, essence, or being.",
@@ -89,7 +207,7 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christian baptism is the immersion of a believer in water in the name of the Father, the Son, and the Holy Spirit.",
@@ -140,7 +258,7 @@
       },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Being a church ordinance, it is prerequisite to the privileges of church membership and to the Lord’s Supper.",
@@ -152,6 +270,52 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Jimmy Hallford",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Jimmy Hallford, Senior Pastor",
+            "path": "/about/staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2005,
+          "summary": "Pastor Jimmy Hallford came to Woodland West (now Grace) Baptist Church, September 1, 2005. Prior to coming here he served two other churches."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Jimmy Hallford came to Woodland West (now Grace) Baptist Church, September 1, 2005. Prior to coming here he served two other churches",
+            "path": "/about/staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "worship_music"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name], Music Pastor",
+            "path": "/about/staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "congregational"
@@ -163,6 +327,69 @@
             "path": "https://bfm.sbc.net/bfm2000/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Knowing God, Loving One Another, Serving the Lord",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "A simple vision ~ “Knowing God, Loving One Another, Serving the Lord",
+            "path": "/about",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The church was formerly known as Woodland West Baptist Church.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Jimmy Hallford came to Woodland West (now Grace) Baptist Church",
+            "path": "/about/staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Southern Baptist Convention"
+          },
+          {
+            "kind": "state_convention",
+            "name": "Southern Baptists of Texas Convention"
+          },
+          {
+            "kind": "association",
+            "name": "Tarrant Baptist Association"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are participants of the national Southern Baptist Convention",
+            "path": "/about",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are participants of the statewide Southern Baptists of Texas Convention",
+            "path": "/about",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are participants of the countywide Tarrant Baptist Association",
+            "path": "/about",
+            "read": "2026-08-20",
+            "basis": "stated"
           }
         ]
       }

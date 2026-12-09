@@ -31,11 +31,173 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays at 10:30AM",
+            "path": "/visit",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "7902 Fingerboard Road, Building F",
+            "city": "Frederick",
+            "state": "MD",
+            "zip": "21704",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "7902 Fingerboard Road, Building F, Frederick, MD 21704",
+            "path": "/visit",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "The Ranch",
+            "address": {
+              "street": "7902 Fingerboard Road, Building F",
+              "city": "Frederick",
+              "state": "MD",
+              "zip": "21704",
+              "kind": "physical"
+            },
+            "kind": "rented_venue"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Home Church meets at The Ranch in Frederick, MD … We rent and use their gym every Sunday",
+            "path": "/visit",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "preachingStyle": {
+        "value": "expository",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A pastor will then preach an expositional, gospel-centered sermon from the Scriptures",
+            "path": "/visit",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 90,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our Worship Gathering is about 90 minutes in length",
+            "path": "/visit",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Connect Gatherings",
+            "kind": "life_group"
+          },
+          {
+            "name": "Men’s Bible Study",
+            "kind": "mens"
+          },
+          {
+            "name": "Women’s Bible Study",
+            "kind": "womens"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Connect Gatherings [1x month … These will be potluck dinners in homes",
+            "path": "/rhythms",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Men’s Bible Study [2x month",
+            "path": "/rhythms",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Women’s Bible Study [2x month",
+            "path": "/rhythms",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Men’s Bible Study",
+            "kind": "bible_study"
+          },
+          {
+            "name": "Women’s Bible Study",
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Men’s Bible Study [2x month",
+            "path": "/rhythms",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Use our Bible Study Guide for personal devotions, for Men's/Women's/Home Group Bible Study, and for 1-on-1 Bible Study with someone",
+            "path": "/biblestudyguide",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Women’s Bible Study [2x month",
+            "path": "/rhythms",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "It has God for its author, salvation for its end, and truth, without any mixture of error, for its matter.",
@@ -47,8 +209,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "The eternal triune God reveals Himself to us as Father, Son, and Holy Spirit",
+            "path": "/beliefs",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
           {
             "quote": "The eternal triune God reveals Himself to us as Father, Son, and Holy Spirit, with distinct personal attributes, but without division of nature, essence, or being.",
             "path": "https://bfm.sbc.net/bfm2000/",
@@ -57,15 +225,17 @@
           }
         ]
       },
-      "salvation": {
-        "value": "grace_through_faith",
-        "badge": "beta",
+      "creeds": {
+        "value": [
+          "bfm_2000"
+        ],
+        "badge": "published",
         "evidence": [
           {
-            "quote": "There is no salvation apart from personal faith in Jesus Christ as Lord.",
-            "path": "https://bfm.sbc.net/bfm2000/",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "Taken from the Baptist Faith and Message",
+            "path": "/beliefs",
+            "read": "2026-08-14",
+            "basis": "stated"
           }
         ]
       },
@@ -89,8 +259,14 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "Christian baptism is the immersion of a believer in water",
+            "path": "/beliefs",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
           {
             "quote": "Christian baptism is the immersion of a believer in water in the name of the Father, the Son, and the Holy Spirit.",
             "path": "https://bfm.sbc.net/bfm2000/",
@@ -131,6 +307,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "observing the two ordinances of Christ",
+            "path": "/beliefs",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
             "quote": "Being a church ordinance, it is prerequisite to the privileges of church membership and to the Lord’s Supper. The Lord’s Supper is a symbolic act of obedience whereby members of the church",
             "path": "https://bfm.sbc.net/bfm2000/",
             "read": "2026-10-28",
@@ -140,7 +322,7 @@
       },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Being a church ordinance, it is prerequisite to the privileges of church membership and to the Lord’s Supper.",
@@ -163,6 +345,34 @@
             "path": "https://bfm.sbc.net/bfm2000/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Home Church exists to make Jesus known by making disciples and planting churches.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Home Church exists to make Jesus known by making disciples and planting churches",
+            "path": "/vision",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "culturalIdentity": {
+        "value": [
+          "multiethnic"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "we will work hard to be a multi-ethnic, multi-racial, multi-cultural, and multi-generational people",
+            "path": "/vision",
+            "read": "2026-08-14",
+            "basis": "stated"
           }
         ]
       }

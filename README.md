@@ -14,12 +14,12 @@
 Constellation Churches Database is the largest open-source database of US churches, built to help
 people get out of unhealthy churches and into great ones.
 
-The published set holds 230,491 records, with active work to get as close as
+The published set holds 230,621 records, with active work to get as close as
 possible to the country's roughly 450,000 churches. Records are sourced from government records,
 denominational listings, and mapping datasets, assembled with a custom pipeline, and published
 only when two different kinds of source vouch that the church exists.
 
-174,637 records also carry data extracted to our custom [90-field extraction schema](https://www.constellation.church/data), suitable for building search applications or filtering the data for research. The target is 100,000.
+175,080 records also carry data extracted to our custom [90-field extraction schema](https://www.constellation.church/data), suitable for building search applications or filtering the data for research. The target is 100,000.
 
 This database was assembled over hundreds of hours of human work at a five-figure cost. Agentic
 development made a monumental amount of that work possible, but it was built with blood, sweat,
@@ -94,10 +94,10 @@ of this project.
 
 ## This release
 
-Last updated with release 2026-12-08.
+Last updated with release 2026-12-09.
 
 | | |
 | --- | ---: |
-| Churches | 230,491 |
-| Churches with extracted profile data | 174,637 |
+| Churches | 230,621 |
+| Churches with extracted profile data | 175,080 |
 | Retired identifiers | 3,321 |

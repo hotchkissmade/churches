@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -144,10 +144,20 @@
       },
       "musicStyle": {
         "value": [
-          "hymns"
+          "hymns",
+          "organ",
+          "piano",
+          "choir",
+          "praise_team"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "We have a praise team that helps to lead our service with contemporary music, but we also use some of the traditional hymns of the church accompanied by piano and organ",
+            "path": "/plan-your-visit",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
           {
             "quote": "TGC offers a blend of traditional hymns and contemporary worship songs in our worship service",
             "path": "/ministries-old/music",
@@ -214,7 +224,11 @@
       },
       "buildings": {
         "value": [
-          "library"
+          "sanctuary",
+          "kitchen",
+          "classrooms",
+          "library",
+          "family_life_center"
         ],
         "badge": "published",
         "evidence": [
@@ -223,44 +237,60 @@
             "path": "/",
             "read": "2026-07-19",
             "basis": "stated"
+          },
+          {
+            "quote": "major addi-tions to the sanctuary and Christian education space were added. A second expansion occured in 2002 adding a Family Life Center, full-size commercial kitchen",
+            "path": "/our-background",
+            "read": "2026-07-19",
+            "basis": "stated"
           }
         ]
       }
     },
     "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "0",
+            "max": "3"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "dismissed to supervised nursery care (babies-3 years",
+            "path": "/plan-your-visit",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
       "children": {
         "value": [
           {
-            "name": "Sunday Morning Nursery",
+            "name": "Sunday Morning Clubs",
             "ages": {
-              "min": "0",
-              "max": "4"
+              "min": "toddler",
+              "max": "grade school"
             },
             "meets": [
               {
                 "days": [
                   "sunday"
                 ],
-                "time": "08:50",
-                "frequency": "weekly"
-              }
-            ]
-          },
-          {
-            "name": "Sunday Morning Clubs",
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
                 "time": "09:00",
-                "frequency": "seasonal",
+                "frequency": "weekly",
                 "note": "will not meet in summer months"
               }
             ]
           },
           {
             "name": "Children's Worship",
+            "ages": {
+              "min": "toddler",
+              "max": "grade school"
+            },
             "meets": [
               {
                 "days": [
@@ -270,46 +300,18 @@
                 "frequency": "weekly"
               }
             ]
-          },
-          {
-            "name": "Wednesday Clubs",
-            "ages": {
-              "min": "Kindergarten",
-              "max": "5th grade"
-            },
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "frequency": "seasonal",
-                "note": "held twice a year beginning in September and in February lasting 10 weeks each"
-              }
-            ]
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Sunday Morning Nursery\n\nAvailable from 8:50am-11:40am\n\nInfants and toddlers (0-4 years",
+            "quote": "Sunday Clubs is a small group experience where children can build friendships",
             "path": "/children",
             "read": "2026-07-19",
             "basis": "stated"
           },
           {
-            "quote": "Sunday Morning Clubs\n\nSunday Mornings (will not meet in summer months)\n\n9:00am-10:00am",
-            "path": "/children",
-            "read": "2026-07-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "Children's Worship\n\nSunday Mornings \n\n10:15am-11:30am (during service",
-            "path": "/children",
-            "read": "2026-07-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "Wednesday Clubs … Children in grades Kindergarten through 5th are encouraged to attend",
+            "quote": "Children are welcomed to  participate in sanctuary worship until the children’s message time",
             "path": "/children",
             "read": "2026-07-19",
             "basis": "stated"
@@ -357,37 +359,6 @@
           {
             "quote": "Wednesday Bible Study is the time for our high school students grades 9-12 to come together",
             "path": "/youth",
-            "read": "2026-07-19",
-            "basis": "stated"
-          }
-        ]
-      },
-      "vbsCamps": {
-        "value": [
-          {
-            "name": "Vacation Bible School: Tropical Trek",
-            "ages": {
-              "min": "4",
-              "max": "5th grade"
-            },
-            "meets": [
-              {
-                "days": [
-                  "tuesday",
-                  "wednesday",
-                  "thursday"
-                ],
-                "time": "17:30",
-                "frequency": "seasonal"
-              }
-            ]
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Vacation Bible School … Tropical Trek … Tuesday, June 16- Thursday June 18, 2026   |    5:30-8:00 PM … Each evening the children (4 years old-5th grade",
-            "path": "/children",
             "read": "2026-07-19",
             "basis": "stated"
           }
@@ -525,19 +496,6 @@
             "kind": "bible_study"
           },
           {
-            "name": "Oasis Women's Group",
-            "meets": [
-              {
-                "days": [
-                  "thursday"
-                ],
-                "time": "18:30",
-                "frequency": "monthly"
-              }
-            ],
-            "kind": "womens"
-          },
-          {
             "name": "Friday Men's Bible Study",
             "meets": [
               {
@@ -546,19 +504,6 @@
                 ],
                 "time": "06:30",
                 "frequency": "seasonal"
-              }
-            ],
-            "kind": "mens"
-          },
-          {
-            "name": "Friday Men's Group",
-            "meets": [
-              {
-                "days": [
-                  "friday"
-                ],
-                "time": "06:45",
-                "frequency": "weekly"
               }
             ],
             "kind": "mens"
@@ -577,6 +522,19 @@
             "kind": "womens"
           },
           {
+            "name": "Prayer Shawl Ministry",
+            "meets": [
+              {
+                "days": [
+                  "friday"
+                ],
+                "time": "10:30",
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "affinity"
+          },
+          {
             "name": "Moms/Grandmoms in Prayer",
             "meets": [
               {
@@ -588,17 +546,25 @@
               }
             ],
             "kind": "prayer"
-          },
-          {
-            "name": "Small Groups",
-            "kind": "life_group"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "participants will gather in small groups, engage in daily devotionals, and practice prayer, Scripture, fasting, worship, service, and rest",
+            "quote": "Abide is a six-week Lenten journey into spiritual disciplines … participants will gather in small groups",
             "path": "/sunday-classes",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "JOIN A SMALL GROUP",
+            "path": "/get-connected",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "small groups",
+            "path": "/intentional-communities",
             "read": "2026-07-19",
             "basis": "stated"
           },
@@ -627,7 +593,7 @@
             "basis": "stated"
           },
           {
-            "quote": "We meet Tuesday evenings (year-round) from 7:00-8:15 via zoom.  We generally do a study from Right Now media and the group is all women",
+            "quote": "We meet Tuesday evenings (year-round) from 7:00-8:15 via zoom … the group is all women",
             "path": "/small-groups",
             "read": "2026-07-19",
             "basis": "stated"
@@ -645,19 +611,7 @@
             "basis": "stated"
           },
           {
-            "quote": "We meet in the Fellowship Hall on the first\nThursday of the month at 6:30 PM",
-            "path": "/small-groups",
-            "read": "2026-07-19",
-            "basis": "stated"
-          },
-          {
             "quote": "Twice a year, our men gather together for a six-week study. We meet at 6:30AM",
-            "path": "/small-groups",
-            "read": "2026-07-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "We meet Fridays at 6:45 AM at Chick-fil-A by Southpoint Mall. This is a men’s group",
             "path": "/small-groups",
             "read": "2026-07-19",
             "basis": "stated"
@@ -669,14 +623,14 @@
             "basis": "stated"
           },
           {
-            "quote": "We meet Fridays from 11:15 AM - 12:30 PM in the Fellowship Hall to pray for our children",
+            "quote": "meets the third Friday at 10:30 AM in the Fellowship Hall",
             "path": "/small-groups",
             "read": "2026-07-19",
             "basis": "stated"
           },
           {
-            "quote": "small groups",
-            "path": "/intentional-communities",
+            "quote": "We meet Fridays from 11:15 AM - 12:30 PM in the Fellowship Hall to pray for our children",
+            "path": "/small-groups",
             "read": "2026-07-19",
             "basis": "stated"
           }
@@ -699,6 +653,10 @@
           },
           {
             "name": "Friday Men's Bible Study",
+            "kind": "bible_study"
+          },
+          {
+            "name": "Oasis Women's Group",
             "kind": "bible_study"
           },
           {
@@ -729,6 +687,12 @@
             "basis": "stated"
           },
           {
+            "quote": "Women’s Oasis gathers monthly for fellowship, teaching, discussion and prayer",
+            "path": "/small-groups",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
             "quote": "Sunday Classes",
             "path": "/intentional-communities",
             "read": "2026-07-19",
@@ -748,35 +712,38 @@
           }
         ]
       },
-      "men": {
+      "women": {
         "value": [
           {
-            "name": "Men's Ministry",
-            "meets": [
-              {
-                "days": [
-                  "friday"
-                ],
-                "time": "06:30",
-                "frequency": "weekly"
-              }
-            ]
-          },
-          {
-            "name": "Men"
+            "name": "Women's Ensemble",
+            "meets": []
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Men's Weekly Bible Study … beginning Friday, April 17 through May 22, 2026 at 6:30am",
-            "path": "/men-and-women",
+            "quote": "Men’s, Women’s and Youth Ensembles sing during worship on special occasions",
+            "path": "/seniors",
             "read": "2026-07-19",
             "basis": "stated"
-          },
+          }
+        ]
+      },
+      "youngAdults": {
+        "value": [
           {
-            "quote": "Men & Women",
-            "path": "/intentional-communities",
+            "name": "Young Adult Ministry",
+            "ages": {
+              "min": "college",
+              "max": "young adults"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "contributing to the leadership of our Young Adult Ministry",
+            "path": "/our-team",
             "read": "2026-07-19",
             "basis": "stated"
           }
@@ -784,18 +751,6 @@
       },
       "seniors": {
         "value": [
-          {
-            "name": "Senior Adults in the Lord (SALT)",
-            "meets": [
-              {
-                "days": [
-                  "monday"
-                ],
-                "time": "18:00",
-                "frequency": "monthly"
-              }
-            ]
-          },
           {
             "name": "Bridge Group",
             "meets": [
@@ -808,35 +763,17 @@
             ]
           },
           {
-            "name": "Senior Adult Ministry"
-          },
-          {
             "name": "Senior Adults",
             "ages": {
               "min": "senior",
               "max": "senior"
             }
-          },
-          {
-            "name": "Seniors"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Senior Adults in the Lord (SALT)\n\n3rd Monday of each Month\n\n6:00pm-7:00pm",
-            "path": "/seniors",
-            "read": "2026-07-19",
-            "basis": "stated"
-          },
-          {
             "quote": "Our bridge group meets every 2nd and 4th Tuesday of the month",
-            "path": "/seniors",
-            "read": "2026-07-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "Triangle Grace's Senior Adult Ministry is full of active and vibrant seniors",
             "path": "/seniors",
             "read": "2026-07-19",
             "basis": "stated"
@@ -846,12 +783,6 @@
             "path": "/our-team",
             "read": "2026-07-19",
             "basis": "stated"
-          },
-          {
-            "quote": "Seniors",
-            "path": "/intentional-communities",
-            "read": "2026-07-19",
-            "basis": "stated"
           }
         ]
       },
@@ -859,6 +790,14 @@
         "value": [
           {
             "name": "DC4K",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
             "kind": "divorcecare"
           },
           {
@@ -873,13 +812,13 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "DC4K is a special group designed  to help children with the separation or divorce of their parents",
+            "quote": "At our weekly DC4K groups, kids make friends with other kids who understand how they feel",
             "path": "/find-support-at-tgc",
             "read": "2026-07-19",
             "basis": "stated"
           },
           {
-            "quote": "DivorceCare is a special support group where you can find help as you recover from the hurt of separation or divorce. Contact [name]",
+            "quote": "DivorceCare is a special support group where you can find help as you recover from the hurt of separation or divorce",
             "path": "/find-support-at-tgc",
             "read": "2026-07-19",
             "basis": "stated"
@@ -920,50 +859,6 @@
       "musicArts": {
         "value": [
           {
-            "name": "Christmas Cantatas",
-            "meets": [
-              {
-                "days": [
-                  "wednesday",
-                  "saturday"
-                ],
-                "frequency": "seasonal"
-              }
-            ],
-            "kind": "choir"
-          },
-          {
-            "name": "Praise and worship team",
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "time": "18:00",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "band"
-          },
-          {
-            "name": "Choir",
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "time": "19:00",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "choir"
-          },
-          {
-            "name": "Chamber ensemble",
-            "kind": "orchestra"
-          },
-          {
-            "name": "Men’s, Women’s and Youth Ensembles",
             "kind": "choir"
           },
           {
@@ -978,25 +873,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Christmas Cantatas are open to people who are unable to make a weekly commitment to the choir",
-            "path": "/ministries-old/music",
-            "read": "2026-07-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "The praise and worship team rehearses every Wednesday night from 6:00-7:00 pm",
-            "path": "/ministries-old/music",
-            "read": "2026-07-19",
-            "basis": "stated"
-          },
-          {
             "quote": "Want to join the choir? The Choir rehearses Wednesdays from 7:00- 8:00 pm",
-            "path": "/ministries-old/music",
-            "read": "2026-07-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "The cantatas feature about 40 singers, with accompaniment by the chamber ensemble",
             "path": "/ministries-old/music",
             "read": "2026-07-19",
             "basis": "stated"
@@ -1018,6 +895,12 @@
             "path": "/intentional-communities",
             "read": "2026-07-19",
             "basis": "stated"
+          },
+          {
+            "quote": "The praise and worship team rehearses every Wednesday night from 6:00-7:00 pm",
+            "path": "/ministries-old/music",
+            "read": "2026-07-19",
+            "basis": "stated"
           }
         ]
       },
@@ -1028,24 +911,11 @@
           "youth",
           "music",
           "tech",
-          "outreach",
           "care",
           "facilities"
         ],
         "badge": "published",
         "evidence": [
-          {
-            "quote": "facilities team, those who garden together, our hospitality team, and praise band",
-            "path": "/intentional-communities",
-            "read": "2026-07-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "Local Outreach … Global Outreach",
-            "path": "/intentional-communities",
-            "read": "2026-07-19",
-            "basis": "stated"
-          },
           {
             "quote": "AV Team",
             "path": "/serve-at-tgc",
@@ -1138,10 +1008,6 @@
       "outreach": {
         "value": [
           {
-            "kind": "community_events",
-            "partner": "International Students, Inc. (ISI)"
-          },
-          {
             "kind": "food",
             "partner": "Emanuel Food Pantry"
           },
@@ -1188,12 +1054,6 @@
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "Triangle Grace Church is partnering with  International Students, Inc. (ISI) to host Duke International students for dinners in our home this fall",
-            "path": "/global-outreach",
-            "read": "2026-07-19",
-            "basis": "stated"
-          },
           {
             "quote": "Triangle Grace provides significant food, financial, and volunteer resources for Emanuel Food Pantry",
             "path": "/local-outreach",
@@ -1243,7 +1103,7 @@
             "basis": "stated"
           },
           {
-            "quote": "World Relief Durham mobilizes and equips churches and communities in the Triangle to create change that lasts. They believe that refugees and other immigrants are vital",
+            "quote": "Triangle Grace Church is partnering with  International Students, Inc. (ISI) to host Duke International students for dinners in our home this fall",
             "path": "/global-outreach",
             "read": "2026-07-19",
             "basis": "stated"
@@ -1294,11 +1154,11 @@
           },
           {
             "kind": "partner_organization",
-            "name": "Family Health Ministries"
+            "name": "Church World Service"
           },
           {
-            "kind": "short_term_trip",
-            "name": "Global Mission Trips"
+            "kind": "partner_organization",
+            "name": "Family Health Ministries"
           },
           {
             "kind": "partner_organization",
@@ -1307,10 +1167,6 @@
           {
             "kind": "partner_organization",
             "name": "Hope International"
-          },
-          {
-            "kind": "partner_organization",
-            "name": "McGilvary College of Divinity"
           },
           {
             "kind": "partner_organization",
@@ -1323,6 +1179,10 @@
           {
             "kind": "partner_organization",
             "name": "Staff of Hope"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "World Relief Durham"
           },
           {
             "kind": "partner_organization",
@@ -1342,13 +1202,13 @@
             "basis": "stated"
           },
           {
-            "quote": "We provide financial and prayer support to FHM",
-            "path": "/global-outreach",
+            "quote": "CROP Hunger Walks … created to support the global mission of Church World Service",
+            "path": "/local-outreach",
             "read": "2026-07-19",
             "basis": "stated"
           },
           {
-            "quote": "Triangle Grace is committed to sending teams from the church into global contexts to serve with partner ministries",
+            "quote": "We provide financial and prayer support to FHM",
             "path": "/global-outreach",
             "read": "2026-07-19",
             "basis": "stated"
@@ -1361,12 +1221,6 @@
           },
           {
             "quote": "We provide financial and prayer support to Hope International",
-            "path": "/global-outreach",
-            "read": "2026-07-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "Triangle Grace financially and prayerfully supports the work of Ellen and Andy Collins who partner with the work of MCD",
             "path": "/global-outreach",
             "read": "2026-07-19",
             "basis": "stated"
@@ -1385,6 +1239,12 @@
           },
           {
             "quote": "We provide financial and prayer support for Staff of Hope",
+            "path": "/global-outreach",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "We prayerfully support the work of Garry Crites, as their Church & Community Engagement Manager",
             "path": "/global-outreach",
             "read": "2026-07-19",
             "basis": "stated"
@@ -1421,43 +1281,12 @@
       }
     },
     "beliefs": {
-      "tradition": {
-        "value": "Presbyterian",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "We are “presbyterian” in our organization",
-            "path": "/our-background/our-beliefs",
-            "read": "2026-07-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "The Session is the governing body of the local congregation in the Presbyterian Church",
-            "path": "/our-team",
-            "read": "2026-07-19",
-            "basis": "stated"
-          }
-        ]
-      },
       "theologicalTradition": {
         "value": [
-          "evangelical",
           "reformed"
         ],
         "badge": "published",
         "evidence": [
-          {
-            "quote": "Triangle Grace Church is an “evangelical” church",
-            "path": "/our-background/our-beliefs",
-            "read": "2026-07-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "we identify most with the “Reformed” theological tradition",
-            "path": "/our-background/our-beliefs",
-            "read": "2026-07-19",
-            "basis": "stated"
-          },
           {
             "quote": "The strength of our faith is how we live out our Reformed beliefs in a relentlessly contextual way.",
             "path": "https://eco-pres.org/about-eco/",
@@ -1487,18 +1316,6 @@
         "evidence": [
           {
             "quote": "we are convinced is an inspired gift of God to us",
-            "path": "/our-background/our-beliefs",
-            "read": "2026-07-19",
-            "basis": "stated"
-          }
-        ]
-      },
-      "salvation": {
-        "value": "grace_through_faith",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Faith in Jesus Christ and what he has done for us has become the way in which reconciliation happens",
             "path": "/our-background/our-beliefs",
             "read": "2026-07-19",
             "basis": "stated"
@@ -1545,21 +1362,12 @@
         "value": [
           {
             "role": "associate_pastor"
-          },
-          {
-            "role": "other"
           }
         ],
         "badge": "published",
         "evidence": [
           {
             "quote": "[name] … Associate Pastor for Youth and their Families",
-            "path": "/our-team",
-            "read": "2026-07-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name] … Seminary Intern",
             "path": "/our-team",
             "read": "2026-07-19",
             "basis": "stated"
@@ -1593,43 +1401,43 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "[name] … Director of Children's Ministries",
+            "quote": "[name] serves as Director of Children's Ministries",
             "path": "/our-team",
             "read": "2026-07-19",
             "basis": "stated"
           },
           {
-            "quote": "[name] … Director of Music Ministries",
+            "quote": "[name]\n\nDirector of Music Ministries",
             "path": "/our-team",
             "read": "2026-07-19",
             "basis": "stated"
           },
           {
-            "quote": "[name] … Assitant Music Director",
+            "quote": "[name]\n\nAssitant Music Director",
             "path": "/our-team",
             "read": "2026-07-19",
             "basis": "stated"
           },
           {
-            "quote": "[name] … Financial Controller",
+            "quote": "[name]\n\nFinancial Controller",
             "path": "/our-team",
             "read": "2026-07-19",
             "basis": "stated"
           },
           {
-            "quote": "[name] … Director of Administration & Communications",
+            "quote": "[name]\n\nDirector of Administration & Communications",
             "path": "/our-team",
             "read": "2026-07-19",
             "basis": "stated"
           },
           {
-            "quote": "[name] … Director of Facilities",
+            "quote": "[name]\n\nDirector of Facilities",
             "path": "/our-team",
             "read": "2026-07-19",
             "basis": "stated"
           },
           {
-            "quote": "[name] … Director Triangle Grace Preschool",
+            "quote": "[name]\n\nDirector Triangle Grace Preschool",
             "path": "/our-team",
             "read": "2026-07-19",
             "basis": "stated"
@@ -1653,6 +1461,7 @@
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open",
+          "femaleClergyListed": true,
           "femaleLeadersListed": true
         },
         "badge": "alpha",
@@ -1676,11 +1485,17 @@
             "path": "/",
             "read": "2026-07-19",
             "basis": "stated"
+          },
+          {
+            "quote": "Kris is excited to be leading Triangle Grace",
+            "path": "/our-team",
+            "read": "2026-07-19",
+            "basis": "stated"
           }
         ]
       },
       "mission": {
-        "value": "to develop a culture of missional impact within our church family",
+        "value": "develop a culture of missional impact within our church family",
         "badge": "alpha",
         "evidence": [
           {
@@ -1703,41 +1518,12 @@
           }
         ]
       },
-      "history": {
-        "value": "Pastor Ray Cobb served for 34 years before retiring in 2022, at which time Kris Perkins transitioned to senior pastor.",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Kris transitioned into senior pastor as Pastor Ray Cobb retired after 34 years at TGC",
-            "path": "/our-team",
-            "read": "2026-07-19",
-            "basis": "stated"
-          }
-        ]
-      },
       "foundedYear": {
         "value": 1967,
         "badge": "published",
         "evidence": [
           {
             "quote": "Our church was first established in Southwest Durham by 31 charter members in 1967",
-            "path": "/our-background",
-            "read": "2026-07-19",
-            "basis": "stated"
-          }
-        ]
-      },
-      "affiliations": {
-        "value": [
-          {
-            "kind": "network",
-            "name": "ECO"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "the church transitioned denominations from the PCUSA into ECO, a Covenant Order of Evangelical Presbyterians",
             "path": "/our-background",
             "read": "2026-07-19",
             "basis": "stated"

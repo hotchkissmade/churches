@@ -24,11 +24,105 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Worship Service each Sunday at 8:30 am",
+            "path": "/",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Bible Study each Tuesday at 7:00 pm",
+            "path": "/",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. John’s Lutheran Church",
+            "path": "/",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "The name “Lutheran” stems from Rev. Dr. Martin Luther",
+            "path": "/what-we-believe",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. John’s Lutheran Church",
+            "path": "/our-pastor",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "understanding of Lutheran doctrine will serve as the basis for comparing the Lutheran position with that of other church denominations",
+            "path": "/what-we-believe",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. John’s Lutheran Church",
+            "path": "/our-pastor",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -40,8 +134,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "there is one true God, the Holy Trinity: The Father, the Son, and the Holy Ghost, three distinct persons but of one and the same divine being",
+            "path": "/what-we-believe",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -50,15 +150,34 @@
           }
         ]
       },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "we believe in salvation by grace through faith in the work of Jesus Christ as a gift of God",
+            "path": "/what-we-believe",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "apostles_creed",
           "nicene_creed",
           "athanasian_creed",
-          "book_of_concord"
+          "book_of_concord",
+          "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "The three ecumenical creeds (the Apostles’ Creed, the Nicene Creed, the Athanasian Creed), the Augsburg Confession of 1530 … and the Formula of Concord (1580). These are bound together in the Book of Concord",
+            "path": "/what-we-believe",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -93,9 +212,24 @@
           }
         ]
       },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "the sacraments of Baptism and Holy Communion",
+            "path": "/what-we-believe",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -107,17 +241,77 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Robert E. Moeller, Jr.",
+          "title": "Pastor",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "My name is Robert E. Moeller, Jr … Almost all the people I have served as Christ’s undershepherd call me Pastor Moeller, or Pastor for short",
+            "path": "/our-pastor",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. John's Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. John’s Lutheran Church – Britton, SD",
+            "path": "/",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "St. John's Lutheran Church exists to receive God’s gifts in Word and Sacrament, so that enlivened by the Holy Spirit, we may give praise to God, love and serve our neighbor, and spread the Good News of Christ Crucified in our community and the world.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "St. John’s Lutheran Church exists to receive God’s gifts in Word and Sacrament, so that enlivened by the Holy Spirit, we may give praise to God, love and serve our neighbor, and spread the Good News of Christ Crucified in our community and the world",
+            "path": "/",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "website"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "To listen or read this serrmon",
+            "path": "/",
+            "read": "2026-07-05",
+            "basis": "stated"
           }
         ]
       }

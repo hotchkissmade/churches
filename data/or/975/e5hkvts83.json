@@ -27,11 +27,200 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "name": "Traditional Service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "name": "Contemporary Service",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "When: Sunday\n\nTime: 9:00 AM",
+            "path": "/service_times.html",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "When: Sunday\n\nTime: 10:30 AM",
+            "path": "/service_times.html",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "When: Sunday\n\nTime: During the 10:30 AM service",
+            "path": "/service_times.html",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional",
+          "contemporary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "First service worship is a traditional service",
+            "path": "/service_times.html",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Second service is our contemporary service",
+            "path": "/service_times.html",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We enjoy singing hymns from our hymnals",
+            "path": "/service_times.html",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "women": {
+        "value": [
+          {
+            "name": "Women's Ministry",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "10:00",
+                "frequency": "seasonal",
+                "note": "Runs from September to May"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Women's Bible Study\n\nWhen: Every Wednesday (Sept - May)\n\nTime: 10:00 AM - 11:00 AM",
+            "path": "/adults.html",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "We have several different activities throughout the year (Movie Day, Shopping, Lunch",
+            "path": "/adults.html",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men's Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "10:00",
+                "frequency": "seasonal",
+                "note": "Runs from September to May"
+              }
+            ]
+          },
+          {
+            "name": "Men's Breakfast",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "time": "07:30",
+                "frequency": "monthly",
+                "note": "Held on the 2nd Saturday of the month"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "men's Bible Study\n\nWhen: Every Wednesday (Sept - May)\n\nTime: 10:00 AM - 11:00 AM",
+            "path": "/adults.html",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Men's Breakfast!!!\n\nWhen: 2nd Saturday of the month\n\nTime: 7:30 AM",
+            "path": "/adults.html",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "dinner",
+            "name": "Wednesday Dinner"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Wednesday Dinner\n\nWhen: Every Wednesday (Sept - May)\n\nTime: 5:30 PM",
+            "path": "/adults.html",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in the inspired authority of the Bible, the Trinity, the deity and resurrection of Jesus Christ, and the indwelling of the Holy Spirit. They teach that salvation is a free gift of grace received through faith in Jesus Christ, and they emphasize the Great Commission and Great Commandment.",
+          "path": "/beliefs.html"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "As a body of New Testament believers, we affirm our belief in the inspired authority of the scriptures; in the virgin birth and essential deity of our Lord; in His atoning death and bodily resurrection",
+            "path": "/beliefs.html",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "As the divinely-inspired word of God, the Bible for us reveals our faith and its mandated practice.",
@@ -43,7 +232,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the most authoritative guide to knowing and serving the triune God: Father, Son and Holy Spirit",
@@ -52,9 +241,37 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "traditional"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We believe the Bible teaches that marriage is between one man and one woman",
+            "path": "/beliefs.html",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "sacraments": {
+      "baptismMode": {
+        "value": [
+          "immersion"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Biblical model of baptism is immersion",
+            "path": "/beliefs.html",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
       "baptismSubjects": {
         "value": "believers_only",
         "badge": "beta",
@@ -66,9 +283,143 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Along with baptism, the Lord’s Supper (communion) is an ordinance Christ gave to His church",
+            "path": "/beliefs.html",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Frank Matz",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Frank Matz\n\nLead Pastor",
+            "path": "/church_staff.html",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "associate_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nAssociate Pastor",
+            "path": "/church_staff.html",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "elder"
+          },
+          {
+            "role": "elder"
+          },
+          {
+            "role": "elder"
+          },
+          {
+            "role": "elder"
+          },
+          {
+            "role": "elder"
+          },
+          {
+            "role": "elder"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "business_finance"
+          },
+          {
+            "role": "facilities"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nElder",
+            "path": "/church_staff.html",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nElder",
+            "path": "/church_staff.html",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nElder",
+            "path": "/church_staff.html",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nElder",
+            "path": "/church_staff.html",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nElder",
+            "path": "/church_staff.html",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nElder",
+            "path": "/church_staff.html",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nSecretary",
+            "path": "/church_staff.html",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nTreasurer",
+            "path": "/church_staff.html",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nCustodian",
+            "path": "/church_staff.html",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "congregational"
@@ -80,6 +431,20 @@
             "path": "https://www.abc-usa.org/what-we-believe-local-churches",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Cheryl Gilmore",
+            "path": "/church_staff.html",
+            "read": "2026-08-14",
+            "basis": "stated"
           }
         ]
       }

@@ -31,12 +31,203 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "17:00",
+            "kind": "youth",
+            "name": "Sunday Night Live",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "SUNDAYS  |  10 AM",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "SUNDAY\n\n\nSERVICES\n\n10:00 AM\n\n5:00 PM",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "SUNDAY NIGHT LIVE \n\nGRADES 6 - 12",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "132 BECKETT LN",
+            "city": "COLUMBIA",
+            "state": "SC",
+            "zip": "29223",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "132 BECKETT LN\nCOLUMBIA, SC 29223",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday"
+            ],
+            "time": "08:30",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "CHURCH HOURS\nMON - THURS  |  8:30 - 5:00",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "During the worship service our Nursery & Preschool areas are open and ready to care for your little ones",
+            "path": "/childrensministry",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Children's Ministry",
+            "ages": {
+              "min": "kindergarten",
+              "max": "5th grade"
+            }
+          },
+          {
+            "name": "Truth Trackers",
+            "ages": {
+              "min": "1st grade",
+              "max": "5th grade"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Kids in kindergarten - 5th grade have a chance to sing & pray with their parents before studying the Bible on their level during the morning message in our Children's Ministry building",
+            "path": "/childrensministry",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "TRUTH TRACKERS\n\nGRADES 1 - 5",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Sunday Night Live",
+            "ages": {
+              "min": "6th grade",
+              "max": "12th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "17:00",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Truth Cafe",
+            "ages": {
+              "min": "middle school",
+              "max": "high school"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "17:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "SUNDAY NIGHT LIVE \n\nGRADES 6 - 12",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Truth Cafe is our weekly large group face-to-face gathering for middle and high schoolers. We meet Sunday nights from 5-6:30pm",
+            "path": "/studentsministry",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "The Bible is God’s inerrant Word to us, infallible as originally given by God",
+            "path": "/ourbeliefs",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
           {
             "quote": "It has God for its author, salvation for its end, and truth, without any mixture of error, for its matter.",
             "path": "https://bfm.sbc.net/bfm2000/",
@@ -47,8 +238,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "revealed to us as the Godhead existent in three co-equal, co-eternal, and co-substantial persons: the Father, the Son, and the Holy Spirit",
+            "path": "/ourbeliefs",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
           {
             "quote": "The eternal triune God reveals Himself to us as Father, Son, and Holy Spirit, with distinct personal attributes, but without division of nature, essence, or being.",
             "path": "https://bfm.sbc.net/bfm2000/",
@@ -61,6 +258,12 @@
         "value": "grace_through_faith",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "This righteousness is credited to the believer by grace through faith",
+            "path": "/ourbeliefs",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
           {
             "quote": "There is no salvation apart from personal faith in Jesus Christ as Lord.",
             "path": "https://bfm.sbc.net/bfm2000/",
@@ -76,6 +279,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "We believe that the term “marriage” has only one meaning: the uniting of one man and one woman in a single, exclusive union",
+            "path": "/ourbeliefs",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
             "quote": "churches which act to affirm, approve, or endorse homosexual behavior would be deemed not to be in cooperation with the Convention.",
             "path": "https://www.sbc.net/about/what-we-do/legal-documentation/constitution/",
             "read": "2026-10-28",
@@ -89,7 +298,7 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christian baptism is the immersion of a believer in water in the name of the Father, the Son, and the Holy Spirit.",
@@ -123,24 +332,9 @@
           }
         ]
       },
-      "ritesOffered": {
-        "value": [
-          "baptism",
-          "communion"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Being a church ordinance, it is prerequisite to the privileges of church membership and to the Lord’s Supper. The Lord’s Supper is a symbolic act of obedience whereby members of the church",
-            "path": "https://bfm.sbc.net/bfm2000/",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Being a church ordinance, it is prerequisite to the privileges of church membership and to the Lord’s Supper.",
@@ -152,6 +346,62 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Freddy Johnson",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Lead Pastor\n\n\nFreddy Johnson",
+            "path": "/staff-page",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "associate_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nAdult Discipleship Pastor",
+            "path": "/staff-page",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "children"
+          },
+          {
+            "role": "worship_music"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nChildren's Ministry Director",
+            "path": "/staff-page",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nWorship Leader",
+            "path": "/staff-page",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "congregational"
@@ -163,6 +413,20 @@
             "path": "https://bfm.sbc.net/bfm2000/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "NORTH POINT COMMUNITY CHURCH EXISTS TO MAKE FULLY DEVOTED FOLLOWERS OF CHRIST, NOT JUST BELIEVERS",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "NORTH POINT COMMUNITY CHURCH EXISTS TO MAKE FULLY DEVOTED FOLLOWERS OF CHRIST, NOT JUST BELIEVERS",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
           }
         ]
       }

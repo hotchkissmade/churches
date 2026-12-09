@@ -27,11 +27,170 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "monday",
+            "time": "08:00",
+            "kind": "mass",
+            "language": "en",
+            "campus": "chapel",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "12:00",
+            "kind": "mass",
+            "language": "en",
+            "campus": "chapel",
+            "seasonal": false
+          },
+          {
+            "day": "friday",
+            "time": "08:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday: 10:30 AM English English EN",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Monday: 8:00 AM English English EN Chapel",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Thursday: 12:00 PM English English EN Chapel",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Friday: 8:00 AM English English EN Main sanctuary during Lent",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "languages": {
+        "value": [
+          "en"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "English English EN",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "chapel"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Chapel",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Main sanctuary",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "care": {
+        "value": [
+          {
+            "name": "Ministry to the Sick"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Ministry to the Sick",
+            "path": "/staff",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "name": "Choir",
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Choir",
+            "path": "/staff",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Catholic",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Saint Joseph Catholic Church",
+            "path": "/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "catholic"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Saint Joseph Catholic Church",
+            "path": "/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +202,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +226,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +269,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -166,7 +325,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,7 +337,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
@@ -187,9 +346,143 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "saturday"
+            ],
+            "frequency": "by_appointment"
+          },
+          {
+            "days": [
+              "saturday"
+            ],
+            "time": "16:30",
+            "frequency": "weekly",
+            "note": "Ends at 5:00 PM"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Or by Appointment, contact Fr. Kingsley @ [phone]",
+            "path": "/mass-confession-times",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday 4:30-5:00 p.m",
+            "path": "/mass-confession-times",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Rev. Fr. Kingsley George-Obilonu",
+          "role": "priest"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Fr. Kingsley George-Obilonu\n      Pastor",
+            "path": "/staff",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "deacon"
+          },
+          {
+            "role": "deacon"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n      Deacon",
+            "path": "/staff",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n      Deacon",
+            "path": "/staff",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "children"
+          },
+          {
+            "role": "organist_pianist"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Mrs. [name]\n      CCD Director",
+            "path": "/staff",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mrs. [name]\n      Organist/Choir Director",
+            "path": "/staff",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mr. [name]\n      Secretary",
+            "path": "/staff",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mrs. [name]\n      Eucharistic Minister",
+            "path": "/staff",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n      Coordinator",
+            "path": "/staff",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mr. [name]\n      Parish Council Chairman",
+            "path": "/staff",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "hierarchical"
@@ -206,15 +499,109 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "male_only_clergy"
+          "stance": "male_only_clergy",
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          },
+          {
+            "quote": "Mrs. Sharon Klippel\n      CCD Director",
+            "path": "/staff",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Saint Joseph Catholic Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Saint Joseph Catholic Church is one of the oldest Catholic church buildings in the State of Oklahoma",
+            "path": "/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "The church bears witness to the blending of the old and the new in the lives and faith of the community it serves.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The church today bears witness to the old and the new which are blended into lives and the faith that it continues to serve",
+            "path": "/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Saint Joseph Catholic Church is one of the oldest Catholic church buildings in Oklahoma, serving descendants of European immigrants. The current structure was completed in 1903, with renovations in 1965 and 1978.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Saint Joseph Catholic Church is one of the oldest Catholic church buildings in the State of Oklahoma … The present church structure completed in 1903, underwent renovation in 1965 … and underwent further renovation in 1978",
+            "path": "/about-us",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1885,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Established in 1885",
+            "path": "/history",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "diocese",
+            "name": "Diocese of Tulsa"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "St. Joseph’s is the oldest church in the Diocese of Tulsa",
+            "path": "/history",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "other",
+          "methods": [
+            "online"
+          ],
+          "path": "Click Here to donate today."
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Click Here to donate today",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
           }
         ]
       }

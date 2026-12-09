@@ -31,11 +31,126 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:15",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:15",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:15",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "All Remaining Sundays:\n\n\n\nWorship at 8:15 AM",
+            "path": "/worship",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "First Sunday's:\n\n\n\nWorship at 9:15 AM",
+            "path": "/worship",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship at 10:15 AM",
+            "path": "/worship",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "7:00 PM Traditional Service",
+            "path": "/worship-times",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "A traditional service of approximately one hour",
+            "path": "/worship",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 30,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "a 30-minute worship service",
+            "path": "/worship",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Click HERE for our link for Sunday Worship Online or visit our YouTube page HERE",
+            "path": "/worship-times",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Online worship via YouTube is also available weekly",
+            "path": "/worship",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Methodist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Mayo United Methodist Church",
+            "path": "/",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -47,7 +162,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
@@ -112,7 +227,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
@@ -121,20 +236,139 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "communionFrequency": {
+        "value": "monthly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We join together on the First Sunday of each month \n\nto share Holy Communion",
+            "path": "/worship",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
-      "womenInLeadership": {
+      "leadPastor": {
         "value": {
-          "stance": "all_offices_open"
+          "name": "Amanda",
+          "title": "Pastor",
+          "role": "lead_pastor"
         },
         "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Amanda",
+            "path": "/about-us",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "stance": "all_offices_open",
+          "femaleLeadPastor": true,
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Mayo United Methodist Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Mayo United Methodist Church",
+            "path": "/",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Mission of Mayo United Methodist Church",
+            "path": "/about-us",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "to be a family of believers, living and sharing Christ’s love and our vision to become a community of disciple-makers reaching and encouraging the next generation of believers.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "It is our mission to be a family of believers, living and sharing Christ’s love and our vision to become a community of disciple-makers",
+            "path": "/",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "All Children of God Are Welcome Here!",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "All Children of God Are Welcome Here",
+            "path": "/",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "prayer",
+          "presence",
+          "gifts",
+          "service",
+          "witness",
+          "living and sharing Christ’s love"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We seek to build the life of the church and our own personal discipleship around prayer, presence, gifts, service, and witness",
+            "path": "/",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Mission of Mayo United Methodist Church is to be a family of believers, living and sharing Christ’s love",
+            "path": "/about-us",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "paypal",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Electronic Transfer - Venmo, PayPal, or Scan Zelle (using [email]",
+            "path": "/donate",
+            "read": "2026-07-17",
+            "basis": "stated"
           }
         ]
       }

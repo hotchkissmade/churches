@@ -27,10 +27,17 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
+          {
+            "day": "sunday",
+            "time": "13:30",
+            "kind": "main_worship",
+            "language": "es",
+            "seasonal": false
+          },
           {
             "day": "wednesday",
             "time": "18:30",
@@ -48,6 +55,12 @@
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Tercer Servicio • 1:30 PM",
+            "path": "/church-information",
+            "read": "2026-03-19",
+            "basis": "stated"
+          },
           {
             "quote": "Wednesday • 6:30 PM",
             "path": "/",
@@ -136,22 +149,6 @@
           }
         ]
       },
-      "firstVisit": {
-        "value": {
-          "steps": [
-            "kids check-in"
-          ]
-        },
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "If you have kids, you can also complete your Family Registration ahead of time to make check-in quick and easy when you visit",
-            "path": "/new",
-            "read": "2026-03-19",
-            "basis": "stated"
-          }
-        ]
-      },
       "dressCode": {
         "value": "casual",
         "badge": "alpha",
@@ -159,6 +156,23 @@
           {
             "quote": "Come as you are! Most people dress casually, so there’s no need to worry — just be yourself",
             "path": "/new",
+            "read": "2026-03-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "YouTube",
+            "path": "/contact-2",
             "read": "2026-03-19",
             "basis": "stated"
           }
@@ -278,6 +292,10 @@
       "smallGroups": {
         "value": [
           {
+            "name": "Life Group",
+            "kind": "life_group"
+          },
+          {
             "name": "Life Groups",
             "kind": "life_group"
           }
@@ -285,14 +303,14 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "join a Life Group, where you can build meaningful connections",
-            "path": "/",
+            "quote": "encourage you to join a Life Group",
+            "path": "/church-information",
             "read": "2026-03-19",
             "basis": "stated"
           },
           {
-            "quote": "encourage you to join a Life Group",
-            "path": "/church-information",
+            "quote": "join a Life Group, where you can build meaningful connections",
+            "path": "/",
             "read": "2026-03-19",
             "basis": "stated"
           }
@@ -325,7 +343,7 @@
       },
       "prayer": {
         "value": {
-          "requestPath": "https://ccbeaumont.org/prayer"
+          "requestPath": "/prayer"
         },
         "badge": "alpha",
         "evidence": [
@@ -397,16 +415,6 @@
             "name": "Cherry Festival outreach"
           },
           {
-            "kind": "food",
-            "name": "MCCA food deliveries",
-            "partner": "MCCA"
-          },
-          {
-            "kind": "other",
-            "name": "men's restoration program",
-            "partner": "Liberty Ranch"
-          },
-          {
             "kind": "service_projects",
             "name": "school supplies for Starlight Elementary teachers"
           },
@@ -430,18 +438,6 @@
           {
             "quote": "the Cherry Festival outreach",
             "path": "/community-outreach",
-            "read": "2026-03-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "MCCA provides regular food deliveries to childcare centers and feeding programs in Baja California",
-            "path": "/missions",
-            "read": "2026-03-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "Liberty Ranch operates a men’s restoration program in Todos Santos, Mexico",
-            "path": "/missions",
             "read": "2026-03-19",
             "basis": "stated"
           },
@@ -473,17 +469,31 @@
           },
           {
             "kind": "partner_organization",
+            "name": "Cross to Light Haiti"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "FFH-Food For The Hungry"
+          },
+          {
+            "kind": "partner_organization",
             "name": "God’s Story Project"
           },
           {
             "kind": "partner_organization",
-            "name": "Liberty Ranch",
-            "place": "Todos Santos, Mexico"
+            "name": "Intensive Care Ministries"
           },
           {
             "kind": "partner_organization",
-            "name": "Mission India",
-            "place": "India"
+            "name": "Liberty Ranch"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "MCCA"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "Mission India"
           }
         ],
         "badge": "beta",
@@ -495,13 +505,37 @@
             "basis": "stated"
           },
           {
+            "quote": "Cross to Light Haiti is a non-denominational ministry operating in Port-au-Prince",
+            "path": "/missions",
+            "read": "2026-03-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "FFH-Food For The Hungry\n\nFood for the Hungry partners with local leaders to fight poverty and hunger around the world",
+            "path": "/missions",
+            "read": "2026-03-19",
+            "basis": "stated"
+          },
+          {
             "quote": "God’s Story Project equips believers to share the Bible through oral storytelling and discipleship tools",
             "path": "/missions",
             "read": "2026-03-19",
             "basis": "stated"
           },
           {
+            "quote": "Intensive Care Ministries equips pastors and leaders around the world to study and teach the Bible",
+            "path": "/missions",
+            "read": "2026-03-19",
+            "basis": "stated"
+          },
+          {
             "quote": "Liberty Ranch operates a men’s restoration program in Todos Santos, Mexico",
+            "path": "/missions",
+            "read": "2026-03-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "MCCA provides regular food deliveries to childcare centers and feeding programs in Baja California",
             "path": "/missions",
             "read": "2026-03-19",
             "basis": "stated"
@@ -518,13 +552,13 @@
     "beliefs": {
       "statementOfFaith": {
         "value": {
-          "summary": "The church focuses on the life-changing truth of the Gospel of Jesus Christ, seeking to establish a relationship with God through Christ-centered worship and Biblical teaching.",
+          "summary": "The church believes in the life-changing truth of the Gospel of Jesus Christ and that people establish a relationship with God through His Son, Jesus.",
           "path": "https://ccbeaumont.org"
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Our passion is for all people to hear the life-changing truth of the Gospel of Jesus Christ. Through Christ-Centered Worship, Biblical Teaching, and Life Groups, people will establish a vibrant and contagious relationship with God through His Son, Jesus",
+            "quote": "Through Christ-Centered Worship, Biblical Teaching, and Life Groups, people will establish a vibrant and contagious relationship with God through His Son, Jesus",
             "path": "/",
             "read": "2026-03-19",
             "basis": "stated"
@@ -614,6 +648,20 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "traditional"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "the solemnizing of a marriage between men or women of the same gender is contrary to the Word of God, and is a sin before God",
+            "path": "/statement-of-faith",
+            "read": "2026-03-19",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "sacraments": {
@@ -651,6 +699,7 @@
       "leadPastor": {
         "value": {
           "name": "Henry Lundy",
+          "title": "Lead Pastor",
           "role": "lead_pastor"
         },
         "badge": "beta",
@@ -666,10 +715,20 @@
       "clergy": {
         "value": [
           {
+            "title": "Associate Pastor",
             "role": "associate_pastor"
           },
           {
+            "title": "Associate Pastor",
             "role": "associate_pastor"
+          },
+          {
+            "title": "Spanish Pastor",
+            "role": "associate_pastor"
+          },
+          {
+            "title": "Executive Pastor",
+            "role": "executive_pastor"
           }
         ],
         "badge": "published",
@@ -685,15 +744,29 @@
             "path": "/staff",
             "read": "2026-03-19",
             "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nSpanish Pastor",
+            "path": "/staff",
+            "read": "2026-03-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nExecutive Pastor",
+            "path": "/staff",
+            "read": "2026-03-19",
+            "basis": "stated"
           }
         ]
       },
       "staff": {
         "value": [
           {
+            "title": "Children's Ministry Director",
             "role": "children"
           },
           {
+            "title": "Secretary",
             "role": "administration"
           }
         ],
@@ -739,12 +812,6 @@
           },
           {
             "quote": "Calvary Chapel Beaumont",
-            "path": "/contact-us",
-            "read": "2026-03-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "Calvary Chapel Beaumont",
             "path": "/contact-2",
             "read": "2026-03-19",
             "basis": "stated"
@@ -758,6 +825,24 @@
           {
             "quote": "Our passion is for all people to hear the life-changing truth of the Gospel of Jesus Christ. Through Christ-Centered Worship, Biblical Teaching, and Life Groups",
             "path": "/",
+            "read": "2026-03-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a place where you can encounter God through Christ-centered worship and the teaching of His Word",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "provide a place where you can encounter God through Christ-centered worship and the teaching of His Word",
+            "path": "/",
+            "read": "2026-03-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "provide a place where you can encounter God through Christ-centered worship and the teaching of His Word",
+            "path": "/church-information",
             "read": "2026-03-19",
             "basis": "stated"
           }
@@ -780,6 +865,45 @@
           {
             "quote": "Through Christ-Centered Worship, Biblical Teaching, and Life Groups people will establish a vibrant and contagious relationship with God through His Son, Jesus",
             "path": "/church-information",
+            "read": "2026-03-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "socialMedia": {
+        "value": [
+          {
+            "platform": "facebook",
+            "url": "https://www.facebook.com/CalvaryChapelBeaumont/"
+          },
+          {
+            "platform": "instagram",
+            "url": "https://www.instagram.com/calvarychapelbeaumont/"
+          },
+          {
+            "platform": "youtube",
+            "url": "https://www.youtube.com/c/CalvaryChapelBeaumont"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Facebook",
+            "path": "/contact-2",
+            "read": "2026-03-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Instagram",
+            "path": "/contact-2",
+            "read": "2026-03-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "YouTube",
+            "path": "/contact-2",
             "read": "2026-03-19",
             "basis": "stated"
           }

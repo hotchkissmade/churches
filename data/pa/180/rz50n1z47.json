@@ -27,11 +27,162 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "main_worship",
+            "name": "Worship with Holy Communion",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "19:00",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": true
+          },
+          {
+            "day": "friday",
+            "time": "19:00",
+            "kind": "other",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "9:30 am\nWorship with Holy Communion",
+            "path": "/",
+            "read": "2026-06-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "Palm Sunday Service  9:30 am",
+            "path": "/calendar.html",
+            "read": "2026-06-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sun- 31 March - Easter Sunday Service- 9:30 am",
+            "path": "/calendar.html",
+            "read": "2026-06-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "Thur - 28 March- Maundy Thursday Service with Holy Communion- 7:00 PM",
+            "path": "/calendar.html",
+            "read": "2026-06-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "Fri - 29 March - Good Friday Service- 7:00 PM",
+            "path": "/calendar.html",
+            "read": "2026-06-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Live Streamed on Facebook site: Concordia Lutheran Church, Northampton, PA",
+            "path": "/",
+            "read": "2026-06-03",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Adult Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:45",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "10:45 am\nAdult Bible Study",
+            "path": "/",
+            "read": "2026-06-03",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Being \"Lutheran,\" our congregations accept and teach Bible-based teachings of Martin Luther",
+            "path": "/what-we-believe.html",
+            "read": "2026-06-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Being \"Lutheran,\" our congregations accept and teach Bible-based teachings of Martin Luther",
+            "path": "/what-we-believe.html",
+            "read": "2026-06-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The congregation believes the entire Bible is God's Word and its teachings apply to life today, gathering around God's Word to learn about Jesus.",
+          "path": "What We Believe"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our congregation believes that the entire Bible is God’s Word to us and that its teachings apply to our lives today",
+            "path": "/",
+            "read": "2026-06-03",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -43,13 +194,31 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "The three persons of the Trinity are coequal and coeternal, one God",
+            "path": "/what-we-believe.html",
+            "read": "2026-06-03",
+            "basis": "stated"
+          },
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The teaching of Luther and the reformers can be summarized in three short phrases: Grace alone, Faith alone, Scripture alone",
+            "path": "/what-we-believe.html",
+            "read": "2026-06-03",
+            "basis": "stated"
           }
         ]
       },
@@ -60,7 +229,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -98,7 +267,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -110,17 +279,119 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Raymond Malec",
+          "title": "Rev.",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Senior Pastor - Rev. Raymond Malec",
+            "path": "/staff.html",
+            "read": "2026-06-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 1984,
+          "education": [
+            "BA - Concordia University (Ann Arbor, MI)",
+            "MDiv - Concordia Lutheran Seminary (St. Louis, MO)"
+          ],
+          "summary": "Pastor Malec has served Concordia's Senior Pastor for 40 years."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Malec has served as Concordia's Senior Pastor for 40 years",
+            "path": "/staff.html",
+            "read": "2026-06-03",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Concordia Lutheran Church Northampton",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Concordia Lutheran Church Northampton",
+            "path": "/",
+            "read": "2026-06-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "Concordia Lutheran Church Northampton",
+            "path": "/staff.html",
+            "read": "2026-06-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "Concordia Lutheran Church Northampton",
+            "path": "/directions.html",
+            "read": "2026-06-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Nurturing faith by sharing the love of Christ with all people.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Nurturing faith by sharing the love of Christ with all people",
+            "path": "/",
+            "read": "2026-06-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We gather around God’s Word in worship and Bible study where we learn more about Jesus and His love for us.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We gather around God’s Word in worship and Bible study where we learn more about Jesus and His love for us",
+            "path": "/",
+            "read": "2026-06-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "The Lutheran Church—Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Lutheran Church—Missouri Synod teaches and responds to the love of the Triune God",
+            "path": "/what-we-believe.html",
+            "read": "2026-06-03",
+            "basis": "stated"
           }
         ]
       }

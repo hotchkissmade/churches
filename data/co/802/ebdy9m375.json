@@ -27,11 +27,183 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "divine_service",
+            "name": "Divine Service",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Divine Service 9:00am",
+            "path": "/visit",
+            "read": "2026-08-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We worship with the historic liturgy",
+            "path": "/visit",
+            "read": "2026-08-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "rich hymns",
+            "path": "/visit",
+            "read": "2026-08-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "gym",
+          "classrooms"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The barn was renovated to include a sanctuary upstairs and a fellowship area with classrooms downstairs",
+            "path": "/projects",
+            "read": "2026-08-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "dedicated a multipurpose building which doubled as a sanctuary and a gymnasium for the school",
+            "path": "/projects",
+            "read": "2026-08-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:30",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "children’s Sunday School",
+            "path": "/visit",
+            "read": "2026-08-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "mens"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our men’s breakfast group meets every second Saturday at Church every 2nd and 4th Saturday",
+            "path": "/education",
+            "read": "2026-08-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "time": "07:00",
+                "frequency": "biweekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Men’s Study 2nd/4th Saturday\n\n7:00am-8:00am",
+            "path": "/education",
+            "read": "2026-08-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "holiday",
+            "name": "Holy Week"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "That’s why we celebrate Holy Week every  year",
+            "path": "/news/2026/4/4/april-epistle-in-like-a-lion",
+            "read": "2026-08-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Mission Board of the Lutheran Church Missouri Synod sought land for a new congregation",
+            "path": "/projects",
+            "read": "2026-08-15",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -43,7 +215,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -60,7 +232,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -98,13 +270,25 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Lord’s Supper is celebrated each Sunday",
+            "path": "/visit",
+            "read": "2026-08-15",
+            "basis": "stated"
           }
         ]
       }
@@ -114,13 +298,68 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "selfDescription": {
+        "value": "We continue to gather weekly with grateful hearts, receiving the Lord’s blessings in worship, growing in faith together, and serving the University Hills neighborhood as we are able.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We continue to gather weekly with grateful hearts, receiving the Lord’s blessings in worship, growing in faith together, and serving the University Hills neighborhood as we are able",
+            "path": "/projects",
+            "read": "2026-08-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The congregation has a long history in the University Hills neighborhood and its original sanctuary was a converted 19th century dairy barn.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "our original sanctuary was a converted 19th century dairy barn? Read more about our congregation’s long history in the University Hills neighborhood",
+            "path": "/",
+            "read": "2026-08-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1952,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "On September 7, 1952, 450 people gathered to dedicate the building to the Lord",
+            "path": "/projects",
+            "read": "2026-08-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Lutheran Church Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Mission Board of the Lutheran Church Missouri Synod sought land for a new congregation",
+            "path": "/projects",
+            "read": "2026-08-15",
+            "basis": "stated"
           }
         ]
       }

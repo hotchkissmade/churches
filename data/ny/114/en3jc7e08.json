@@ -27,8 +27,49 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "tuesday",
+            "time": "20:00",
+            "kind": "other",
+            "name": "Watch Night Service",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Watch Night Service on December 31, led by our Yuvajana Sakhyam, beginning with praise and worship at 8: 00 p.m",
+            "path": "/vicarsdesk.php",
+            "read": "2026-05-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "103-05 104th St.",
+            "city": "Ozone Park",
+            "state": "NY",
+            "zip": "11417",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Epiphany Mar Thoma Church\n     103-05 104th St.\n     Ozone Park, NY 11417",
+            "path": "/contact.php",
+            "read": "2026-05-16",
+            "basis": "stated"
+          }
+        ]
+      },
       "locations": {
         "value": [
           {
@@ -48,6 +89,27 @@
           {
             "quote": "Epiphany Mar Thoma Church\n     103-05 104th St.\n     Ozone Park, NY 11417",
             "path": "/contact.php",
+            "read": "2026-05-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "languages": {
+        "value": [
+          "en",
+          "ml"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "First and Third Sunday - Malayalam",
+            "path": "/worshipschedule.php",
+            "read": "2026-05-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Second and Fourth Sunday - English",
+            "path": "/worshipschedule.php",
             "read": "2026-05-16",
             "basis": "stated"
           }
@@ -86,6 +148,31 @@
       }
     },
     "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday school starts at 9:00 a.m. every Sunday",
+            "path": "/sundayschool.php",
+            "read": "2026-05-16",
+            "basis": "stated"
+          }
+        ]
+      },
       "youth": {
         "value": [
           {
@@ -96,14 +183,21 @@
                   "friday"
                 ],
                 "frequency": "monthly",
-                "note": "Koinoina is a night of fellowship for all the youth held on the third Friday of alternating months."
+                "note": "Koinoina, a night of fellowship for all the youth"
+              },
+              {
+                "days": [
+                  "saturday"
+                ],
+                "frequency": "monthly",
+                "note": "Volunteer at the Huntington Food Pantry"
               },
               {
                 "days": [
                   "friday"
                 ],
                 "frequency": "monthly",
-                "note": "B.A.S.I.C takes place every fourth Friday of each month."
+                "note": "B.A.S.I.C - Brother And Sisters In Christ"
               }
             ]
           }
@@ -111,8 +205,40 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Koinoina, which is a night of fellowship for all the youth … B.A.S.I.C … takes place every fourth Friday of each month",
+            "quote": "Youth Fellowship",
             "path": "/youthfellowship.php",
+            "read": "2026-05-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Koinoina, which is a night of fellowship for all the youth. The alternating months in which we don't have Koinoina we volunteer at the Huntington Food Pantry on the third Saturday … B.A.S.I.C … takes place every fourth Friday of each month",
+            "path": "/youthfellowship.php",
+            "read": "2026-05-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "marriageFamily": {
+        "value": [
+          {
+            "name": "Family Fellowship",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Family Fellowship\n\n[name]",
+            "path": "/execcommittee.php",
+            "read": "2026-05-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Family Fellowship\n\nOffice Bearers - 2024\n\n\nCoordinator:\n\nMrs. [name] Varughese",
+            "path": "/familyfellowship.php",
             "read": "2026-05-16",
             "basis": "stated"
           }
@@ -120,43 +246,14 @@
       }
     },
     "ministries": {
-      "smallGroups": {
-        "value": [
-          {
-            "name": "Senior Fellowship",
-            "kind": "seniors"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Senior Fellowship",
-            "path": "/",
-            "read": "2026-05-16",
-            "basis": "stated"
-          }
-        ]
-      },
-      "youngAdults": {
-        "value": [
-          {
-            "name": "Youth Fellowship"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Youth Fellowship\n\n[name]",
-            "path": "/execcommittee.php",
-            "read": "2026-05-16",
-            "basis": "stated"
-          }
-        ]
-      },
       "seniors": {
         "value": [
           {
-            "name": "Senior Citizens"
+            "name": "Senior Citizens",
+            "ages": {
+              "min": "senior",
+              "max": "senior"
+            }
           }
         ],
         "badge": "beta",
@@ -209,34 +306,50 @@
       "recurringEvents": {
         "value": [
           {
-            "kind": "community",
-            "name": "cottage meetings"
-          },
-          {
             "kind": "holiday",
             "name": "Food drive"
-          },
-          {
-            "kind": "community",
-            "name": "Regional and Zonal level meetings"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "In addition to the weekly cottage meetings",
-            "path": "/edavakamission.php",
-            "read": "2026-05-16",
-            "basis": "stated"
-          },
-          {
             "quote": "A food drive is conducted during the Holiday Season",
             "path": "/sevikasangham.php",
             "read": "2026-05-16",
             "basis": "stated"
-          },
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
           {
-            "quote": "there are Regional and Zonal level meetings at least twice per year",
+            "kind": "other",
+            "name": "visiting the sick and needy"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The members visit the sick and the needy along with the Senior Citizen Members and give spiritual fellowship and material help",
+            "path": "/edavakamission.php",
+            "read": "2026-05-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "missions": {
+        "value": [
+          {
+            "kind": "partner_organization",
+            "name": "Mar Thoma Voluntary Evangelists Association (M.T.V.E.A)"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The \"Edavaka\" (parish) Mission is the branch of the Mar Thoma Voluntary Evangelists Association (M.T.V.E.A) whose activities are centered in the parish",
             "path": "/edavakamission.php",
             "read": "2026-05-16",
             "basis": "stated"
@@ -248,7 +361,7 @@
       "statementOfFaith": {
         "value": {
           "summary": "The church aims to be a repository of divine doctrines revealed by Jesus Christ and His Apostles, maintaining their purity and promoting spiritual life through sacraments and the Word.",
-          "path": "To be the repository of the divine doctrines revealed by Jesus Christ and proclaimed by His Apostles."
+          "path": "Our Beliefs"
         },
         "badge": "alpha",
         "evidence": [
@@ -288,7 +401,7 @@
             "basis": "stated"
           },
           {
-            "quote": "The Holy Eucharist reminds us that gratitude lies at the heart of Christian worship",
+            "quote": "Special Holy Communion Service",
             "path": "/vicarsdesk.php",
             "read": "2026-05-16",
             "basis": "stated"
@@ -299,34 +412,36 @@
     "leadership": {
       "leadPastor": {
         "value": {
-          "name": "Pramod Zachariah",
-          "title": "Rev. Dr.",
-          "role": "priest"
+          "name": "Rev. Pramod Zachariah",
+          "role": "lead_pastor"
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Rev. Dr. Pramod Zachariah\nVicar",
-            "path": "/vicarsdesk.php",
+            "quote": "President / Vicar\n\nRev. Pramod Zachariah",
+            "path": "/execcommittee.php",
+            "read": "2026-05-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Vicar\n\nName: Rev. Pramod Zachariah",
+            "path": "/vicarsprofile.php",
             "read": "2026-05-16",
             "basis": "stated"
           }
         ]
       },
-      "leadPastorBio": {
-        "value": {
-          "education": [
-            "Masters in Commerce",
-            "Bachelors in Divinity",
-            "Masters in Christian Ministry - Pastoral Counselling"
-          ],
-          "summary": "Ordained as Deacon in June 2006 and Kasseessa in July 2006."
-        },
-        "badge": "beta",
+      "clergy": {
+        "value": [
+          {
+            "role": "priest"
+          }
+        ],
+        "badge": "published",
         "evidence": [
           {
-            "quote": "Education: • Masters in Commerce\n• Bachelors in Divinity\n• Masters in Christian Ministry - Pastoral Counselling School: MTLPS Valiyavettom, GVHSS Elanthoor College: St. Thomas College, Kozhencherry Seminary: Leonard Theological College, Jabalpur Ordination: Deacon: June 16, 2006 Kasseessa: July 15, 2006",
-            "path": "/vicarsprofile.php",
+            "quote": "Clergy (Retired)\n\n[name]",
+            "path": "/execcommittee.php",
             "read": "2026-05-16",
             "basis": "stated"
           }
@@ -335,12 +450,30 @@
     },
     "about": {
       "name": {
-        "value": "The Epiphany Mar Thoma Church, New York",
+        "value": "Epiphany Mar Thoma Church",
         "badge": "published",
         "evidence": [
           {
-            "quote": "In 1982, the parish was incorporated as \"The Epiphany Mar Thoma Church, New York",
-            "path": "/about.php",
+            "quote": "Epiphany Mar Thoma Church",
+            "path": "/",
+            "read": "2026-05-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Epiphany Mar Thoma Church",
+            "path": "/contact.php",
+            "read": "2026-05-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a worshiping, witnessing, and serving community",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "strengthen our identity as a worshiping, witnessing, and serving community",
+            "path": "/vicarsdesk.php",
             "read": "2026-05-16",
             "basis": "stated"
           }
@@ -351,7 +484,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The first approved congregation in North America started as the Mar Thoma-Church of South India prayer group",
+            "quote": "The first approved congregation in North America started as the Mar Thoma-Church of South India prayer group … the congregation moved in 1974 to a Presbyterian Church … until the congregation was divided into four parishes",
             "path": "/vicarsdesk.php",
             "read": "2026-05-16",
             "basis": "stated"

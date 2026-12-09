@@ -31,11 +31,150 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Worship Service - Sunday mornings at 10:00 a.m",
+            "path": "/news-events",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "300 Clara Ave",
+            "city": "Panama City Beach",
+            "state": "FL",
+            "zip": "32407",
+            "kind": "physical"
+          },
+          {
+            "street": "P.O. Box 9576",
+            "city": "Panama City Beach",
+            "state": "FL",
+            "zip": "32417-9576",
+            "kind": "mailing"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "300 Clara Ave, Panama City Beach, FL 32407, USA",
+            "path": "/contact-us",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Donate by mail to Christ Our Savior Lutheran Church, P.O. Box 9576, Panama City Beach, FL 32417-9576",
+            "path": "/contact-us",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Christ Our Savior Lutheran Church",
+            "address": {
+              "street": "300 Clara Ave",
+              "city": "Panama City Beach",
+              "state": "FL",
+              "zip": "32407",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Christ Our Savior Lutheran Church\n300 Clara Ave, Panama City Beach, FL 32407, USA",
+            "path": "/contact-us",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Adult Sunday School Class - Resumes September 13",
+            "path": "/news-events",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "COSML (Christ Our Savior Mission League)"
+          },
+          {
+            "kind": "community",
+            "name": "Senior Saints"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "COSML (Christ Our Savior Mission League) - Second Sunday of the month following service",
+            "path": "/news-events",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Senior Saints - 11:00 a.m., first Tuesday of the month at First Watch",
+            "path": "/news-events",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "Belief in the Trinity, salvation by grace through faith as described in Ephesians 2:8-9, and the Nicene Creed.",
+          "path": "Nicene Creed and Ephesians 2:8-9"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "For by grace are ye saved through faith; and that not of yourselves: it is the gift of God",
+            "path": "/being-a-lutheran",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,8 +186,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "The three persons of the Trinity – The Father, Jesus Christ, the Son, and the Holy Spirit, are coequal and coeternal, one God",
+            "path": "/being-a-lutheran",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -57,15 +202,30 @@
           }
         ]
       },
-      "creeds": {
-        "value": [
-          "apostles_creed",
-          "nicene_creed",
-          "athanasian_creed",
-          "book_of_concord"
-        ],
+      "salvation": {
+        "value": "grace_through_faith",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "For by grace are ye saved through faith; and that not of yourselves: it is the gift of God",
+            "path": "/being-a-lutheran",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "nicene_creed"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Nicene Creed",
+            "path": "/being-a-lutheran",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -102,7 +262,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -118,13 +278,47 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Christ Our Savior Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Christ Our Savior Lutheran Church",
+            "path": "/contact-us",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "other",
+          "methods": [
+            "online"
+          ],
+          "path": "https://www.zeffy.com/en-US/donation-form/cos-donations"
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Donate on line at https://www.zeffy.com/en-US/donation-form/cos-donations",
+            "path": "/contact-us",
+            "read": "2026-07-23",
+            "basis": "stated"
           }
         ]
       }

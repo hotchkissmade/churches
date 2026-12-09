@@ -31,11 +31,186 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "When: Sundays @ 10 am",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our community of faith meets together Sunday morning at 10 am for worship",
+            "path": "/new",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "3207 37th Ave S",
+            "city": "Minneapolis",
+            "state": "MN",
+            "zip": "55406",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "3207 37th Ave S, Minneapolis, MN 55406",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Epworth United Methodist Church",
+            "address": {
+              "street": "3207 37th Ave S",
+              "city": "Minneapolis",
+              "state": "MN",
+              "zip": "55406",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Where: 3207 37th Ave S, Minneapolis, MN 55406",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "wednesday"
+            ],
+            "time": "10:00",
+            "frequency": "weekly",
+            "note": "Ends at 1:00 PM"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Monday & Wednesday 10:00 a.m. to 1:00 p.m",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "life_group"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "meets in small groups",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "volunteer": {
+        "value": [
+          "youth",
+          "music",
+          "outreach",
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Volunteer with friends and/or family in the garden or the Rummage Sale or we have regular Mission focused opportunities",
+            "path": "/volunteer",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Additional opportunities include an Advent Workshop, informal choir, carol singalong, youth group",
+            "path": "/volunteer",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "BeLONGFELLOW GATHERING"
+          },
+          {
+            "kind": "fundraiser",
+            "name": "Pasty building",
+            "when": "twice a year (fall and late winter/early spring)"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "An intentional bimonthly gathering to build in-person community",
+            "path": "/calendar",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Folks at Epworth build pasties twice a year - in the fall and in the late winter/early spring",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Methodist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Epworth UMC is affiliated with the Minnesota Annual Conference of the United Methodist Church",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -47,7 +222,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
@@ -66,6 +241,23 @@
             "path": "https://www.umc.org/en/content/articles-of-religion",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "affirming",
+          "networks": [
+            "reconciling_ministries_umc"
+          ]
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are a Reconciling Ministry - this means we are committed to LGBTQ+ inclusion and justice",
+            "path": "/mission",
+            "read": "2026-11-01",
+            "basis": "stated"
           }
         ]
       }
@@ -112,7 +304,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
@@ -124,17 +316,166 @@
       }
     },
     "leadership": {
+      "clergy": {
+        "value": [
+          {
+            "title": "Deaconess",
+            "role": "deacon"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n   \n   Deaconess",
+            "path": "/staff",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Outreach & Ministries Director",
+            "role": "outreach_missions"
+          },
+          {
+            "title": "Mission/Outreach",
+            "role": "outreach_missions"
+          },
+          {
+            "title": "Custodian",
+            "role": "facilities"
+          },
+          {
+            "title": "Staff Parish Relations",
+            "role": "other"
+          },
+          {
+            "title": "Faith Formation",
+            "role": "other"
+          },
+          {
+            "title": "Worship",
+            "role": "other"
+          },
+          {
+            "title": "Lay Leader",
+            "role": "other"
+          },
+          {
+            "title": "Trustee",
+            "role": "other"
+          },
+          {
+            "title": "Treasurer",
+            "role": "other"
+          },
+          {
+            "title": "Financial Secretary",
+            "role": "other"
+          },
+          {
+            "title": "Staff Liaison",
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n   \n   Outreach & Ministries Director",
+            "path": "/staff",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Mission/Outreach",
+            "path": "/staff",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Custodian",
+            "path": "/staff",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Staff Parish Relations",
+            "path": "/staff",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Faith Formation",
+            "path": "/staff",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Worship",
+            "path": "/staff",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Lay Leader",
+            "path": "/staff",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Trustee",
+            "path": "/staff",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Treasurer",
+            "path": "/staff",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Financial Secretary",
+            "path": "/staff",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Staff Liaison",
+            "path": "/staff",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
-          "stance": "all_offices_open"
+          "stance": "all_offices_open",
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "selfDescription": {
+        "value": "a diverse group of people, young and old asking the big questions about life and how to be human in the challenging world we all live in.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Epworth is a diverse group of people, young and old asking the big questions about life and how to be human in the challenging world we all live in",
+            "path": "/donate",
+            "read": "2026-11-01",
+            "basis": "stated"
           }
         ]
       }

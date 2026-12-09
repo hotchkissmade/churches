@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -113,6 +113,18 @@
           }
         ]
       },
+      "serviceDuration": {
+        "value": 90,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "10:00-11:30 AM",
+            "path": "/plan-a-visit",
+            "read": "2026-03-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "dressCode": {
         "value": "casual",
         "badge": "alpha",
@@ -127,6 +139,7 @@
       },
       "buildings": {
         "value": [
+          "classrooms",
           "playground"
         ],
         "badge": "published",
@@ -318,39 +331,12 @@
       }
     },
     "beliefs": {
-      "tradition": {
-        "value": "Baptist",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "First Baptist Church of Ojai",
-            "path": "/history-of-fbco",
-            "read": "2026-03-18",
-            "basis": "stated"
-          }
-        ]
-      },
-      "statementOfFaith": {
-        "value": {
-          "summary": "The church holds an orthodox, evangelical faith, believing in the Trinity, the divinity and substitutionary death of Jesus Christ, and salvation by grace through faith alone. They believe the Bible is God's inspired, perfect, and error-free revelation.",
-          "path": "/statement-of-faith"
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "We joyfully hold a historic, orthodox, evangelical faith, affirming that we are made right with God, by grace alone, through faith alone, in Christ alone",
-            "path": "/statement-of-faith",
-            "read": "2026-03-18",
-            "basis": "stated"
-          }
-        ]
-      },
       "scriptureView": {
         "value": "inerrant",
         "badge": "published",
         "evidence": [
           {
-            "quote": "It has God for its author, salvation for its end, and truth without any mixture of error for its matter",
+            "quote": "all scripture is totally true and trustworthy",
             "path": "/statement-of-faith",
             "read": "2026-03-18",
             "basis": "stated"
@@ -366,18 +352,6 @@
             "path": "https://www.abc-usa.org/what-we-believe-the-bible",
             "read": "2026-10-28",
             "basis": "denomination_default"
-          }
-        ]
-      },
-      "salvation": {
-        "value": "grace_through_faith",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "made right with God, by grace alone, through faith alone, in Christ alone",
-            "path": "/statement-of-faith",
-            "read": "2026-03-18",
-            "basis": "stated"
           }
         ]
       }
@@ -518,15 +492,15 @@
         "value": {
           "steps": [
             "class",
-            "profession_of_faith",
-            "baptism"
+            "baptism",
+            "interview"
           ],
           "className": "Who Are We"
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "In our first class, we will share a little about our church. We will break this first week into three parts: History, Heart, and Hopes",
+            "quote": "Membership is open to anyone who … has made a public declaration of that faith through Baptism … Here’s a quick look at how the membership process works at FBCO:\n\n * Who Are We - In our first class",
             "path": "/membership",
             "read": "2026-03-18",
             "basis": "stated"

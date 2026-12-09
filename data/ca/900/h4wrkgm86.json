@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -115,13 +115,6 @@
           {
             "day": "wednesday",
             "time": "12:10",
-            "kind": "mass",
-            "language": "en",
-            "seasonal": false
-          },
-          {
-            "day": "wednesday",
-            "time": "17:30",
             "kind": "mass",
             "language": "en",
             "seasonal": false
@@ -214,6 +207,13 @@
             "day": "friday",
             "time": "11:30",
             "kind": "prayer",
+            "language": "en",
+            "seasonal": true
+          },
+          {
+            "day": "saturday",
+            "time": "20:00",
+            "kind": "mass",
             "language": "en",
             "seasonal": true
           }
@@ -329,12 +329,6 @@
             "basis": "stated"
           },
           {
-            "quote": "12:10 PM EnglishEnglishEN",
-            "path": "/mass-schedule",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
             "quote": "Feast of Saint Lawrence - Mass celebrating the Diaconate community … at 5:30pm on Monday, August 10th",
             "path": "/events",
             "read": "2026-08-06",
@@ -383,12 +377,6 @@
             "basis": "stated"
           },
           {
-            "quote": "Red Mass at the Cathedral on Wednesday, October 28 at 5:30 PM",
-            "path": "/events",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
             "quote": "MonFri 7:00 AM EnglishEnglishEN",
             "path": "/hours",
             "read": "2026-08-06",
@@ -421,12 +409,6 @@
           {
             "quote": "12:10 PM EnglishEnglishEN",
             "path": "/",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "Masses will be held at 7am and 12:10pm as usual",
-            "path": "/news",
             "read": "2026-08-06",
             "basis": "stated"
           },
@@ -485,6 +467,12 @@
             "basis": "stated"
           },
           {
+            "quote": "The Stations of the Cross take place every Friday of Lent, at 11:30AM",
+            "path": "/news",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
             "quote": "FRIDAYS DURING LENT AT 11:30 AM.\n      \n      The Stations of the Cross",
             "path": "/lent",
             "read": "2026-08-06",
@@ -493,6 +481,12 @@
           {
             "quote": "Join us on Fridays for the Stations of the Cross at 11:30am",
             "path": "/ash-wednesday",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "8:00 PMEaster Vigil in the Holy Night of Easter",
+            "path": "/triduum",
             "read": "2026-08-06",
             "basis": "stated"
           }
@@ -556,6 +550,24 @@
           }
         ]
       },
+      "serviceDuration": {
+        "value": 60,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Offered from 11:00am - 12:00pm",
+            "path": "/lent",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "12:45pm - 1:45pm",
+            "path": "/lent",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
       "languages": {
         "value": [
           "en",
@@ -564,7 +576,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "EnglishEnglishEN 10:00 AM EnglishEnglishEN 12:30 PM SpanishEspañolES",
+            "quote": "Sunday: 8:00 AM EnglishEnglishEN 10:00 AM EnglishEnglishEN 12:30 PM SpanishEspañolES",
             "path": "/",
             "read": "2026-08-06",
             "basis": "stated"
@@ -590,6 +602,12 @@
           {
             "quote": "8:00 AM EnglishEnglishEN 10:00 AM EnglishEnglishEN 12:30 PM SpanishEspañolES",
             "path": "/mass-schedule",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Misa en español - (Spanish",
+            "path": "/ash-wednesday",
             "read": "2026-08-06",
             "basis": "stated"
           }
@@ -639,36 +657,17 @@
       }
     },
     "ministries": {
-      "adultEducation": {
-        "value": [
-          {
-            "name": "OCIA",
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "catechesis"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "OCIA sessions will be held on most Sunday mornings",
-            "path": "/ocia",
-            "read": "2026-08-06",
-            "basis": "stated"
-          }
-        ]
-      },
       "recurringEvents": {
         "value": [
           {
             "kind": "festival",
-            "name": "Red Mass"
+            "name": "La Hermandad del Señor de los Milagros",
+            "when": "Every October"
+          },
+          {
+            "kind": "festival",
+            "name": "Red Mass",
+            "when": "annually in October"
           },
           {
             "kind": "community",
@@ -678,13 +677,19 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "Every October, Peru dresses in purple in honor of the Lord of Miracles",
+            "path": "/events",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
             "quote": "the annual Red Mass is widely attended by judges, lawyers and officials",
             "path": "/events",
             "read": "2026-08-06",
             "basis": "stated"
           },
           {
-            "quote": "The Stations of the Cross take place every Friday of Lent, at 11:30AM",
+            "quote": "The Stations of the Cross take place every Friday of Lent",
             "path": "/news",
             "read": "2026-08-06",
             "basis": "stated"
@@ -914,19 +919,13 @@
             "basis": "stated"
           },
           {
-            "quote": "Full membership in the Catholic Church involves a whole formation process, which includes the reception of the Sacraments of Initiation: Baptism, Confirmation, and the Most Holy Eucharist",
+            "quote": "reception of the Sacraments of Initiation: Baptism, Confirmation, and the Most Holy Eucharist",
             "path": "/ocia",
             "read": "2026-08-06",
             "basis": "stated"
           },
           {
             "quote": "Sacraments: Baptism … Sacraments: First Communion … Sacraments : Confirmation",
-            "path": "/adult-confirmation-registration",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "email us at [email]",
             "path": "/adult-confirmation-registration",
             "read": "2026-08-06",
             "basis": "stated"
@@ -971,7 +970,6 @@
               "wednesday",
               "friday"
             ],
-            "time": "11:00",
             "frequency": "seasonal"
           },
           {
@@ -983,13 +981,6 @@
             "time": "11:00",
             "frequency": "weekly",
             "note": "11:00 AM to 12:00 PM"
-          },
-          {
-            "days": [
-              "wednesday"
-            ],
-            "time": "11:00",
-            "frequency": "seasonal"
           }
         ],
         "badge": "alpha",
@@ -1003,27 +994,6 @@
           {
             "quote": "Mon Wed Fri 11:00 AM to 12:00 PM",
             "path": "/reconciliation",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "Confessions on Ash Wednesday 11:00 am - 12:00 pm",
-            "path": "/ash-wednesday",
-            "read": "2026-08-06",
-            "basis": "stated"
-          }
-        ]
-      },
-      "weddings": {
-        "value": {
-          "forNonMembers": false,
-          "prepRequired": true
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "At least one person needs to be Catholic for the couple to wed at the Cathedral",
-            "path": "/weddings",
             "read": "2026-08-06",
             "basis": "stated"
           }
@@ -1104,12 +1074,6 @@
           },
           {
             "quote": "Cathedral of Our Lady of the Angels",
-            "path": "/architect",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "Cathedral of Our Lady of the Angels",
             "path": "/directionsparking",
             "read": "2026-08-06",
             "basis": "stated"
@@ -1135,12 +1099,24 @@
         ]
       },
       "history": {
-        "value": "In its first sixteen years, the Cathedral has welcomed countless pilgrims and visitors.",
+        "value": "In its first sixteen years, the Cathedral has served as the heart of the Archdiocese and welcomed countless pilgrims and visitors.",
         "badge": "beta",
         "evidence": [
           {
             "quote": "In these first sixteen years, the Cathedral has welcomed countless pilgrims and visitors",
             "path": "/about",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 2002,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "since the cathedral opened in 2002",
+            "path": "/pastor",
             "read": "2026-08-06",
             "basis": "stated"
           }

@@ -31,13 +31,111 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:10",
+            "kind": "divine_liturgy",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "07:00",
+            "kind": "divine_liturgy",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "17:00",
+            "kind": "vespers",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "08:10",
+            "kind": "divine_liturgy",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "SUNDAYS:\n\nHours & Divine Liturgy @ 8:10am",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Hours & Divine Liturgy Wednesdays @ 7am",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "SATURDAYS:\n\nGreat Vespers followed by Confessions @ 5pm",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Last Saturday of the month:\n\nHours & Divine Liturgy for the Departed @ 8:10am",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Watch our services live on YouTube here",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Orthodox",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Holy Transfiguration of Christ Orthodox Cathedral",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "He was received into the Orthodox Church in 2010",
+            "path": "/administration.html",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "sacraments": {
       "baptismMode": {
         "value": [
           "trine_immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the person is immersed three times in the water in the name of the Father, the Son and the Holy Spirit.",
@@ -59,24 +157,62 @@
           }
         ]
       },
-      "ritesOffered": {
+      "confessionSchedule": {
         "value": [
-          "baptism",
-          "communion",
-          "chrismation"
+          {
+            "days": [
+              "saturday"
+            ],
+            "time": "17:00",
+            "frequency": "weekly"
+          }
         ],
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "It is also the Orthodox tradition that the mysteries of baptism and chrismation, called officially “holy illumination,” are fulfilled in the immediate reception by the “newly-enlightened” of Holy Communion in the eucharistic liturgy of the Church.",
-            "path": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/chrismation",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "SATURDAYS:\n\nGreat Vespers followed by Confessions @ 5pm",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
           }
         ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Fr. Seraphim Robertson",
+          "role": "priest"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rector: Fr. Seraphim Robertson [email]",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "undergraduate degree in New Testament Greek at Multnomah University",
+            "degree in English",
+            "Master of Divinity program at St. Tikhon’s Orthodox Theological Seminary"
+          ],
+          "summary": "Born in Portland, OR to Evangelical missionaries, Fr. Seraphim Robertson spent his early years overseas. He was received into the Orthodox Church in 2010 and later pursued various degrees before being ordained to the holy priesthood after graduating from St. Tikhon’s in 2024."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In the Fall of 2021, he enrolled at St. Tikhon’s Orthodox Theological Seminary, where he was eventually ordained to the holy priesthood",
+            "path": "/administration.html",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "episcopal"
@@ -88,6 +224,90 @@
             "path": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/holy-orders",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Holy Transfiguration of Christ Orthodox Cathedral",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Holy Transfiguration of Christ Orthodox Cathedral",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Founded in 1898, Holy Transfiguration of Christ Orthodox Cathedral is located in the historic Globeville neighborhood of Denver, Colorado.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Founded in 1898, Holy Transfiguration of Christ Orthodox Cathedral is located in the historic Globeville neighborhood of Denver, Colorado",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1898,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Founded in 1898",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "association",
+            "name": "Orthodox Church in America"
+          },
+          {
+            "kind": "diocese",
+            "name": "Diocese of the West"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "A Parish of the Orthodox Church in America",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "A Parish of the Orthodox Church in America, Diocese of the West",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "socialMedia": {
+        "value": [
+          {
+            "platform": "youtube",
+            "url": "https://www.youtube.com/@HolyTransfiguration-htc/streams"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Watch our services live on YouTube here",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
           }
         ]
       }
