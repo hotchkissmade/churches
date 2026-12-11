@@ -31,11 +31,199 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Worship Service Every Sunday 11am",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Service Times\nSundays 11:00AM",
+            "path": "/visit",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bible Study - Every Wednesday, 7pm",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "384 Arthur Street SW",
+            "city": "Atlanta",
+            "state": "GA",
+            "zip": "30310",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Address\n384 Arthur Street SW\nAtlanta, GA 30310",
+            "path": "/visit",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "mens"
+          },
+          {
+            "kind": "womens"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Men’s Ministry is a dynamic community focused on fostering spiritual growth and accountability among men of all ages",
+            "path": "/aboutus",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Women’s Ministry is a vibrant community dedicated to supporting, empowering, and uplifting women of all ages",
+            "path": "/aboutus",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Bible Study - Every Wednesday, 7pm",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "Submit My Prayer Request",
+          "groups": []
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Submit My Prayer Request",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "kind": "choir"
+          },
+          {
+            "kind": "dance"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "MUSICIAN & CHOIR DIRECTOR",
+            "path": "/leadership",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "DANCE MINISTRY",
+            "path": "/leadership",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Methodist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Ariel Bowen\nUnited Methodist Church",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "ARIEL BOWEN UNITED METHODIST CHURCH",
+            "path": "/aboutus",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Ariel Bowen United Methodist Church",
+            "path": "/anniversary",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Ariel Bowen United Methodist Church",
+            "path": "/leadership",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -47,7 +235,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
@@ -112,7 +300,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
@@ -124,17 +312,214 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Arundel Hope",
+          "title": "Rev.",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor, Rev. Arundel Hope, Senior Pastor",
+            "path": "/anniversary",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 1992,
+          "summary": "Rev. Hope became an Elder in full connection with the North Georgia Annual Conference in June 1992."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "became an Elder in full connection with the North Georgia Annual Conference in June 1992",
+            "path": "/leadership",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nMINISTER OF MUSIC",
+            "path": "/leadership",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nMUSICIAN & CHOIR DIRECTOR",
+            "path": "/leadership",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nDRUMMER",
+            "path": "/leadership",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nORGANIST",
+            "path": "/leadership",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nCOUNCIL CHAIR SECRETARY",
+            "path": "/leadership",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nTRUSTEE",
+            "path": "/leadership",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "UNITED METHODIST MEN\n\n[name]\n\nChairperson",
+            "path": "/leadership",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "UNITED METHODIST WOMEN \n\n[name]\n\nChairperson",
+            "path": "/leadership",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "DANCE MINISTRY\n\n\n[name]\n\n\nDance Choreographer",
+            "path": "/leadership",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] \n\nAssistant Chairperson",
+            "path": "/leadership",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "We serve our church, community, and the world through intercession on behalf of the vulnerable, placing our trust in God’s divine guidance and strength.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We serve our church, community, and the world through intercession on behalf of the vulnerable, placing our trust in God’s divine guidance and strength",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "The Church up on the Hill",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Church up on the Hill",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "allowing the spirit of the Lord to move in our hearts",
+          "rebuild our spiritual and physical temples through Christian practices",
+          "invite others to Christian fellowship",
+          "hospitality",
+          "inclusion"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Ariel Bowen Memorial United Methodist Church envisions allowing the spirit of the Lord to move in our hearts, to rebuild our spiritual and physical temples through Christian practices that will invite others to Christian fellowship",
+            "path": "/aboutus",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "This verse emphasizes the importance of hospitality and inclusion",
+            "path": "/visit",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube",
+            "facebook"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We have a collection of our most recent worship experiences posted on this website.  Feel free the view them here or you can view them via Facebook or Youtube",
+            "path": "/sermons",
+            "read": "2026-07-19",
+            "basis": "stated"
           }
         ]
       }

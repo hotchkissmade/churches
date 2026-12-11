@@ -31,11 +31,175 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays at 9a",
+            "path": "/",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "We have one combined service at 9am on Sundays",
+            "path": "/pages/faqs",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical",
+          "blended",
+          "contemporary",
+          "informal"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We blend the best from our traditions with contemporary music in an informal setting",
+            "path": "/pages/faqs",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "casual",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We invite you to come dressed comfortably",
+            "path": "/pages/faqs",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "our live stream is viewable on YouTube",
+            "path": "/pages/faqs",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "we offer Sunday School at that time, which meets in one of our large classrooms downstairs",
+            "path": "/pages/faqs",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "prayer": {
+        "value": {
+          "requestPath": "Email us or check out our socials!"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "How can we be praying for you",
+            "path": "/",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to Concordia Lutheran Church",
+            "path": "/",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Lutheran Church—Missouri Synod (LCMS) keeps it classic and scriptural",
+            "path": "/pages/faqs",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "Lutherans believe in the Trinity and that Jesus Christ provides rescue from a lost and condemned state. They believe the Lord's Supper is a participation in the actual body and blood of Jesus.",
+          "path": "https://steamboatlutheran.churchcenter.com/faqs"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Trinity: One God, three Persons (Father, Son, and Holy Spirit",
+            "path": "/pages/faqs",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "the Lord’s Supper is a participation in the body and blood of Jesus Christ",
+            "path": "/pages/faqs",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,7 +211,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -64,7 +228,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -102,13 +266,25 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Communion is every Sunday at 9am",
+            "path": "/pages/faqs",
+            "read": "2026-08-18",
+            "basis": "stated"
           }
         ]
       }
@@ -118,13 +294,27 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Concordia Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to Concordia Lutheran Church",
+            "path": "/",
+            "read": "2026-08-18",
+            "basis": "stated"
           }
         ]
       }

@@ -27,11 +27,11 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
     "beliefs": {
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +43,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +67,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +110,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -124,6 +124,12 @@
         "value": "infants_and_believers",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Baptism of Infants and Children up to age 6",
+            "path": "/baptism-1",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
           {
             "quote": "Born with a fallen human nature and tainted by original sin, children also have need of the new birth in Baptism",
             "path": "https://www.vatican.va/archive/ENG0015/__P3K.HTM",
@@ -149,13 +155,36 @@
           "baptism",
           "communion",
           "confirmation",
+          "first_communion",
           "reconciliation",
-          "anointing_of_sick",
-          "marriage",
-          "holy_orders"
+          "anointing_of_sick"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "And through our Christian Baptism, we are all called to bring that light",
+            "path": "/vocations-new",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "appropriate preparation and instruction for the Sacraments of Baptism, Confirmation and Eucharist",
+            "path": "/baptism-1",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Sacrament of Reconciliation is available every week on Saturday, 3:30 - 4:30 pm",
+            "path": "/reconciliation",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Anointing of the Sick is another experience of forgiveness and healing",
+            "path": "/anointing-of-the-sick-1",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
           {
             "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
             "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
@@ -166,7 +195,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,7 +207,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
@@ -187,9 +216,174 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "saturday"
+            ],
+            "time": "15:30",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "CONFESSIONS ARE HEARD SATURDAYS FROM 3:30PM - 4:30PM",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Sacrament of Reconciliation is available every week on Saturday, 3:30 - 4:30 pm",
+            "path": "/reconciliation",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Fr. Paul Ybarra, C.S.C.",
+          "title": "Pastor",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor: Fr. Paul Ybarra, C.S.C. - ext. 508",
+            "path": "/parish-staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "Parochial Vicar",
+            "role": "parochial_vicar"
+          },
+          {
+            "title": "Deacon",
+            "role": "deacon"
+          },
+          {
+            "title": "Deacon",
+            "role": "deacon"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Parochial Vicar: Fr. [name] Belinsky, C.S.C.- ext. 510",
+            "path": "/parish-staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Deacon: [name] – ext. 522",
+            "path": "/parish-staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Deacon: [name] – ext. 504",
+            "path": "/parish-staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "worship_music"
+          },
+          {
+            "title": "Director of Religious Education & Music Director",
+            "role": "education_discipleship"
+          },
+          {
+            "title": "Office Manager",
+            "role": "administration"
+          },
+          {
+            "title": "Parish Secretary",
+            "role": "administration"
+          },
+          {
+            "title": "Business Manager",
+            "role": "business_finance"
+          },
+          {
+            "title": "Facilities Manager",
+            "role": "facilities"
+          },
+          {
+            "title": "Hispanic Ministry",
+            "role": "other"
+          },
+          {
+            "title": "Pastoral Associate",
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Contact [name], [email] for more information",
+            "path": "/liturgical-ministers",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Director of Religious Education & Music Director: \nMr.  [name]",
+            "path": "/parish-staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Office Manager: Mrs.  [name] [name] – ext. 500",
+            "path": "/parish-staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Parish Secretary: [name] – ext. 501",
+            "path": "/parish-staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Business Manager: [name] – ext. 505",
+            "path": "/parish-staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Facilities Manager: [name] – ext. 104",
+            "path": "/parish-staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Hispanic Ministry: [name] – ext. 513",
+            "path": "/parish-staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Pastoral Associate:  [name] – ext 502",
+            "path": "/parish-staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "hierarchical"
@@ -206,15 +400,60 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "male_only_clergy"
+          "stance": "male_only_clergy",
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          },
+          {
+            "quote": "Hispanic Ministry: Mrs. Carmen Salvador",
+            "path": "/parish-staff",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "selfDescription": {
+        "value": "All are Welcome!",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "All are Welcome",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Created by Archbishop Alexander Christie in 1906, the parish was originally founded by the Redemptorists. The current church was dedicated in 1927, and since 2002, it has been staffed by the Congregation of Holy Cross.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Archbishop Alexander Christie created Holy Redeemer parish on August 13, 1906 … The current church was dedicated in 1927 … The Congregation of Holy Cross has staffed the parish since 2002",
+            "path": "/history-1",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1906,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Archbishop Alexander Christie created Holy Redeemer parish on August 13, 1906",
+            "path": "/history-1",
+            "read": "2026-08-20",
+            "basis": "stated"
           }
         ]
       }

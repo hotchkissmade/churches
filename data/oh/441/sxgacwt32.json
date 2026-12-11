@@ -27,11 +27,136 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Worship Service … Sundays: 11am",
+            "path": "/",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Prayer & Bible Study … Wednesdays: 7pm - 8:30pm",
+            "path": "/",
+            "read": "2026-05-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "5801 Memphis Ave.",
+            "city": "Cleveland",
+            "state": "OH",
+            "zip": "44144",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "5801 Memphis Ave.,\n\nCleveland, OH 44144",
+            "path": "/",
+            "read": "2026-05-09",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          },
+          {
+            "name": "Prayer & Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School … Sundays: 9:30am",
+            "path": "/",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Prayer & Bible Study … Wednesdays: 7pm - 8:30pm",
+            "path": "/",
+            "read": "2026-05-09",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in the authority of the Bible, one true God, the Holy Spirit as a divine person, the virgin birth of Jesus, salvation by grace through faith in Christ, the bodily resurrection and ascension of Jesus, justification by faith, sanctification, and the security of the saints.",
+          "path": "What We Believe"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe that the salvation of sinners is divinely initiated and wholly of grace",
+            "path": "/what-we-believe",
+            "read": "2026-05-09",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "It is infallible, inerrant, and authoritative in all matters of which it speaks",
@@ -43,8 +168,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe that the Holy Spirit is a divine person, equal with God the Father and God the Son",
+            "path": "/what-we-believe",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
           {
             "quote": "that in the unity of the Godhead there are three persons, the Father, the Son, and the Holy Spirit",
             "path": "https://www.garbc.org/about",
@@ -53,9 +184,27 @@
           }
         ]
       },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We believe that the salvation of sinners is divinely initiated and wholly of grace … faith in the Lord Jesus Christ is the only condition of salvation",
+            "path": "/what-we-believe",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "reach lost souls, those that do not have a personal relationship with God through faith in Jesus Christ, with the good news, the gospel of Jesus Christ",
+            "path": "/copy-of-our-mission",
+            "read": "2026-05-09",
+            "basis": "stated"
+          }
+        ]
+      },
       "eschatology": {
         "value": "premillennial_pretribulation",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We believe in the pretribulational rapture of the church",
@@ -71,8 +220,14 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe that Christian baptism is the single immersion of a believer in water",
+            "path": "/what-we-believe",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
           {
             "quote": "We believe that Christian baptism is the single immersion of a believer in water",
             "path": "https://www.garbc.org/about",
@@ -93,9 +248,24 @@
           }
         ]
       },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Baptism & The Lord's Supper … We believe that the Lord’s Supper is the commemoration of His death",
+            "path": "/what-we-believe",
+            "read": "2026-05-09",
+            "basis": "stated"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "close",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "participants in the Lord’s Supper should be immersed believers.",
@@ -107,6 +277,88 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Christopher T. Hinton",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Christopher T. Hinton",
+            "path": "/leadership",
+            "read": "2026-05-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2010,
+          "summary": "Pastor Hinton is passionate and dedicated to the building of kingdom of Christ through bible teaching, evangelism, and discipleship."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Hinton has been the shepherd of Christ Baptist Church since 2010",
+            "path": "/leadership",
+            "read": "2026-05-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Bro. [name]",
+            "path": "/leadership",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sis. [name]",
+            "path": "/leadership",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bro. [name]",
+            "path": "/leadership",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sis. [name]",
+            "path": "/leadership",
+            "read": "2026-05-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sis. [name]",
+            "path": "/leadership",
+            "read": "2026-05-09",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "congregational"
@@ -118,6 +370,55 @@
             "path": "https://www.garbc.org/about",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "We Are Dedicated To The Advancement Of The Cause Of Christ!",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We Are Dedicated To The Advancement Of The Cause Of Christ",
+            "path": "/",
+            "read": "2026-05-09",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "app": {
+        "value": {
+          "provider": "other",
+          "name": "MinistryOne"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Give by downloading the MinistryOne App via the Apple Store or Google Play store",
+            "path": "/give",
+            "read": "2026-05-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "onlineGiving": {
+        "value": {
+          "platform": "other",
+          "methods": [
+            "online",
+            "app"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Give online using the form below",
+            "path": "/give",
+            "read": "2026-05-09",
+            "basis": "stated"
           }
         ]
       }

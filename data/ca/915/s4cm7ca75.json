@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -114,6 +114,30 @@
         "evidence": [
           {
             "quote": "St. Luke's Church\n\n2416 Montrose Ave\n\nMontrose, CA 91020",
+            "path": "/",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "St. Luke's Church",
+            "address": {
+              "street": "2416 Montrose Ave",
+              "city": "Montrose",
+              "state": "CA",
+              "zip": "91020",
+              "kind": "physical"
+            },
+            "kind": "rented_venue"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "TEMPORARY WORSHIP LOCATION\n\n\n  \n\nSt. Luke's Church\n\n2416 Montrose Ave\n\nMontrose, CA 91020",
             "path": "/",
             "read": "2026-03-16",
             "basis": "stated"
@@ -228,11 +252,20 @@
       "marriageFamily": {
         "value": [
           {
+            "name": "Marriage"
+          },
+          {
             "name": "Marriage Programs"
           }
         ],
         "badge": "alpha",
         "evidence": [
+          {
+            "quote": "For further details about getting married at Saint David's Anglican Church, please contact our Rector, [name]",
+            "path": "/resources/marriage",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
           {
             "quote": "we offer various seminars throughout the year such as Alpha, Marriage Programs, etc",
             "path": "/ministries",
@@ -321,6 +354,41 @@
       }
     },
     "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "housing_homeless",
+            "name": "Home Again Los Angeles (HALA)",
+            "partner": "Temple Beth Emet"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We serve on a rotational basis as a Host Congregation for Home Again Los Angeles (HALA",
+            "path": "/ministries/missions",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "missions": {
+        "value": [
+          {
+            "kind": "partner_organization",
+            "name": "Home Again Los Angeles (HALA)"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We serve on a rotational basis as a Host Congregation for Home Again Los Angeles (HALA",
+            "path": "/ministries/missions",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
       "socialJustice": {
         "value": [
           "poverty_hunger",
@@ -380,13 +448,13 @@
       },
       "statementOfFaith": {
         "value": {
-          "summary": "The church is centered on the Triune God, following the Gospel of Jesus Christ as the primary authority. They celebrate the sacraments of Baptism and the Eucharist and seek to make disciples through the Great Commission and Great Commandment.",
-          "path": "/about-us"
+          "summary": "The church is centered on the Triune God, following the Gospel of Jesus Christ as the primary authority. They celebrate the sacraments of Baptism and the Eucharist and emphasize the spiritual disciplines of prayer and community.",
+          "path": "https://stdavidsanglican.org/about-us"
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "We are rooted in the Gospel of Jesus Christ, revealed to us in Holy Scripture, \n\nthe primary authority over our lives in matters of life and faith",
+            "quote": "We are rooted in the Gospel of Jesus Christ, revealed to us in Holy Scripture, \n\nthe primary authority over our lives",
             "path": "/about-us",
             "read": "2026-03-16",
             "basis": "stated"
@@ -398,7 +466,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "We are rooted in the Gospel of Jesus Christ, revealed to us in Holy Scripture, \n\nthe primary authority over our lives in matters of life and faith",
+            "quote": "We are rooted in the Gospel of Jesus Christ, revealed to us in Holy Scripture, \n\nthe primary authority over our lives",
             "path": "/about-us",
             "read": "2026-03-16",
             "basis": "stated"
@@ -458,7 +526,19 @@
             "basis": "stated"
           },
           {
-            "quote": "the three Catholic Creeds: the Apostles’, the Nicene, and the Athanasian … We receive The Book of Common Prayer … We receive the Thirty-Nine Articles of Religion",
+            "quote": "uphold the Thirty-nine Articles as containing the true doctrine of the Church",
+            "path": "/about-us/our-beliefs",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "uphold the 1662 Book of Common Prayer as a true and authoritative standard of worship and prayer",
+            "path": "/about-us/our-beliefs",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "the three Catholic Creeds: the Apostles’, the Nicene, and the Athanasian",
             "path": "/about-us/the-anglican-way",
             "read": "2026-03-16",
             "basis": "stated"
@@ -528,6 +608,18 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "We confess Baptism and the Supper of the Lord to be Sacraments ordained by Christ Himself",
+            "path": "/about-us/the-anglican-way",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Eucharist is one of the two (the other being Baptism) Dominical Sacraments",
+            "path": "/resources/eucharist",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
             "quote": "Finally, we are sent into the world … by the rite of Confirmation",
             "path": "/about-us",
             "read": "2026-03-16",
@@ -542,12 +634,6 @@
           {
             "quote": "Christian Baptism is a sacrament",
             "path": "/resources/baptism",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "The Eucharist is one of the two (the other being Baptism) Dominical Sacraments",
-            "path": "/resources/eucharist",
             "read": "2026-03-16",
             "basis": "stated"
           },
@@ -580,17 +666,37 @@
       "leadPastorBio": {
         "value": {
           "since": 2021,
-          "education": [
-            "Master of Theology Degree in New Testament Studies from Princeton Theological Seminary",
-            "Master of Divinity Degree from Fuller Theological Seminary",
-            "bachelor’s degree in Biblical Studies from Azusa Pacific University"
-          ],
-          "summary": "Fr. Astor became Rector in January 2021. He was ordained as a priest in 2020 and a transitional deacon in 2018."
+          "summary": "Fr. Astor hopes to continue the long-lasting legacy of his predecessors with a ministry that entails faithfully preaching and teaching God's Holy Word; reverently celebrating and administering the Holy Eucharist; selflessly serving and befriending new people in our community; and wisely equipping and sending disciples of Christ into the world for the sake of God's Kingdom."
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Fr. Astor became Rector of Saint David's in January of 2021",
+            "quote": "Fr. Astor hopes to continue the long-lasting legacy of his predecessors with a ministry that entails (1) faithfully preaching and teaching God's Holy Word; (2) reverently celebrating and administering the Holy Eucharist; (3) selflessly serving and befriending new people in our community; and (4) wisely equipping and sending disciples of Christ into the world for the sake of God's Kingdom",
+            "path": "/about-us/our-history",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "priest"
+          },
+          {
+            "role": "deacon"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] has served at Saint David’s as a priest since 2009",
+            "path": "/about-us/our-team",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Deacon [name] has been a member of Saint David's Church since the 1970s",
             "path": "/about-us/our-team",
             "read": "2026-03-16",
             "basis": "stated"
@@ -622,6 +728,21 @@
           {
             "quote": "We confess the godly historic Episcopate as an inherent part of the apostolic faith and practice",
             "path": "/about-us/the-anglican-way",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Deacon DiAnne has been a member of Saint David's Church since the 1970s",
+            "path": "/about-us/our-team",
             "read": "2026-03-16",
             "basis": "stated"
           }
@@ -679,13 +800,13 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "In June of 2009, St. David's became a member of the newly formed Diocese of Western Anglicans, and the Anglican Church in North America (ACNA",
+            "quote": "In June of 2009, St. David's became a member of the newly formed Diocese of Western Anglicans",
             "path": "/about-us/our-history",
             "read": "2026-03-16",
             "basis": "stated"
           },
           {
-            "quote": "In June of 2009, St. David's became a member of the newly formed Diocese of Western Anglicans, and the Anglican Church in North America (ACNA",
+            "quote": "and the Anglican Church in North America (ACNA",
             "path": "/about-us/our-history",
             "read": "2026-03-16",
             "basis": "stated"
@@ -694,40 +815,14 @@
       },
       "coreValues": {
         "value": [
-          "Scripture",
-          "Sacraments",
-          "Tradition",
-          "Prayer",
-          "Community"
+          "truth",
+          "goodness",
+          "beauty"
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "We are rooted in the Gospel of Jesus Christ, revealed to us in Holy Scripture, \n\nthe primary authority over our lives",
-            "path": "/about-us",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "We celebrate the Holy Sacraments of Baptism and the Eucharist",
-            "path": "/about-us",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "We revere the ancient creeds and liturgical practices of the Church",
-            "path": "/about-us",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "We treasure the spiritual discipline of prayer",
-            "path": "/about-us",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "As the Body of Christ, adopted and made one through Baptism, \n\nwe are united and grounded in God’s love",
+            "quote": "A people being renewed by the truth, goodness, and beauty of God in Jesus Christ",
             "path": "/about-us",
             "read": "2026-03-16",
             "basis": "stated"

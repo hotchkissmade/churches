@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -62,6 +62,12 @@
           {
             "quote": "Worship with us in person or online at 10:00 AM on Sunday Mornings",
             "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Join us at 10:00 AM on Sunday Mornings for worship (in-person or online",
+            "path": "/welcome",
             "read": "2026-07-19",
             "basis": "stated"
           },
@@ -138,21 +144,28 @@
               "friday"
             ],
             "time": "09:00",
-            "frequency": "weekly",
-            "note": "The office is open from 9:00 am to 2:00 pm on these days."
+            "frequency": "weekly"
           }
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "Church Office Hours:\n\nMonday, Wednesday, Friday, 9:00 am to 2:00 pm",
+            "quote": "Monday, Wednesday, Friday, 9:00 am to 2:00 pm",
             "path": "/about/contact-us",
             "read": "2026-07-19",
             "basis": "stated"
-          },
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary"
+        ],
+        "badge": "published",
+        "evidence": [
           {
-            "quote": "Monday, Wednesday, Friday, 9 am to 2 pm",
-            "path": "/playground",
+            "quote": "When worship beings, everyone is welcome in the Sanctuary",
+            "path": "/welcome",
             "read": "2026-07-19",
             "basis": "stated"
           }
@@ -160,41 +173,12 @@
       }
     },
     "ministries": {
-      "adultEducation": {
-        "value": [
-          {
-            "name": "informal, laid back discussion",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "09:00",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "bible_study"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Each Sunday from 9:00-9:45 a.m. in the Fellowship Hall, enjoy a cup of coffee or tea with friends in an informal, laid back discussion of applying God’s word",
-            "path": "/",
-            "read": "2026-07-19",
-            "basis": "stated"
-          }
-        ]
-      },
       "recurringEvents": {
         "value": [
           {
             "kind": "community",
-            "name": "Game Night"
+            "name": "Game Night",
+            "when": "Every other month"
           },
           {
             "kind": "community",
@@ -205,6 +189,11 @@
             "kind": "holiday",
             "name": "Living Nativity",
             "when": "Every December"
+          },
+          {
+            "kind": "community",
+            "name": "outdoor worship service",
+            "when": "as temperatures rise"
           }
         ],
         "badge": "beta",
@@ -223,6 +212,12 @@
           },
           {
             "quote": "Every December, Christus Victor Lutheran Church creates a Living Nativity behind the church building",
+            "path": "/news-events",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "As the temperatures rise, we hold an outdoor worship service in a local park",
             "path": "/news-events",
             "read": "2026-07-19",
             "basis": "stated"
@@ -277,7 +272,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Christus Victor Lutheran Church",
+            "quote": "Pastor Ben Krey was called to be the Pastor of Christus Victor Lutheran Church",
             "path": "/about/staff",
             "read": "2026-07-19",
             "basis": "stated"
@@ -295,12 +290,18 @@
             "path": "/about",
             "read": "2026-07-19",
             "basis": "stated"
+          },
+          {
+            "quote": "Christus Victor Lutheran Church",
+            "path": "/news-events/special-guests",
+            "read": "2026-07-19",
+            "basis": "stated"
           }
         ]
       },
       "statementOfFaith": {
         "value": {
-          "summary": "The church believes in a grace-based theology where salvation is received through God's unconditional love alone rather than through works. Christ's death on the cross secured salvation for all.",
+          "summary": "The church believes in a grace-based theology where salvation is received through God's unconditional love rather than works. Christ's death on the cross secured salvation for all.",
           "path": "https://christus-victor.org/about"
         },
         "badge": "alpha",
@@ -308,6 +309,18 @@
           {
             "quote": "We are not saved by anything we say or do, but we are saved by God's unconditional love alone",
             "path": "/about",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inspired_authoritative",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe the Bible is the inspired word of God written by humans … We believe that the Bible is the authoritative source and norm for Christian faith and life",
+            "path": "/about/what-we-believe",
             "read": "2026-07-19",
             "basis": "stated"
           }
@@ -336,7 +349,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "We believe it is by faith in the Triune God that we are saved",
+            "quote": "We believe it is by faith in the Triune God that we are saved: God the Father the Creator of everything, to Whom we are reconciled by God's grace",
             "path": "/about/what-we-believe",
             "read": "2026-07-19",
             "basis": "stated"
@@ -380,18 +393,6 @@
       }
     },
     "sacraments": {
-      "baptismMeaning": {
-        "value": "means_of_grace",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "The sacraments of Baptism and Holy Communion are the invisible grace of God made visible",
-            "path": "/about/what-we-believe",
-            "read": "2026-07-19",
-            "basis": "stated"
-          }
-        ]
-      },
       "ritesOffered": {
         "value": [
           "baptism",
@@ -412,7 +413,6 @@
       "leadPastor": {
         "value": {
           "name": "Ben Krey",
-          "title": "Pastor",
           "role": "lead_pastor"
         },
         "badge": "beta",
@@ -428,7 +428,7 @@
       "leadPastorBio": {
         "value": {
           "since": 2017,
-          "summary": "Pastor Ben served as the pastor of Prince of Peace Lutheran Church in Philadelphia from 2009. He loves building relationships with people of different cultures."
+          "summary": "Pastor Ben served as the pastor of Prince of Peace Lutheran Church in Philadelphia from 2009."
         },
         "badge": "beta",
         "evidence": [
@@ -443,16 +443,10 @@
       "staff": {
         "value": [
           {
-            "title": "Music Director",
             "role": "worship_music"
           },
           {
-            "title": "Office Administrator",
             "role": "administration"
-          },
-          {
-            "title": "Events Coordinator",
-            "role": "other"
           }
         ],
         "badge": "published",
@@ -468,18 +462,13 @@
             "path": "/about/staff",
             "read": "2026-07-19",
             "basis": "stated"
-          },
-          {
-            "quote": "[name] joined Christus Victor Lutheran Church as a child",
-            "path": "/about/staff",
-            "read": "2026-07-19",
-            "basis": "stated"
           }
         ]
       },
       "womenInLeadership": {
         "value": {
-          "stance": "all_offices_open"
+          "stance": "all_offices_open",
+          "femaleLeadersListed": true
         },
         "badge": "alpha",
         "evidence": [
@@ -498,7 +487,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Christus Victor Lutheran Church (CVLC) offers Christian worship service each Sunday",
+            "quote": "Christus Victor Lutheran Church (CVLC",
             "path": "/about",
             "read": "2026-07-19",
             "basis": "stated"
@@ -540,7 +529,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Worship services began on September 11, 1966 and were initially held in the Parkwood Elementary School. The church building … was dedicated in 1970",
+            "quote": "Worship services began on September 11, 1966 … The church building … was dedicated in 1970",
             "path": "/about",
             "read": "2026-07-19",
             "basis": "stated"
@@ -579,14 +568,8 @@
             "basis": "stated"
           },
           {
-            "quote": "A Lutheran Church (ELCA) in South Durham, NC",
+            "quote": "A Lutheran Church (ELCA",
             "path": "/",
-            "read": "2026-07-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "the ELCA ordains women",
-            "path": "/about/what-we-believe",
             "read": "2026-07-19",
             "basis": "stated"
           }

@@ -31,11 +31,120 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "other",
+            "name": "Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday School at 9:30AM",
+            "path": "/",
+            "read": "2026-07-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School: 9:30 am-10:30 am",
+            "path": "/about",
+            "read": "2026-07-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Morning Worship: 10:30 am -12:00 pm",
+            "path": "/about",
+            "read": "2026-07-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "PO Box 241374",
+            "city": "Montgomery",
+            "state": "AL",
+            "zip": "36124",
+            "kind": "mailing"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "PO Box 241374\n\nMontgomery AL 36124-1374",
+            "path": "/",
+            "read": "2026-07-26",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School at 9:30AM",
+            "path": "/",
+            "read": "2026-07-26",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The gospel involves recognizing one's sinful nature and the need for God's intervention through Jesus Christ's death, obedience, and resurrection to receive salvation through repentance and faith.",
+          "path": "What is the Gospel?"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "To  be freed from the guilty verdict, you must repent of your sins and put your faith in Jesus",
+            "path": "/",
+            "read": "2026-07-26",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "subordinate to the Scriptures of the Old and New Testaments, the inerrant Word Of God",
@@ -45,17 +154,27 @@
           }
         ]
       },
-      "creeds": {
-        "value": [
-          "westminster_standards"
-        ],
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "In the name of our great Triune God",
+            "path": "/about",
+            "read": "2026-07-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
         "badge": "beta",
         "evidence": [
           {
-            "quote": "consists of its doctrinal standards set forth in the Westminster Confession of Faith, together with the Larger and Shorter Catechisms, and the Book of Church Order",
-            "path": "https://pcanet.org/beliefs/",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "To  be freed from the guilty verdict, you must repent of your sins and put your faith in Jesus",
+            "path": "/witness",
+            "read": "2026-07-26",
+            "basis": "stated"
           }
         ]
       }
@@ -66,7 +185,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "he is to baptize the child with water, by pouring or sprinkling it on the head of the child, without adding any other ceremony",
@@ -90,13 +209,25 @@
       },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "may either invite all those who profess the true religion, and are communicants in good standing in any evangelical church, to participate in the ordinance",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We celebrate weekly communion",
+            "path": "/worship",
+            "read": "2026-07-26",
+            "basis": "stated"
           }
         ]
       }
@@ -123,13 +254,101 @@
         "value": {
           "stance": "male_clergy_and_elders"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "In accord with Scripture, these offices are open to men only.",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "First Presbyterian Church of Montgomery",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "welcome to the website of the First Presbyterian Church of Montgomery",
+            "path": "/about",
+            "read": "2026-07-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "First Presbyterian is a family.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "First Presbyterian is a family. The joys are OUR joys. The problems are OUR problems",
+            "path": "/",
+            "read": "2026-07-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1821,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "First Presbyterian Church of Montgomery started in 1821",
+            "path": "/about",
+            "read": "2026-07-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Presbyterian Church in America"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our beliefs follow the standards of the Presbyterian Church of America",
+            "path": "/about",
+            "read": "2026-07-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "to make disciples of Christ, who live for his return"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "the church’s global vision is: “to make disciples of Christ, who live for his return",
+            "path": "/about",
+            "read": "2026-07-26",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "paypal",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Donate via the\n\nPCA Foundation or\n\nthe PayPal link below",
+            "path": "/",
+            "read": "2026-07-26",
+            "basis": "stated"
           }
         ]
       }

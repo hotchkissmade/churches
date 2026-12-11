@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "buildings": {
         "value": [
@@ -36,13 +36,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "영아부 예배실",
-            "path": "/nursery",
-            "read": "2026-08-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "매주 금요일, 오전 10시 - 11시 30분 유치부실\n\nEvery Friday, 10:00 AM – 11:30 AM, Kindergarten Room",
+            "quote": "Every Friday, 10:00 AM – 11:30 AM, Kindergarten Room",
             "path": "/mommyandme",
             "read": "2026-08-07",
             "basis": "stated"
@@ -68,22 +62,6 @@
                 "frequency": "weekly"
               }
             ]
-          },
-          {
-            "name": "Mommy & Me",
-            "ages": {
-              "min": "2",
-              "max": "4"
-            },
-            "meets": [
-              {
-                "days": [
-                  "friday"
-                ],
-                "time": "10:00",
-                "frequency": "weekly"
-              }
-            ]
           }
         ],
         "badge": "alpha",
@@ -93,10 +71,54 @@
             "path": "/nursery",
             "read": "2026-08-07",
             "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "수련회",
+            "ages": {
+              "min": "7학년",
+              "max": "12학년"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday",
+                  "saturday"
+                ],
+                "frequency": "seasonal"
+              }
+            ]
           },
           {
-            "quote": "Every Friday, 10:00 AM – 11:30 AM",
-            "path": "/mommyandme",
+            "name": "토요 친교 모임",
+            "ages": {
+              "min": "7학년",
+              "max": "12학년"
+            },
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "예일 유스그룹은 여름과 겨울 일년에 두번 수련회를 갑니다",
+            "path": "/youth",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "토요 친교 모임 … 모든 토요 모임은 그리스도 안의 교제로 이루어집니다",
+            "path": "/youth",
             "read": "2026-08-07",
             "basis": "stated"
           }
@@ -155,6 +177,24 @@
             "basis": "stated"
           }
         ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "예수 마을 (publication)",
+            "when": "매년"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "그 이야기들을 창립2주년을 맞는 1995년부터 책자로 편집하여 “예수 마을”이라는 이름으로 매년 발간하게 되었습니다",
+            "path": "/publications",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "community": {
@@ -188,7 +228,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Manhattan … 찬양과 함께 복음전도지를 나누어주는 사역이다",
+            "quote": "교회에서 한 시간 거리에 있는 맨하탄 지역으로 가서, 찬양과 함께 복음전도지를 나누어주는 사역이다",
             "path": "/outreach",
             "read": "2026-08-07",
             "basis": "stated"
@@ -205,33 +245,36 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "PGM(Professionals for Global Missions) 선교단체를 통해서",
+            "quote": "PGM(Professionals for Global Missions) 선교단체를 통해서 교회에서 배운대로",
             "path": "/outreach",
             "read": "2026-08-07",
             "basis": "stated"
           }
         ]
       },
-      "languageEsl": {
+      "foodAssistance": {
         "value": [
           {
-            "name": "Hispanic Ministry Basic English Education",
+            "name": "Hispanic Ministry Morning Snack Service",
             "meets": [
               {
                 "days": [
-                  "monday"
+                  "monday",
+                  "wednesday",
+                  "friday"
                 ],
-                "time": "20:00",
+                "time": "07:00",
                 "frequency": "weekly",
-                "note": "Basic English education for the Hispanic community."
+                "note": "Morning snack service provides bread, cup noodles, and coffee."
               }
-            ]
+            ],
+            "kind": "community_meal"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "초급영어교육 – 매주 월 •  저녁 8시 ~ 10시",
+            "quote": "아침스낵봉사 – 매주 월 • 수 • 금 아침 7시~ 9시",
             "path": "/outreach",
             "read": "2026-08-07",
             "basis": "stated"
@@ -269,43 +312,13 @@
           }
         ]
       },
-      "leadPastorBio": {
-        "value": {
-          "since": 1993,
-          "summary": "The lead pastor has been serving since the church was planted in 1993."
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "현재 1993년에 개척한 뉴욕예일장로교회 담임목사 김종훈 목사",
-            "path": "/joy-column",
-            "read": "2026-08-07",
-            "basis": "stated"
-          }
-        ]
-      },
       "staff": {
         "value": [
           {
-            "title": "사모",
-            "role": "other"
+            "role": "children"
           }
         ],
         "badge": "published",
-        "evidence": [
-          {
-            "quote": "현재는 우리 교회의 Mommy & Me 를 담당하시고 계신다",
-            "path": "/joy-column",
-            "read": "2026-08-07",
-            "basis": "stated"
-          }
-        ]
-      },
-      "womenInLeadership": {
-        "value": {
-          "femaleLeadersListed": true
-        },
-        "badge": "alpha",
         "evidence": [
           {
             "quote": "현재는 우리 교회의 Mommy & Me 를 담당하시고 계신다",
@@ -334,7 +347,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "1993년에 개척한 뉴욕예일장로교회",
+            "quote": "1993년에 개척한",
             "path": "/joy-column",
             "read": "2026-08-07",
             "basis": "stated"

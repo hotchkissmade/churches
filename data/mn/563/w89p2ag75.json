@@ -24,11 +24,99 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "mass",
+            "language": "en",
+            "campus": "St. Joseph's campus",
+            "seasonal": false
+          },
+          {
+            "day": "friday",
+            "time": "09:00",
+            "kind": "mass",
+            "language": "en",
+            "campus": "St. Joseph's Pierz",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "St. Joseph's campus:   10:00am",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Friday: 9:00am - St. Joseph's - Pierz",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "OCIA",
+            "kind": "class"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Adults who feel called to continue their faith journey to full initiation in the Roman Catholic Church are encouraged to enter the Order of Christian Initiation of Adults (OCIA",
+            "path": "/ocia-adult-formation",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Catholic",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Father Francis Xavier Pierz Area Catholic Community",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Faith based education is very important to our Catholic community",
+            "path": "/our-founder",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "catholic"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "fullness of faith within the Roman Catholic Church",
+            "path": "/our-parishes",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -40,7 +128,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -64,7 +152,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -107,7 +195,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -146,13 +234,36 @@
           "baptism",
           "communion",
           "confirmation",
-          "reconciliation",
-          "anointing_of_sick",
           "marriage",
-          "holy_orders"
+          "funeral",
+          "ocia"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "We look forward to helping you in this role through the Sacrament of Baptism",
+            "path": "/baptism-1",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Holy Baptism is the basis of the whole Christian life",
+            "path": "/preparation",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "the Sacraments of Baptism, Confirmation and Holy Eucharist … The Order of Christian Initiation of Adults (OCIA",
+            "path": "/ocia-adult-formation",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Music for the Funeral Mass",
+            "path": "/funeral-mass-music",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
           {
             "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
             "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
@@ -161,21 +272,9 @@
           }
         ]
       },
-      "communionAccess": {
-        "value": "closed",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
-            "path": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass/liturgy-of-the-eucharist/guidelines-for-the-reception-of-communion",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
@@ -184,9 +283,122 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "friday"
+            ],
+            "time": "09:00",
+            "frequency": "weekly"
+          },
+          {
+            "days": [
+              "saturday"
+            ],
+            "time": "16:00",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Friday: 9:00am - St. Joseph's - Pierz",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. Joseph's campus:   4:30 pm ( Confessions 4:00",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Aaron Nett",
+          "role": "priest"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Pastor\n\nFather Aaron Nett",
+            "path": "/our-parishes",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2023,
+          "summary": "Joined the area catholic community in June of 2023."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Father Aaron Nett joined our area catholic community in June of 2023",
+            "path": "/our-parishes",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "deacon"
+          },
+          {
+            "role": "deacon"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Dcn. [name]",
+            "path": "/our-parishes",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Dcn. [name]",
+            "path": "/our-parishes",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "administration"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our Office Secretaries\n\n[name]",
+            "path": "/our-parishes",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our seminarian\n\n[name]",
+            "path": "/our-parishes",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "hierarchical"
@@ -205,13 +417,62 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "to spread the love and teachings of Jesus Christ while fostering a sense of belonging and fellowship among our members.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our mission is to spread the love and teachings of Jesus Christ while fostering a sense of belonging and fellowship among our members",
+            "path": "/our-parishes",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a welcoming and inclusive community for all",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "we strive to create a welcoming and inclusive community for all",
+            "path": "/our-parishes",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "welcoming and inclusive community",
+          "humble servant",
+          "authentic charity",
+          "courageous disciple"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "we strive to create a welcoming and inclusive community for all",
+            "path": "/our-parishes",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "As a humble servant, with authentic charity, and as a courageous disciple",
+            "path": "/how-to-begin",
+            "read": "2026-06-26",
+            "basis": "stated"
           }
         ]
       }

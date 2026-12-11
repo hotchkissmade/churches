@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -145,8 +145,8 @@
       },
       "languages": {
         "value": [
-          "hrv",
           "eng",
+          "hrv",
           "spa"
         ],
         "badge": "beta",
@@ -161,10 +161,17 @@
       },
       "buildings": {
         "value": [
-          "chapel"
+          "chapel",
+          "bookstore"
         ],
         "badge": "published",
         "evidence": [
+          {
+            "quote": "The Bookstore is located adjacent to the Parish Auditorium",
+            "path": "/",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
           {
             "quote": "Our beautiful church also contains a Perpetual Adoration Chapel",
             "path": "/about",
@@ -199,6 +206,9 @@
               "min": "3",
               "max": "5"
             }
+          },
+          {
+            "name": "Religious Education program"
           }
         ],
         "badge": "alpha",
@@ -211,6 +221,12 @@
           },
           {
             "quote": "Our\n   Pre-School which provides a fun, safe, Catholic environment for children 3-5",
+            "path": "/about",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "excellent formation in the Catholic faith from our Religious Education program",
             "path": "/about",
             "read": "2026-03-16",
             "basis": "stated"
@@ -233,36 +249,18 @@
           }
         ]
       },
-      "preschool": {
-        "value": {
-          "name": "Pre-School",
-          "ages": {
-            "min": "3",
-            "max": "5"
-          }
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Our Pre-School provides a fun, safe, Catholic environment for children 3-5 years old",
-            "path": "/",
-            "read": "2026-03-16",
-            "basis": "stated"
-          }
-        ]
-      },
       "school": {
         "value": {
-          "name": "Mary Star of the Sea Elementary",
+          "name": "Mary Star of the Sea parish high school",
           "grades": [
-            "k_8"
+            "high"
           ]
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "our elementary school (K through 8th grades",
-            "path": "/",
+            "quote": "our parish high school (9th through 12th grades",
+            "path": "/about",
             "read": "2026-03-16",
             "basis": "stated"
           }
@@ -298,20 +296,7 @@
       "adultEducation": {
         "value": [
           {
-            "name": "Lectio Divina",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
-            "meets": [
-              {
-                "days": [
-                  "tuesday"
-                ],
-                "frequency": "monthly"
-              }
-            ],
-            "kind": "bible_study"
+            "kind": "catechesis"
           },
           {
             "name": "Hispanic Group Bible studies",
@@ -321,8 +306,8 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Lectio Divina … the first Tuesday of every month in the Convent Chapel",
-            "path": "/",
+            "quote": "A fully Christian community can exist only when a systematic catechesis of all its members takes place",
+            "path": "/faith-formation",
             "read": "2026-03-16",
             "basis": "stated"
           },
@@ -334,17 +319,19 @@
           }
         ]
       },
-      "women": {
-        "value": [
-          {
-            "name": "Daughters of Isabella"
-          }
-        ],
-        "badge": "beta",
+      "prayer": {
+        "value": {
+          "groups": [
+            {
+              "name": "Perpetual Adoration"
+            }
+          ]
+        },
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "The Order of the Daughters of Isabella is a charitable organization of Catholic women",
-            "path": "/daughters-of-isabella",
+            "quote": "Our beautiful church also contains a Perpetual Adoration Chapel (open 24 hours a day, seven days a week",
+            "path": "/",
             "read": "2026-03-16",
             "basis": "stated"
           }
@@ -447,7 +434,11 @@
             "name": "Christian Care Ministry"
           },
           {
-            "kind": "housing_homeless",
+            "kind": "service_projects",
+            "name": "Ship Visiting"
+          },
+          {
+            "kind": "food",
             "name": "St. Vincent De Paul Ministry"
           }
         ],
@@ -478,13 +469,13 @@
             "basis": "stated"
           },
           {
-            "quote": "staffing the Food Pantry, distributing clothing, providing referral services, and distributing lunch to those in need",
-            "path": "/outreach-ministries",
+            "quote": "The Apostleship of the Sea chaplains and pastoral workers visit crews onboard ships in port",
+            "path": "/maritime-ministryapostleship-of-the-sea",
             "read": "2026-03-16",
             "basis": "stated"
           },
           {
-            "quote": "distributing clothing",
+            "quote": "offering person-to person service to those who are needy and suffering",
             "path": "/outreach-ministries",
             "read": "2026-03-16",
             "basis": "stated"
@@ -494,17 +485,25 @@
             "path": "/outreach-ministries",
             "read": "2026-03-16",
             "basis": "stated"
-          },
-          {
-            "quote": "offering emergency financial assistance, emergency transportation, social justice programs, burial of the indigent",
-            "path": "/outreach-ministries",
-            "read": "2026-03-16",
-            "basis": "stated"
           }
         ]
       },
       "foodAssistance": {
         "value": [
+          {
+            "name": "Christian Care Ministry",
+            "meets": [
+              {
+                "days": [
+                  "monday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly",
+                "note": "Clothing and groceries are distributed every Monday at 9:00am."
+              }
+            ],
+            "kind": "food_pantry"
+          },
           {
             "name": "Christian Care Ministry Lunch",
             "meets": [
@@ -530,6 +529,18 @@
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Clothing and groceries are distributed every Monday at 9:00am",
+            "path": "/outreach-ministries",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "distributing clothing",
+            "path": "/outreach-ministries",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
           {
             "quote": "Lunch is served Monday thur Friday for those in need. Lunch service begins at 11:30am until food supply has finished",
             "path": "/outreach-ministries",
@@ -695,15 +706,50 @@
       },
       "ritesOffered": {
         "value": [
+          "baptism",
           "communion",
+          "confirmation",
+          "first_communion",
           "reconciliation",
-          "funeral"
+          "anointing_of_sick",
+          "funeral",
+          "quinceanera"
         ],
         "badge": "beta",
         "evidence": [
           {
+            "quote": "Sacrament of Reconciliation (Confession",
+            "path": "/mass-confession-times",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
             "quote": "The Sacrament of Penance and Reconciliation",
             "path": "/reconciliation",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Reconciliation/Confession:\n   The Quinceañera and the Catholic members of her party should go to confession before the celebration",
+            "path": "/quinceaeras",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "the Elect receive all three sacraments of initiation: Baptism, Eucharist and Confirmation",
+            "path": "/adult-initiation-rcia",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Baptism, the Eucharist, and the sacrament of Confirmation together constitute the \"sacraments of Christian initiation",
+            "path": "/confirmation",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "The girl (quinceañera) must have completed and present a certificate (or proof) of the sacraments of Baptism and First Holy Communion … They must also be Confirmed",
+            "path": "/quinceaeras",
             "read": "2026-03-16",
             "basis": "stated"
           },
@@ -864,40 +910,16 @@
       }
     },
     "leadership": {
-      "leadPastor": {
-        "value": {
-          "name": "Maurice Harrigan",
-          "role": "lead_pastor"
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "We are pleased to welcome our new Pastor, Rev. Fr. Maurice Harrigan to our Parish",
-            "path": "/",
-            "read": "2026-03-16",
-            "basis": "stated"
-          }
-        ]
-      },
       "clergy": {
         "value": [
           {
             "role": "priest"
-          },
-          {
-            "role": "deacon"
           }
         ],
         "badge": "published",
         "evidence": [
           {
             "quote": "Rev. [name]",
-            "path": "/priests-and-staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "Deacon [name]",
             "path": "/priests-and-staff",
             "read": "2026-03-16",
             "basis": "stated"
@@ -998,8 +1020,8 @@
             "basis": "denomination_default"
           },
           {
-            "quote": "Josephine Frka",
-            "path": "/priests-and-staff",
+            "quote": "Sr. Mary Glynn\n      Director of Religious Education",
+            "path": "/confirmation",
             "read": "2026-03-16",
             "basis": "stated"
           }
@@ -1011,12 +1033,6 @@
         "value": "Mary Star of the Sea Parish",
         "badge": "published",
         "evidence": [
-          {
-            "quote": "Mary Star of the Sea Parish",
-            "path": "/",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
           {
             "quote": "Welcome to Mary Star of the Sea parish",
             "path": "/about",
@@ -1050,12 +1066,18 @@
         ]
       },
       "selfDescription": {
-        "value": "warm and vibrant Catholic community",
+        "value": "a warm and vibrant Catholic community",
         "badge": "published",
         "evidence": [
           {
             "quote": "We are a warm and vibrant Catholic community",
             "path": "/",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are a warm and vibrant Catholic community",
+            "path": "/about",
             "read": "2026-03-16",
             "basis": "stated"
           }
@@ -1085,13 +1107,13 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "the entire Archdiocese of Los Angeles",
+            "quote": "perhaps the most ethnically diverse parish in the entire Archdiocese of Los Angeles",
             "path": "/",
             "read": "2026-03-16",
             "basis": "stated"
           },
           {
-            "quote": "perhaps the most ethnically diverse parish in the entire Archdiocese of Los Angeles",
+            "quote": "the entire Archdiocese of Los Angeles",
             "path": "/about",
             "read": "2026-03-16",
             "basis": "stated"

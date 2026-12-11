@@ -27,19 +27,372 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "divine_liturgy",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "17:00",
+            "kind": "vespers",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays 9:30am Divine Liturgy",
+            "path": "/",
+            "read": "2026-06-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturdays 5:00pm Vespers",
+            "path": "/",
+            "read": "2026-06-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "1236 Juniper Street",
+            "city": "Pottstown",
+            "state": "PA",
+            "zip": "19464",
+            "kind": "physical"
+          },
+          {
+            "street": "1230 North Hanover Street",
+            "city": "Pottstown",
+            "state": "PA",
+            "zip": "19464",
+            "kind": "mailing"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "1236 Juniper Street, Pottstown, PA 19464 (Physical Address",
+            "path": "/",
+            "read": "2026-06-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "1230 North Hanover Street, Pottstown, PA 19464 (Mailing Address",
+            "path": "/",
+            "read": "2026-06-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "Church Mailing Address:\n\n1230 North Hanover Street\n\nPottstown, PA 19464",
+            "path": "/our-parish",
+            "read": "2026-06-03",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Weekly Book Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Weekly Book Study- Wednesday evenings following Compline",
+            "path": "/",
+            "read": "2026-06-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Catechuman Class",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "catechesis"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Catechuman Class- Sundays, Following Coffee Hour",
+            "path": "/",
+            "read": "2026-06-03",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Orthodox",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Holy Trinity is a fellowship of Orthodox Christians founded in 1928",
+            "path": "/about",
+            "read": "2026-06-03",
+            "basis": "stated"
+          }
+        ]
+      },
       "theologicalTradition": {
         "value": [
           "orthodox"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "Holy Trinity is a fellowship of Orthodox Christians founded in 1928",
+            "path": "/about",
+            "read": "2026-06-03",
+            "basis": "stated"
+          },
           {
             "quote": "The Assembly of Bishops preserves and contributes to the unity of the Orthodox Church in the United States of America",
             "path": "https://www.assemblyofbishops.org/about/overview",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church describes itself as an ancient faith that is Evangelical but not Protestant, Catholic but not Roman, and Pre-Denominational.",
+          "path": "https://holytrinitypottstown.org"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Orthodox Church is Evangelical … but not Protestant … It is Catholic … but not Roman",
+            "path": "/",
+            "read": "2026-06-03",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "sacraments": {
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion",
+          "chrismation"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "bore witness to the baptism and Chrismation",
+            "path": "/baptism-february-2026",
+            "read": "2026-06-03",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "John Edward",
+          "title": "Father",
+          "role": "priest"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Father John edward (Rector",
+            "path": "/our-parish",
+            "read": "2026-06-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "PROTODeacon",
+            "role": "deacon"
+          },
+          {
+            "title": "Protodeacon",
+            "role": "deacon"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "PROTODeacon [name]\n\nParish Protodeacon",
+            "path": "/our-parish",
+            "read": "2026-06-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "and our Protodeacon, [name]",
+            "path": "/about",
+            "read": "2026-06-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Choir Director",
+            "role": "worship_music"
+          },
+          {
+            "title": "Parish Council President",
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nChoir Director",
+            "path": "/our-parish",
+            "read": "2026-06-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nParish Council President",
+            "path": "/our-parish",
+            "read": "2026-06-03",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Holy Trinity Orthodox Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Holy Trinity Orthodox Church",
+            "path": "/",
+            "read": "2026-06-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "making every effort to serve God and man",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "making every effort to serve God and man",
+            "path": "/",
+            "read": "2026-06-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "diverse congregation that truly represents the Orthodox Church in America",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "has grown into diverse congregation that truly represents the Orthodox Church in America",
+            "path": "/",
+            "read": "2026-06-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Holy Trinity Orthodox Church was founded in 1928 by a small group of Slavic immigrants, and has grown into diverse congregation that truly represents the Orthodox Church in America.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Holy Trinity Orthodox Church was founded in 1928 by a small group of Slavic immigrants, and has grown into diverse congregation that truly represents the Orthodox Church in America",
+            "path": "/",
+            "read": "2026-06-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1928,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "founded in 1928",
+            "path": "/",
+            "read": "2026-06-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "founded in 1928",
+            "path": "/about",
+            "read": "2026-06-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "diocese",
+            "name": "Diocese of Eastern Pennsylvania"
+          },
+          {
+            "kind": "synod",
+            "name": "Orthodox Church in America"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Diocese of Eastern Pennsylvania",
+            "path": "/",
+            "read": "2026-06-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "Orthodox Church in America",
+            "path": "/",
+            "read": "2026-06-03",
+            "basis": "stated"
           }
         ]
       }

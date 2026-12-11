@@ -27,11 +27,89 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": true
+          },
+          {
+            "day": "saturday",
+            "time": "16:00",
+            "kind": "vigil_mass",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "October through March\nSunday: 10:00 am",
+            "path": "/mass-times",
+            "read": "2026-07-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "April through September\n\nSaturday: 4:00 pm",
+            "path": "/mass-times",
+            "read": "2026-07-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "chapel",
+          "fellowship_hall",
+          "kitchen",
+          "classrooms"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Holy Rosary Chapel",
+            "path": "/",
+            "read": "2026-07-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "A church that could seat 750 people, a day chapel to seat approximately 40 people, a social hall with a kitchen and stage, and four Sunday school classrooms",
+            "path": "/holy-rosary-church",
+            "read": "2026-07-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "school": {
+        "value": {
+          "name": "Assumption School",
+          "grades": [
+            "elementary"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Assumption School Staff",
+            "path": "/staff",
+            "read": "2026-07-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +121,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +145,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +188,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -146,16 +224,30 @@
       },
       "ritesOffered": {
         "value": [
-          "baptism",
-          "communion",
           "confirmation",
           "reconciliation",
-          "anointing_of_sick",
-          "marriage",
           "holy_orders"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "The Sacrament of Reconciliation is offered every Saturday from 3:00 to 3:45 pm",
+            "path": "/reconciliation",
+            "read": "2026-07-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "It is through the sacrament of Confirmation that a person becomes fully initiated into the Catholic Church",
+            "path": "/confirmation",
+            "read": "2026-07-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Holy Orders is the sacrament by which bishops, priests and deacons are ordained",
+            "path": "/holy-orders",
+            "read": "2026-07-12",
+            "basis": "stated"
+          },
           {
             "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
             "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
@@ -166,7 +258,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,7 +270,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
@@ -187,9 +279,156 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "saturday"
+            ],
+            "time": "15:00",
+            "frequency": "weekly",
+            "note": "3:00 to 3:45 pm"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Saturday: 3:00 pm In the Church before the 4:00 pm Vigil Mass",
+            "path": "/",
+            "read": "2026-07-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Reconciliation\n\nSaturday: 3:00 pm In the Church",
+            "path": "/mass-times",
+            "read": "2026-07-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Sacrament of Reconciliation is offered every Saturday from 3:00 to 3:45 pm",
+            "path": "/reconciliation",
+            "read": "2026-07-12",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "clergy": {
+        "value": [
+          {
+            "title": "Deacon",
+            "role": "deacon"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Dn. [name]\nDeacon",
+            "path": "/staff",
+            "read": "2026-07-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Director of Music",
+            "role": "worship_music"
+          },
+          {
+            "title": "Religious Education",
+            "role": "education_discipleship"
+          },
+          {
+            "title": "Faith Formation Director",
+            "role": "education_discipleship"
+          },
+          {
+            "title": "Administrative Support",
+            "role": "administration"
+          },
+          {
+            "title": "Parish Secretary",
+            "role": "administration"
+          },
+          {
+            "title": "Church Business Manager & Administrative Assistant",
+            "role": "business_finance"
+          },
+          {
+            "title": "Director of Facilities",
+            "role": "facilities"
+          },
+          {
+            "title": "Custodian",
+            "role": "facilities"
+          },
+          {
+            "title": "Principal",
+            "role": "school_principal"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\nDirector of Music",
+            "path": "/staff",
+            "read": "2026-07-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nReligious Education (Grades 1-6",
+            "path": "/staff",
+            "read": "2026-07-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nFaith Formation Director",
+            "path": "/staff",
+            "read": "2026-07-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nAdministrative Support",
+            "path": "/staff",
+            "read": "2026-07-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nParish Secretary",
+            "path": "/staff",
+            "read": "2026-07-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nChurch Business Manager & Administrative Assistant",
+            "path": "/staff",
+            "read": "2026-07-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nDirector of Facilities",
+            "path": "/staff",
+            "read": "2026-07-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nCustodian",
+            "path": "/staff",
+            "read": "2026-07-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nPrincipal",
+            "path": "/staff",
+            "read": "2026-07-12",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "hierarchical"
@@ -206,15 +445,54 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "male_only_clergy"
+          "stance": "male_only_clergy",
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Our Lady of The Valley Parish",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to Our Lady of The Valley Parish",
+            "path": "/",
+            "read": "2026-07-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A Joyful and Glorious Refuge",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A Joyful and Glorious Refuge",
+            "path": "/",
+            "read": "2026-07-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1955,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "On September 2, 1955, Holy Rosary was incorporated and canonically erected as a parish",
+            "path": "/holy-rosary-church",
+            "read": "2026-07-12",
+            "basis": "stated"
           }
         ]
       }

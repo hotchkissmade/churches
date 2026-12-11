@@ -27,14 +27,23 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
           {
             "day": "sunday",
+            "time": "08:45",
+            "kind": "other",
+            "name": "Church School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
             "time": "10:00",
             "kind": "main_worship",
+            "name": "ForWard Worship Service",
             "language": "en",
             "seasonal": false
           },
@@ -42,12 +51,19 @@
             "day": "tuesday",
             "time": "19:00",
             "kind": "bible_study",
+            "name": "Bible Study",
             "language": "en",
             "seasonal": false
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Church School\nSundays at 8:45AM",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
           {
             "quote": "ForWARD Worship Service\nSundays at 10AM",
             "path": "/",
@@ -128,22 +144,50 @@
       "adultEducation": {
         "value": [
           {
-            "kind": "bible_study"
+            "name": "Church School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "08:45",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
           },
           {
-            "kind": "sunday_school"
+            "name": "Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Bible Study\nTuesdays at 7:00PM  (Via Zoom",
+            "quote": "Church School\nSundays at 8:45AM",
             "path": "/",
             "read": "2026-06-04",
             "basis": "stated"
           },
           {
-            "quote": "Church School\nSundays at 8:45AM",
+            "quote": "Bible Study\nTuesdays at 7:00PM  (Via Zoom",
             "path": "/",
             "read": "2026-06-04",
             "basis": "stated"
@@ -201,7 +245,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Join us for our weekly choir rehearsals and become a part of the Greater Ward Music Ministry",
+            "quote": "Join us for our weekly choir rehearsals and become a part of the Greater [name] Music Ministry",
             "path": "/our-ministries",
             "read": "2026-06-04",
             "basis": "stated"
@@ -261,24 +305,6 @@
       }
     },
     "beliefs": {
-      "tradition": {
-        "value": "Methodist",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Greater Ward African Methodist Episcopal Church",
-            "path": "/",
-            "read": "2026-06-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "united with the African Methodist Episcopal Church",
-            "path": "/about-us",
-            "read": "2026-06-04",
-            "basis": "stated"
-          }
-        ]
-      },
       "scriptureView": {
         "value": "inspired_authoritative",
         "badge": "published",
@@ -395,19 +421,22 @@
       "staff": {
         "value": [
           {
-            "role": "youth"
+            "role": "other"
           },
           {
-            "role": "outreach_missions"
+            "role": "other"
           },
           {
-            "role": "facilities"
+            "role": "other"
           },
           {
-            "role": "volunteer_leader"
+            "role": "other"
           },
           {
-            "role": "volunteer_leader"
+            "role": "other"
+          },
+          {
+            "role": "other"
           },
           {
             "role": "other"
@@ -428,7 +457,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "[name]\n\nYouth Pastor",
+            "quote": "[name]\n\nSteward Pro Tem",
             "path": "/about-us",
             "read": "2026-06-04",
             "basis": "stated"
@@ -440,7 +469,13 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nProperty Manager",
+            "quote": "[name]\n\nMusic Ministry",
+            "path": "/about-us",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nTrustee Pro Tem",
             "path": "/about-us",
             "read": "2026-06-04",
             "basis": "stated"
@@ -452,13 +487,13 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nUsher Board President",
+            "quote": "[name]\n\nFood Pantry Ministry",
             "path": "/about-us",
             "read": "2026-06-04",
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nSteward Pro Tem",
+            "quote": "[name]\n\nYPD Director",
             "path": "/about-us",
             "read": "2026-06-04",
             "basis": "stated"
@@ -470,19 +505,19 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nFood Pantry Ministry",
-            "path": "/about-us",
-            "read": "2026-06-04",
-            "basis": "stated"
-          },
-          {
             "quote": "[name]\n\nWomen's Ministry",
             "path": "/about-us",
             "read": "2026-06-04",
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nYPD Director",
+            "quote": "[name]\n\nProperty Manager",
+            "path": "/about-us",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nUsher Board President",
             "path": "/about-us",
             "read": "2026-06-04",
             "basis": "stated"
@@ -492,12 +527,12 @@
     },
     "about": {
       "name": {
-        "value": "Greater Ward African Methodist Episcopal Church",
+        "value": "The ForWARD Church",
         "badge": "published",
         "evidence": [
           {
-            "quote": "Ricky D. Warren is the Pastor of Greater Ward African Methodist Episcopal Church",
-            "path": "/about-us",
+            "quote": "The\nForWARD\nChurch",
+            "path": "/",
             "read": "2026-06-04",
             "basis": "stated"
           }

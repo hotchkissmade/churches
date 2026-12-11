@@ -27,13 +27,343 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "18:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:30",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays at 10am and 6pm",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sundays at 10am and 6pm",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesdays at 6:30pm",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 90,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A typical service will last about 90 minutes",
+            "path": "/i-m-new",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "website"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "viewing our LiveStream below",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "family_life_center"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "we are currently meeting in our Family Life Center (Down the Hill",
+            "path": "/i-m-new",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "birth",
+            "max": "2 years"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our nursery is open for on Sundays for both Sunday School and Morning Worship. It is also open for Sunday Evening Worship and Wednesday Night Classes. Nursery age is between birth to 2 years",
+            "path": "/nursery",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Children's Sunday School class",
+            "ages": {
+              "min": "Preschool",
+              "max": "5th Grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Toddler Sunday School",
+            "ages": {
+              "min": "3",
+              "max": "preschool"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Children's Church",
+            "ages": {
+              "min": "Preschool",
+              "max": "5th Grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Toddler Church",
+            "ages": {
+              "min": "3",
+              "max": "preschool"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Classes",
+            "ages": {
+              "min": "Preschool",
+              "max": "5th Grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We also have a Children's Sunday School class that meets at 9am on Sundays",
+            "path": "/kids-for-christ",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "We have a Toddler Sunday School class every Sunday at 9am",
+            "path": "/toddlers",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "We have Children's Church during Sunday morning worship at 10am",
+            "path": "/kids-for-christ",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "We also have Toddler Church during our Sunday Morning Worship at 10am",
+            "path": "/toddlers",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "as well as classes on Wednesday evenings at 6:30pm",
+            "path": "/kids-for-christ",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Youth Sunday School class",
+            "ages": {
+              "min": "6th Grade",
+              "max": "12th Grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Liberty Grove Youth",
+            "ages": {
+              "min": "6th Grade",
+              "max": "12th Grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              },
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "There is also a Youth Sunday School class at 9am on Sundays",
+            "path": "/youth",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Liberty Grove Youth ranges in age from 6th Grade to 12th Grade. Our youth meet on Wednesdays at 6:30pm and Sunday Evenings at 6pm",
+            "path": "/youth",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "men": {
+        "value": [
+          {
+            "name": "Men's Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "06:00",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Men's Group",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "frequency": "monthly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "There is also a Men's Bible Study every Tuesday morning at 6AM in the Family Life Center",
+            "path": "/men",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our Men's Group gathers on the first Saturday of every month for breakfast and fellowship",
+            "path": "/men",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We are Wesleyan Holiness Arminian in our understanding that mankind has been endowed with free will",
@@ -43,10 +373,28 @@
           }
         ]
       },
+      "scriptureView": {
+        "value": "inspired_authoritative",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a people of the Bible—the Old and New Testaments, supernaturally inspired, preserved across time, cultures, and continents",
+            "path": "/what-we-believe",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "our one God expresses himself in three persons—Father, Son, and Holy Spirit",
+            "path": "/what-we-believe",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
           {
             "quote": "The Father, Son, and Holy Spirit are distinct Persons. Each Person is fully God. There is only one God.",
             "path": "https://www.jesusisthesubject.org/mission-beliefs/",
@@ -94,6 +442,114 @@
             "path": "https://www.jesusisthesubject.org/mission-beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Joey Pepmiller",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Joey Pepmiller\n\n\nLead Pastor",
+            "path": "/staff",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2019,
+          "education": [
+            "Bible&Theology",
+            "Pastoral Care"
+          ],
+          "summary": "Bro. Joey has been the lead pastor of Liberty Grove since December 2019. He followed God's calling for his life and joined the ministry in 2013 after graduating from Mid-America Christian University with a degree in Bible&Theology and Pastoral Care."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Bro. Joey has been the lead pastor of Liberty Grove since December 2019.  He followed God's calling for his life and joined the ministry  in 2013 after graduating from Mid-America Christian University with a degree in Bible&Theology and Pastoral Care",
+            "path": "/staff",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "youth"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\n\nYouth Pastor",
+            "path": "/staff",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Liberty Grove Church of God",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Liberty Grove Church of God",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "a place where people can meet Jesus, believers can engage in life-giving community, and everyone is welcome.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Liberty Grove Church of God is a place where people can meet Jesus, believers can engage in life-giving community, and everyone is welcome",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a place where people can meet Jesus, believers can engage in life-giving community, and everyone is welcome. We believe in creating a space where people can have authentic encounters with Christ and be led into His vision for their lives.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Liberty Grove Church of God is a place where people can meet Jesus, believers can engage in life-giving community, and everyone is welcome",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "website"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Browse Sermons",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
           }
         ]
       }

@@ -27,11 +27,183 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "other",
+            "name": "Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "18:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday School                                      Sunday Mornings\n\n10:00 am",
+            "path": "/i-m-new",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "11am Morning Service",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "11:00 am",
+            "path": "/i-m-new",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "6pm Evening Service",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesdays: Mid-week Service 7pm",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We sing from the traditional Church Hymnal with Special Music",
+            "path": "/i-m-new",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We sing from the traditional Church Hymnal with Special Music",
+            "path": "/i-m-new",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 60,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A typical service will last about 60 minutes",
+            "path": "/i-m-new",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "There is childcare available",
+            "path": "/i-m-new",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Splash",
+            "ages": {
+              "min": "preschooler",
+              "max": "preschooler"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "a separate service for preschoolers call \"Splash",
+            "path": "/i-m-new",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sundays:  10am Sunday School for all ages",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "infallible",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We believe in the infallible, verbal inspiration of the whole Bible and that the Bible is the all-sufficient rule of faith and practice.",
@@ -43,7 +215,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We believe in the personal triune God: Father, Son, and Holy Spirit, equal in divine perfection.",
@@ -55,7 +227,7 @@
       },
       "eschatology": {
         "value": "premillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We believe in the premillennial, personal, bodily return of Christ as the crowning event of the Gentile age.",
@@ -71,7 +243,7 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Scriptural baptism is the immersion of penitent believers in water, administered by the authority of a New Testament church",
@@ -107,13 +279,55 @@
       },
       "communionAccess": {
         "value": "members_only",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lord's Supper is a memorial ordinance, restricted to the members of the church observing the ordinance.",
             "path": "https://abaptist.org/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "to equip, encourage and help you find your place of service.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "we offer this ministry to equip, encourage and help you find your place of service",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "It is our Goal that you find a place of Love, Joy and Peace here at First Baptist Church.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "It is our Goal that you find a place of Love, Joy and Peace here at First Baptist Church",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "power of the word of God",
+          "Christian friendship",
+          "genuine heart of compassion"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe in power of the word of God to equip everyone for eternity … We extend to everyone Christian friendship and a genuine heart of compassion",
+            "path": "/i-m-new",
+            "read": "2026-07-23",
+            "basis": "stated"
           }
         ]
       }

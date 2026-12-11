@@ -31,10 +31,17 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
+          {
+            "day": "sunday",
+            "time": "09:15",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
           {
             "day": "sunday",
             "time": "10:30",
@@ -53,8 +60,20 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "BIBLE STUDY AT 9:15 AM",
+            "path": "/visit",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
+          {
             "quote": "SUNDAYS AT 10:30AM",
             "path": "/",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "SERVICE AT 10:30 AM",
+            "path": "/visit",
             "read": "2026-06-28",
             "basis": "stated"
           },
@@ -77,30 +96,6 @@
           }
         ],
         "badge": "published",
-        "evidence": [
-          {
-            "quote": "2930 RAYFORD RD. SPRING, TX 77386",
-            "path": "/",
-            "read": "2026-06-28",
-            "basis": "stated"
-          }
-        ]
-      },
-      "locations": {
-        "value": [
-          {
-            "name": "Gateway Church",
-            "address": {
-              "street": "2930 RAYFORD RD.",
-              "city": "SPRING",
-              "state": "TX",
-              "zip": "77386",
-              "kind": "physical"
-            },
-            "kind": "main"
-          }
-        ],
-        "badge": "alpha",
         "evidence": [
           {
             "quote": "2930 RAYFORD RD. SPRING, TX 77386",
@@ -138,24 +133,6 @@
       }
     },
     "family": {
-      "nursery": {
-        "value": {
-          "duringService": true,
-          "ages": {
-            "min": "baby",
-            "max": "6th grade"
-          }
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "During our 10:30 AM service, we offer childcare and programming for babies through 6th grade",
-            "path": "/visit",
-            "read": "2026-06-28",
-            "basis": "stated"
-          }
-        ]
-      },
       "children": {
         "value": [
           {
@@ -170,6 +147,26 @@
         "evidence": [
           {
             "quote": "Kids and Preschool",
+            "path": "/about",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Students and Youth",
+            "ages": {
+              "min": "middle school",
+              "max": "high school"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Students and Youth",
             "path": "/about",
             "read": "2026-06-28",
             "basis": "stated"
@@ -191,7 +188,7 @@
                 "frequency": "weekly"
               }
             ],
-            "kind": "seniors"
+            "kind": "community_group"
           },
           {
             "name": "Proverbs 31",
@@ -259,9 +256,6 @@
             "kind": "young_adults"
           },
           {
-            "kind": "community_group"
-          },
-          {
             "kind": "life_group"
           }
         ],
@@ -274,19 +268,25 @@
             "basis": "stated"
           },
           {
-            "quote": "Proverbs 31 … A welcoming space for women of all ages … Led by [name] … Meets Sundays at 9:15AM",
+            "quote": "The purpose of our groups are to build and create intentional community outside of the four walls of the church",
+            "path": "/life-groups",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Proverbs 31 … Led by [name] … Meets Sundays at 9:15AM",
             "path": "/bible-studies",
             "read": "2026-06-28",
             "basis": "stated"
           },
           {
-            "quote": "Rebekah Class … A women’s class for all ages … Led by [name] … Meets Sundays at 9:15AM",
+            "quote": "Rebekah Class … Led by [name] … Meets Sundays at 9:15AM",
             "path": "/bible-studies",
             "read": "2026-06-28",
             "basis": "stated"
           },
           {
-            "quote": "The Well … Designed for parents and led by [name] … Meets Sundays at 9:15AM",
+            "quote": "The Well … led by [name] … Meets Sundays at 9:15AM",
             "path": "/bible-studies",
             "read": "2026-06-28",
             "basis": "stated"
@@ -298,14 +298,8 @@
             "basis": "stated"
           },
           {
-            "quote": "YA Recharge … Created for young adults 18 … Led by [name] … Meets Sundays at 9:15AM",
+            "quote": "Created for young adults 18 … Led by [name] … Meets Sundays at 9:15AM",
             "path": "/bible-studies",
-            "read": "2026-06-28",
-            "basis": "stated"
-          },
-          {
-            "quote": "The purpose of our groups are to build and create intentional community outside of the four walls of the church",
-            "path": "/life-groups",
             "read": "2026-06-28",
             "basis": "stated"
           },
@@ -327,6 +321,19 @@
                   "sunday"
                 ],
                 "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "class"
+          },
+          {
+            "name": "The Well",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:15",
                 "frequency": "weekly"
               }
             ],
@@ -362,7 +369,13 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Spanish Class … led by our Spanish Ministry Pastor, [name] … Meets Sundays at 9:00AM",
+            "quote": "Spanish Class … A Spanish-speaking class for adults … led by our Spanish Ministry Pastor, [name] … Meets Sundays at 9:00AM",
+            "path": "/bible-studies",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Well … led by [name] … Meets Sundays at 9:15AM",
             "path": "/bible-studies",
             "read": "2026-06-28",
             "basis": "stated"
@@ -381,26 +394,10 @@
           }
         ]
       },
-      "women": {
-        "value": [
-          {
-            "name": "Women’s Retreat"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "WOMEN’S RETREAT",
-            "path": "/events",
-            "read": "2026-06-28",
-            "basis": "stated"
-          }
-        ]
-      },
       "men": {
         "value": [
           {
-            "name": "Men's Ministry",
+            "name": "Men's Breakfast",
             "ages": {
               "min": "adult",
               "max": "adult"
@@ -413,9 +410,6 @@
                 "frequency": "monthly"
               }
             ]
-          },
-          {
-            "name": "Men’s Breakfast"
           }
         ],
         "badge": "beta",
@@ -470,7 +464,7 @@
             "name": "global missions"
           },
           {
-            "kind": "service_projects",
+            "kind": "other",
             "name": "local outreach"
           }
         ],
@@ -492,6 +486,21 @@
       }
     },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "Gateway Church is committed to biblical teaching and helping people grow in their relationship with God through Christ-centered outreach and authentic community.",
+          "path": "https://discovergateway.com"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a church committed to biblical teaching, authentic community, and Christ-centered outreach",
+            "path": "/",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
         "badge": "published",
@@ -644,6 +653,40 @@
           }
         ]
       },
+      "clergy": {
+        "value": [
+          {
+            "role": "youth"
+          },
+          {
+            "role": "children"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n   \n   STUDENT PASTOR",
+            "path": "/about",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   KIDS PASTOR",
+            "path": "/about",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   GROUPS PASTOR",
+            "path": "/about",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
       "staff": {
         "value": [
           {
@@ -773,13 +816,21 @@
         "value": [
           "biblical teaching",
           "authentic community",
-          "Christ-centered outreach"
+          "Christ-centered outreach",
+          "Biblical Community",
+          "Christ-Centered Evangelism"
         ],
         "badge": "alpha",
         "evidence": [
           {
             "quote": "We are a church committed to biblical teaching, authentic community, and Christ-centered outreach",
             "path": "/",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our mission is to walk alongside people and partner with them in three key areas:\n\n● Biblical Teaching … Biblical Community … Christ-Centered Evangelism",
+            "path": "/about",
             "read": "2026-06-28",
             "basis": "stated"
           }

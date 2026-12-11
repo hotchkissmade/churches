@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -74,14 +74,6 @@
             "language": "spa",
             "campus": "South Campus",
             "seasonal": false
-          },
-          {
-            "day": "wednesday",
-            "time": "18:30",
-            "kind": "midweek",
-            "language": "en",
-            "campus": "Both Campuses",
-            "seasonal": false
           }
         ],
         "badge": "beta",
@@ -119,12 +111,6 @@
           {
             "quote": "Spanish Service 12:30 PM",
             "path": "/",
-            "read": "2026-11-10",
-            "basis": "stated"
-          },
-          {
-            "quote": "Wednesdays | Beginning August 19 | 6:30–7:30 PM Kids MidWeek is … Both Campuses",
-            "path": "/events-calendar",
             "read": "2026-11-10",
             "basis": "stated"
           }
@@ -179,6 +165,24 @@
       }
     },
     "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "infant",
+            "max": "preschool"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "our wonderful nursery staff (for infants – Preschool) and volunteers",
+            "path": "/ministries/first-kids",
+            "read": "2026-11-10",
+            "basis": "stated"
+          }
+        ]
+      },
       "children": {
         "value": [
           {
@@ -323,23 +327,41 @@
       "marriageFamily": {
         "value": [
           {
-            "name": "Mama Bear Apologetics",
+            "name": "MomCo",
             "ages": {
-              "min": "mothers",
-              "max": "mothers"
+              "min": "pregnant",
+              "max": "school-aged kids"
             },
             "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "09:30",
+                "frequency": "monthly"
+              },
               {
                 "days": [
                   "wednesday"
                 ],
                 "time": "18:30",
-                "frequency": "weekly"
+                "frequency": "monthly"
+              },
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "09:30",
+                "frequency": "monthly"
               }
             ]
           },
           {
-            "name": "Raising Kids With Purpose",
+            "name": "Mama Bear Apologetics",
+            "ages": {
+              "min": "child",
+              "max": "child"
+            },
             "meets": [
               {
                 "days": [
@@ -351,6 +373,29 @@
             ]
           },
           {
+            "name": "Raising Kids With Purpose",
+            "ages": {
+              "min": "child",
+              "max": "child"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "seasonal"
+              }
+            ]
+          },
+          {
+            "name": "Just Moved",
+            "ages": {
+              "min": "adults",
+              "max": "adults"
+            }
+          },
+          {
             "name": "Married Life Ministry",
             "ages": {
               "min": "newlyweds",
@@ -360,6 +405,12 @@
         ],
         "badge": "alpha",
         "evidence": [
+          {
+            "quote": "We serve pregnant moms through moms of school-aged kids",
+            "path": "/ministries/women",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
           {
             "quote": "This mom-to-mom guide will equip you to teach your kids how to form their own biblical beliefs",
             "path": "/ministries/women",
@@ -379,6 +430,12 @@
             "basis": "stated"
           },
           {
+            "quote": "Recognizing that moving a family presents a huge set of challenges and lots of hard work, we are pleased to offer a Christ-centered study entitled “Just Moved",
+            "path": "/ministries/women",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
             "quote": "The Married Life Ministry at The Woodlands First exists to encourage and equip men and women to grow together as healthier and stronger couples",
             "path": "/ministries/married-life",
             "read": "2026-11-10",
@@ -391,7 +448,11 @@
       "smallGroups": {
         "value": [
           {
-            "name": "Sunday Morning Small Groups",
+            "name": "Sunday morning Small Groups",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
             "meets": [
               {
                 "days": [
@@ -400,6 +461,9 @@
                 "frequency": "weekly"
               }
             ],
+            "kind": "couples"
+          },
+          {
             "kind": "life_group"
           }
         ],
@@ -441,16 +505,6 @@
             "kind": "class"
           },
           {
-            "name": "GriefShare",
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "time": "18:30",
-                "frequency": "weekly"
-              }
-            ],
             "kind": "bible_study"
           }
         ],
@@ -488,13 +542,14 @@
             "name": "Mama Bear Apologetics"
           },
           {
-            "name": "The MomCo"
-          },
-          {
             "name": "Women's Fall Bible Study"
           },
           {
-            "name": "Women's Ministry"
+            "name": "Women's Ministry",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            }
           }
         ],
         "badge": "beta",
@@ -512,14 +567,14 @@
             "basis": "stated"
           },
           {
-            "quote": "The MomCo is a gathering of mothers that encourages and equips moms",
+            "quote": "Women's Fall Bible Study",
             "path": "/ministries/wednesday-nights",
             "read": "2026-11-10",
             "basis": "stated"
           },
           {
-            "quote": "Women's Fall Bible Study",
-            "path": "/ministries/wednesday-nights",
+            "quote": "The Women's Ministry exists to bring women to Jesus, to love, encourage and nurture each other",
+            "path": "/ministries/women",
             "read": "2026-11-10",
             "basis": "stated"
           },
@@ -546,7 +601,7 @@
             ]
           },
           {
-            "name": "Men's Ministry"
+            "name": "Men’s Ministry"
           }
         ],
         "badge": "beta",
@@ -571,22 +626,11 @@
           }
         ]
       },
-      "singles": {
+      "supportRecovery": {
         "value": [
           {
-            "name": "Abide",
-            "ages": {
-              "min": "college age",
-              "max": "32"
-            },
+            "name": "GriefShare",
             "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "09:30",
-                "frequency": "weekly"
-              },
               {
                 "days": [
                   "wednesday"
@@ -594,37 +638,12 @@
                 "time": "18:30",
                 "frequency": "weekly"
               }
-            ]
-          },
-          {
-            "name": "Embrace Grace",
-            "ages": {
-              "min": "single women",
-              "max": "single women"
-            }
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "We invite you to come visit our ABIDE singles ministry at 9:30 AM on Sunday … Every Wednesday we have Men’s and Women’s Bible Study at 6:30 PM",
-            "path": "/ministries/singles",
-            "read": "2026-11-10",
-            "basis": "stated"
-          },
-          {
-            "quote": "Embrace Grace exists to help inspire and equip the church to love and encourage single and pregnant young women",
-            "path": "/ministries/women",
-            "read": "2026-11-10",
-            "basis": "stated"
-          }
-        ]
-      },
-      "supportRecovery": {
-        "value": [
-          {
-            "name": "GriefShare",
+            ],
             "kind": "griefshare"
+          },
+          {
+            "name": "Divorce Care",
+            "kind": "divorcecare"
           }
         ],
         "badge": "alpha",
@@ -632,6 +651,18 @@
           {
             "quote": "GriefShare is for everyone who is grieving the death of a loved one",
             "path": "/ministries/wednesday-nights",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "GriefShare groups meet weekly, for thirteen weeks … When: Wednesdays @ our South Campus … Time: 6:30PM- 8PM",
+            "path": "/ministries/first-care",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "The 13-week Christ-centered program includes three main parts—video, group discussion and personal Bible study",
+            "path": "/ministries/first-care",
             "read": "2026-11-10",
             "basis": "stated"
           }
@@ -657,6 +688,22 @@
           }
         ]
       },
+      "care": {
+        "value": [
+          {
+            "name": "First Gen Care"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We connect and serve those who are not able to attend church in person",
+            "path": "/ministries/firstgen",
+            "read": "2026-11-10",
+            "basis": "stated"
+          }
+        ]
+      },
       "prayer": {
         "value": {
           "requestPath": "ASK FOR PRAYER"
@@ -674,7 +721,25 @@
       "musicArts": {
         "value": [
           {
+            "name": "first gen choir",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "16:30",
+                "frequency": "weekly",
+                "note": "They do not meet in the Summer"
+              }
+            ],
+            "kind": "choir"
+          },
+          {
             "name": "MINI-SINGERS",
+            "ages": {
+              "min": "4",
+              "max": "6"
+            },
             "meets": [
               {
                 "days": [
@@ -695,12 +760,22 @@
             "kind": "orchestra"
           },
           {
+            "name": "Childrens Choir",
+            "kind": "choir"
+          },
+          {
             "name": "First Worship (Contemporary Service Band)",
             "kind": "band"
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "first gen choir\n\n * Meets on Wednesdays from 4:30 pm to 5:30 pm … Open to all people 55",
+            "path": "/ministries/worship-music",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
           {
             "quote": "MINI-SINGERS\n\n * Age 4 by September 1 or in Kindergarten\n * Meet in the Atrium, Bldg. D\n * 6:30-7:30 pm on Wednesdays",
             "path": "/ministries/worship-music",
@@ -715,6 +790,12 @@
           },
           {
             "quote": "Celebration Orchestra\n\n * Meets on Sunday mornings at 8:30 am",
+            "path": "/ministries/worship-music",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "Childrens Choir\n\n More Information Coming Soon",
             "path": "/ministries/worship-music",
             "read": "2026-11-10",
             "basis": "stated"
@@ -818,57 +899,6 @@
           {
             "quote": "Every 3rd Wednesday @ 7 PM we come together for a live service",
             "path": "/ministries/singles",
-            "read": "2026-11-10",
-            "basis": "stated"
-          }
-        ]
-      }
-    },
-    "community": {
-      "outreach": {
-        "value": [
-          {
-            "kind": "other",
-            "name": "Global Impact"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "COMMUNITY IMPACT GLOBAL IMPACT",
-            "path": "/ministries/missions",
-            "read": "2026-11-10",
-            "basis": "stated"
-          }
-        ]
-      },
-      "foodAssistance": {
-        "value": [
-          {
-            "name": "Wednesday Night Meal",
-            "kind": "community_meal"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Join us at Wednesday Evening Meals at Café First",
-            "path": "/ministries/wednesday-nights",
-            "read": "2026-11-10",
-            "basis": "stated"
-          }
-        ]
-      },
-      "socialJustice": {
-        "value": [
-          "racial_justice",
-          "pro_life_advocacy"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "In the spirit of Christ, Christians should oppose racism … We believe all human life, born and unborn, is valuable to God",
-            "path": "/beliefs",
             "read": "2026-11-10",
             "basis": "stated"
           }
@@ -1043,6 +1073,82 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Bruce Webb",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Bruce Webb\n\nSenior Pastor",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "executive_pastor"
+          },
+          {
+            "role": "executive_pastor"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "outreach_missions"
+          },
+          {
+            "role": "communications"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nExecutive Pastor of Operations/First Gen",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nExecutive Pastor of Ministries",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nWorship Pastor",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nWorship/Student Pastor North Campus",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nMissions/Spanish Ministry Pastor",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nContemporary Worship/Communications Pastor",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          }
+        ]
+      },
       "staff": {
         "value": [
           {
@@ -1054,12 +1160,77 @@
             "role": "executive_pastor"
           },
           {
+            "title": "Executive Pastor of Operations/First Gen",
+            "role": "executive_pastor"
+          },
+          {
+            "role": "children"
+          },
+          {
+            "role": "children"
+          },
+          {
+            "role": "children"
+          },
+          {
+            "role": "care_visitation"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "title": "Executive Pastor of Operations/First Gen Administrative Assistant",
+            "role": "administration"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "administration"
+          },
+          {
             "title": "Executive Pastor of Ministries Administrative Assistant",
+            "role": "administration"
+          },
+          {
             "role": "administration"
           },
           {
             "title": "Administrative Assistant for Small Groups, Assimilations, and Women",
             "role": "administration"
+          },
+          {
+            "role": "business_finance"
+          },
+          {
+            "role": "business_finance"
+          },
+          {
+            "role": "communications"
+          },
+          {
+            "role": "facilities"
+          },
+          {
+            "role": "facilities"
+          },
+          {
+            "role": "facilities"
+          },
+          {
+            "role": "preschool_director"
           },
           {
             "role": "volunteer_leader"
@@ -1074,7 +1245,7 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nAssociate Groups Pastor\n[email]",
+            "quote": "[name]\n\nAssociate Groups Pastor",
             "path": "/ministries/married-life",
             "read": "2026-11-10",
             "basis": "stated"
@@ -1086,8 +1257,98 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nExecutive Pastor of Ministries\n[email]",
+            "quote": "[name]\n\nExecutive Pastor of Ministries",
             "path": "/ministries/married-life",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nExecutive Pastor of Operations/First Gen",
+            "path": "/ministries/firstgen",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nChildren’s Minister North Campus",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nChildren's Pastor",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nJunior High / Girls Minister",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nPastoral Care Associate",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nReceptionist/Administrative Assistant",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nReceptionist/Administrative Assistant",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nPastoral Administrative Assistant",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nPastoral Administrative Assistant - North",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nExecutive Pastor of Operations/First Gen Administrative Assistant",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nExecutive Pastor of Operations/First Gen Administrative Assistant",
+            "path": "/ministries/firstgen",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nKids/ Preschool Administrator",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nWorship Ministry Administrative Assistant",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nReceptionist / Kid's Administrative Assistant North Campus",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nExecutive Pastor of Ministries Administrative Assistant",
+            "path": "/staff",
             "read": "2026-11-10",
             "basis": "stated"
           },
@@ -1098,14 +1359,80 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nExecutive Pastor of Ministries Administrative Assistant\n[email]",
+            "quote": "[name]\n\nExecutive Pastor of Ministries Administrative Assistant",
             "path": "/ministries/married-life",
             "read": "2026-11-10",
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nAdministrative Assistant for Small Groups, Assimilations, and Women\n[email]",
+            "quote": "[name]\n\nStudent Ministry Administrative Assistant",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nAdministrative Assistant to Small Groups, Assimilations, and Women",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nAdministrative Assistant for Small Groups, Assimilations, and Women",
+            "path": "/ministries/wednesday-nights",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nAdministrative Assistant for Small Groups, Assimilations, and Women",
             "path": "/ministries/married-life",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nFinancial Specialist",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nFinance Administrator",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nTech Director",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nFacilities Manager",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nFacilities Support",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nFood Services/North Campus Facilities",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nFirst Kids Academy Director",
+            "path": "/staff",
+            "read": "2026-11-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nRecreation/Community Missions",
+            "path": "/staff",
             "read": "2026-11-10",
             "basis": "stated"
           },
@@ -1158,7 +1485,7 @@
         ]
       },
       "selfDescription": {
-        "value": "WHERE GRACE & TRUTH INTERSECT.",
+        "value": "Where grace & truth intersect.",
         "badge": "published",
         "evidence": [
           {

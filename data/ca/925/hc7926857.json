@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -77,9 +77,7 @@
       "languages": {
         "value": [
           "en",
-          "eng",
-          "es",
-          "spa"
+          "es"
         ],
         "badge": "beta",
         "evidence": [
@@ -118,14 +116,14 @@
           "duringService": true,
           "ages": {
             "min": "0",
-            "max": "TK"
+            "max": "4"
           }
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Our nursery is located just as you enter the sanctuary so your little ones are nearby. You’re welcome to check in your children at any point during our services",
-            "path": "/ministries",
+            "quote": "Children 0-4 can be checked into the nursery upon arrival",
+            "path": "/faqs",
             "read": "2026-07-13",
             "basis": "stated"
           }
@@ -133,6 +131,22 @@
       },
       "children": {
         "value": [
+          {
+            "name": "Children's ministry",
+            "ages": {
+              "min": "K",
+              "max": "5"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly",
+                "note": "Lessons are offered during normal service times."
+              }
+            ]
+          },
           {
             "name": "Sunday School",
             "meets": [
@@ -145,27 +159,26 @@
             ]
           },
           {
-            "name": "Children's ministry",
-            "ages": {
-              "min": "K",
-              "max": "5th grade"
-            }
-          },
-          {
             "name": "Youth & Children’s Church"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "School-aged children are encouraged to join us for worship (music) [name] then dismissed to their own classes with one of our Sunday School teachers",
-            "path": "/faqs",
+            "quote": "[name]\n   \n   CHILDREN’S LEADER",
+            "path": "/who",
             "read": "2026-07-13",
             "basis": "stated"
           },
           {
-            "quote": "[name]\n   \n   CHILDREN’S LEADER",
-            "path": "/who",
+            "quote": "Our children’s ministry offers fun and engaging lessons during our normal service times",
+            "path": "/ministries",
+            "read": "2026-07-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "School-aged children are encouraged to join us for worship (music) and then dismissed to their own classes with one of our Sunday School teachers",
+            "path": "/faqs",
             "read": "2026-07-13",
             "basis": "stated"
           },
@@ -186,7 +199,13 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "[name]\n   \n   YOUTH CO-LEADER\n\n\n * [name]\n   \n   YOUTH CO-LEADER",
+            "quote": "[name]\n   \n   YOUTH CO-LEADER",
+            "path": "/who",
+            "read": "2026-07-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   YOUTH CO-LEADER",
             "path": "/who",
             "read": "2026-07-13",
             "basis": "stated"
@@ -205,53 +224,24 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Join us midweek for a home group [name] dive deeper into God’s word together",
+            "quote": "Join us midweek for a home group and dive deeper into God’s word together",
             "path": "/ministries",
             "read": "2026-07-13",
             "basis": "stated"
           }
         ]
       },
-      "women": {
+      "adultEducation": {
         "value": [
           {
-            "name": "Women"
+            "name": "Bible Study Groups",
+            "kind": "bible_study"
           }
         ],
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "The women in our congregation truly make this church the warm [name] inviting place that it is",
-            "path": "/ministries",
-            "read": "2026-07-13",
-            "basis": "stated"
-          }
-        ]
-      },
-      "men": {
-        "value": [
-          {
-            "name": "Men"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "The men of Shepherd’s House are the hands [name] feet of this church",
-            "path": "/ministries",
-            "read": "2026-07-13",
-            "basis": "stated"
-          }
-        ]
-      },
-      "volunteer": {
-        "value": [
-          "tech"
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "You’ll often find them on a project—whether it’s working on tech, the grill, or updates to the building",
+            "quote": "Join us midweek for a home group and dive deeper into God’s word together",
             "path": "/ministries",
             "read": "2026-07-13",
             "basis": "stated"
@@ -296,7 +286,7 @@
       "statementOfFaith": {
         "value": {
           "summary": "The church believes the Bible is the inerrant Word of God. They hold to the Trinity and believe salvation is by grace alone through faith in Jesus Christ, emphasizing a life of love, holiness, and service.",
-          "path": "#"
+          "path": "/who"
         },
         "badge": "alpha",
         "evidence": [
@@ -421,43 +411,21 @@
           }
         ]
       },
-      "clergy": {
-        "value": [
-          {
-            "title": "SPANISH PASTOR",
-            "role": "associate_pastor"
-          }
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "[name]\n   \n   SPANISH PASTOR",
-            "path": "/who",
-            "read": "2026-07-13",
-            "basis": "stated"
-          }
-        ]
-      },
       "staff": {
         "value": [
           {
-            "title": "YOUTH CO-LEADER",
             "role": "youth"
           },
           {
-            "title": "YOUTH CO-LEADER",
             "role": "youth"
           },
           {
-            "title": "CHILDREN’S LEADER",
             "role": "children"
           },
           {
-            "title": "ADMINISTRATIVE ASSISTANT",
             "role": "administration"
           },
           {
-            "title": "HOSPITALITY COORDINATOR",
             "role": "volunteer_leader"
           }
         ],
@@ -510,12 +478,12 @@
         ]
       },
       "mission": {
-        "value": "At Shepherd’s House, we’re a family of real people following a real Savior. We open His Word, share life’s joys and struggles, and grow together in His grace.",
+        "value": "sharing the gospel with our beautiful valley",
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "At Shepherd’s House, we’re a family of real people following a real Savior. We open His Word, share life’s joys and struggles, and grow together in His grace",
-            "path": "/",
+            "quote": "our mission remains the same—sharing the gospel with our beautiful valley",
+            "path": "/who",
             "read": "2026-07-13",
             "basis": "stated"
           }
@@ -535,28 +503,22 @@
       },
       "coreValues": {
         "value": [
-          "the love of Christ is the foundation of our community",
           "love",
           "holiness",
-          "service of others"
+          "service of others",
+          "the love of Christ is the foundation of our community"
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "we believe that the love of Christ is the foundation of our community",
-            "path": "/",
+            "quote": "We believe in the importance of living a life of love, holiness, and the service of others",
+            "path": "/who",
             "read": "2026-07-13",
             "basis": "stated"
           },
           {
             "quote": "At Shepherd's House Church, we believe that the love of Christ is the foundation of our community",
             "path": "/faqs",
-            "read": "2026-07-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "We believe in the importance of living a life of love, holiness, and the service of others",
-            "path": "/who",
             "read": "2026-07-13",
             "basis": "stated"
           }

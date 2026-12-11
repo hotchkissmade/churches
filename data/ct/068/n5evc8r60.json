@@ -27,22 +27,554 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "sacraments": {
-      "communionAccess": {
-        "value": "believers",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:15",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "We believe that all people of faith are invited to join Christ at Christ’s table for the sacrament of Communion.",
-            "path": "https://www.ucc.org/what-we-believe/",
+            "quote": "10:15 AM\n   Worship - Sanctuary",
+            "path": "/events",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 60,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A service lasts about an hour",
+            "path": "/about-us",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our services are broadcast on YouTube each Sunday, and they can be watched live or later",
+            "path": "/messages",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Worship – Sanctuary",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "marriageFamily": {
+        "value": [
+          {
+            "name": "Children and Youth",
+            "ages": {
+              "min": "child",
+              "max": "youth"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "[name], Director of Children and Youth",
+            "path": "/clergy-staff",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Adult Faith Formation",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "frequency": "seasonal"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "Christian Education",
+            "kind": "class"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Participants gather mid-day on Thursday, September through June, to contemplate the Sunday Scripture reading and gain insight into Pastor Sal’s message",
+            "path": "/christian-education",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Faith formation is found at the heart of our Christian Education program",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "supportRecovery": {
+        "value": [
+          {
+            "kind": "aa"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "AA Meeting – Livingston Hall",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "groups": [
+            {
+              "name": "Prayer Shawl Ministry (AKA the Knitistry)"
+            }
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The United Church of Rowayton’s Prayer Shawl Ministry (AKA the Knitistry) combines compassion with the love of knitting, and companionship",
+            "path": "/prayer-shawl",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "name": "Handbell Choir",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "handbells"
+          },
+          {
+            "name": "Choir",
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Handbell Choir … Rehearsals are held September through May and meet on Thursdays at 6:30 PM.  The Handbell Choir is directed by [name]",
+            "path": "/music",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Youth Handbell",
+            "path": "/clergy-staff",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Director of Handbell Choir",
+            "path": "/clergy-staff",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our Choir enhances the worship experience … The Choir is directed by [name]",
+            "path": "/music",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Director of Children's Choir",
+            "path": "/clergy-staff",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "AA Meeting"
+          },
+          {
+            "kind": "community",
+            "name": "Fellowship Hour"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "AA Meeting - Livingston Hall",
+            "path": "/events",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "we follow our services with Fellowship in the Meeting House",
+            "path": "/fellowship",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "other",
+            "name": "Board of Christian Outreach (BOCO)"
+          },
+          {
+            "kind": "clothing",
+            "name": "clothing drives and collections"
+          },
+          {
+            "kind": "service_projects",
+            "name": "Emig Grant",
+            "partner": "Board of Christian Outreach (BOCO)"
+          },
+          {
+            "kind": "food",
+            "name": "food drives and collections"
+          },
+          {
+            "kind": "food",
+            "name": "Healthy Snacks Drive"
+          },
+          {
+            "kind": "health_clinic",
+            "name": "Red Cross blood drive"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The mission of the Board of Christian Outreach (BOCO) is to improve the lives of those in need in the greater Norwalk area",
+            "path": "/boco",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "holding drives and collections of food, toys, clothing, and more",
+            "path": "/boco",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "the Grant is administered by the Board of Christian Outreach (BOCO).\n\nIts mission is to improve the lives of those in need in the greater Norwalk area",
+            "path": "/other-ministries",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "holding drives and collections of food, toys, clothing, and more",
+            "path": "/boco",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Healthy Snacks Drive: We're collecting individual",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "It also hosts a monthly Red Cross blood drive",
+            "path": "/boco",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "missions": {
+        "value": [
+          {
+            "kind": "denominational_offering",
+            "name": "Our Church’s Wider Mission"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "BOCO participates in Our Church’s Wider Mission, a program of the United Church of Christ",
+            "path": "/boco",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "theologicalTradition": {
+        "value": [
+          "mainline"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The UCC is a mainline, Protestant denomination",
+            "path": "/ucc-theology",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "A Christian community dedicated to welcoming all who seek a relationship with God, grounded in the gospel and shaped by Jesus' teachings.",
+          "path": "Mission & Vision"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a Christian community, dedicated to welcoming all who seek a relationship with God",
+            "path": "/ucc-theology",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "affirming",
+          "networks": [
+            "open_and_affirming_ucc"
+          ]
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "As a member here, you have a connection to others and a sense of belonging to an open and affirming, caring, welcoming, and compassionate Family of Faith",
+            "path": "/about-us",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "to become an Open and Affirming (ONA) congregation of the United Church of Christ",
+            "path": "/ucc-theology",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "the first to ordain an openly gay man, and the first Christian church to affirm the right of same-gender couples to marry.",
+            "path": "https://www.ucc.org/who-we-are/about/",
             "read": "2026-10-28",
             "basis": "denomination_default"
           }
         ]
       }
     },
+    "sacraments": {
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We celebrate Communion on the first Sunday of the month",
+            "path": "/about-us",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "We believe in two sacraments: Baptism and Communion",
+            "path": "/ucc-theology",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "communionAccess": {
+        "value": "open_to_all",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Everyone is welcome to participate in Communion; there are no restrictions",
+            "path": "/about-us",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "communionFrequency": {
+        "value": "monthly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Holy Communion is celebrated on the first Sunday of the month",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "We celebrate Communion on the first Sunday of the month",
+            "path": "/about-us",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "We serve Communion on the first Sunday of the month",
+            "path": "/what-to-expect",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "leadership": {
+      "leadPastorBio": {
+        "value": {
+          "since": 2024
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "He joined us on January 1, 2024",
+            "path": "/history",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Director of Children and Youth",
+            "role": "children"
+          },
+          {
+            "title": "Director of Music",
+            "role": "worship_music"
+          },
+          {
+            "title": "Director of Handbell Choir",
+            "role": "worship_music"
+          },
+          {
+            "title": "Office Manager",
+            "role": "administration"
+          },
+          {
+            "title": "General Treasurer",
+            "role": "business_finance"
+          },
+          {
+            "title": "Business Manager",
+            "role": "business_finance"
+          },
+          {
+            "title": "Communications Director",
+            "role": "communications"
+          },
+          {
+            "title": "Maintenance Manager",
+            "role": "facilities"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name], Director of Children and Youth",
+            "path": "/clergy-staff",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Director of Music",
+            "path": "/clergy-staff",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Director of Handbell Choir",
+            "path": "/clergy-staff",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Office Manager",
+            "path": "/clergy-staff",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], General Treasurer",
+            "path": "/clergy-staff",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Business Manager",
+            "path": "/clergy-staff",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Communications Director",
+            "path": "/clergy-staff",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Maintenance Manager",
+            "path": "/clergy-staff",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "congregational"
@@ -50,10 +582,135 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "Each church makes up the basic structure of the United Church of Christ (UCC). We say they are autonomous, which means they have the freedom to govern themselves",
+            "path": "/church-governance",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
             "quote": "In the UCC, the local church is the basic unit of mission and it has autonomy to determine its own mission as it discerns God’s call.",
             "path": "https://www.ucc.org/what-we-do/justice-local-church-ministries/justice/health-and-wholeness-advocacy-ministries/lgbt/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "to help each individual learn what leading a life of tolerance, respect, and love means",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our goal is to help each individual learn what leading a life of tolerance, respect, and love means",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Open and Affirming (O&A) congregation",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The United Church of Rowayton is an Open and Affirming (O&A) congregation",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The church's roots trace back to the Five Mile River Baptist Church in 1860. Following a merger of Baptist and Methodist congregations in 1948, The United Church of Rowayton was formed in 1951 and joined the United Church of Christ in 1957.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In 1860, the Five Mile River Baptist Church opened for public worship, and so the roots of The United Church of Rowayton were established",
+            "path": "/history",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1951,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "In 1948, the Baptists and Methodists merged, and in 1951, they formed The United Church of Rowayton",
+            "path": "/history",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "affirming_network",
+            "name": "Open and Affirming"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "to become an Open and Affirming (ONA) congregation",
+            "path": "/ucc-theology",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "tolerance",
+          "respect",
+          "love",
+          "welcoming",
+          "caring",
+          "loving",
+          "inclusive",
+          "compassionate",
+          "sustainable"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "learn what leading a life of tolerance, respect, and love means",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "a truly welcoming, caring, and loving community",
+            "path": "/about-us",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "We actively develop ministries that foster a more inclusive, compassionate, and sustainable world",
+            "path": "/about-us",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Simply click on any video thumbnail below to start watching",
+            "path": "/messages",
+            "read": "2026-06-04",
+            "basis": "stated"
           }
         ]
       }

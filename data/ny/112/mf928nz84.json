@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -54,7 +54,7 @@
             "day": "wednesday",
             "time": "19:30",
             "kind": "prayer",
-            "name": "Scripture Sharing & Prayer",
+            "name": "Wednesday Scripture Sharing & Prayer",
             "language": "en",
             "seasonal": false
           },
@@ -62,7 +62,7 @@
             "day": "friday",
             "time": "19:00",
             "kind": "youth",
-            "name": "Victory Bible Club",
+            "name": "Victory Bible Club for Youth",
             "language": "en",
             "seasonal": false
           }
@@ -114,32 +114,47 @@
             "basis": "stated"
           }
         ]
-      }
-    },
-    "ministries": {
-      "smallGroups": {
+      },
+      "locations": {
         "value": [
           {
-            "name": "QUEST",
-            "ages": {
-              "min": "18",
-              "max": "35"
+            "name": "East End Baptist Brooklyn",
+            "address": {
+              "street": "263 Van Siclen Ave.",
+              "city": "Brooklyn",
+              "state": "NY",
+              "zip": "11207",
+              "kind": "physical"
             },
-            "kind": "young_adults"
+            "kind": "main"
           }
         ],
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "QUEST - Where young single adults can ask questions for biblical answers",
-            "path": "/ministries",
+            "quote": "263 Van Siclen Ave. Brooklyn, NY 11207",
+            "path": "/",
             "read": "2026-05-16",
             "basis": "stated"
           }
         ]
-      },
+      }
+    },
+    "ministries": {
       "adultEducation": {
         "value": [
+          {
+            "name": "SUNDAY SCHOOL FOR ALL AGES",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          },
           {
             "name": "Sunday School",
             "ages": {
@@ -156,102 +171,19 @@
               }
             ],
             "kind": "sunday_school"
-          },
-          {
-            "name": "SUNDAY SCHOOL FOR ALL AGES",
-            "kind": "sunday_school"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "9:30 a.m. - Fellowship & Sunday School for all ages",
-            "path": "/",
-            "read": "2026-05-16",
-            "basis": "stated"
-          },
-          {
             "quote": "SUNDAY SCHOOL FOR ALL AGES",
             "path": "/ministries",
             "read": "2026-05-16",
             "basis": "stated"
-          }
-        ]
-      },
-      "women": {
-        "value": [
-          {
-            "name": "LADIES FELLOWSHIP"
           },
           {
-            "name": "LADIES MISSIONARY ministry"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "LADIES FELLOWSHIP",
-            "path": "/ministries",
-            "read": "2026-05-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "LADIES MISSIONARY ministry",
-            "path": "/ministries",
-            "read": "2026-05-16",
-            "basis": "stated"
-          }
-        ]
-      },
-      "men": {
-        "value": [
-          {
-            "name": "men/boys",
-            "ages": {
-              "min": "men",
-              "max": "boys"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "09:30",
-                "frequency": "weekly"
-              }
-            ]
-          },
-          {
-            "name": "MEN'S DISCIPLESHIP"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "9:30 a.m. - Fellowship & Sunday School for all ages (men/boys; women/girls; Inquirers/newcomers",
+            "quote": "9:30 a.m. - Fellowship & Sunday School for all ages",
             "path": "/",
-            "read": "2026-05-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "MEN'S DISCIPLESHIP",
-            "path": "/ministries",
-            "read": "2026-05-16",
-            "basis": "stated"
-          }
-        ]
-      },
-      "youngAdults": {
-        "value": [
-          {
-            "name": "QUEST"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "QUEST - Where young single adults can ask questions for biblical answers",
-            "path": "/ministries",
             "read": "2026-05-16",
             "basis": "stated"
           }
@@ -259,6 +191,7 @@
       },
       "prayer": {
         "value": {
+          "requestPath": "",
           "groups": [
             {
               "name": "Wednesday Scripture Sharing & Prayer",
@@ -298,6 +231,11 @@
           },
           {
             "kind": "service_projects",
+            "name": "sewing blankets for Mission Hospital in Haiti",
+            "partner": "Mission Hospital in Haiti"
+          },
+          {
+            "kind": "service_projects",
             "name": "Sidewalk Ministry"
           }
         ],
@@ -310,24 +248,13 @@
             "basis": "stated"
           },
           {
-            "quote": "Sidewalk Ministry",
+            "quote": "sewing blankets for Mission Hospital in Haiti",
             "path": "/ministries",
             "read": "2026-05-16",
             "basis": "stated"
-          }
-        ]
-      },
-      "missions": {
-        "value": [
+          },
           {
-            "kind": "partner_organization",
-            "name": "Mission Hospital in Haiti"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Mission Hospital in Haiti",
+            "quote": "Sidewalk Ministry",
             "path": "/ministries",
             "read": "2026-05-16",
             "basis": "stated"
@@ -451,7 +378,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "PASTOR WOODY PROFFITT\n\n         Woody Proffitt is the pastor of East End Baptist Church",
+            "quote": "Woody Proffitt is the pastor of East End Baptist Church",
             "path": "/leadership",
             "read": "2026-05-16",
             "basis": "stated"
@@ -464,7 +391,7 @@
             "Clearwater Christian College",
             "Detroit Baptist Theological Seminary"
           ],
-          "summary": "Woody Proffitt has 39 years of ministry experience, having served as a youth director and pastor in various states. He is a veteran of the United States Air Force."
+          "summary": "Woody Proffitt has 39 years of ministry experience, having served as a youth director and pastor in various states, and is a veteran of the United States Air Force."
         },
         "badge": "beta",
         "evidence": [

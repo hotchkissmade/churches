@@ -27,11 +27,183 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": true
+          },
+          {
+            "day": "sunday",
+            "time": "10:45",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Worship from Memorial Day to Labor Day starts at 9:00 AM. (Summer",
+            "path": "/",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship from Labor Day to Memorial Day starts at 10:45 AM. (Fall, Winter, Spring",
+            "path": "/",
+            "read": "2026-06-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "16 N Douglas Ave",
+            "city": "Carlos",
+            "state": "MN",
+            "zip": "56319",
+            "kind": "physical"
+          },
+          {
+            "street": "PO Box 26",
+            "city": "Carlos",
+            "state": "MN",
+            "zip": "56319",
+            "kind": "mailing"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "16 N Douglas Ave\nPO Box 26\nCarlos MN 56319",
+            "path": "/",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "PO Box 26\nCarlos MN 56319",
+            "path": "/",
+            "read": "2026-06-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Trinity Lutheran Church",
+            "address": {
+              "street": "16 N Douglas Ave",
+              "city": "Carlos",
+              "state": "MN",
+              "zip": "56319",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "TRINITY LUTHERAN CHURCH\n\n16 N Douglas Ave",
+            "path": "/",
+            "read": "2026-06-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday Morning Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "Monday Night Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "monday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "SUNDAY MORNING BIBLE STUDY",
+            "path": "/",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "MONDAY NIGHT BIBLE STUDY",
+            "path": "/",
+            "read": "2026-06-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "the confessional standard of the Lutheran Church-Missouri Synod",
+            "path": "/",
+            "read": "2026-06-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The congregation aims to honor God, proclaim the Gospel of Jesus Christ, and manifest unity in faith through the preaching of the Word and administration of sacraments according to the Lutheran Church-Missouri Synod.",
+          "path": "https://trinitycarlos.com/"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "to give honor and glory to the Triune God, to carry out His will, to proclaim the Gospel of Jesus Christ to all the world",
+            "path": "/",
+            "read": "2026-06-27",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -43,7 +215,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -60,7 +232,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -98,7 +270,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -114,13 +286,68 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "TRINITY LUTHERAN CHURCH",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "TRINITY LUTHERAN CHURCH",
+            "path": "/",
+            "read": "2026-06-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "The purpose of this congregation shall be to give honor and glory to the Triune God, to carry out His will, to proclaim the Gospel of Jesus Christ to all the world, to manifest the unity of our faith in Jesus Christ as God and Savior, to foster Christian fellowship and love, to extend a helping hand to human need, and to achieve its objectives by the preaching of the Word of God, by the administration of the sacraments, and by the religious instruction of all its members according to the confessional standard of the Lutheran Church-Missouri Synod.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The purpose of this congregation shall be to give honor and glory to the Triune God, to carry out His will, to proclaim the Gospel of Jesus Christ to all the world",
+            "path": "/",
+            "read": "2026-06-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Trinity Is a church that is Christ centered. We love to talk about Jesus, because He loves us.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Trinity Is a church that is Christ centered. We love to talk about Jesus, because He loves us",
+            "path": "/",
+            "read": "2026-06-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Lutheran Church-Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "according to the confessional standard of the Lutheran Church-Missouri Synod",
+            "path": "/",
+            "read": "2026-06-27",
+            "basis": "stated"
           }
         ]
       }

@@ -27,11 +27,138 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "16:30",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "At 10am each Sunday morning we are offering in-person services",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday night Bible Study is at 4:30 PM in the church office",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "watch the livestream of the service on Facebook Live (First Baptist Church of Monticello",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "playground"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our property includes a large lawn with a playground area",
+            "path": "/about-us",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Nursery is available during the service",
+            "path": "/services-and-activities",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "16:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Wednesday night Bible Study is at 4:30 PM in the church office",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Baptist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "In 1959, we officially became an American Baptist congregation",
+            "path": "/about-us",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "The following facts are representative of the tradition and practice of American Baptists and of this church",
+            "path": "/what-we-believe",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "As the divinely-inspired word of God, the Bible for us reveals our faith and its mandated practice.",
@@ -43,7 +170,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the most authoritative guide to knowing and serving the triune God: Father, Son and Holy Spirit",
@@ -55,6 +182,20 @@
       }
     },
     "sacraments": {
+      "baptismMode": {
+        "value": [
+          "immersion"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Baptism, an act of full immersion following Christ’s example",
+            "path": "/what-we-believe",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
       "baptismSubjects": {
         "value": "believers_only",
         "badge": "beta",
@@ -69,6 +210,39 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Ian McMillan",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Ian McMillan - Pastor",
+            "path": "/about-us",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2016,
+          "education": [
+            "Northern Baptist Seminary"
+          ],
+          "summary": "Pastor Ian has been serving at First Baptist since 2016. He is a graduate of Northern Baptist Seminary and has previously served churches in Orleans, IN and Edwardsport, IN."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Ian has been serving at First Baptist since 2016.   He is a graduate of Northern Baptist Seminary",
+            "path": "/about-us",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "congregational"
@@ -80,6 +254,93 @@
             "path": "https://www.abc-usa.org/what-we-believe-local-churches",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Our purpose as believers in Jesus Christ is commitment, love and praise to God. We accept the Bible as truth, working together toward spiritual maturity and winning souls for Christ.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our purpose as believers in Jesus Christ is commitment, love and praise to God.  We accept the Bible as truth, working together toward spiritual maturity and winning souls for Christ",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "First Baptist is full of kind-hearted people who are seeking to love God and love one another well.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "First Baptist is full of kind-hearted people who are seeking to love God and love one another well",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "In 1957, a group of people interested in being part of a brand new church began meeting in East Monticello. In 1959, the congregation officially became an American Baptist congregation, and in 1966, a new church building was constructed on South Beach Drive.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In 1957, a group of people interested in being part of a brand new church began meeting in East Monticello",
+            "path": "/about-us",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1957,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "In 1957, a group of people interested in being part of a brand new church began meeting in East Monticello",
+            "path": "/about-us",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "ABC-USA"
+          },
+          {
+            "kind": "association",
+            "name": "ABC IN/KY"
+          },
+          {
+            "kind": "fellowship",
+            "name": "The Found"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Connect with our region and denomination … ABC-USA",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Connect with our region and denomination\n\n \n\n                    \n                      ABC IN/KY",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Found",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
           }
         ]
       }

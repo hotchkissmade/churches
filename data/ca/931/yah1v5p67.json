@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -59,30 +59,6 @@
           }
         ]
       },
-      "locations": {
-        "value": [
-          {
-            "name": "Living Faith Church",
-            "address": {
-              "street": "4597 Hollister Ave",
-              "city": "Santa Barbara",
-              "state": "CA",
-              "zip": "93110",
-              "kind": "physical"
-            },
-            "kind": "main"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "While our address is 4597 Hollister Ave, our location is actually off Hollister Ave, on Auhay Dr",
-            "path": "/i-m-new",
-            "read": "2026-08-06",
-            "basis": "stated"
-          }
-        ]
-      },
       "firstVisit": {
         "value": {
           "steps": [
@@ -103,7 +79,6 @@
       },
       "worshipStyle": {
         "value": [
-          "traditional",
           "contemporary"
         ],
         "badge": "published",
@@ -111,26 +86,6 @@
           {
             "quote": "We sing a good mix of contemporary and traditional music",
             "path": "/i-m-new",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "We sing a good mix of contemporary and traditional music",
-            "path": "/i-m-new",
-            "read": "2026-08-06",
-            "basis": "stated"
-          }
-        ]
-      },
-      "musicStyle": {
-        "value": [
-          "hymns"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "from contemporary to traditional hymns",
-            "path": "/worship",
             "read": "2026-08-06",
             "basis": "stated"
           }
@@ -177,21 +132,6 @@
             "basis": "stated"
           }
         ]
-      },
-      "buildings": {
-        "value": [
-          "sanctuary",
-          "classrooms"
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "located across the street in the Education Building",
-            "path": "/i-m-new",
-            "read": "2026-08-06",
-            "basis": "stated"
-          }
-        ]
       }
     },
     "family": {
@@ -220,13 +160,22 @@
             "ages": {
               "min": "preschool",
               "max": "elementary"
-            }
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:15",
+                "frequency": "weekly"
+              }
+            ]
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Our preschool and elementary kids begin with us in the worship portion of the Service and are then excused to go to age-appropriate classes",
+            "quote": "Our preschool and elementary kids begin with us in the worship portion of the Service",
             "path": "/i-m-new",
             "read": "2026-08-06",
             "basis": "stated"
@@ -235,6 +184,18 @@
       },
       "youth": {
         "value": [
+          {
+            "name": "Ignite",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "11:00",
+                "frequency": "weekly"
+              }
+            ]
+          },
           {
             "name": "Flame",
             "meets": [
@@ -251,6 +212,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "Ignite (Sunday mornings) is an opportunity for young people to dig deeper into the Bible during a special class time after worship",
+            "path": "/youth",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
             "quote": "Flame (Wednesday evenings at 6:30pm) includes a time of worship, teaching, building relationships with other youth",
             "path": "/youth",
             "read": "2026-08-06",
@@ -264,27 +231,6 @@
         "value": [
           {
             "name": "Growth Groups",
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "frequency": "weekly",
-                "note": "Most take place on Sunday mornings."
-              },
-              {
-                "days": [
-                  "monday",
-                  "tuesday",
-                  "wednesday",
-                  "thursday",
-                  "friday",
-                  "saturday"
-                ],
-                "frequency": "weekly",
-                "note": "Others take place during the week."
-              }
-            ],
             "kind": "bible_study"
           },
           {
@@ -295,7 +241,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Growth Groups are dedicated to learning more about God through studying the Bible … Most Growth Groups take place on Sunday Mornings … others take place during the week",
+            "quote": "Growth Groups are dedicated to learning more about God through studying the Bible",
             "path": "/life-growth-groups",
             "read": "2026-08-06",
             "basis": "stated"
@@ -396,6 +342,10 @@
             "name": "hot chocolate & socks for the homeless"
           },
           {
+            "kind": "other",
+            "name": "reaching the spiritually lost with the message of Jesus Christ"
+          },
+          {
             "kind": "service_projects",
             "partner": "CityServe"
           }
@@ -415,6 +365,29 @@
             "basis": "stated"
           },
           {
+            "quote": "We reach the spiritually lost with the message of Jesus Christ through every available means",
+            "path": "/missions",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "serving with organizations like CityServe",
+            "path": "/outreach",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "missions": {
+        "value": [
+          {
+            "kind": "partner_organization",
+            "name": "CityServe"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
             "quote": "serving with organizations like CityServe",
             "path": "/outreach",
             "read": "2026-08-06",
@@ -424,21 +397,6 @@
       }
     },
     "beliefs": {
-      "statementOfFaith": {
-        "value": {
-          "summary": "The church desires to know God and his word, grow in faith and community, and go share God's love through the power of the Holy Spirit.",
-          "path": "/"
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "We desire to know God and his word, grow in faith and community, and go share God's love through the power of the Holy Spirit",
-            "path": "/",
-            "read": "2026-08-06",
-            "basis": "stated"
-          }
-        ]
-      },
       "scriptureView": {
         "value": "infallible",
         "badge": "published",
@@ -561,6 +519,18 @@
           }
         ]
       },
+      "baptismSubjects": {
+        "value": "believers_only",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "All who repent and believe on Christ as Saviour and Lord are to be baptized.",
+            "path": "https://ag.org/Beliefs/Statement-of-Fundamental-Truths",
+            "read": "2026-10-28",
+            "basis": "denomination_default"
+          }
+        ]
+      },
       "ritesOffered": {
         "value": [
           "baptism",
@@ -593,7 +563,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "In 2009, Pastor Mike Moccardini, was selected by the congregation as Lead Pastor",
+            "quote": "Pastor Mike Moccardini, was selected by the congregation as Lead Pastor",
             "path": "/our-story",
             "read": "2026-08-06",
             "basis": "stated"
@@ -679,7 +649,7 @@
         ]
       },
       "history": {
-        "value": "Originally known as Pentecostal Assembly, the church began in 1940. It moved to its current property in 1962 and underwent several name changes, eventually becoming Living Faith Church.",
+        "value": "Originally founded as Pentecostal Assembly in 1940, the church moved to its current property in 1962 as First Assembly of God of Santa Barbara, later becoming Living Faith Center before being renamed Living Faith Church in 2009.",
         "badge": "beta",
         "evidence": [
           {

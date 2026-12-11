@@ -13,12 +13,16 @@
     "latitude": 36.296195910021,
     "longitude": -82.434224261938
   },
-  "website": null,
+  "website": "https://midwaypcachurch.org",
   "listingUrl": "https://presbyteryportal.pcanet.org/ac/directory/ChurchInfo/729",
   "identifiers": [
     {
       "namespace": "org.pcanet.presbyteryportal.id",
       "value": "729"
+    },
+    {
+      "namespace": "church.constellation.site",
+      "value": "midwaypcachurch.org"
     },
     {
       "namespace": "gov.irs.ein",
@@ -27,11 +31,62 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Morning Worship service is at 11am",
+            "path": "/about",
+            "read": "2026-12-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "through praise in psalms and hymns",
+            "path": "/about",
+            "read": "2026-12-10",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "Faith in the word of God and the death and resurrection of Jesus Christ is foundational. Sins are forgiven through faith in Christ, providing eternal life. The Bible is the authoritative means of strengthening faith and teaching.",
+          "path": "Teaching and Preaching"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Faith in the word of God and in the death and resurrection of the Lord Jesus Christ forms the foundation for a life dedicated to God’s glory",
+            "path": "/about",
+            "read": "2026-12-10",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "subordinate to the Scriptures of the Old and New Testaments, the inerrant Word Of God",
@@ -41,11 +96,23 @@
           }
         ]
       },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Your sins are forgiven and your have peace with God through faith in the Lord Jesus Christ. You possess eternal life as a gift from God by faith",
+            "path": "/about",
+            "read": "2026-12-10",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "westminster_standards"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "consists of its doctrinal standards set forth in the Westminster Confession of Faith, together with the Larger and Shorter Catechisms, and the Book of Church Order",
@@ -62,7 +129,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "he is to baptize the child with water, by pouring or sprinkling it on the head of the child, without adding any other ceremony",
@@ -84,9 +151,23 @@
           }
         ]
       },
+      "ritesOffered": {
+        "value": [
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "the celebration of the Lord’s Supper",
+            "path": "/about",
+            "read": "2026-12-10",
+            "basis": "stated"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "may either invite all those who profess the true religion, and are communicants in good standing in any evangelical church, to participate in the ordinance",
@@ -119,13 +200,27 @@
         "value": {
           "stance": "male_clergy_and_elders"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "In accord with Scripture, these offices are open to men only.",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Our main purpose in life is to worship and glorify God.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our main purpose in life is to worship and glorify God",
+            "path": "/about",
+            "read": "2026-12-10",
+            "basis": "stated"
           }
         ]
       }

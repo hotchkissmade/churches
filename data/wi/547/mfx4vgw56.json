@@ -31,11 +31,461 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:00",
+            "kind": "main_worship",
+            "name": "Traditional",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "name": "Modern",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:15",
+            "kind": "main_worship",
+            "name": "Blended",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "17:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays\n8:00 AM | Traditional | Sanctuary",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sundays 8 AM",
+            "path": "/visit-peace",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "9:00 AM* | Modern | Auditorium",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sundays 9 AM",
+            "path": "/visit-peace",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:15 AM* | Blended | Sanctuary",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sundays 10:15 AM",
+            "path": "/visit-peace",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturdays 5:30 PM (not during summer",
+            "path": "/visit-peace",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional",
+          "blended",
+          "contemporary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Traditional service is a classic Lutheran worship service with both liturgy and hymns",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Traditional worship service offers the classic hymns and liturgy of our Lutheran heritage",
+            "path": "/visit-peace",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "mixed",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Worshippers at our 8 am service often dress up, while those at our modern and blended services tend to wear more casual clothing",
+            "path": "/visit-peace",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "5:30 PM | Blended | Sanctuary",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "8:00 AM | Traditional | Sanctuary",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "0",
+            "max": "4"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "we also offer childcare during all services on Saturday and Sunday for kids under 4",
+            "path": "/visit-peace",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "3 years old",
+              "max": "5th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly",
+                "note": "September-May"
+              }
+            ]
+          },
+          {
+            "name": "Discovery Club",
+            "ages": {
+              "min": "3 years old",
+              "max": "5th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "17:45",
+                "frequency": "weekly",
+                "note": "September-May"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Children’s programming is offered on Sunday mornings during the school year for preschool children through 5th grade. Currently, Sunday School is offered at the 9 AM service",
+            "path": "/visit-peace",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School is offered at 9 am on Sunday mornings for children 3 years old through 5th grade (September-May",
+            "path": "/children",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Discovery Club is our Wednesday night program for children 3 years old through 5th grade. It runs during the school year (September-May) and goes from 5:45-7:00 pm",
+            "path": "/children",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "vbsCamps": {
+        "value": [
+          {
+            "name": "Vacation Bible School",
+            "ages": {
+              "min": "3.5 years",
+              "max": "5th Grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "monday",
+                  "tuesday",
+                  "wednesday",
+                  "thursday",
+                  "friday"
+                ],
+                "time": "09:00",
+                "frequency": "seasonal"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Vacation Bible School\nJune 15-19, 2026\n9 AM - 12 PM\n\nKindergarten - 5th Grade (just completed)\nPreschoolers 3 1/2 through 5-year-olds",
+            "path": "/vbs",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "safeguarding": {
+        "value": {
+          "program": "other",
+          "backgroundChecks": true,
+          "secureCheckIn": false
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Background checks and training are continually updated to ensure the safety of your children",
+            "path": "/infants-toddlers",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "marriageFamily": {
+        "value": [
+          {
+            "name": "Children & Family Ministry",
+            "ages": {
+              "min": "child",
+              "max": "family"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "[name]\n   \n   CHILDREN & FAMILY MINISTRY",
+            "path": "/staff-deacons",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "youngAdults": {
+        "value": [
+          {
+            "name": "College-aged young adults group",
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "College-aged young adults are invited to join us on Tuesday evenings at 7 pm (during the school year) to dive into the Bible and grow in community",
+            "path": "/college",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "care": {
+        "value": [
+          {
+            "name": "Word & Care Ministry"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "[name]\n   \n   WORD & CARE MINISTRY",
+            "path": "/staff-deacons",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "Request A Prayer Here"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Request A Prayer Here",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "volunteer": {
+        "value": [
+          "kids",
+          "outreach"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Consider Volunteering in Kids’ Ministry",
+            "path": "/children",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "dinner",
+            "name": "Wednesday Night Suppers"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Wednesday Night Suppers",
+            "path": "/wednesday",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mediaTech": {
+        "value": [
+          {
+            "name": "Technology & Communications"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "[name]\n   \n   TECHNOLOGY & COMMUNICATIONS",
+            "path": "/staff-deacons",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Traditional service is a classic Lutheran worship service with both liturgy and hymns",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Understand and embrace the teaching of the Bible from the Lutheran perspective especially",
+            "path": "/mission-beliefs",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Understand and embrace the teaching of the Bible from the Lutheran perspective especially",
+            "path": "/mission-beliefs",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Peace is a member of the Lutheran Church-Missouri Synod",
+            "path": "/visit-peace",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church follows a Lutheran perspective, emphasizing the Trinity, God's saving work through Jesus, the Word and Sacraments, and the transforming work of the Holy Spirit.",
+          "path": "Journey Markers"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Understand and embrace the teaching of the Bible from the Lutheran perspective especially … The Trinity … God’s saving work through Jesus … Word and Sacraments … Ongoing, transforming work of the Holy Spirit",
+            "path": "/mission-beliefs",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,8 +497,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "The Trinity (God as a relational being 3 in 1, divine attributes",
+            "path": "/mission-beliefs",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -64,7 +520,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -102,7 +558,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -114,17 +570,185 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Mark Schulz",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Mark Schulz\n   \n   LEAD PASTOR",
+            "path": "/staff-deacons",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "associate_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n   \n   ASSOCIATE PASTOR",
+            "path": "/staff-deacons",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "youth"
+          },
+          {
+            "role": "children"
+          },
+          {
+            "role": "children"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "care_visitation"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "business_finance"
+          },
+          {
+            "role": "communications"
+          },
+          {
+            "role": "facilities"
+          },
+          {
+            "role": "facilities"
+          },
+          {
+            "role": "facilities"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n   \n   YOUTH MINISTRY",
+            "path": "/staff-deacons",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   MID-WEEK CHILDREN’S MINISTRY",
+            "path": "/staff-deacons",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   CHILDREN & FAMILY MINISTRY",
+            "path": "/staff-deacons",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   WORSHIP",
+            "path": "/staff-deacons",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   WORD & CARE MINISTRY",
+            "path": "/staff-deacons",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   OFFICE MANAGER",
+            "path": "/staff-deacons",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   BUSINESS MANAGER & NURSERY",
+            "path": "/staff-deacons",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   TECHNOLOGY & COMMUNICATIONS",
+            "path": "/staff-deacons",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   CUSTODIAN",
+            "path": "/staff-deacons",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   LEAD CUSTODIAN",
+            "path": "/staff-deacons",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   CUSTODIAN",
+            "path": "/staff-deacons",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "We guide people to fully live as followers of Jesus",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We guide people to fully live as followers of Jesus",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "welcoming church community",
+          "discover your God-given purpose",
+          "grow spiritually",
+          "make a Kingdom impact"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Peace is a welcoming church community where you can meet new people, discover your God-given purpose, grow spiritually, and together, go out into our community and beyond to make a Kingdom impact",
+            "path": "/visit-peace",
+            "read": "2026-06-26",
+            "basis": "stated"
           }
         ]
       }
