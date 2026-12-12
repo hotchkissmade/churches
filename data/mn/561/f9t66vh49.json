@@ -23,11 +23,121 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "locations": {
+        "value": [
+          {
+            "name": "St. Ann Parish",
+            "address": {
+              "street": "2747 29th St",
+              "city": "Slayton",
+              "state": "MN",
+              "zip": "56172",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "St. Ann Parish\n\n2747 29th St, Slayton, MN 56172",
+            "path": "/locations",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "time": "07:30",
+            "frequency": "weekly",
+            "note": "Morning hours"
+          },
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday"
+            ],
+            "time": "13:00",
+            "frequency": "weekly",
+            "note": "Afternoon hours"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Mon – Fri: 7:30 am – 12:30 pm",
+            "path": "/staff",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mon – Thurs: 1:00 pm – 4:30 pm",
+            "path": "/staff",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "socialJustice": {
+        "value": [
+          "pro_life_advocacy"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In these United States, today is a day of penance and prayer, to make reparation for these evils committed in our nation and to beg the Lord to bring about a conversion of hearts in our country to protect all human life",
+            "path": "/category/respect-life",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Catholic",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Slayton’s first Catholic church",
+            "path": "/our-parishes/ann",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "catholic"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Slayton’s first Catholic church",
+            "path": "/our-parishes/ann",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -39,8 +149,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "in communion with the Blessed Trinity",
+            "path": "/category/respect-life",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
             "path": "https://www.vatican.va/archive/ENG0015/__P17.HTM",
@@ -63,7 +179,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -92,6 +208,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "Millions and millions of lives have been lost to this violence",
+            "path": "/category/respect-life",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
             "quote": "Since the first century the Church has affirmed the moral evil of every procured abortion. This teaching has not changed and remains unchangeable.",
             "path": "https://www.vatican.va/archive/ENG0015/__P7Z.HTM",
             "read": "2026-10-28",
@@ -106,7 +228,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -140,29 +262,9 @@
           }
         ]
       },
-      "ritesOffered": {
-        "value": [
-          "baptism",
-          "communion",
-          "confirmation",
-          "reconciliation",
-          "anointing_of_sick",
-          "marriage",
-          "holy_orders"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
-            "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -174,7 +276,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
@@ -183,9 +285,101 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "thursday"
+            ],
+            "frequency": "seasonal"
+          },
+          {
+            "days": [
+              "thursday"
+            ],
+            "time": "17:00",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Holy Thur 6:00 pm – St. Ann, Slayton (with Adoration until 9:00 pm; Confessions until all are heard",
+            "path": "/sacraments",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Every Thursday 5:00 pm – 5:45 pm St. Ann, Slayton",
+            "path": "/sacraments",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Father Peter Schuster",
+          "title": "Pastor",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor\n\nFather Peter Schuster",
+            "path": "/staff",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "Parochial Vicar",
+            "role": "parochial_vicar"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Parochial Vicar\n\n[name]",
+            "path": "/staff",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Office Manager",
+            "role": "administration"
+          },
+          {
+            "title": "St. Ann’s Custodian",
+            "role": "facilities"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Office Manager\n\n[name]",
+            "path": "/staff",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. Ann’s Custodian\n\n[name]",
+            "path": "/staff",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "hierarchical"
@@ -204,13 +398,65 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. Ann, Slayton",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Ann, Slayton",
+            "path": "/our-parishes",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The parish of St. Ann in Slayton was established on May 31, 1897. The present day church on Maple Avenue was dedicated on July 25, 1954.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The parish of St. Ann in Slayton was established on May 31, 1897 … On July 25, 1954, the present day church on Maple Avenue was dedicated",
+            "path": "/our-parishes/ann",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1897,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The parish of St. Ann in Slayton was established on May 31, 1897",
+            "path": "/our-parishes/ann",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Respect Life"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Respect Life",
+            "path": "/our-parishes",
+            "read": "2026-06-26",
+            "basis": "stated"
           }
         ]
       }

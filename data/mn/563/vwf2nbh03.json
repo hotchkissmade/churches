@@ -27,11 +27,202 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "08:00",
+            "kind": "mass",
+            "language": "en",
+            "campus": "St. Benedict",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "07:30",
+            "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "08:00",
+            "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "friday",
+            "time": "09:00",
+            "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Mass Times\n\nSunday 8:00 am",
+            "path": "/saint-benedict",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "8:00 am St. Benedict",
+            "path": "/services-8",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "7:30 am Rosary",
+            "path": "/saint-benedict",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "8 am Morning Prayer followed by breakfast",
+            "path": "/saint-benedict",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Friday (first Friday)\n9:00 am St. Benedict",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "PO Box 98",
+            "city": "Avon",
+            "state": "MN",
+            "zip": "56310",
+            "kind": "mailing"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "PO Box 98\n\nAvon MN 56310",
+            "path": "/saint-benedict",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday"
+            ],
+            "time": "08:30",
+            "frequency": "weekly",
+            "note": "The page lists office hours for Saint Benedict as Monday - Thursday 8:30 am - 3:30 pm."
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Saint Benedict\n\nOffice hours: Monday - Thursday\n\n8:30 am - 3:30 pm",
+            "path": "/services-4",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "women": {
+        "value": [
+          {
+            "name": "Christian Women Blessing"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Christian Women Blessing\nCelebrating 50 Years",
+            "path": "/big-events-photos",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "care": {
+        "value": [
+          {
+            "name": "Homebound"
+          },
+          {
+            "name": "Spiritual Care",
+            "meets": []
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Homebound",
+            "path": "/ministries-1",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Spiritual Care",
+            "path": "/staff",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "volunteer": {
+        "value": [
+          "hospitality"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "These are non profit groups that help maintain the hospitality and community in our parishes",
+            "path": "/getinvolved",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "theologicalTradition": {
+        "value": [
+          "catholic"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "the Catholic Church",
+            "path": "/about-1-2",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +234,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +258,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +301,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -146,16 +337,18 @@
       },
       "ritesOffered": {
         "value": [
-          "baptism",
           "communion",
-          "confirmation",
           "reconciliation",
-          "anointing_of_sick",
-          "marriage",
-          "holy_orders"
+          "anointing_of_sick"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "offer the sacraments of Eucharist, Reconciliation, and Anointing",
+            "path": "/about-4",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
           {
             "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
             "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
@@ -166,7 +359,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,7 +371,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
@@ -187,9 +380,202 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "sunday"
+            ],
+            "frequency": "by_appointment"
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "time": "07:30",
+            "frequency": "weekly"
+          },
+          {
+            "days": [
+              "monday"
+            ],
+            "time": "08:30",
+            "frequency": "weekly"
+          },
+          {
+            "days": [
+              "saturday"
+            ],
+            "time": "16:00",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "or by appointment",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday\n7:30 am St. Anthony",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Monday\n8:30 am Seven Dolors",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday\n4:00 pm Seven Dolors",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Father Edward Vebelun, OSB",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Father Edward Vebelun, OSB",
+            "path": "/staff",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "priest"
+          },
+          {
+            "role": "[name]"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]",
+            "path": "/staff",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]",
+            "path": "/staff",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "youth"
+          },
+          {
+            "title": "Pastoral Associate in Music and Liturgy",
+            "role": "worship_music"
+          },
+          {
+            "role": "education_discipleship"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "business_finance"
+          },
+          {
+            "role": "facilities"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Benedict - Youth Minister\n\n[name]",
+            "path": "/staff",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Music and Liturgy Pastoral Associate\n\n[name]",
+            "path": "/staff",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Contact Pastoral Associate in Music and Liturgy [name]",
+            "path": "/ministries",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. Benedict - Faith Formation\n\n[name]",
+            "path": "/staff",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Pastoral Associate\n\n[name]",
+            "path": "/staff",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. Anthony - Administrative Assistant\n\n[name]",
+            "path": "/staff",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saint Benedict - Administrative Assistant\n\n[name]",
+            "path": "/staff",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saint Martin - Administrative Assistant\n\n[name]",
+            "path": "/staff",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Business Manager\n\n[name]",
+            "path": "/staff",
+            "read": "2026-06-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "St Benedict - Custodian\n\n[name]",
+            "path": "/staff",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "hierarchical"
@@ -206,15 +592,101 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "male_only_clergy"
+          "stance": "male_only_clergy",
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          },
+          {
+            "quote": "Karen Pundsack",
+            "path": "/staff",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. Benedict",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Benedict\nParish Festival",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "We are the people of God Welcoming Proclaiming Celebrating Serving One Another",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are the people of God\n              Welcoming\n                  Proclaiming\n                     Celebrating\n                         Serving\n                           One Another",
+            "path": "/saint-benedict",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a place that feels like home",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We hope that within our community, you’ll find not just a great place to worship, but a place that feels like home",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The community began in Avon, MN in 1869, and the current church building was built in 1928.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Church of Saint Benedict is 155 years old. Not the building, but the community that began making history in Avon, MN back in 1869. The current church building was built in 1928",
+            "path": "/saint-benedict",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1869,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "back in 1869",
+            "path": "/saint-benedict",
+            "read": "2026-06-26",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "app": {
+        "value": {
+          "provider": "other",
+          "name": "myParish"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "download the\nmyParish App  on your phone",
+            "path": "/",
+            "read": "2026-06-26",
+            "basis": "stated"
           }
         ]
       }

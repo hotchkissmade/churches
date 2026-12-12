@@ -31,8 +31,121 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:15",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Worship Service is held Sundays at 10:15 A.M",
+            "path": "/worship_services",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "food",
+            "name": "Free Community Meal"
+          },
+          {
+            "kind": "food",
+            "name": "Valley Food Pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "VUPC hosts the Free Community Meal on the fourth Thursday of each month there are five Thursdays",
+            "path": "/missions",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Members of VUPC donate food for both of these food pantries",
+            "path": "/missions",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "missions": {
+        "value": [
+          {
+            "kind": "partner_organization",
+            "name": "Chow for Children",
+            "place": "Pennsylvania"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Valley United supports Chow for Children in Pennsylvania",
+            "path": "/missions",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "Free Community Meal",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "frequency": "monthly",
+                "note": "on the fourth Thursday of each month there are five Thursdays"
+              }
+            ],
+            "kind": "community_meal"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "VUPC hosts the Free Community Meal on the fourth Thursday of each month there are five Thursdays",
+            "path": "/missions",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Valley United Presbyterian Church",
+            "path": "/staff",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "I consider myself a \"cradle\" Presbyterian",
+            "path": "/sharan_knoell",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "apostles_creed",
@@ -40,7 +153,7 @@
           "westminster_standards",
           "book_of_confessions"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Confessions contains the Nicene Creed, the Apostles’ Creed, the Scots Confession, the Heidelberg Catechism, the Second Helvetic Confession, the Westminster Confession of Faith, the Shorter Catechism, the Larger Catechism",
@@ -58,7 +171,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The water used for Baptism should be from a local source, and may be applied with the hand, by pouring, or through immersion.",
@@ -82,7 +195,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "All who come to the table are offered the bread and cup, regardless of their age or understanding.",
@@ -93,19 +206,40 @@
         ]
       },
       "communionFrequency": {
-        "value": "weekly",
-        "badge": "beta",
+        "value": "monthly",
+        "badge": "published",
         "evidence": [
           {
-            "quote": "The Lord’s Supper shall be celebrated as a regular part of the Service for the Lord’s Day, preceded by the proclamation of the Word, in the gathering of the people of God.",
-            "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "On the first Sunday of each month there will be Communion",
+            "path": "/worship_services",
+            "read": "2026-07-17",
+            "basis": "stated"
           }
         ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Sharan Knoell",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor\n\n\nSharan Knoell",
+            "path": "/staff",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Pastor\n\n\nSharan Knoell",
+            "path": "/sharan_knoell",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "presbyterian",
@@ -125,15 +259,68 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "all_offices_open"
+          "stance": "all_offices_open",
+          "femaleLeadPastor": true,
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Christ alone rules, calls, teaches, and uses the Church as he wills, exercising his authority by the ministry of women and men for the establishment and extension of God’s new creation.",
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Valley United Presbyterian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Valley United Presbyterian Church",
+            "path": "/staff",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A growing congregation who is very open to new things and new ideas.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We're a growing congregation who is very open to new things and new ideas, and we welcome you to explore a relationship with God alongside us",
+            "path": "/our_history",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The church was formed in January 2014 through the merger of three legacy Presbyterian churches from Athens, PA, Sayre, PA, and Waverly, NY, which had each existed since the 1800s.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Before 2013, each of the three communities had their own Presbyterian church, and in January 2014, they decided to merge",
+            "path": "/our_history",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 2014,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "we were officially founded on January 1, 2014",
+            "path": "/our_history",
+            "read": "2026-07-17",
+            "basis": "stated"
           }
         ]
       }

@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -99,6 +99,12 @@
           },
           {
             "quote": "The Celebration Choir leads worship every Sunday morning in the 8:30 AM service",
+            "path": "/worship",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Purpose Orchestra partners with the Purpose Choir to provide inspirational and congregational music every Sunday morning in the 8:30 AM service",
             "path": "/worship",
             "read": "2026-07-23",
             "basis": "stated"
@@ -177,6 +183,30 @@
           }
         ]
       },
+      "locations": {
+        "value": [
+          {
+            "name": "Event Center",
+            "address": {
+              "street": "586 N Main St",
+              "city": "Pomona",
+              "state": "CA",
+              "zip": "91768",
+              "kind": "physical"
+            },
+            "kind": "campus"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Event Center - Purpose Church, 586 N Main St, Pomona, CA 91768, USA",
+            "path": "/events",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
       "firstVisit": {
         "value": {
           "steps": [
@@ -203,13 +233,25 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "8:30am Worship Service … traditional music elements",
-            "path": "/events",
+            "quote": "10:00am, 11:30am – Contemporary Music",
+            "path": "/visit",
             "read": "2026-07-23",
             "basis": "stated"
           },
           {
             "quote": "10am Worship Service … contemporary music elements, led by worship band",
+            "path": "/events",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "8:30am\n\nTraditional Music",
+            "path": "/visit",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "8:30am Worship Service … traditional music elements",
             "path": "/events",
             "read": "2026-07-23",
             "basis": "stated"
@@ -238,24 +280,12 @@
           }
         ]
       },
-      "dressCode": {
-        "value": "casual",
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "You can come as fancy as you want or in shorts and a t-shirt … Feel free to come as you are",
-            "path": "/visit",
-            "read": "2026-07-23",
-            "basis": "stated"
-          }
-        ]
-      },
       "parking": {
         "value": "Visitor parking is available in the lot north of the church or the south lot closest to Purpose Kids check-in.",
         "badge": "published",
         "evidence": [
           {
-            "quote": "First, try the parking lot north of the church. If you have kids, we suggest parking in the south lot",
+            "quote": "First, try the parking lot north of the church. If you have kids, we suggest parking in the south lot closest to our Purpose Kids check-in",
             "path": "/visit",
             "read": "2026-07-23",
             "basis": "stated"
@@ -312,22 +342,6 @@
                 "frequency": "weekly"
               }
             ]
-          },
-          {
-            "name": "Purpose Kids Choir",
-            "ages": {
-              "min": "6",
-              "max": "12"
-            },
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "time": "18:15",
-                "frequency": "weekly"
-              }
-            ]
           }
         ],
         "badge": "alpha",
@@ -335,12 +349,6 @@
           {
             "quote": "Every Sunday, all children (babies through Grade 5) experience safe, age-appropriate environments",
             "path": "/visit",
-            "read": "2026-07-23",
-            "basis": "stated"
-          },
-          {
-            "quote": "Rehearsals are on Wednesday evenings from 6:15-7pm before AWANA programming",
-            "path": "/kids",
             "read": "2026-07-23",
             "basis": "stated"
           }
@@ -351,7 +359,6 @@
       "smallGroups": {
         "value": [
           {
-            "name": "Sunday Morning Classes",
             "kind": "life_group"
           }
         ],
@@ -368,7 +375,7 @@
       "youngAdults": {
         "value": [
           {
-            "name": "Young Adults with Purpose",
+            "name": "YA Nights",
             "ages": {
               "min": "18",
               "max": "35"
@@ -384,7 +391,11 @@
             ]
           },
           {
-            "name": "Young Adult Life Group"
+            "name": "Young Adult Life Group",
+            "ages": {
+              "min": "18",
+              "max": "35"
+            }
           },
           {
             "name": "Young Adult Ministry",
@@ -397,13 +408,19 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Our heart is for every young adult (ages 18-35) to have a safe community … YA Nights\n\nEvery 2nd Thursday of the month @ 6:30pm",
+            "quote": "Every 2nd Thursday of the month @ 6:30pm",
             "path": "/youngadult",
             "read": "2026-07-23",
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nYoung Adults Pastor",
+            "quote": "Our heart is for every young adult (ages 18-35",
+            "path": "/youngadult",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Join a Young Adult Life Group",
             "path": "/youngadult",
             "read": "2026-07-23",
             "basis": "stated"
@@ -479,6 +496,35 @@
           }
         ]
       },
+      "specialNeeds": {
+        "value": [
+          {
+            "name": "Champions of Purpose",
+            "ages": {
+              "min": "0",
+              "max": "18"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Champions of Purpose is our special needs ministry designed to support kids who thrive in a more personalized, low-stimulus environment",
+            "path": "/kids",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
       "care": {
         "value": [
           {
@@ -490,20 +536,6 @@
           {
             "quote": "[name]\n\nSenior Adults & Care Director",
             "path": "/ourteam",
-            "read": "2026-07-23",
-            "basis": "stated"
-          }
-        ]
-      },
-      "prayer": {
-        "value": {
-          "requestPath": "Need Prayer? Subscribe"
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Need Prayer?\nSubscribe",
-            "path": "/",
             "read": "2026-07-23",
             "basis": "stated"
           }
@@ -530,11 +562,7 @@
       "mediaTech": {
         "value": [
           {
-            "name": "Production",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            }
+            "name": "Production"
           }
         ],
         "badge": "alpha",
@@ -563,7 +591,7 @@
       },
       "statementOfFaith": {
         "value": {
-          "summary": "Salvation is found through confessing sin, believing in Jesus' death and resurrection, and trusting Him as Lord and Savior, leading to a transformed life.",
+          "summary": "Salvation is found through confessing sin, believing in the death and resurrection of Jesus, and trusting Him as Lord and Savior.",
           "path": "relationship_with_jesus"
         },
         "badge": "alpha",
@@ -593,12 +621,6 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "baptizing them in the name of the Father and of the Son and of the Holy Spirit",
-            "path": "/about/who-we-are",
-            "read": "2026-07-23",
-            "basis": "stated"
-          },
-          {
             "quote": "That there is only one true and eternal God consisting of three co-equal persons: Father, Son, and Holy Spirit",
             "path": "/about/we-believe",
             "read": "2026-07-23",
@@ -625,7 +647,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "we believe God’s intent for sexual intimacy is to occur only in the covenant of marriage between a man and a woman",
+            "quote": "God designed marriage as a covenantal bond between one man and one woman",
             "path": "/about/we-believe",
             "read": "2026-07-23",
             "basis": "stated"
@@ -677,79 +699,49 @@
             "path": "/about/history",
             "read": "2026-07-23",
             "basis": "stated"
-          },
-          {
-            "quote": "ERIC HOLMSTROM\n\nLead Pastor",
-            "path": "/ourteam",
-            "read": "2026-07-23",
-            "basis": "stated"
-          }
-        ]
-      },
-      "clergy": {
-        "value": [
-          {
-            "role": "youth"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          }
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "[name]\n\nStudent Ministries Pastor",
-            "path": "/ourteam",
-            "read": "2026-07-23",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nFamily Pastor",
-            "path": "/ourteam",
-            "read": "2026-07-23",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nSpanish Pastor",
-            "path": "/ourteam",
-            "read": "2026-07-23",
-            "basis": "stated"
           }
         ]
       },
       "staff": {
         "value": [
           {
+            "title": "Executive Pastor",
             "role": "executive_pastor"
           },
           {
+            "title": "Kids Pastor",
             "role": "children"
           },
           {
+            "title": "Global Missions Pastor",
             "role": "outreach_missions"
           },
           {
+            "title": "Local Missions Pastor",
             "role": "outreach_missions"
           },
           {
+            "title": "Senior Adults & Care Director",
+            "role": "care_visitation"
+          },
+          {
+            "title": "Chief of Operations",
             "role": "administration"
           },
           {
+            "title": "Next Steps Pastor & Communications",
             "role": "communications"
           },
           {
+            "title": "Executive Worship Producer",
             "role": "other"
           },
           {
+            "title": "Production Director",
             "role": "other"
           },
           {
-            "role": "other"
-          },
-          {
+            "title": "Young Adult Pastor",
             "role": "other"
           }
         ],
@@ -775,6 +767,12 @@
           },
           {
             "quote": "[name]\n\nLocal Missions Pastor",
+            "path": "/ourteam",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nSenior Adults & Care Director",
             "path": "/ourteam",
             "read": "2026-07-23",
             "basis": "stated"
@@ -808,12 +806,6 @@
             "path": "/ourteam",
             "read": "2026-07-23",
             "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nSenior Adults & Care Director",
-            "path": "/ourteam",
-            "read": "2026-07-23",
-            "basis": "stated"
           }
         ]
       }
@@ -826,18 +818,6 @@
           {
             "quote": "Helping people find their purpose to connect with God, connect with others, connect others with God",
             "path": "/about/who-we-are",
-            "read": "2026-07-23",
-            "basis": "stated"
-          }
-        ]
-      },
-      "selfDescription": {
-        "value": "every person is called by God with a purpose",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "At Purpose Church we believe every person is called by God with a purpose",
-            "path": "/ourteam",
             "read": "2026-07-23",
             "basis": "stated"
           }
@@ -859,16 +839,17 @@
     "online": {
       "podcast": {
         "value": {
-          "name": "Purpose Church Podcast",
+          "name": "Purpose Church",
           "platforms": [
+            "apple",
             "spotify"
           ]
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Subscribe to our \nPodcast on Spotify",
-            "path": "/watch",
+            "quote": "Subscribe to our \nSpotify  and  Apple Podcasts",
+            "path": "/share",
             "read": "2026-07-23",
             "basis": "stated"
           }
@@ -889,40 +870,15 @@
           }
         ]
       },
-      "socialMedia": {
-        "value": [
-          {
-            "platform": "facebook",
-            "url": "https://www.facebook.com/purposepomona"
-          },
-          {
-            "platform": "instagram",
-            "url": "https://www.instagram.com/purposepomona"
-          }
-        ],
-        "badge": "alpha",
+      "registrationSystem": {
+        "value": {
+          "system": "other"
+        },
+        "badge": "beta",
         "evidence": [
           {
-            "quote": "Like our Facebook\n@purposepomona",
-            "path": "/watch",
-            "read": "2026-07-23",
-            "basis": "stated"
-          },
-          {
-            "quote": "Like our Facebook\n@purposepomona",
-            "path": "/share",
-            "read": "2026-07-23",
-            "basis": "stated"
-          },
-          {
-            "quote": "Follow our  Instagram\n@purposepomona",
-            "path": "/watch",
-            "read": "2026-07-23",
-            "basis": "stated"
-          },
-          {
-            "quote": "Follow our  Instagram\n@purposepomona",
-            "path": "/share",
+            "quote": "visit Church Center Registrations",
+            "path": "/events",
             "read": "2026-07-23",
             "basis": "stated"
           }

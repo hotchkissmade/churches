@@ -27,11 +27,167 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "name": "Celebration Service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "friday",
+            "time": "18:30",
+            "kind": "youth",
+            "name": "Youth Service",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Celebration Service: 10:30am",
+            "path": "/",
+            "read": "2026-06-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Youth Service\n   \n   Fridays at 6:30pm",
+            "path": "/",
+            "read": "2026-06-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "ROCKVILLE ASSEMBLY OF GOD",
+            "address": {
+              "street": "14225 Glen Mill Road",
+              "city": "Rockville",
+              "state": "MD",
+              "zip": "20850",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Visit Us:\n\n14225 Glen Mill Road\nRockville, MD 20850",
+            "path": "/",
+            "read": "2026-06-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "visit the Welcome Table in the Church Lobby for a Free Gift!"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "please visit the Welcome Table in the Church Lobby for a Free Gift",
+            "path": "/first-time-guests",
+            "read": "2026-06-16",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Kidz Hq",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Kidz Hq is every Sunday after praise and worship. [name] loves to have fun and teach the Bible",
+            "path": "/kids",
+            "read": "2026-06-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Youth Service",
+            "meets": [
+              {
+                "days": [
+                  "friday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Youth Service\n   \n   Fridays at 6:30pm",
+            "path": "/",
+            "read": "2026-06-16",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School: 9:30am",
+            "path": "/",
+            "read": "2026-06-16",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "infallible",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Scriptures, both the Old and New Testaments, are verbally inspired of God and are the revelation of God to man, the infallible, authoritative rule of faith and conduct.",
@@ -43,8 +199,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "There is one God- eternally existent in three persons. God the Father, God the Son and God the Holy Spirit",
+            "path": "/our-beliefs",
+            "read": "2026-06-16",
+            "basis": "stated"
+          },
           {
             "quote": "We therefore may speak with propriety of the Lord our God who is One Lord, as a trinity or as one Being of three persons, and still be absolutely scriptural.",
             "path": "https://ag.org/Beliefs/Statement-of-Fundamental-Truths",
@@ -69,7 +231,7 @@
         "value": [
           "ag_fundamental_truths"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "This Statement of Fundamental Truths is intended simply as a basis of fellowship among us",
@@ -85,18 +247,6 @@
         "evidence": [
           {
             "quote": "The baptism of believers in the Holy Spirit is witnessed by the initial physical sign of speaking with other tongues as the Spirit of God gives them utterance.",
-            "path": "https://ag.org/Beliefs/Statement-of-Fundamental-Truths",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
-      "eschatology": {
-        "value": "premillennial",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "The second coming of Christ includes the rapture of the saints, which is our blessed hope, followed by the visible return of Christ with His saints to reign on earth for one thousand years.",
             "path": "https://ag.org/Beliefs/Statement-of-Fundamental-Truths",
             "read": "2026-10-28",
             "basis": "denomination_default"
@@ -123,7 +273,7 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The ordinance of baptism by immersion is commanded by the Scriptures. All who repent and believe on Christ as Saviour and Lord are to be baptized.",
@@ -157,6 +307,53 @@
             "path": "https://ag.org/Beliefs/Statement-of-Fundamental-Truths",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Reaching the Metro D.C. region to impart the love of Christ to our neighbors, friends, and family.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Reaching the Metro D.C. region to impart the love of Christ to our neighbors, friends, and family",
+            "path": "/who-we-are",
+            "read": "2026-06-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Join us for a powerful time of worship, teachings, and fellowship!",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Join us for a powerful time of worship, teachings, and fellowship",
+            "path": "/",
+            "read": "2026-06-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "love Jesus and other people",
+          "welcoming space to discover God, build relationships, and grow in discipleship"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "who sincerely love Jesus and other people",
+            "path": "/who-we-are",
+            "read": "2026-06-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our diversity and blended culture creates a welcoming space to discover God, build relationships, and grow in discipleship",
+            "path": "/who-we-are",
+            "read": "2026-06-16",
+            "basis": "stated"
           }
         ]
       }

@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -65,14 +65,6 @@
           },
           {
             "day": "thursday",
-            "time": "18:05",
-            "kind": "mass",
-            "language": "en",
-            "campus": "St. John the Baptist's",
-            "seasonal": false
-          },
-          {
-            "day": "friday",
             "time": "18:05",
             "kind": "mass",
             "language": "en",
@@ -129,12 +121,6 @@
             "basis": "stated"
           },
           {
-            "quote": "Monday - Friday\n6:05 pm - St. John the Baptist's",
-            "path": "/mass",
-            "read": "2026-05-12",
-            "basis": "stated"
-          },
-          {
             "quote": "Saturday\n8:00 am - St. John the Baptist's",
             "path": "/mass",
             "read": "2026-05-12",
@@ -148,6 +134,36 @@
           }
         ]
       },
+      "locations": {
+        "value": [
+          {
+            "name": "Saint John the Baptist Church",
+            "address": {
+              "street": "44 School Street",
+              "city": "Quincy",
+              "state": "MA",
+              "zip": "02169",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Saint John the Baptist Church, 44 School Street, Quincy, MA",
+            "path": "/",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Holy Family Perpetual Adoration Chapel, located behind Saint John the Baptist Church, 44 School Street, Quincy, MA",
+            "path": "/",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      },
       "buildings": {
         "value": [
           "chapel"
@@ -155,7 +171,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "opening of the Holy Family Perpetual Adoration Chapel",
+            "quote": "Holy Family Perpetual Adoration Chapel",
             "path": "/",
             "read": "2026-05-12",
             "basis": "stated"
@@ -196,7 +212,15 @@
         "value": [
           {
             "name": "Discipleship Quads",
+            "kind": "life_group"
+          },
+          {
+            "name": "Discipleship Quads (Men)",
             "kind": "mens"
+          },
+          {
+            "name": "Discipleship Quads (Women)",
+            "kind": "womens"
           }
         ],
         "badge": "beta",
@@ -208,7 +232,13 @@
             "basis": "stated"
           },
           {
-            "quote": "In a group of four men or four women, follow along a program of scripture, fellowship, and formation",
+            "quote": "In a group of four men or four women",
+            "path": "/quads",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "In a group of four men or four women",
             "path": "/quads",
             "read": "2026-05-12",
             "basis": "stated"
@@ -220,6 +250,14 @@
           {
             "name": "Cursillo",
             "kind": "discipleship_course"
+          },
+          {
+            "name": "Discipleship Quads",
+            "kind": "discipleship_course"
+          },
+          {
+            "name": "Faith Formation",
+            "kind": "catechesis"
           },
           {
             "name": "OCIA",
@@ -235,6 +273,18 @@
           {
             "quote": "Cursillo is a wonderful, powerful, weekend retreat experience for men or women",
             "path": "/cursillo",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "follow along a program of scripture, fellowship, and formation to grow in holiness",
+            "path": "/quads",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "to empower adults (i.e. parents/guardians, catechists, and other volunteers) with the tools needed to enhance their own faith experience",
+            "path": "/faith-formation",
             "read": "2026-05-12",
             "basis": "stated"
           },
@@ -394,13 +444,13 @@
       },
       "statementOfFaith": {
         "value": {
-          "summary": "The church believes in encountering God through His Word, sacraments, and Saints, and calls all to repent and believe in the Holy Trinity.",
-          "path": "mission_statement"
+          "summary": "The church believes in the Roman Catholic Church as the place to encounter God through His Word, sacraments, and Saints, calling all to repent and believe in the Father, Son, and Holy Spirit.",
+          "path": "Mission Statement"
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "we encounter God in His Word, His sacraments, and His Saints … It calls all to repent and to believe in God the Father, Son, and Holy Spirit",
+            "quote": "The Church faithfully proclaims the fullness of faith, leaving no Truth out. It proclaims the fullness of life, leaving no person out",
             "path": "/what-we-believe",
             "read": "2026-05-12",
             "basis": "stated"
@@ -424,7 +474,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "believe in God the Father, Son, and Holy Spirit",
+            "quote": "It calls all to repent and to believe in God the Father, Son, and Holy Spirit, the source of all life and salvation",
             "path": "/what-we-believe",
             "read": "2026-05-12",
             "basis": "stated"
@@ -521,7 +571,6 @@
           "baptism",
           "communion",
           "confirmation",
-          "first_communion",
           "reconciliation",
           "anointing_of_sick",
           "funeral",
@@ -530,20 +579,8 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "We feed the hungry soul with Jesus’ True Presence in the Eucharist and the Word!!\n * We desire to quench the thirsty soul with mercy and peace through the sacrament of Reconciliation",
+            "quote": "We feed the hungry soul with Jesus’ True Presence in the Eucharist and the Word … quench the thirsty soul with mercy and peace through the sacrament of Reconciliation",
             "path": "/about-us",
-            "read": "2026-05-12",
-            "basis": "stated"
-          },
-          {
-            "quote": "Adults seeking Baptism will begin by enrolling in our RCIA Program (Rite of Christian Initiation of Adults",
-            "path": "/baptism",
-            "read": "2026-05-12",
-            "basis": "stated"
-          },
-          {
-            "quote": "First Communion is for all baptized children over the age of 7",
-            "path": "/communion",
             "read": "2026-05-12",
             "basis": "stated"
           },
@@ -637,7 +674,7 @@
       "leadPastor": {
         "value": {
           "name": "Matthew Williams",
-          "role": "lead_pastor"
+          "role": "priest"
         },
         "badge": "beta",
         "evidence": [
@@ -801,21 +838,15 @@
             "path": "/",
             "read": "2026-05-12",
             "basis": "stated"
-          },
-          {
-            "quote": "Saint J's Collaborative",
-            "path": "/staff.aspx",
-            "read": "2026-05-12",
-            "basis": "stated"
           }
         ]
       },
       "mission": {
-        "value": "Our mission sends us to care for the body: For the sisters and brothers who are struggling with death, grief, homelessness, addiction, mental illness, poverty, loneliness, and all those most in need of hope, healing, and help. Our mission also sends us to care for the soul.",
+        "value": "Our mission is changing lives.",
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Our mission sends us to care for the body … Our mission also sends us to care for the soul",
+            "quote": "Our mission is changing lives",
             "path": "/about-us",
             "read": "2026-05-12",
             "basis": "stated"

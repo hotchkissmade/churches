@@ -27,11 +27,180 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "14:30",
+            "kind": "divine_liturgy",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday Divine Liturgy will be at 2:30PM",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We worship according to the ancient liturgical practices of the church of Constantinople",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "website"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Sunday Live stream of the Divine Liturgy will be on the St. Mary's system. Their system uploads to their website",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Catechesis of the Good Shepherd (CGS)",
+            "ages": {
+              "min": "3",
+              "max": "12"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Catechesis of the Good Shepard (CGS) – For ages 3 – 12 … CGS classes will follow the 10 AM Divine Liturgy on Sundays",
+            "path": "/ECF.html",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "The Gospel of John Bible Study and Discussion",
+            "ages": {
+              "min": "13",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "08:15",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "Catechism Dinner and Discussion Group",
+            "ages": {
+              "min": "13",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "friday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "class"
+          },
+          {
+            "name": "Catechumenate Classes",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "time": "12:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "catechesis"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Gospel of John Bible Study class will take place on Sunday from 8:15 AM to 9:15 AM",
+            "path": "/ECF.html",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "The discussion group typically meets at 6 PM in the social hall on Friday",
+            "path": "/ECF.html",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "The catechumenate class will be taught by [name]. Classes are on Saturday at 12 PM in the Social Hall",
+            "path": "/ECF.html",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Catholic",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a Byzantine Catholic (Eastern Rite) parish",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +212,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +236,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +279,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -166,7 +335,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,7 +347,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
@@ -190,6 +359,22 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Benjamin Crow",
+          "title": "Reverend Father",
+          "role": "priest"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Reverend Father Benjamin Crow is our Priest",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "hierarchical"
@@ -208,13 +393,56 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Saints Cyril And Methodius, Ruthenian Byzantine Catholic Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Saints Cyril And Methodius, Ruthenian Byzantine Catholic Church",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are a Byzantine Catholic (Eastern Rite) parish located in the Spokane Valley of Washington state.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a Byzantine Catholic (Eastern Rite) parish located in the Spokane Valley of Washington state",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "network",
+            "name": "Holy See"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "joined to the Universal Church as one of twenty-three ‘sui iuris’ (autonomous) particular churches within the Holy See",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
           }
         ]
       }

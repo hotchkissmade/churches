@@ -31,11 +31,110 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays at 8:30 am",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sundays at 8:30 am",
+            "path": "/worship",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "greeted warmly"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "You are welcome to join and will be greeted warmly",
+            "path": "/worship",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Services live-streamed on our Facebook Page",
+            "path": "/worship",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Church Council",
+            "when": "last Wednesday of the month"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Church council meets the last Wednesday of the month at 7:00pm",
+            "path": "/events",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Salem Lutheran",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Salem Lutheran Church",
+            "path": "/who-we-are",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christians know God as the Holy Trinity: Father, Son and Holy Spirit.",
@@ -59,14 +158,16 @@
       },
       "creeds": {
         "value": [
-          "apostles_creed",
-          "nicene_creed",
-          "athanasian_creed",
-          "book_of_concord",
-          "augsburg_confession"
+          "apostles_creed"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "we confess the Apostles’ Creed",
+            "path": "/worship",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
           {
             "quote": "The Book of Concord gathers the ecumenical creeds and Lutheran confessions, including the Augsburg Confession and Small and Large Catechisms. The ELCA affirms these teachings in its constitution",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/theology",
@@ -76,18 +177,135 @@
         ]
       }
     },
+    "sacraments": {
+      "communionAccess": {
+        "value": "open_to_all",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We practice an Open Table, which means everyone is welcome at Holy Communion",
+            "path": "/worship",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "leadership": {
+      "staff": {
+        "value": [
+          {
+            "role": "organist_pianist"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "facilities"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Organist\n\n[name]",
+            "path": "/council-staff",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Secretary\n\n[name]",
+            "path": "/council-staff",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Custodian\n\n[name]",
+            "path": "/council-staff",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
-          "stance": "all_offices_open"
+          "stance": "all_offices_open",
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The first female presiding bishop of the ELCA, Eaton was reelected to a second six-year term in 2019.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/elca-lutherans",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          },
+          {
+            "quote": "Megan Schreiner, President",
+            "path": "/council-staff",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Salem Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Salem Lutheran",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "COME for worship, fellowship, learning, and service. BE FILLED by God’s grace. GO forth to love and serve your neighbor",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "COME for worship, fellowship, learning, and service.\n\nBE FILLED by God’s grace.\n\nGO forth to love and serve your neighbor",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "No matter your age, your church history, your questions and doubts, or your life story, you are welcome here.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "No matter your age, your church history, your questions and doubts, or your life story, you are welcome here",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Founded on June 28, 1873, as Buffalo River Evangelical Lutheran Congregation (also known as Synod Church), the church later merged with Hitterdal United Norwegian Evangelical Lutheran Congregation in 1921 to become Salem Norwegian Lutheran Church. The current stone building was completed in 1953.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "On Sunday, June 28, 1873, the church that would one day become Salem Lutheran Church was founded in the log cabin home of Andreas Larson",
+            "path": "/who-we-are",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1873,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "On Sunday, June 28, 1873, the church that would one day become Salem Lutheran Church was founded",
+            "path": "/who-we-are",
+            "read": "2026-10-30",
+            "basis": "stated"
           }
         ]
       }

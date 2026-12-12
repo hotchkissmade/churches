@@ -31,13 +31,176 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "monday",
+            "time": "18:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday Mass & Holy Eucharist\n\n\n10:30 am",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mass & Holy Eucharist at 10:30am",
+            "path": "/worship",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Healing Service (3rd Sunday) at 10:30am",
+            "path": "/worship",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Monday Bible Study\n\n\n6:00 pm",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "BIBLE STUDY\n\nMondays at 6:00pm",
+            "path": "/worship",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical",
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our vibrant worship embraces the beauty of traditional Episcopal liturgy, complete with the Holy Eucharist",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our worship is anchored in the rich traditions of the Episcopal Church, following the esteemed guidance of the Book of Common Prayer",
+            "path": "/worship",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "preachingStyle": {
+        "value": "lectionary",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Lectionary, a carefully curated selection of scripture readings, guides our worship throughout the liturgical year",
+            "path": "/worship",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Monday Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "monday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Monday Bible Study\n\n\n6:00 pm",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "Prayer for Saint Philips"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Prayer for Saint Philips",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "harmonized by our talented choir",
+            "path": "/leadership",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "Rooted in the dedication to God's word and the Great Commission to make disciples of all nations.",
+          "path": "https://stphilipsgreenville.com"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "FULFILLING THE\nGREAT COMMISSION & RENEWING GOD'S PEOPLE",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "book_of_common_prayer"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "A catechism is a set of questions and answers that teach the foundational truths of a church’s faith. The catechism of The Episcopal Church is contained in the Book of Common Prayer.",
@@ -54,7 +217,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "we believe that baptism—through immersion or the pouring of water—marks a formal entrance into the body of Christ, the church.",
@@ -78,21 +241,243 @@
       },
       "ritesOffered": {
         "value": [
-          "baptism",
-          "communion",
-          "confirmation",
-          "reconciliation",
-          "anointing_of_sick",
-          "marriage",
-          "holy_orders"
+          "communion"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Our vibrant worship embraces the beauty of traditional Episcopal liturgy, complete with the Holy Eucharist",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
           {
             "quote": "We recognize baptism and Eucharist as the two sacraments Christ gave the church. Our journey of faith and worship also commonly includes these sacramental markers: confirmation, confession, marriage, ordination, and anointing with oil those who are sick or dying.",
             "path": "https://www.episcopalchurch.org/who-we-are/what-we-believe/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "John C. Zellner",
+          "title": "The Rev. Dr.",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Rev. Dr. John C. Zellner, Vicar",
+            "path": "/leadership",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2011,
+          "education": [
+            "Masters in Divinity from Virginia Theological Seminary",
+            "Bachelor's degree in Natural Science and Mathematics",
+            "Masters in Counseling",
+            "Doctorate in Marriage & Family Counseling"
+          ],
+          "summary": "Father Zellner joined as Vicar on November 1, 2011. He previously served as Rector at the Church of the Holy Cross in Valle Crucis and Holy Cross Episcopal Church in Tryon."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Reverend Dr. John C. Zellner joined the St. Philips family as Vicar on November 1, 2011",
+            "path": "/leadership",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Senior Warden",
+            "role": "other"
+          },
+          {
+            "title": "Junior Warden",
+            "role": "other"
+          },
+          {
+            "title": "Secretary",
+            "role": "other"
+          },
+          {
+            "title": "Treasurer",
+            "role": "other"
+          },
+          {
+            "title": "Assistant Treasurer",
+            "role": "other"
+          },
+          {
+            "title": "President",
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Senior Warden                    [name]",
+            "path": "/leadership",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Junior Warden                    [name]",
+            "path": "/leadership",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Secretary                                [name]",
+            "path": "/leadership",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Treasurer                               [name]",
+            "path": "/leadership",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Assistant Treasurer        [name]",
+            "path": "/leadership",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Episcopal Church Women\n\nPresident                       [name]",
+            "path": "/leadership",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Saint Philip's Episcopal Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Saint Philip's Episcopal Church",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "FULFILLING THE GREAT COMMISSION & RENEWING GOD'S PEOPLE",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "FULFILLING THE\nGREAT COMMISSION & RENEWING GOD'S PEOPLE",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A small community with a big heart. ... a family where everyone knows your name. Despite our size, our warmth is boundless.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Philip's Episcopal Church in Greenville, SC is a small community with a big heart … a family where everyone knows your name",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Established in 1914 as a mission church following the vision of Sarah Elizabeth Priestly, St. Philip's has a legacy of resilience. In 2002, the church dedicated a new worship space created through community volunteer labor.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In 1914, this vision became reality with the establishment of St. Philip's as a mission church",
+            "path": "/history",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Dedicated and consecrated on December 5, 2002",
+            "path": "/history",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1914,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Established in 1914 as a mission church",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "In 1914, this vision became reality with the establishment of St. Philip's as a mission church",
+            "path": "/history",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "The Episcopal Church"
+          },
+          {
+            "kind": "diocese",
+            "name": "The Episcopal Diocese of Upper South Carolina"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Diocese of Upper South Carolina is part of the The Episcopal Church",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our Diocese\n\n\nThe Episcopal Diocese of Upper South Carolina",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "comforting and renewing God’s people",
+          "providing spiritual, physical, social and mental well-being"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "comforting and renewing God’s people by providing spiritual, physical, social and mental well-being to God’s people",
+            "path": "/history",
+            "read": "2026-07-18",
+            "basis": "stated"
           }
         ]
       }

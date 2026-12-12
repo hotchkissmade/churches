@@ -27,11 +27,123 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "18:00",
+            "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:30",
+            "kind": "youth",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:55",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "10:30am Morning Worship",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "6:00pm Prayer",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "6:30pm Mpact, Royal Rangers, Youth Group",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "6:55pm Adult Bible Study",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "prayer": {
+        "value": {
+          "requestPath": "/prayer-requests",
+          "groups": [
+            {
+              "name": "corporate prayer meetings",
+              "meets": [
+                {
+                  "days": [
+                    "sunday"
+                  ],
+                  "frequency": "weekly"
+                },
+                {
+                  "days": [
+                    "thursday"
+                  ],
+                  "time": "08:30",
+                  "frequency": "weekly"
+                }
+              ]
+            }
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We encourage every member to attend our corporate prayer meetings on Sunday night and those who can attend on Thursday mornings at 8:30",
+            "path": "/prayer-requests",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church exists to spread the message of hope, compassion, and love through Jesus Christ, believing they are the hands and feet of Jesus through worship, prayer, and biblical teaching.",
+          "path": "/"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "New Hope Worship Center exists to spread the message of hope, compassion, and love that comes through the Lord Jesus Christ. We believe we are the hands and feet of Jesus",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Church of God believes the whole Bible to be completely and equally inspired and that it is the written Word of God.",
@@ -43,8 +155,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe in one God, eternally existing in three Persons: God the Father, God the Son, and God the Holy Spirit",
+            "path": "/beliefs",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
           {
             "quote": "In one God eternally existing in three persons; namely, the Father, Son, and Holy Ghost.",
             "path": "https://www.churchofgod.org/beliefs/declaration-of-faith",
@@ -57,6 +175,12 @@
         "value": "grace_through_faith",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "It is effectuated through faith in the blood of Jesus Christ and repentance from sin",
+            "path": "/beliefs",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
           {
             "quote": "That justification, regeneration, and the new birth are wrought by faith in the blood of Jesus Christ.",
             "path": "https://www.churchofgod.org/beliefs/declaration-of-faith",
@@ -79,8 +203,14 @@
       },
       "eschatology": {
         "value": "premillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "His future return in glory first to rapture His church (1 Thessalonians 4:16-18), and second, to rule and reign upon the earth for 1000 years",
+            "path": "/beliefs",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
           {
             "quote": "In the premillennial second coming of Jesus.",
             "path": "https://www.churchofgod.org/beliefs/declaration-of-faith",
@@ -95,8 +225,14 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe in water baptism by immersion",
+            "path": "/beliefs",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
           {
             "quote": "In water baptism by immersion, and all who repent should be baptized in the name of the Father, and of the Son, and of the Holy Ghost.",
             "path": "https://www.churchofgod.org/beliefs/declaration-of-faith",
@@ -117,6 +253,18 @@
           }
         ]
       },
+      "baptismMeaning": {
+        "value": "ordinance_symbol",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "signifies the new life we have in Jesus Christ",
+            "path": "/beliefs",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "ritesOffered": {
         "value": [
           "baptism",
@@ -130,6 +278,119 @@
             "path": "https://www.churchofgod.org/beliefs/declaration-of-faith",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "New Hope Worship Center",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "New Hope Worship Center",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "New Hope Worship Center was God’s idea",
+            "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "New Hope Worship Center exists to spread the message of hope, compassion, and love that comes through the Lord Jesus Christ.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "New Hope Worship Center exists to spread the message of hope, compassion, and love that comes through the Lord Jesus Christ",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We believe we are the hands and feet of Jesus. Our hearts desire is to serve God by serving others and to love God by loving others.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe we are the hands and feet of Jesus. Our hearts desire is to serve God by serving others and to love God by loving others",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Founded in 1994 when Pastor Joe and Ronna Ferguson were spoken to by the Lord, the church began in a home living room before expanding into a former bar and eventually to its current location on Pearces Road.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In 1994, the Lord spoke to Pastor Joe and Ronna Ferguson to start a new church … The first NHWC meetings were held in a home living room … leading the church to remodel a former bar into a house of worship",
+            "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1994,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "In 1994, the Lord spoke to Pastor Joe and Ronna Ferguson to start a new church",
+            "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "culturalIdentity": {
+        "value": [
+          "multiethnic"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a church family of all races of people, loving one another",
+            "path": "/why-we-exist",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "bring new hope to those who are broken, hurting, and need a changed life",
+          "encourage others to have a genuine, personal relationship with Jesus Christ",
+          "help others to find and fulfill their destiny that Jesus has for their lives",
+          "loving one another",
+          "love God by loving others",
+          "serve God by serving others"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We exist to bring new hope to those who are broken, hurting, and need a changed life.\n\nWe exist to encourage others to have a genuine, personal relationship with Jesus Christ.\n\nWe exist to help others to find and fulfill their destiny",
+            "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are a church family of all races of people, loving one another",
+            "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "We love God by loving others, we serve God by serving others",
+            "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
           }
         ]
       }

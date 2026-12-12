@@ -27,11 +27,188 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "08:30",
+            "kind": "other",
+            "name": "Beach Service",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Worship Service, Sundays 10 AM",
+            "path": "/",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Join us for worship, Sundays at 10:00 AM",
+            "path": "/about",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Traditional Worship Service every Sunday at 10:00 AM",
+            "path": "/what-to-expect",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Beach Service on Sundays in July & August at 8:30 AM at the beach on Silver Lake",
+            "path": "/what-to-expect",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "PO Box 119",
+            "city": "Madison",
+            "state": "NH",
+            "zip": "03849",
+            "kind": "mailing"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Madison Church, PO Box 119, Madison, NH 03849",
+            "path": "/",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Traditional Worship Service every Sunday at 10:00 AM",
+            "path": "/what-to-expect",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "facebook",
+            "zoom"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Simultaneous Zoom and Facebook live streams are available",
+            "path": "/",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Nursery care provided during the 10:00 AM service",
+            "path": "/what-to-expect",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Mouse Room",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Mouse Room, child care for littlest ones: Sundays at 10 AM during worship service",
+            "path": "/about",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School for school-age children: Sundays at 10 AM during worship service",
+            "path": "/about",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School at 9:45",
+            "path": "/what-to-expect",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Baptist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a community church in the Baptist tradition",
+            "path": "/about",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "As the divinely-inspired word of God, the Bible for us reveals our faith and its mandated practice.",
@@ -43,13 +220,30 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the most authoritative guide to knowing and serving the triune God: Father, Son and Holy Spirit",
             "path": "https://www.abc-usa.org/what-we-believe-the-bible",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "affirming",
+          "networks": [
+            "other"
+          ]
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are a welcoming and affirming congregation and a member of AWAB",
+            "path": "/what-to-expect",
+            "read": "2026-05-12",
+            "basis": "stated"
           }
         ]
       }
@@ -80,6 +274,59 @@
             "path": "https://www.abc-usa.org/what-we-believe-local-churches",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Encouraging spiritual growth through active Christian community",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Encouraging spiritual growth through active Christian community",
+            "path": "/",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a community church in the Baptist tradition",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a community church in the Baptist tradition",
+            "path": "/about",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "association",
+            "name": "American Baptist Churches of Vermont and New Hampshire"
+          },
+          {
+            "kind": "fellowship",
+            "name": "Cooperative Baptist Fellowship"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "affiliated with the Cooperative Baptist Fellowship and the American Baptist Churches of Vermont and New Hampshire",
+            "path": "/about",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "affiliated with the Cooperative Baptist Fellowship",
+            "path": "/about",
+            "read": "2026-05-12",
+            "basis": "stated"
           }
         ]
       }

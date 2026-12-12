@@ -27,11 +27,153 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "address": {
+        "value": [
+          {
+            "street": "105 S. Ham Lane",
+            "city": "Lodi",
+            "state": "CA",
+            "zip": "95242",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Main Office\n105 S. Ham Lane\nLodi, CA 95242",
+            "path": "/",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "thursday",
+              "friday"
+            ],
+            "time": "08:00",
+            "frequency": "weekly",
+            "note": "Closed for Lunch 12:00pm - 1:00pm"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Mon, Tues, Thur, & Fri 8:00am to 4:00pm\n   Closed for Lunch 12:00pm - 1:00pm",
+            "path": "/",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "You can also join in worship through our live-stream via YouTube",
+            "path": "/worship_with_us",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Small group",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "18:15",
+                "frequency": "biweekly"
+              }
+            ],
+            "kind": "life_group"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Small group on 2nd & 4th Thursday evenings with dinner served at 5:30 p.m. and discussion starting around 6:15 p.m",
+            "path": "/studies",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "name": "SDG Lodi",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "08:45",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "SDG Valley Springs",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "12:15",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "SDG Lodi (&  Zoom)on Sunday mornings @ 8:45 a.m",
+            "path": "/studies",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "SDG Lodi   (&  Zoom) on Sunday evenings @ 6:30 p.m",
+            "path": "/studies",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "SDG Valley Springs on Wednesday afternoons @ 12:15 p.m",
+            "path": "/studies",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -43,7 +185,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -60,7 +202,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -98,13 +240,25 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "communionFrequency": {
+        "value": "twice_monthly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We celebrate Holy Communion on the first and fourth Sunday of each month",
+            "path": "/worship_with_us",
+            "read": "2026-08-19",
+            "basis": "stated"
           }
         ]
       }
@@ -114,7 +268,7 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",

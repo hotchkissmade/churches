@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -43,7 +43,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Holy Communion Service | 8:30 AM CST\n   \n   Sunday | 8:30 AM",
+            "quote": "Sunday | 8:30 AM",
             "path": "/",
             "read": "2026-08-04",
             "basis": "stated"
@@ -186,9 +186,13 @@
           {
             "name": "Young Families Fellowship",
             "ages": {
-              "min": "young",
+              "min": "adult",
               "max": "adult"
             }
+          },
+          {
+            "name": "Young Family Fellowship",
+            "meets": []
           }
         ],
         "badge": "alpha",
@@ -212,6 +216,12 @@
             "basis": "stated"
           },
           {
+            "quote": "The Young families are a varied group of individual families who seek God's counsel in leading a Christian life",
+            "path": "/yff",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
             "quote": "Young Families Fellowship",
             "path": "/sevikasanghom",
             "read": "2026-08-04",
@@ -220,6 +230,12 @@
           {
             "quote": "Young Families Fellowship",
             "path": "/scf",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Young Family Fellowship",
+            "path": "/ec",
             "read": "2026-08-04",
             "basis": "stated"
           }
@@ -336,42 +352,6 @@
               }
             ],
             "kind": "prayer"
-          },
-          {
-            "name": "Pasadena Prayer Group",
-            "meets": [
-              {
-                "days": [
-                  "sunday",
-                  "monday",
-                  "tuesday",
-                  "wednesday",
-                  "thursday",
-                  "friday",
-                  "saturday"
-                ],
-                "frequency": "monthly"
-              }
-            ],
-            "kind": "prayer"
-          },
-          {
-            "name": "Pearland East Prayer Group",
-            "meets": [
-              {
-                "days": [
-                  "sunday",
-                  "monday",
-                  "tuesday",
-                  "wednesday",
-                  "thursday",
-                  "friday",
-                  "saturday"
-                ],
-                "frequency": "monthly"
-              }
-            ],
-            "kind": "prayer"
           }
         ],
         "badge": "beta",
@@ -411,18 +391,6 @@
             "path": "/prayer-groups",
             "read": "2026-08-04",
             "basis": "stated"
-          },
-          {
-            "quote": "Pasadena Prayer Group … Prayer Meetings are held at least monthly",
-            "path": "/prayer-groups",
-            "read": "2026-08-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "Pearland East Prayer Group … Prayer Meetings are held at least monthly",
-            "path": "/prayer-groups",
-            "read": "2026-08-04",
-            "basis": "stated"
           }
         ]
       },
@@ -441,6 +409,12 @@
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Sevika Sanghom",
+            "path": "/young-womens-fellowship",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
           {
             "quote": "Sevika Sanghom",
             "path": "/middle-aged-families-fellowship",
@@ -468,6 +442,23 @@
           {
             "quote": "Young Women’s Fellowship",
             "path": "/scf",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youngAdults": {
+        "value": [
+          {
+            "name": "Yuvajana Sakhyam",
+            "meets": []
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Yuvajana Sakhyam",
+            "path": "/ec",
             "read": "2026-08-04",
             "basis": "stated"
           }
@@ -499,18 +490,32 @@
           },
           {
             "quote": "Senior Citizens Fellowship",
-            "path": "/young-womens-fellowship",
-            "read": "2026-08-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "Senior Citizens Fellowship",
             "path": "/middle-aged-families-fellowship",
             "read": "2026-08-04",
             "basis": "stated"
           },
           {
             "quote": "The Senior Citizen Ministry is for those who are age 60 plus years of age",
+            "path": "/scf",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "singles": {
+        "value": [
+          {
+            "name": "Healing Hearts",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Healing Hearts",
             "path": "/scf",
             "read": "2026-08-04",
             "basis": "stated"
@@ -527,8 +532,31 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Choir--- Mr. Abraham K. Ediculla",
+            "quote": "Choir",
             "path": "/ec",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Choir",
+            "path": "/healinghearts",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "retreat",
+            "name": "Sevika Sanghom retreats"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Sanghom occasionally arrange to visit the sick and elderly members of our church. The Sevika Sanghom organizes various activities such as retreats",
+            "path": "/sevikasanghom",
             "read": "2026-08-04",
             "basis": "stated"
           }
@@ -539,11 +567,25 @@
       "outreach": {
         "value": [
           {
+            "kind": "service_projects",
+            "name": "Mission Trip"
+          },
+          {
             "kind": "service_projects"
+          },
+          {
+            "kind": "service_projects",
+            "name": "YS Blood Drive"
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Mission Trip – McAllen",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
           {
             "quote": "Serving the sick and needy",
             "path": "/edavaka-mission",
@@ -555,6 +597,12 @@
             "path": "/edavaka-mission",
             "read": "2026-08-04",
             "basis": "stated"
+          },
+          {
+            "quote": "YS Blood Drive 2026",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
           }
         ]
       },
@@ -562,8 +610,7 @@
         "value": [
           {
             "kind": "short_term_trip",
-            "name": "Mission Trip – McAllen",
-            "place": "McAllen"
+            "name": "Mission Trip – McAllen"
           }
         ],
         "badge": "beta",
@@ -628,7 +675,7 @@
     "leadership": {
       "leadPastor": {
         "value": {
-          "name": "Rev. Gigo M. Jacob",
+          "name": "Gigo M. Jacob",
           "title": "Vicar",
           "role": "priest"
         },
@@ -645,6 +692,9 @@
       "clergy": {
         "value": [
           {
+            "role": "assistant_pastor"
+          },
+          {
             "title": "Assistant Vicar",
             "role": "assistant_pastor"
           },
@@ -656,7 +706,13 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "welcome our new Assistant Vicar, [name]",
+            "quote": "[name], Assistant Vicar (05/01/2026-Present",
+            "path": "/parish",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "welcome our new Assistant Vicar, Rev. [name]",
             "path": "/clergy/vicar-message",
             "read": "2026-08-04",
             "basis": "stated"
@@ -703,6 +759,18 @@
           }
         ]
       },
+      "selfDescription": {
+        "value": "vibrant and faith-filled community",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "This gathering planted the seeds of what would become a vibrant and faith-filled community",
+            "path": "/parish",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "history": {
         "value": "The church celebrated its 50th Parish Day and Golden Jubilee in 2024.",
         "badge": "beta",
@@ -726,33 +794,6 @@
             "basis": "stated"
           }
         ]
-      },
-      "affiliations": {
-        "value": [
-          {
-            "kind": "diocese",
-            "name": "MTVEA"
-          },
-          {
-            "kind": "synod",
-            "name": "Mar Thoma Syrian Church of India"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Trinity Parish mission is participating all activities of the  MTVEA in Diocese level, Region level and South West Center level",
-            "path": "/edavaka-mission",
-            "read": "2026-08-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "the general body officially named the congregation the Mar Thoma Syrian Church of India, Houston",
-            "path": "/parish",
-            "read": "2026-08-04",
-            "basis": "stated"
-          }
-        ]
       }
     },
     "online": {
@@ -760,14 +801,13 @@
         "value": {
           "platform": "zelle",
           "methods": [
-            "online",
-            "app"
+            "online"
           ]
         },
         "badge": "published",
         "evidence": [
           {
-            "quote": "If your financial institution uses Zelle®, you can make contributions directly to the church from your own banking app",
+            "quote": "If your financial institution uses Zelle®, you will be able to make contributions directly to the church",
             "path": "/donate",
             "read": "2026-08-04",
             "basis": "stated"

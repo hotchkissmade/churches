@@ -27,8 +27,28 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our main worship service is at 11:00 AM",
+            "path": "/visit",
+            "read": "2026-03-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "address": {
         "value": [
           {
@@ -72,12 +92,6 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "1919 Marine Ave.\nGardena, CA 90249",
-            "path": "/",
-            "read": "2026-03-18",
-            "basis": "stated"
-          },
-          {
             "quote": "Our campus is located on 1919 Marine Ave., Gardena, CA 90249",
             "path": "/visit",
             "read": "2026-03-18",
@@ -95,7 +109,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "When you step inside the auditorium doors of Bible Baptist Church, you’ll be greeted with a smile. Our ushers will help you get seated and answer any questions you may have",
+            "quote": "When you step inside the auditorium doors of Bible Baptist Church, you’ll be greeted with a smile. Our ushers will help you get seated",
             "path": "/visit",
             "read": "2026-03-18",
             "basis": "stated"
@@ -107,7 +121,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "There is not a dress code at Bible Baptist Church for members or guests. Our ministry leaders and many of our church family dress in more traditional “Sunday” dress",
+            "quote": "There is not a dress code at Bible Baptist Church for members or guests",
             "path": "/visit",
             "read": "2026-03-18",
             "basis": "stated"
@@ -134,28 +148,31 @@
       }
     },
     "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "0",
+            "max": "3"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "At every service there is safe, clean, and a highly staffed nursery for children three years old and under",
+            "path": "/visit",
+            "read": "2026-03-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "children": {
         "value": [
           {
             "name": "Sunday school",
             "ages": {
-              "min": "any",
-              "max": "any"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "frequency": "weekly"
-              }
-            ]
-          },
-          {
-            "name": "graded classes",
-            "ages": {
-              "min": "elementary",
-              "max": "elementary"
+              "min": "elementary aged",
+              "max": "elementary aged"
             },
             "meets": [
               {
@@ -170,8 +187,8 @@
           {
             "name": "Junior Church",
             "ages": {
-              "min": "elementary",
-              "max": "elementary"
+              "min": "elementary aged",
+              "max": "elementary aged"
             },
             "meets": [
               {
@@ -182,27 +199,6 @@
                 "frequency": "weekly"
               }
             ]
-          },
-          {
-            "name": "3rd-6th grade classes",
-            "ages": {
-              "min": "3rd grade",
-              "max": "6th grade"
-            }
-          },
-          {
-            "name": "Bible classes",
-            "ages": {
-              "min": "4",
-              "max": "6th grade"
-            }
-          },
-          {
-            "name": "K4–2nd grade classes",
-            "ages": {
-              "min": "4",
-              "max": "2nd grade"
-            }
           }
         ],
         "badge": "alpha",
@@ -224,24 +220,6 @@
             "path": "/ministries",
             "read": "2026-03-18",
             "basis": "stated"
-          },
-          {
-            "quote": "Children classes are divided into the following categories: Nurseries & Toddlers, K4–2nd grade, and 3rd-6th grade",
-            "path": "/visit",
-            "read": "2026-03-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "For children four years old through sixth grade there are fun, friendly, and Bible-centered classes",
-            "path": "/visit",
-            "read": "2026-03-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "Children classes are divided into the following categories: Nurseries & Toddlers, K4–2nd grade, and 3rd-6th grade",
-            "path": "/visit",
-            "read": "2026-03-18",
-            "basis": "stated"
           }
         ]
       },
@@ -258,7 +236,27 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Every aspect of the youth ministry is done with the purpose of strengthening their relationships with God",
+            "quote": "Every aspect of the youth ministry is done with the purpose of strengthening their relationships with God, their parents, authorities and peers",
+            "path": "/ministries",
+            "read": "2026-03-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "marriageFamily": {
+        "value": [
+          {
+            "name": "Adult fellowship and teaching",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Whether you’re a young-married couple, a mature couple with children, or celebrating the grandchildren, we’d love for you to join us Sunday mornings at 10 AM",
             "path": "/ministries",
             "read": "2026-03-18",
             "basis": "stated"
@@ -287,8 +285,8 @@
     "beliefs": {
       "statementOfFaith": {
         "value": {
-          "summary": "The Bible is the foundation of their faith and doctrine.",
-          "path": "The Bible is the foundation of our faith and doctrine."
+          "summary": "The Bible is the foundation of faith and doctrine.",
+          "path": "https://www.bbcgardena.com"
         },
         "badge": "alpha",
         "evidence": [
@@ -401,6 +399,18 @@
       }
     },
     "about": {
+      "name": {
+        "value": "Bible Baptist Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Pastor Alvin Ignacio has followed God’s calling to pastor Bible Baptist Church since April 10, 2016",
+            "path": "/pastor",
+            "read": "2026-03-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "mission": {
         "value": "We are a church that loves God and people.",
         "badge": "alpha",
@@ -429,6 +439,8 @@
         "value": [
           "loves God",
           "loves people",
+          "Christ-honoring music",
+          "relevant Bible preaching",
           "Adoration",
           "Relationships",
           "Instruction",
@@ -440,6 +452,12 @@
           {
             "quote": "We are a church that loves God and people",
             "path": "/",
+            "read": "2026-03-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our services include beautiful, Christ-honoring music and relevant Bible preaching",
+            "path": "/visit",
             "read": "2026-03-18",
             "basis": "stated"
           },

@@ -27,8 +27,28 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Adult Sunday School • 10:AM Library",
+            "path": "/",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
       "address": {
         "value": [
           {
@@ -66,7 +86,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Meet Us\n\n233 South Encinitas Ave. Monrovia, CA 91016",
+            "quote": "233 South Encinitas Ave. Monrovia, CA 91016",
             "path": "/",
             "read": "2026-03-16",
             "basis": "stated"
@@ -81,7 +101,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Adult Sunday School • 10:AM Library\nWednesday • 12:00AM Fellowship Hall",
+            "quote": "Adult Sunday School • 10:AM Library … Wednesday • 12:00AM Fellowship Hall",
             "path": "/",
             "read": "2026-03-16",
             "basis": "stated"
@@ -132,38 +152,17 @@
                 "days": [
                   "sunday"
                 ],
+                "time": "10:00",
                 "frequency": "weekly"
               }
             ],
             "kind": "sunday_school"
-          },
-          {
-            "name": "Wednesday Bible Study",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "bible_study"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
             "quote": "Adult Sunday School • 10:AM Library",
-            "path": "/",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "Wednesday • 12:00AM Fellowship Hall",
             "path": "/",
             "read": "2026-03-16",
             "basis": "stated"
@@ -183,6 +182,7 @@
                 "days": [
                   "tuesday"
                 ],
+                "time": "07:45",
                 "frequency": "weekly"
               }
             ]
@@ -201,40 +201,6 @@
       "supportRecovery": {
         "value": [
           {
-            "name": "AA",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "frequency": "weekly"
-              },
-              {
-                "days": [
-                  "tuesday"
-                ],
-                "frequency": "weekly"
-              },
-              {
-                "days": [
-                  "friday"
-                ],
-                "frequency": "weekly"
-              },
-              {
-                "days": [
-                  "saturday"
-                ],
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "aa"
-          },
-          {
             "name": "Alanon",
             "ages": {
               "min": "adult",
@@ -245,6 +211,7 @@
                 "days": [
                   "tuesday"
                 ],
+                "time": "19:00",
                 "frequency": "weekly"
               }
             ],
@@ -254,13 +221,25 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "AA and Alanon\n\n * Every morning 6:15AM\n * Evening Meetings: Sunday, Tuesday, Friday – 7:00PM\n * Saturday – 6:00PM",
+            "quote": "Alanon – Tuesday 7:00PM",
             "path": "/",
             "read": "2026-03-16",
             "basis": "stated"
-          },
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
           {
-            "quote": "Alanon – Tuesday 7:00PM",
+            "kind": "community",
+            "name": "Monthly Church Beautification",
+            "when": "3rd Saturday"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Monthly Church Beautification\n3rd Saturday 9:00AM-12:00PM",
             "path": "/",
             "read": "2026-03-16",
             "basis": "stated"
@@ -269,28 +248,23 @@
       }
     },
     "community": {
-      "outreach": {
-        "value": [
-          {
-            "kind": "service_projects",
-            "name": "Foothill Unity Center"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Locally\n\n * Foothill Unity Center",
-            "path": "/outreach-and-missions",
-            "read": "2026-03-16",
-            "basis": "stated"
-          }
-        ]
-      },
       "missions": {
         "value": [
           {
             "kind": "missionary",
+            "name": "Jae Stockton"
+          },
+          {
+            "kind": "missionary",
             "name": "Jon & Amanda Good"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "Mission Aviation Fellowship"
+          },
+          {
+            "kind": "missionary",
+            "name": "Nora & Pieter Kalkman"
           },
           {
             "kind": "partner_organization",
@@ -300,13 +274,31 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Internal Ministries Missionaries we support directly\n   * Jon & Amanda Good",
+            "quote": "Jae Stockton",
             "path": "/outreach-and-missions",
             "read": "2026-03-16",
             "basis": "stated"
           },
           {
-            "quote": "Nationally\n\n * Rainbow Acers",
+            "quote": "Jon & Amanda Good",
+            "path": "/outreach-and-missions",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mission Aviation Fellowship",
+            "path": "/outreach-and-missions",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Nora & Pieter Kalkman",
+            "path": "/outreach-and-missions",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Rainbow Acers",
             "path": "/outreach-and-missions",
             "read": "2026-03-16",
             "basis": "stated"
@@ -424,7 +416,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "FBC MonArc began in Duarte in 1884 when a group of Christians wanted to worship together. In 1881, Baptist families formed the Duarte Baptist Church … It was dedicated in 1912",
+            "quote": "FBC MonArc began in Duarte in 1884 … the current building was erected. It was dedicated in 1912",
             "path": "/",
             "read": "2026-03-16",
             "basis": "stated"

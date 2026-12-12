@@ -27,27 +27,196 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "10:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "07:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Adult Bible Study\n9:00 AM to 9:50 AM",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship\n\n10:00 AM to 11:00 AM",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship begins at 10:00 AM on Sundays",
+            "path": "/what_to_expect",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Miriam Circle Bible Study\n10:00 AM to 11:00 AM",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Men's Bible Study\n7:00 AM to 8:00 AM",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "20101 Deer Creek Rd",
+            "city": "Orchard City",
+            "state": "CO",
+            "zip": "81410",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "20101 Deer Creek Rd\n   Orchard City, Colorado 81410",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "New Life Community Christian Church",
+            "address": {
+              "street": "20101 Deer Creek Rd",
+              "city": "Orchard City",
+              "state": "CO",
+              "zip": "81410",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "20101 Deer Creek Rd\n   Orchard City, Colorado 81410",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Adult Bible Study",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Miriam Circle Bible Study",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Men's Bible Study",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men's Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "07:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Men's Bible Study\n7:00 AM to 8:00 AM",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in the authority of the Bible, the life-changing power of a relationship with Jesus Christ, and that God's grace provides forgiveness for sin and the promise of eternal life.",
+          "path": "Jesus Christ as revealed through God's Word, the Bible."
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The congregation’s authority is Jesus Christ as revealed through God’s Word, the Bible",
+            "path": "/our_beliefs",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christians know God as the Holy Trinity: Father, Son and Holy Spirit.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
-      "salvation": {
-        "value": "grace_through_faith",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "sinners are justified by grace through faith, not works.",
-            "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/theology",
             "read": "2026-10-28",
             "basis": "denomination_default"
           }
@@ -61,7 +230,7 @@
           "book_of_concord",
           "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Concord gathers the ecumenical creeds and Lutheran confessions, including the Augsburg Confession and Small and Large Catechisms. The ELCA affirms these teachings in its constitution",
@@ -73,17 +242,86 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Tom George",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In January, 2025 the congregation called Tom George of Delta, CO to serve as their pastor",
+            "path": "/brief_history",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "executive_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "agreed to stay on as executive pastor to assist as needed",
+            "path": "/brief_history",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The first female presiding bishop of the ELCA, Eaton was reelected to a second six-year term in 2019.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/elca-lutherans",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "New Life Community Christian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "New Life Community Christian Church",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Founded in 1973 as a Lutheran satellite, the congregation was affiliated with the ELCA from 1983 until April 2024, when it transitioned to a community Bible church named New Life Community Christian Church.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Since its inception in 1973, the congregation had been affiliated with a national Lutheran denomination … in April of 2024 … changed the name of the church to New Life Community Christian Church",
+            "path": "/brief_history",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1973,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Since its inception in 1973",
+            "path": "/brief_history",
+            "read": "2026-08-07",
+            "basis": "stated"
           }
         ]
       }

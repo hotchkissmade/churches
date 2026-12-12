@@ -27,13 +27,198 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "other",
+            "name": "Church School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "19:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Church School: Sunday 9:30am",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship Service: Sunday 11am",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bible Study: Tuesday 7pm",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "2709 Highland Ave",
+            "city": "Fort Myers",
+            "state": "FL",
+            "zip": "33916",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "2709 Highland Ave, Fort Myers, FL 33916",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Unity Christian Church | 2709 Highland Ave, Fort Myers, FL 33916",
+            "path": "/about.html",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Unity Christian Church",
+            "address": {
+              "street": "2709 Highland Ave",
+              "city": "Fort Myers",
+              "state": "FL",
+              "zip": "33916",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "2709 Highland Ave, Fort Myers, FL 33916",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Unity Christian Church | 2709 Highland Ave, Fort Myers, FL 33916",
+            "path": "/about.html",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube",
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "You are welcome to join us in worship via Facebook or YouTube @ Unity Christian Church Disciples of Christ",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "kind": "bible_study"
+          },
+          {
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Bible Study: Tuesday 7pm",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Church School: Sunday 9:30am",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Christian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "UNITY CHRISTIAN CHURCH\nDisciples of Christ",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "We will always be \"The Christian Church (Disciples of Christ) in Florida",
+            "path": "/about.html",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church confesses that Jesus is Christ, the son of the Living God, and proclaims him Lord and Savior of the world.",
+          "path": "/"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We at Unity confess that Jesus is Christ, the son of the Living God, and proclaim him Lord and Savior of the world",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "sacraments": {
       "baptismMode": {
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Those who founded the Disciples movement taught baptism by immersion as the accepted form.",
@@ -55,9 +240,23 @@
           }
         ]
       },
+      "ritesOffered": {
+        "value": [
+          "baptism"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "the water in which we are cleansed and baptized",
+            "path": "/about.html",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "believers",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lord’s Supper or Communion is celebrated in weekly worship. It is open to all who are followers of Jesus Christ.",
@@ -69,13 +268,84 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Most congregations do this by celebrating communion every Sunday.",
             "path": "https://disciples.org/our-identity/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Unity Christian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "UNITY CHRISTIAN CHURCH",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Unity Christian Church",
+            "path": "/about.html",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "The Unity Christian Church (Disciples of Christ) shall exist to fulfill in every way the divine mandate of Jesus; to preach, teach, and proclaim the Gospel.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Unity Christian Church (Disciples of Christ) shall exist to fulfill in every way the divine mandate of Jesus; to preach, teach, and proclaim the Gospel",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "where everybody is somebody, as we lift the name of Jesus Christ.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We welcome you here at Unity Christian Church Disciples of Christ, where everybody is somebody, as we lift the name of Jesus Christ",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Christian Church (Disciples of Christ)"
+          },
+          {
+            "kind": "convention",
+            "name": "Disciples of Christ"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We will always be \"The Christian Church (Disciples of Christ) in Florida",
+            "path": "/about.html",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Disciples of Christ",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
           }
         ]
       }

@@ -31,11 +31,179 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "11:15",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Service time Sunday 11:15am",
+            "path": "/",
+            "read": "2026-06-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Service time: Sunday 11:15am",
+            "path": "/general-1",
+            "read": "2026-06-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "2201 Azalea Dr",
+            "city": "Highland",
+            "state": "IN",
+            "zip": "46322",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are located at 2201 Azalea Dr, Highland 46322",
+            "path": "/",
+            "read": "2026-06-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Griffith First United Methodist Church",
+            "address": {
+              "street": "2201 Azalea Dr",
+              "city": "Highland",
+              "state": "IN",
+              "zip": "46322",
+              "kind": "physical"
+            },
+            "kind": "rented_venue"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "2201 Azalea Dr, Highland 46322 (inside the Immanuel Church of Christ",
+            "path": "/",
+            "read": "2026-06-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "facebook"
+          ],
+          "url": "https://www.facebook.com/GriffithFUMC",
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "join us for service every Sunday @ 11:15am in person and live on FB",
+            "path": "/",
+            "read": "2026-06-16",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday school",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          },
+          {
+            "name": "Bible study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday school immediately after our church service",
+            "path": "/",
+            "read": "2026-06-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Looking for a Bible or book study",
+            "path": "/",
+            "read": "2026-06-16",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Methodist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Griffith First United Methodist Church",
+            "path": "/",
+            "read": "2026-06-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "In the Methodist Church Communion is open to anyone that wants to partake of the elements",
+            "path": "/general-1",
+            "read": "2026-06-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church adheres to the Apostles Creed and recognizes two Holy Sacraments: Communion and Baptism.",
+          "path": "https://griffith-first-united-methodist-church.mailchimpsites.com/general-1"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The foundation of what we believe.\n\nThe Apostles Creed: I believe in God the Father Almighty",
+            "path": "/general-1",
+            "read": "2026-06-16",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -47,7 +215,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
@@ -66,6 +234,20 @@
             "path": "https://www.umc.org/en/content/articles-of-religion",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "apostles_creed"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Apostles Creed: I believe in God the Father Almighty, Maker of heaven and earth",
+            "path": "/general-1",
+            "read": "2026-06-16",
+            "basis": "stated"
           }
         ]
       }
@@ -103,6 +285,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "Our two Holy Sacraments are Communion and Baptism",
+            "path": "/general-1",
+            "read": "2026-06-16",
+            "basis": "stated"
+          },
+          {
             "quote": "There are two Sacraments ordained of Christ our Lord in the Gospel; that is to say, Baptism and the Supper of the Lord.",
             "path": "https://www.umc.org/en/content/articles-of-religion",
             "read": "2026-10-28",
@@ -112,13 +300,25 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
             "path": "https://www.umc.org/content/an-open-table-how-united-methodists-understand-communion",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "communionFrequency": {
+        "value": "twice_monthly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Communion is offered twice a month",
+            "path": "/",
+            "read": "2026-06-16",
+            "basis": "stated"
           }
         ]
       }
@@ -128,13 +328,93 @@
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Griffith First United Methodist Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Griffith First United Methodist Church",
+            "path": "/",
+            "read": "2026-06-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Griffith First United Methodist Church",
+            "path": "/general-1",
+            "read": "2026-06-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Make disciples of Jesus Christ for the transformation of the world",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Make disciples of Jesus Christ for the transformation of the world",
+            "path": "/",
+            "read": "2026-06-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Everyone is welcome at Griffith FUMC! Jesus loved everyone no matter what their past might have been like.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Everyone is welcome at Griffith FUMC!\n\nJesus loved everyone no matter what their past might have been like",
+            "path": "/",
+            "read": "2026-06-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Methodist Church"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In the Methodist Church",
+            "path": "/general-1",
+            "read": "2026-06-16",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "socialMedia": {
+        "value": [
+          {
+            "platform": "facebook",
+            "url": "https://www.facebook.com/GriffithFUMC"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "www.facebook.com/GriffithFUMC",
+            "path": "/",
+            "read": "2026-06-16",
+            "basis": "stated"
           }
         ]
       }

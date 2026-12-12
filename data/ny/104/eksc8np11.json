@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -160,7 +160,7 @@
           },
           {
             "quote": "1326 Morrison Ave, Bronx, NY 10472",
-            "path": "/calendar",
+            "path": "/invite-a-friend",
             "read": "2026-08-26",
             "basis": "stated"
           },
@@ -181,21 +181,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "you will be greeted by one of our friendly ushers who will help you find a seat",
-            "path": "/sunday-service",
-            "read": "2026-08-26",
-            "basis": "stated"
-          }
-        ]
-      },
-      "worshipStyle": {
-        "value": [
-          "informal"
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "We have a casual come-as-you-are atmosphere",
+            "quote": "you will be greeted by one of our friendly ushers",
             "path": "/sunday-service",
             "read": "2026-08-26",
             "basis": "stated"
@@ -238,11 +224,11 @@
         ]
       },
       "parking": {
-        "value": "There is no parking lot. There is street parking only.",
+        "value": "Street parking only.",
         "badge": "published",
         "evidence": [
           {
-            "quote": "If you are traveling by car, please note there is no parking lot … There is street parking only",
+            "quote": "There is street parking only",
             "path": "/get-directions",
             "read": "2026-08-26",
             "basis": "stated"
@@ -292,8 +278,7 @@
                   "saturday"
                 ],
                 "time": "12:00",
-                "frequency": "monthly",
-                "note": "Meets on the second Saturday of the month from 12-2pm."
+                "frequency": "monthly"
               }
             ]
           }
@@ -323,7 +308,16 @@
       "men": {
         "value": [
           {
-            "name": "Men's Ministry"
+            "name": "Men's Ministry",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "time": "12:00",
+                "frequency": "monthly"
+              }
+            ]
           }
         ],
         "badge": "beta",
@@ -331,6 +325,12 @@
           {
             "quote": "Men's Ministry",
             "path": "/",
+            "read": "2026-08-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our Men's Ministry meets the 4th Saturday of the month from 12-2pm",
+            "path": "/mensministry",
             "read": "2026-08-26",
             "basis": "stated"
           },
@@ -348,17 +348,18 @@
           }
         ]
       },
-      "mediaTech": {
+      "recurringEvents": {
         "value": [
           {
-            "name": "Media"
+            "kind": "retreat",
+            "name": "Women's Retreats"
           }
         ],
-        "badge": "alpha",
+        "badge": "beta",
         "evidence": [
           {
-            "quote": "Media Facilitator",
-            "path": "/ourteam",
+            "quote": "We attend Women's Retreats and the Sight and Sound Theater annually",
+            "path": "/womensministry",
             "read": "2026-08-26",
             "basis": "stated"
           }
@@ -387,6 +388,12 @@
             "basis": "stated"
           },
           {
+            "quote": "Food Pantry",
+            "path": "/mensministry",
+            "read": "2026-08-26",
+            "basis": "stated"
+          },
+          {
             "quote": "Infinity Bible Church has been hosting the NYC Food Bank Food Pantry for over 15 years",
             "path": "/foodpantry",
             "read": "2026-08-26",
@@ -397,20 +404,6 @@
       "foodAssistance": {
         "value": [
           {
-            "name": "NYC Food Bank Food Pantry",
-            "meets": [
-              {
-                "days": [
-                  "saturday"
-                ],
-                "time": "08:30",
-                "frequency": "monthly",
-                "note": "Every 3rd Saturday of the month from 8:30am-11:30am"
-              }
-            ],
-            "kind": "food_pantry"
-          },
-          {
             "name": "Food Pantry",
             "kind": "food_pantry"
           }
@@ -418,14 +411,14 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The Food Pantry takes place every 3rd Saturday of the month from 8:30am-11:30am",
-            "path": "/foodpantry",
+            "quote": "Food Pantry",
+            "path": "/mensministry",
             "read": "2026-08-26",
             "basis": "stated"
           },
           {
-            "quote": "Food Pantry",
-            "path": "/mensministry",
+            "quote": "The Food Pantry takes place every 3rd Saturday of the month from 8:30am-11:30am",
+            "path": "/foodpantry",
             "read": "2026-08-26",
             "basis": "stated"
           }
@@ -488,7 +481,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Infinity Bible Church practices a Believer's Baptism, which means those who have made a proclamation of faith in Jesus Christ as Lord and Savior are welcome to be baptized",
+            "quote": "Infinity Bible Church practices a Believer's Baptism, which means those who have made a proclamation of faith in Jesus Christ as Lord and Savior are welcome",
             "path": "/baptism",
             "read": "2026-08-26",
             "basis": "stated"
@@ -508,7 +501,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Infinity Bible Church practices a Believer's Baptism",
+            "quote": "Baptism",
             "path": "/baptism",
             "read": "2026-08-26",
             "basis": "stated"
@@ -532,41 +525,23 @@
           }
         ]
       },
-      "leadPastorBio": {
-        "value": {
-          "since": 2021,
-          "summary": "Formerly the senior pastor of Beacon Bible Church."
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Pastor Ben became pastor of Infinity Bible Church as of July 1, 2021",
-            "path": "/our-story",
-            "read": "2026-08-26",
-            "basis": "stated"
-          }
-        ]
-      },
       "clergy": {
         "value": [
           {
-            "role": "other"
-          },
-          {
-            "role": "other"
+            "role": "outreach_missions"
           }
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "In 2002, Pastor [name] went under intense training with Dr. Timothy Keller",
+            "quote": "In March 2014, Pastor [name] was ordained by Infinity Bible Church",
             "path": "/our-story",
             "read": "2026-08-26",
             "basis": "stated"
           },
           {
-            "quote": "In March 2014, Pastor [name] was ordained by Infinity Bible Church",
-            "path": "/our-story",
+            "quote": "[name]\nMissions Pastor",
+            "path": "/ourteam",
             "read": "2026-08-26",
             "basis": "stated"
           }
@@ -600,20 +575,6 @@
           },
           {
             "quote": "[name]\nMedia Facilitator",
-            "path": "/ourteam",
-            "read": "2026-08-26",
-            "basis": "stated"
-          }
-        ]
-      },
-      "womenInLeadership": {
-        "value": {
-          "femaleLeadersListed": true
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Tara Flynn\nYouth Leader",
             "path": "/ourteam",
             "read": "2026-08-26",
             "basis": "stated"
@@ -665,7 +626,7 @@
         ]
       },
       "history": {
-        "value": "Infinity Bible Church was formed in June 2013 through the union of two congregations. It grew from the roots of Bronx Bible Church (founded 1983) and Infinity NY Church.",
+        "value": "The church originated from the merger of Bronx Bible Church (founded in 1983) and Infinity NY Church. In June 2013, Infinity Bible Church was officially born as the two congregations became one.",
         "badge": "beta",
         "evidence": [
           {
@@ -690,17 +651,16 @@
       }
     },
     "online": {
-      "socialMedia": {
-        "value": [
-          {
-            "platform": "youtube",
-            "url": "https://www.youtube.com/INFINITYBIBLECHURCH"
-          }
-        ],
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ]
+        },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "CHECK OUT OUR YouTube Channel",
+            "quote": "FOR A FULL SELECTION OF OUR VIDEO CONTENT CHECK OUT OUR YouTube Channel",
             "path": "/Videos",
             "read": "2026-08-26",
             "basis": "stated"
