@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -52,7 +52,7 @@
           {
             "day": "wednesday",
             "time": "19:00",
-            "kind": "midweek",
+            "kind": "bible_study",
             "language": "en",
             "seasonal": false
           }
@@ -66,7 +66,13 @@
             "basis": "stated"
           },
           {
-            "quote": "Join us Sunday at 10:30am",
+            "quote": "Sunday Service -10:30 am",
+            "path": "/",
+            "read": "2026-05-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Children's Church - 10:30 am",
             "path": "/",
             "read": "2026-05-28",
             "basis": "stated"
@@ -74,12 +80,6 @@
           {
             "quote": "Sunday Service - 10:30 AM",
             "path": "/i-m-new",
-            "read": "2026-05-28",
-            "basis": "stated"
-          },
-          {
-            "quote": "Wednesday at 7pm",
-            "path": "/",
             "read": "2026-05-28",
             "basis": "stated"
           },
@@ -133,7 +133,7 @@
         ]
       },
       "parking": {
-        "value": "Plenty of parking available on-site with signs directing you to the building entrance.",
+        "value": "Plenty of parking at Calvary with signs directing you where to enter the building.",
         "badge": "published",
         "evidence": [
           {
@@ -177,16 +177,13 @@
       "children": {
         "value": [
           {
-            "name": "Girls Ministries",
-            "ages": {
-              "min": "3",
-              "max": "17"
-            },
+            "name": "Sunday School",
             "meets": [
               {
                 "days": [
-                  "wednesday"
+                  "sunday"
                 ],
+                "time": "09:30",
                 "frequency": "weekly"
               }
             ]
@@ -195,8 +192,8 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Come every Wednesday night, see the excitement, and join a class with other girls your age",
-            "path": "/children",
+            "quote": "Sunday School - 9:30 AM",
+            "path": "/i-m-new",
             "read": "2026-05-28",
             "basis": "stated"
           }
@@ -279,10 +276,6 @@
         "value": [
           {
             "name": "Sunday School",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
             "meets": [
               {
                 "days": [
@@ -296,10 +289,6 @@
           },
           {
             "name": "Adult Bible Classes",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
             "meets": [
               {
                 "days": [
@@ -391,8 +380,24 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "In our Menâ€™s Ministries, we gather every 3rd Saturday for a hearty buffet breakfast, complete with a generous helping of roundtable fellowship and worship",
+            "quote": "In our Menâ€™s Ministries, we gather every 3rd Saturday for a hearty buffet breakfast",
             "path": "/men-s-fellowship",
+            "read": "2026-05-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mediaTech": {
+        "value": [
+          {
+            "name": "Pastor [name]"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Pastor [name] is our technology Pastor",
+            "path": "/leadership",
             "read": "2026-05-28",
             "basis": "stated"
           }
@@ -420,14 +425,14 @@
       "missions": {
         "value": [
           {
-            "kind": "denominational_offering",
-            "name": "Assemblies of God missionaries"
+            "kind": "missionary",
+            "name": "over 50 missionaries"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Here at Calvary, we give to support over 50 of those missionaries",
+            "quote": "Here at Calvary, we give to support over 50 of those missionaries, while actively praying for them",
             "path": "/missions",
             "read": "2026-05-28",
             "basis": "stated"
@@ -471,7 +476,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Salvation is received through repentance toward God and faith toward the Lord Jesus Christ",
+            "quote": "Salvation is received through repentance toward God and faith toward the Lord Jesus Christ. By the washing of regeneration and renewing of the Holy Spirit, being justified by grace through faith",
             "path": "/what-we-believe",
             "read": "2026-05-28",
             "basis": "stated"
@@ -581,12 +586,6 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "All who repent and believe on Christ as Saviour and Lord are to be baptized",
-            "path": "/what-we-believe",
-            "read": "2026-05-28",
-            "basis": "stated"
-          },
-          {
             "quote": "All who repent and believe on Christ as Saviour and Lord are to be baptized.",
             "path": "https://ag.org/Beliefs/Statement-of-Fundamental-Truths",
             "read": "2026-10-28",
@@ -601,6 +600,12 @@
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "The ordinance of baptism by immersion is commanded by the Scriptures … The Lord's Supper … is enjoined on all believers",
+            "path": "/what-we-believe",
+            "read": "2026-05-28",
+            "basis": "stated"
+          },
           {
             "quote": "The ordinance of baptism by immersion is commanded by the Scriptures. All who repent and believe on Christ as Saviour and Lord are to be baptized. Thus they declare to the world that they have died with Christ and that they also have been raised with Him to walk in newness of life. Matthew 28:19 [KJV/NIV] Mark 16:16 [KJV/NIV] Acts 10:47,48 [KJV/NIV] Romans 6:4 [KJV/NIV] Holy Communion The Lord's Supper, consisting of the elements",
             "path": "https://ag.org/Beliefs/Statement-of-Fundamental-Truths",
@@ -644,9 +649,11 @@
       "clergy": {
         "value": [
           {
+            "title": "Pastor",
             "role": "associate_pastor"
           },
           {
+            "title": "Pastor",
             "role": "other"
           }
         ],
@@ -665,12 +672,51 @@
             "basis": "stated"
           }
         ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Senior Associate Pastor",
+            "role": "associate_pastor"
+          },
+          {
+            "title": "Technology Pastor",
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Pastor [name] is our Senior Associate Pastor",
+            "path": "/leadership",
+            "read": "2026-05-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Pastor [name] is our technology Pastor",
+            "path": "/leadership",
+            "read": "2026-05-28",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "about": {
       "mission": {
-        "value": "We seek to lift Jesus up by loving God deeply, valuing all people and seeking to reaching the world with the grace and truth that Jesus freely offers all.",
+        "value": "Love God. Value People. Reach the World.",
         "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Love God.  Value People.  Reach the World",
+            "path": "/",
+            "read": "2026-05-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We seek to lift Jesus up by loving God deeply, valuing all people and seeking to reaching the world with the grace and truth that Jesus freely offers all.",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We seek to lift Jesus up by loving God deeply, valuing all people and seeking to reaching the world with the grace and truth that Jesus freely offers all",
@@ -680,20 +726,8 @@
           }
         ]
       },
-      "selfDescription": {
-        "value": "We strive to do this by embracing one another with open arms, a welcoming atmosphere, and the understanding that we are all on this journey together.",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "We strive to do this by embracing one another with open arms, a welcoming atmosphere, and the understanding that we are all on this journey together",
-            "path": "/",
-            "read": "2026-05-28",
-            "basis": "stated"
-          }
-        ]
-      },
       "history": {
-        "value": "Starting in 1919 with a small group of Christians meeting in a home, the church grew through various locations to its current site in Springfield, NJ.",
+        "value": "The church began in 1919 with a small group of Christians meeting in a home, eventually growing and moving through various locations to its current site in Springfield, NJ.",
         "badge": "beta",
         "evidence": [
           {
@@ -743,8 +777,7 @@
         "value": [
           "Love God",
           "Value People",
-          "Reach the World",
-          "To Love God"
+          "Reach the World"
         ],
         "badge": "alpha",
         "evidence": [

@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -168,13 +168,66 @@
               "min": "adult",
               "max": "adult"
             },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ],
             "kind": "sunday_school"
+          },
+          {
+            "name": "Prayer and Bible Band",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "Pastoral Teaching",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "Bible Study",
+            "kind": "bible_study"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Sunday School\n\n[name]\n\nSuperintendents",
+            "quote": "9:30 AM\nSunday School",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School\n\nMinister [name] [name] Sr. & Sis. [name]\n\nSuperintendents",
             "path": "/our-ministries",
             "read": "2026-10-30",
             "basis": "stated"
@@ -184,6 +237,40 @@
             "path": "/bible-class",
             "read": "2026-10-30",
             "basis": "stated"
+          },
+          {
+            "quote": "Tuesday 7:00 PM\nPrayer and Bible Band",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Thursday 7:00 PM\nPastoral Teaching",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Adult\n\n\nBible Study\n\nTake a closer look at God’s Word",
+            "path": "/bible-class",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "women": {
+        "value": [
+          {
+            "name": "Women’s Department"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Women’s Department\n\n[name]",
+            "path": "/our-ministries",
+            "read": "2026-10-30",
+            "basis": "stated"
           }
         ]
       },
@@ -191,9 +278,6 @@
         "value": [
           {
             "name": "Men’s Department"
-          },
-          {
-            "name": "men's ministry"
           }
         ],
         "badge": "beta",
@@ -201,12 +285,6 @@
           {
             "quote": "Men’s Department\n\n[name]",
             "path": "/our-ministries",
-            "read": "2026-10-30",
-            "basis": "stated"
-          },
-          {
-            "quote": "From Prayer and Bible Band and Sunday School to youth, missions, women and men, there is a place for you to serve and grow",
-            "path": "/",
             "read": "2026-10-30",
             "basis": "stated"
           }
@@ -274,16 +352,8 @@
             "name": "Blessing Bags"
           },
           {
-            "kind": "other",
-            "name": "Evangelism Department"
-          },
-          {
             "kind": "food",
             "name": "Food and Clothing Giveaway"
-          },
-          {
-            "kind": "other",
-            "name": "Missions Department"
           }
         ],
         "badge": "beta",
@@ -295,12 +365,6 @@
             "basis": "stated"
           },
           {
-            "quote": "Evangelism Department",
-            "path": "/our-ministries",
-            "read": "2026-10-30",
-            "basis": "stated"
-          },
-          {
             "quote": "4th Saturday 10:00 AM\nFood and Clothing Giveaway",
             "path": "/",
             "read": "2026-10-30",
@@ -309,12 +373,6 @@
           {
             "quote": "4th Saturday 10:00 AM\nFood and Clothing Giveaway",
             "path": "/",
-            "read": "2026-10-30",
-            "basis": "stated"
-          },
-          {
-            "quote": "Missions Department",
-            "path": "/our-ministries",
             "read": "2026-10-30",
             "basis": "stated"
           }
@@ -360,11 +418,24 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Paul D. Grimes",
+          "title": "Elder",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Elder Paul D. Grimes, Pastor",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
       "staff": {
         "value": [
-          {
-            "role": "[name]"
-          },
           {
             "role": "youth"
           },
@@ -378,10 +449,10 @@
             "role": "education_discipleship"
           },
           {
-            "role": "other"
+            "role": "outreach_missions"
           },
           {
-            "role": "other"
+            "role": "outreach_missions"
           },
           {
             "role": "other"
@@ -392,6 +463,30 @@
         ],
         "badge": "published",
         "evidence": [
+          {
+            "quote": "Youth Ministry\n\nSis. [name]\n\nPresident",
+            "path": "/our-ministries",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship Pastor\n\nDr. [name]",
+            "path": "/our-ministries",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Minister [name] [name] Sr. & Sis. [name]\n\nSuperintendents",
+            "path": "/our-ministries",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Minister [name] [name] Sr. & Sis. [name]\n\nSuperintendents",
+            "path": "/our-ministries",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
           {
             "quote": "Missions Department\n\n[name]\n\nPresident",
             "path": "/our-ministries",
@@ -405,49 +500,19 @@
             "basis": "stated"
           },
           {
-            "quote": "Youth Ministry\n\n[name]\n\nPresident",
-            "path": "/our-ministries",
-            "read": "2026-10-30",
-            "basis": "stated"
-          },
-          {
-            "quote": "Worship Pastor\n\n[name]",
-            "path": "/our-ministries",
-            "read": "2026-10-30",
-            "basis": "stated"
-          },
-          {
-            "quote": "Sunday School\n\n[name]\n\nSuperintendents",
-            "path": "/our-ministries",
-            "read": "2026-10-30",
-            "basis": "stated"
-          },
-          {
-            "quote": "Sunday School\n\n[name]\n\nSuperintendents",
-            "path": "/our-ministries",
-            "read": "2026-10-30",
-            "basis": "stated"
-          },
-          {
-            "quote": "Evangelist Missionary [name]",
-            "path": "/our-ministries",
-            "read": "2026-10-30",
-            "basis": "stated"
-          },
-          {
-            "quote": "Choir\n\n[name]",
-            "path": "/our-ministries",
-            "read": "2026-10-30",
-            "basis": "stated"
-          },
-          {
             "quote": "Evangelism Department\n\nAsp. Missionary [name]\n\nPresident",
             "path": "/our-ministries",
             "read": "2026-10-30",
             "basis": "stated"
           },
           {
-            "quote": "Women’s Department\n\nEvangelist [name]",
+            "quote": "[name] Missionary [name]",
+            "path": "/our-ministries",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Women’s Department\n\n[name]",
             "path": "/our-ministries",
             "read": "2026-10-30",
             "basis": "stated"
@@ -461,7 +526,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "doing the work of the Lord: glorifying His name, edifying the Body of Christ, and evangelizing souls for the Kingdom",
+            "quote": "glorifying His name, edifying the Body of Christ, and evangelizing souls for the Kingdom",
             "path": "/",
             "read": "2026-10-30",
             "basis": "stated"
@@ -469,11 +534,11 @@
         ]
       },
       "selfDescription": {
-        "value": "A Church Home in South Los Angeles for Over 100 Years. Whether this is your first visit or you are coming home, there is a place for you here.",
+        "value": "A Church Home in South Los Angeles",
         "badge": "published",
         "evidence": [
           {
-            "quote": "A Church Home in South Los Angeles for Over 100 Years … Whether this is your first visit or you are coming home, there is a place for you here",
+            "quote": "A Church Home in South Los Angeles for Over 100 Years",
             "path": "/",
             "read": "2026-10-30",
             "basis": "stated"
@@ -511,13 +576,15 @@
       },
       "coreValues": {
         "value": [
-          "love",
-          "kindness"
+          "fishers of men",
+          "love and kindness",
+          "educate people about God’s word",
+          "train up good soldiers"
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "To draw people to Christ through love and kindness",
+            "quote": "To continue to be fishers of men. To draw people to Christ through love and kindness. To educate people about God’s word … train up good soldiers",
             "path": "/our-history",
             "read": "2026-10-30",
             "basis": "stated"
@@ -528,16 +595,17 @@
     "online": {
       "onlineGiving": {
         "value": {
-          "platform": "other",
+          "platform": "givelify",
           "methods": [
-            "online"
+            "online",
+            "app"
           ]
         },
         "badge": "published",
         "evidence": [
           {
-            "quote": "Give Online",
-            "path": "/",
+            "quote": "Give securely with Givelify",
+            "path": "/give",
             "read": "2026-10-30",
             "basis": "stated"
           }

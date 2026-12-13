@@ -31,17 +31,10 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
-          {
-            "day": "sunday",
-            "time": "07:00",
-            "kind": "main_worship",
-            "language": "en",
-            "seasonal": false
-          },
           {
             "day": "sunday",
             "time": "09:00",
@@ -60,6 +53,7 @@
             "day": "sunday",
             "time": "09:30",
             "kind": "other",
+            "name": "Donuts and Devotionals",
             "language": "en",
             "seasonal": true
           }
@@ -67,7 +61,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Worship Celebration -- In person/ Online … Start: 7:00 am\nEnd: 8:30 am",
+            "quote": "9:00 am -- Sunday School",
             "path": "/",
             "read": "2026-05-29",
             "basis": "stated"
@@ -124,8 +118,20 @@
             "basis": "stated"
           },
           {
+            "quote": "5 Wareham Street, Carver, MA 02330",
+            "path": "/about",
+            "read": "2026-05-29",
+            "basis": "stated"
+          },
+          {
             "quote": "Street Address: 5 Wareham Street, Carver, MA",
             "path": "/contact-us",
+            "read": "2026-05-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mailing Address: PO Box 211, Carver, MA 02330",
+            "path": "/about",
             "read": "2026-05-29",
             "basis": "stated"
           },
@@ -169,6 +175,53 @@
       }
     },
     "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Kidz Church",
+            "ages": {
+              "min": "Kindergarten",
+              "max": "Middle School"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "9:00 am Sunday School for Elementary School Age Children (September to July",
+            "path": "/kids",
+            "read": "2026-05-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:00 am Kidz Church for Kids, Kindergarten, Elementary and Middle School Age",
+            "path": "/kids",
+            "read": "2026-05-29",
+            "basis": "stated"
+          }
+        ]
+      },
       "youth": {
         "value": [
           {
@@ -179,7 +232,7 @@
         "evidence": [
           {
             "quote": "Youth Ministry",
-            "path": "/food-ministry",
+            "path": "/about",
             "read": "2026-05-29",
             "basis": "stated"
           }
@@ -188,60 +241,14 @@
       "vbsCamps": {
         "value": [
           {
-            "name": "Youth VBS",
-            "ages": {
-              "min": "6th grade",
-              "max": "12th grade"
-            },
-            "meets": [
-              {
-                "days": [
-                  "wednesday",
-                  "thursday",
-                  "friday"
-                ],
-                "time": "18:30",
-                "frequency": "seasonal"
-              },
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "09:00",
-                "frequency": "seasonal"
-              }
-            ]
-          },
-          {
-            "name": "Vacation Bible School"
+            "name": "Vacation Bible School",
+            "meets": []
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "YOUTH (Gr 6-12) VBS: July 9-11, July 9&10, 6:30-8:30 pm / July 11, 9 am to 12 noon",
-            "path": "/vbs",
-            "read": "2026-05-29",
-            "basis": "stated"
-          },
-          {
             "quote": "Vacation Bible School",
-            "path": "/kids",
-            "read": "2026-05-29",
-            "basis": "stated"
-          }
-        ]
-      },
-      "safeguarding": {
-        "value": {
-          "program": "other",
-          "backgroundChecks": true,
-          "secureCheckIn": false
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Fully screened with both national and Massachusetts CORI background checks",
             "path": "/kids",
             "read": "2026-05-29",
             "basis": "stated"
@@ -253,24 +260,14 @@
       "smallGroups": {
         "value": [
           {
-            "name": "Sunday School and Small Groups",
-            "kind": "sunday_school"
-          },
-          {
-            "kind": "womens"
+            "kind": "life_group"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Sunday School and Small Groups",
-            "path": "/",
-            "read": "2026-05-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "Women's Fellowship",
-            "path": "/",
+            "quote": "Small Groups",
+            "path": "/about",
             "read": "2026-05-29",
             "basis": "stated"
           }
@@ -279,29 +276,27 @@
       "adultEducation": {
         "value": [
           {
-            "kind": "bible_study"
-          },
-          {
             "name": "Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
             "kind": "sunday_school"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Ladies Bible Study",
-            "path": "/",
-            "read": "2026-05-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "Sunday School and Small Groups",
-            "path": "/food-ministry",
-            "read": "2026-05-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "9:00 am -- Sunday School",
+            "quote": "Classes available for Adults and Children (grade school",
             "path": "/",
             "read": "2026-05-29",
             "basis": "stated"
@@ -334,19 +329,31 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Worship Production Team: Sound Tech … Running the Sound Board on Sunday morning",
+            "quote": "Worship Production Team: Sound Tech",
             "path": "/serve",
             "read": "2026-05-29",
             "basis": "stated"
           },
           {
-            "quote": "Worship Production Team: Visual Tech … Change slides during Worship Service",
+            "quote": "Worship Production Team: Visual Tech",
             "path": "/serve",
             "read": "2026-05-29",
             "basis": "stated"
           },
           {
-            "quote": "Worship Production Team: Live Stream Tech … Change slides during Worship Service for On-Line Live Stream",
+            "quote": "Worship Production Team: Live Stream Tech",
+            "path": "/serve",
+            "read": "2026-05-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "ALL OUR VOLUNTEERS WORKING WITH KIDS IN ANY CAPACITY are … Fully screened",
+            "path": "/kids",
+            "read": "2026-05-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "PRESCHOOL childcare during our Worship Service … help with our preschool ministry (babies to age 4",
             "path": "/serve",
             "read": "2026-05-29",
             "basis": "stated"
@@ -359,12 +366,6 @@
           },
           {
             "quote": "Ushers … assist with seating, help people with special needs, collect offerings, distribute materials, and maintain order during worship",
-            "path": "/serve",
-            "read": "2026-05-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "PRESCHOOL childcare during our Worship Service … help with our preschool ministry (babies to age 4",
             "path": "/serve",
             "read": "2026-05-29",
             "basis": "stated"
@@ -388,7 +389,7 @@
                 ],
                 "time": "07:45",
                 "frequency": "weekly",
-                "note": "praise team practice"
+                "note": "Praise team practice"
               }
             ]
           },
@@ -401,7 +402,7 @@
                 ],
                 "time": "08:30",
                 "frequency": "weekly",
-                "note": "praise team practice"
+                "note": "Praise team practice"
               }
             ]
           },
@@ -414,7 +415,7 @@
                 ],
                 "time": "08:30",
                 "frequency": "weekly",
-                "note": "praise team practice"
+                "note": "Praise team practice"
               }
             ]
           }
@@ -465,23 +466,6 @@
             "basis": "stated"
           }
         ]
-      },
-      "foodAssistance": {
-        "value": [
-          {
-            "name": "Thanksgiving Basket of Blessing",
-            "kind": "food_pantry"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "The Food Ministry that we offer at Church of the Vine is seasonal at Thanksgiving and Christmas.\nTHANKSGIVING BASKET OF BLESSING REQUEST FORM",
-            "path": "/food-ministry",
-            "read": "2026-05-29",
-            "basis": "stated"
-          }
-        ]
       }
     },
     "beliefs": {
@@ -500,7 +484,7 @@
       "statementOfFaith": {
         "value": {
           "summary": "The church believes in the divinity of Jesus, the importance of following his teachings of loving God and others, and the freedom of individuals and congregations to interpret scripture and govern themselves.",
-          "path": "What We Believe"
+          "path": "Jesus is the sole head of the Church and the central focus of faith."
         },
         "badge": "alpha",
         "evidence": [
@@ -658,12 +642,6 @@
         },
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "Church freedom is the principle belief that each local church has the freedom and responsibility to interpret scripture, select its own leaders, and make its own decisions",
-            "path": "/what-we-believe",
-            "read": "2026-05-29",
-            "basis": "stated"
-          },
           {
             "quote": "Each congregation operates under the Lordship of Christ through democratic processes.",
             "path": "https://bfm.sbc.net/bfm2000/",

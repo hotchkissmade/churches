@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -107,6 +107,20 @@
           }
         ]
       },
+      "musicStyle": {
+        "value": [
+          "hymns"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We include both modern worship songs and fresh takes on the traditional hymns of our faith",
+            "path": "/new-here",
+            "read": "2026-05-28",
+            "basis": "stated"
+          }
+        ]
+      },
       "dressCode": {
         "value": "casual",
         "badge": "alpha",
@@ -135,8 +149,40 @@
       }
     },
     "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "baby",
+            "max": "toddler"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "your baby will be nurtured and prayed over while you enjoy the service",
+            "path": "/kids",
+            "read": "2026-05-28",
+            "basis": "stated"
+          }
+        ]
+      },
       "children": {
         "value": [
+          {
+            "name": "Chefs room",
+            "ages": {
+              "min": "toddler",
+              "max": "toddler"
+            }
+          },
+          {
+            "name": "Lambs room",
+            "ages": {
+              "min": "baby",
+              "max": "baby"
+            }
+          },
           {
             "name": "Scholars room",
             "ages": {
@@ -162,7 +208,19 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Our Scholars room is designed to help upper elementary kids … 4th–6th graders are challenged",
+            "quote": "Toddlers are busy, curious, and full of wonder, so our Chefs room gives them a place to play",
+            "path": "/kids",
+            "read": "2026-05-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our Lambs room is a safe, peaceful space designed just for our littlest ones",
+            "path": "/kids",
+            "read": "2026-05-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our Scholars room is designed to help upper elementary kids take their next steps in faith",
             "path": "/kids",
             "read": "2026-05-28",
             "basis": "stated"
@@ -228,7 +286,7 @@
             "name": "Vacation Bible School",
             "ages": {
               "min": "4",
-              "max": "entering 6th grade"
+              "max": "6th grade"
             },
             "meets": [
               {
@@ -240,20 +298,13 @@
                   "friday"
                 ],
                 "time": "09:00",
-                "frequency": "seasonal",
-                "note": "Held from July 13 to July 17, 2026"
+                "frequency": "seasonal"
               }
             ]
           }
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "VBS-It's time for Vacation Bible School",
-            "path": "/",
-            "read": "2026-05-28",
-            "basis": "stated"
-          },
           {
             "quote": "Join us for VBS! July 13–17, 2026 … Each day from 9:00 AM to 11:45 AM",
             "path": "/upcoming-events/vbs25-b9fe8-nppar-y5mfn",
@@ -267,11 +318,18 @@
       "smallGroups": {
         "value": [
           {
+            "name": "Life Groups",
             "kind": "life_group"
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Life Groups are where big church becomes small, where you can truly connect, grow in your faith, and walk through life alongside others",
+            "path": "/connect",
+            "read": "2026-05-28",
+            "basis": "stated"
+          },
           {
             "quote": "Life Groups are the perfect place to do both",
             "path": "/lifegroups",
@@ -287,7 +345,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Ask For Prayer",
+            "quote": "Every week our Prayer Team prays for each submitted prayer request",
             "path": "/",
             "read": "2026-05-28",
             "basis": "stated"
@@ -306,23 +364,13 @@
         "evidence": [
           {
             "quote": "join us for our annual Tailgate At The Crossing",
-            "path": "/upcoming-events/tailgate-gxdbr-lhw35-jxasf",
+            "path": "/events",
             "read": "2026-05-28",
             "basis": "stated"
-          }
-        ]
-      },
-      "mediaTech": {
-        "value": [
+          },
           {
-            "name": "Audio/Visual"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Also known as \"the Bridge,\" this team supports all audio/visual operations during our Sunday service",
-            "path": "/serve",
+            "quote": "join us for our annual Tailgate At The Crossing",
+            "path": "/upcoming-events/tailgate-gxdbr-lhw35-jxasf",
             "read": "2026-05-28",
             "basis": "stated"
           }
@@ -330,12 +378,11 @@
       }
     },
     "community": {
-      "missions": {
+      "outreach": {
         "value": [
           {
-            "kind": "short_term_trip",
-            "name": "Monte Alto team trips",
-            "place": "Guatemala"
+            "kind": "service_projects",
+            "partner": "Iglesia Evangelica Central Monte Alto"
           }
         ],
         "badge": "beta",
@@ -348,15 +395,28 @@
           }
         ]
       },
-      "socialJustice": {
+      "missions": {
         "value": [
-          "poverty_hunger",
-          "human_trafficking"
+          {
+            "kind": "sister_church",
+            "name": "Iglesia Evangelica Central Monte Alto",
+            "place": "Guatemala"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "World Orphans Church Partnership"
+          }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "In a world faced with extreme poverty, disease, starvation, human trafficking, and the exploitation of child soldiers there is one common link—the Orphan",
+            "quote": "we partnered with a church in Guatemala, called Iglesia Evangelica Central Monte Alto",
+            "path": "/guatemala-church-partnership",
+            "read": "2026-05-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "The partnership exists through the World Orphans Church Partnership program",
             "path": "/guatemala-church-partnership",
             "read": "2026-05-28",
             "basis": "stated"
@@ -406,7 +466,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Only by trusting in Jesus Christ as God's offer of forgiveness can we be saved from sin",
+            "quote": "Only by trusting in Jesus Christ as God's offer of forgiveness can we be saved from sin's penalty",
             "path": "/what-we-believe",
             "read": "2026-05-28",
             "basis": "stated"
@@ -460,7 +520,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "At The Crossing Church, we offer baptism to any believer twelve years of age and up",
+            "quote": "In order to be baptized, you must attend our Baptism Class",
             "path": "/baptism",
             "read": "2026-05-28",
             "basis": "stated"
@@ -470,23 +530,6 @@
             "path": "https://converge.org/who-we-are/vision-mission-and-beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
-          }
-        ]
-      }
-    },
-    "leadership": {
-      "leadPastor": {
-        "value": {
-          "name": "Tim Chicola",
-          "role": "lead_pastor"
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Pastor Tim Chicola",
-            "path": "/sermons",
-            "read": "2026-05-28",
-            "basis": "stated"
           }
         ]
       }

@@ -27,7 +27,125 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Sunday Morning service starts at 10am",
+            "path": "/visiting",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "mixed",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Some people might dress up in their Sunday best while others will be dressed very casually",
+            "path": "/visiting",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "parking": {
+        "value": "Visitor parking is available in our main parking lot. Follow the arrows into the lot, and feel free to use the designated “Visitor Parking” spaces on the left.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Visitor parking is available in our main parking lot … feel free to use the designated “Visitor Parking” spaces on the left",
+            "path": "/visiting",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "accessibility": {
+        "value": [
+          "wheelchair_access",
+          "accessible_restrooms"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "An Accessible entrance is available in the NW corner of the parking lot … If you are entering via the Accessible entrance, take the lift to the lower level and an accessible bathroom is immediately to your left",
+            "path": "/visiting",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Nursery is available during the Sunday morning service for young children. Parents may take infants to a quiet-room with cribs",
+            "path": "/visiting",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in the Bible as the inspired, trustworthy, and true word of God. It emphasizes the fourfold ministry of Jesus: as Savior, Baptizer in the Holy Spirit, Healer, and returning King.",
+          "path": "Mission & Beliefs"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our doctrine comes from the Bible. We believe that God the Holy Spirit inspired the Bible to be written as He moved upon His prophets",
+            "path": "/info/beliefs",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inspired_authoritative",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe that God the Holy Spirit inspired the Bible to be written as He moved upon His prophets",
+            "path": "/info/beliefs",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works",
+            "path": "/info/salvation",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "sacraments": {
       "baptismMeaning": {
         "value": "ordinance_symbol",
@@ -58,17 +176,67 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "George P. Jones",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor George P. Jones … asked to accept the pastorate of the Foursquare Church in Waukegan (now Family Life Church",
+            "path": "/info/staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 1986,
+          "education": [
+            "MDiv"
+          ],
+          "summary": "George P. Jones transitioned from a career in software engineering to ministry, attending a discipleship oriented school and later earning an MDiv from Trinity Ev. Divinity School."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "He completed requirements of his MDiv degree in 1986 and was asked to accept the pastorate",
+            "path": "/info/staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "we will intentionally prepare and release men and women across generations and cultures into all positions of leadership and areas of ministry.",
             "path": "https://www.foursquare.org/about/beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "online": {
+      "app": {
+        "value": {
+          "provider": "church_center",
+          "name": "Church Center"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We have an App available (Church Center) for mobile devices",
+            "path": "/give-online",
+            "read": "2026-06-18",
+            "basis": "stated"
           }
         ]
       }

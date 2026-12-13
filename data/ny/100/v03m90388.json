@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -90,6 +90,21 @@
           }
         ]
       },
+      "worshipStyle": {
+        "value": [
+          "liturgical",
+          "contemporary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "5 p.m. Contemporary/eclectic",
+            "path": "/welcome",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
       "accessibility": {
         "value": [
           "wheelchair_access"
@@ -106,24 +121,6 @@
       }
     },
     "family": {
-      "nursery": {
-        "value": {
-          "duringService": true,
-          "ages": {
-            "min": "0",
-            "max": "4"
-          }
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "0-4 year old programming is available from 9:30 a.m. until the end of the service",
-            "path": "/kids",
-            "read": "2026-08-14",
-            "basis": "stated"
-          }
-        ]
-      },
       "children": {
         "value": [
           {
@@ -247,7 +244,7 @@
                 ],
                 "time": "19:00",
                 "frequency": "weekly",
-                "note": "The program is described as a year-long discipleship program with Thursday evening sessions."
+                "note": "The program is a year-long discipleship program meeting on Thursday evenings."
               }
             ]
           }
@@ -332,8 +329,24 @@
             "basis": "stated"
           },
           {
-            "quote": "Common Ground is the first singles gathering for people from all the Redeemer churches.\n‍\nFriday, September 18 … Saturday, December 5",
+            "quote": "Common Ground is the first singles gathering for people from all the Redeemer churches.\n‍\nFriday, September 18: A Theology of Singleness\nSaturday, December 5: Topic TBD",
             "path": "/singletogether",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "supportRecovery": {
+        "value": [
+          {
+            "kind": "other"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Resources to help you cope with the sadness and confusion created when you experience loss or injustice",
+            "path": "/care-assistance",
             "read": "2026-08-14",
             "basis": "stated"
           }
@@ -357,13 +370,56 @@
       },
       "prayer": {
         "value": {
-          "requestPath": "Prayer Ministry"
+          "groups": [
+            {
+              "name": "Prayer & Praise Nights",
+              "meets": [
+                {
+                  "days": [
+                    "sunday"
+                  ],
+                  "frequency": "monthly",
+                  "note": "Takes place at St. Paul's Church in Chelsea"
+                }
+              ]
+            },
+            {
+              "name": "Pre-service prayer",
+              "meets": [
+                {
+                  "days": [
+                    "sunday"
+                  ],
+                  "time": "09:15",
+                  "frequency": "weekly"
+                },
+                {
+                  "days": [
+                    "sunday"
+                  ],
+                  "time": "16:30",
+                  "frequency": "weekly"
+                }
+              ]
+            },
+            {
+              "name": "After-service prayer for healing",
+              "meets": [
+                {
+                  "days": [
+                    "sunday"
+                  ],
+                  "frequency": "monthly"
+                }
+              ]
+            }
+          ]
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Prayer Ministry\n\n\n\nOpportunities to pray for our city and congregation",
-            "path": "/",
+            "quote": "Our monthly Prayer & Praise Nights … Pre-service prayer times … Monthly after-service prayer for people seeking healing",
+            "path": "/prayer-ministry",
             "read": "2026-08-14",
             "basis": "stated"
           }
@@ -388,12 +444,6 @@
             "path": "/serve-the-city",
             "read": "2026-08-14",
             "basis": "stated"
-          },
-          {
-            "quote": "We gather to pack care bags filled with practical, resourceful items for our downtown neighbors who are experiencing need",
-            "path": "/serve-the-city",
-            "read": "2026-08-14",
-            "basis": "stated"
           }
         ]
       }
@@ -402,7 +452,7 @@
       "outreach": {
         "value": [
           {
-            "kind": "community_events",
+            "kind": "service_projects",
             "name": "Serve the City"
           }
         ],
@@ -418,6 +468,18 @@
       }
     },
     "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Redeemer Presbyterian church",
+            "path": "/our-history",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
       "statementOfFaith": {
         "value": {
           "summary": "The church's beliefs are summarized in the Westminster Confession of Faith, the Larger Catechism, and the Shorter Catechism, all of which are subordinate to the Bible.",
@@ -493,30 +555,10 @@
             "basis": "stated"
           },
           {
-            "quote": "Redeemer Downtown will baptize your older child after he or she has made a made a profession of faith",
-            "path": "/membership-baptism",
-            "read": "2026-08-14",
-            "basis": "stated"
-          },
-          {
             "quote": "That the promise is made to believers and their children; and that the children of believers have an interest in the covenant, and right to the seal of it",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
-          }
-        ]
-      },
-      "ritesOffered": {
-        "value": [
-          "communion"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Communion Team\n\n\n\nHelp prepare and distribute the elements of the Lord’s Supper",
-            "path": "/serve-our-church",
-            "read": "2026-08-14",
-            "basis": "stated"
           }
         ]
       },
@@ -600,6 +642,10 @@
       "staff": {
         "value": [
           {
+            "title": "Rev.",
+            "role": "assistant_pastor"
+          },
+          {
             "title": "Director of Children's Ministry",
             "role": "children"
           },
@@ -622,6 +668,12 @@
         ],
         "badge": "published",
         "evidence": [
+          {
+            "quote": "Rev. [name]\n\nAssistant Pastor and Director of Youth Ministry",
+            "path": "/staff",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
           {
             "quote": "[name]\n\nDirector of Children's Ministry",
             "path": "/staff",
@@ -674,6 +726,7 @@
       "womenInLeadership": {
         "value": {
           "stance": "male_clergy_and_elders",
+          "femaleClergyListed": true,
           "femaleLeadersListed": true
         },
         "badge": "alpha",
@@ -713,7 +766,7 @@
         ]
       },
       "history": {
-        "value": "Launched in October 2012, the Downtown congregation was part of a network starting in 1989. In 2017, it became an individual church while remaining part of a corporation with shared ministries. Pete Nicholas became Senior Pastor in 2022.",
+        "value": "Redeemer Downtown was launched in October 2012 and originally averaged over 1000 people in Sunday worship. In 2017, it became an individual church while remaining part of a larger corporation. Pete Nicholas has served as Senior Pastor since the fall of 2022.",
         "badge": "beta",
         "evidence": [
           {
@@ -729,7 +782,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "In October of 2012, the Downtown congregation was launched",
+            "quote": "Redeemer Downtown began meeting in 2012",
             "path": "/our-history",
             "read": "2026-08-14",
             "basis": "stated"
@@ -802,12 +855,14 @@
           "Inviting Community",
           "Deeply Formed",
           "City Hopeful",
-          "Love God, love one another, and love the city",
-          "serving New York City",
-          "prayer",
+          "gathering together",
+          "learning together",
+          "serving this city together",
           "Love God",
-          "Love One Another",
-          "Love the City"
+          "love one another",
+          "love the city",
+          "serving New York City",
+          "prayer"
         ],
         "badge": "alpha",
         "evidence": [
@@ -820,6 +875,12 @@
           {
             "quote": "deeply formed … inviting community … city hopeful",
             "path": "/our-vision-values",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "we live out our vision & values by gathering together, learning together, and serving this city together",
+            "path": "/",
             "read": "2026-08-14",
             "basis": "stated"
           },

@@ -23,13 +23,817 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "campus": "Main Campus",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "18:00",
+            "kind": "main_worship",
+            "language": "en",
+            "campus": "Spring Park Campus",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:30",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:30",
+            "kind": "midweek",
+            "language": "en",
+            "campus": "Main Campus",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Services on Sundays 10 am",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Service at 10:00 am",
+            "path": "/visit",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Service at 6:00 pm",
+            "path": "/visit",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "and Wednesdays 6:30 pm",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Service at 6:30 pm",
+            "path": "/visit",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Main Campus",
+            "address": {
+              "street": "2701 Hodges Blvd",
+              "city": "Jacksonville",
+              "state": "FL",
+              "zip": "32224",
+              "kind": "physical"
+            },
+            "kind": "main"
+          },
+          {
+            "name": "Spring Park Campus",
+            "address": {
+              "street": "3771 Spring Park Road",
+              "city": "Jacksonville",
+              "state": "FL",
+              "zip": "32224",
+              "kind": "physical"
+            },
+            "kind": "campus"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Main Campus",
+            "path": "/visit",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Spring Park Campus",
+            "path": "/visit",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "mixed",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "You’ll see some people in their “Sunday Best,” while others are more comfortable in jeans and flip flops",
+            "path": "/visit",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "languages": {
+        "value": [
+          "spa"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Nos complace ofrecer traducción al español en nuestros servicios dominicales",
+            "path": "/visit",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "cafe"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "join us at the Cafe in the Grand Foyer",
+            "path": "/visit",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Children's Ministry",
+            "ages": {
+              "min": "Birth",
+              "max": "5th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Kid Life",
+            "ages": {
+              "min": "6",
+              "max": "11"
+            }
+          },
+          {
+            "name": "Little Life",
+            "ages": {
+              "min": "0",
+              "max": "5"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We have special services for the children (Birth – 5th grade) and youth (grades 6-8) on Sunday mornings",
+            "path": "/visit",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "1st to 5th Graders … Kid Life is a ministry designed to allow children to know God",
+            "path": "/ministries/children",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Little Life is for children from birth to kindergarten",
+            "path": "/ministries/children",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "JV",
+            "ages": {
+              "min": "6th grade",
+              "max": "8th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "JV is our Junior High Ministry. We have a special service on Sunday mornings just for our middle schoolers (grades 6-8",
+            "path": "/ministries/youth",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "life_group"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Life Groups are how we, as a body, join together to build each other up and live in the Kingdom, together",
+            "path": "/ministries/life-groups",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "women": {
+        "value": [
+          {
+            "name": "Bible Study"
+          },
+          {
+            "name": "Women’s Ministry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Currently our Bible studies run in the spring and fall",
+            "path": "/ministries/women",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Women’s Ministry is a place for women to gather and grow in their walk with the Lord and with each other",
+            "path": "/ministries/women",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youngAdults": {
+        "value": [
+          {
+            "name": "New Life Young Adults",
+            "ages": {
+              "min": "18",
+              "max": "30"
+            },
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "New Life Young Adults helps equip young believers, ages 18-30 … Join us on Thursday Nights at 7pm",
+            "path": "/ministries/young-adults",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "care": {
+        "value": [
+          {
+            "name": "Pastoral Care"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We want to walk with you through them all. Let us help you navigate life, no matter the circumstance",
+            "path": "/ministries/pastoral-care",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "volunteer": {
+        "value": [
+          "hospitality",
+          "kids",
+          "youth",
+          "music",
+          "tech",
+          "outreach"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Greeters\n\nFriendly faces that welcome our congregation and guests",
+            "path": "/get-involved",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Welcome Hosts\n\nWarmly host our guests and congregation, answer questions, and distribute information about New Life",
+            "path": "/get-involved",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Ushers\n\nGreet our congregation and assist with seating, offering, and communion",
+            "path": "/get-involved",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Cafe\n\nServe coffee and provide refreshments on Sunday mornings before service",
+            "path": "/get-involved",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Production\n\nAssist during service times with cameras, computer, lighting, audio, video, staging, photography, and more",
+            "path": "/get-involved",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Children’s Ministry\n\nKid Life & Little Life. Assist with check-in, care for children, teach lessons, operate sound & lighting, and build relationships with the kids",
+            "path": "/get-involved",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "the Storehouse! You can help stock and organize donations, help customers shop along with many other tasks",
+            "path": "/get-involved",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Student Ministries\n\nFollow & Follow JV. Greet students, lead a small group, and assist with creative elements and special events",
+            "path": "/get-involved",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship & Arts\n\nMusic, dance, drama, and art",
+            "path": "/get-involved",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mediaTech": {
+        "value": [
+          {
+            "name": "Production",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Assist during service times with cameras, computer, lighting, audio, video, staging, photography, and more",
+            "path": "/get-involved",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "service_projects",
+            "name": "Agents of Change Spanish Outreach Team"
+          },
+          {
+            "kind": "service_projects",
+            "name": "Bingo Buddies Nursing Home Team"
+          },
+          {
+            "kind": "service_projects",
+            "name": "Golden Connections Nursing Home Team"
+          },
+          {
+            "kind": "community_events",
+            "name": "Harvest Fest"
+          },
+          {
+            "kind": "prison",
+            "name": "Men’s Prison Ministry"
+          },
+          {
+            "kind": "clothing",
+            "name": "The Storehouse"
+          },
+          {
+            "kind": "service_projects",
+            "name": "Y.E.S. Outreach Team"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "we are evangelizing the unsaved people in the Jacksonville, FL area with a focus on the Hispanic community",
+            "path": "/ministries/local-outreach",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "BINGO Buddies is our name and BINGO is our game. We minister to the residents through BINGO",
+            "path": "/ministries/local-outreach",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "we engage residents in meaningful activities such as music, crafts, and games",
+            "path": "/ministries/local-outreach",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Harvest Fest is a community event that serves as an alternative to Trick or Treating",
+            "path": "/ministries/local-outreach",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "We hold Sunday services and host Authentic Manhood Classes at the Duval County Jail",
+            "path": "/ministries/local-outreach",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Storehouse … A Storehouse building filled with practical resources (clothing, furniture, household items, etc",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "A Storehouse building filled with practical resources (clothing, furniture, household items, etc",
+            "path": "/ministries/local-outreach",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "YES Outreach focuses on street evangelism while building meaningful relationships within the community",
+            "path": "/ministries/local-outreach",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "missions": {
+        "value": [
+          {
+            "kind": "missionary",
+            "name": "Adam & Ingrid Snider"
+          },
+          {
+            "kind": "missionary",
+            "name": "Ariel & Paz Acuna"
+          },
+          {
+            "kind": "missionary",
+            "name": "Audrey Mack"
+          },
+          {
+            "kind": "missionary",
+            "name": "Avi Mizrachi"
+          },
+          {
+            "kind": "missionary",
+            "name": "Ben & Kelsi Patton"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "Beyond90"
+          },
+          {
+            "kind": "missionary",
+            "name": "Bishop Benjamin & Grace Brukh"
+          },
+          {
+            "kind": "missionary",
+            "name": "Cade Cotton"
+          },
+          {
+            "kind": "missionary",
+            "name": "Caleb Zink"
+          },
+          {
+            "kind": "missionary",
+            "name": "Charity and Chai Yet"
+          },
+          {
+            "kind": "missionary",
+            "name": "Chrisolythe Ndunguna"
+          },
+          {
+            "kind": "missionary",
+            "name": "Clarissa Root"
+          },
+          {
+            "kind": "missionary",
+            "name": "Corey Self"
+          },
+          {
+            "kind": "missionary",
+            "name": "Daniel & Sharon Williams"
+          },
+          {
+            "kind": "missionary",
+            "name": "Dr. Jerry & Beverly Williamson"
+          },
+          {
+            "kind": "missionary",
+            "name": "Ethan & Victoria Zink"
+          },
+          {
+            "kind": "missionary",
+            "name": "Hannah and Michael Combrink"
+          },
+          {
+            "kind": "missionary",
+            "name": "Jane Marie & JJ Newell"
+          },
+          {
+            "kind": "missionary",
+            "name": "Janet Meyers"
+          },
+          {
+            "kind": "missionary",
+            "name": "Jason & Kristi Loper"
+          },
+          {
+            "kind": "missionary",
+            "name": "Jason and Kim Benedict"
+          },
+          {
+            "kind": "missionary",
+            "name": "Jeremiah & Courtenay Bowser"
+          },
+          {
+            "kind": "missionary",
+            "name": "Jeremy & Patricia Israel"
+          },
+          {
+            "kind": "missionary",
+            "name": "Jim & Brenda Puhr"
+          },
+          {
+            "kind": "missionary",
+            "name": "Kyle and Ryann Combrink"
+          },
+          {
+            "kind": "missionary",
+            "name": "Lauren Pizzurro"
+          },
+          {
+            "kind": "missionary",
+            "name": "Pastors Luis & Raquel Gomez"
+          },
+          {
+            "kind": "missionary",
+            "name": "Rachel and Tapio Tikkala"
+          },
+          {
+            "kind": "missionary",
+            "name": "Sergey Shidlovskiy"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Adam & Ingrid Snider\n\nOverland Missions\nMiddle East",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Ariel & Paz Acuna\n\nGo To Nations",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Audrey Mack\n\nGo Tell Ministries",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Avi Mizrachi\n\nDugit Ministries\nIsrael",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Ben & Kelsi Patton\n\nOverland Missions\nZanzibar",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Beyond90 is a nonprofit organization that bridges the gap to self-sufficiency",
+            "path": "/ministries/local-outreach",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bishop Benjamin & Grace Brukh\n\nUkraine\nhopefornations.net",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Cade Cotton\n\nOverland Missions",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Caleb Zink\n\nOverland Missions",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Charity and Chai Yet\n\nOverland Missions\nCambodia",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Chrisolythe Ndunguna\n\nOverland Missions",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Clarissa Root\n\nOverland Missions\n\nMadagascar",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Corey Self\n\nOverland Missions",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Daniel & Sharon Williams\n\nAct 4 Nations",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Dr. Jerry & Beverly Williamson\n\nGo To Nations",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Ethan & Victoria Zink\n\nOverland Missions\nMiddle East",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Hannah and Michael Combrink\n\nOverland Missions Zambia",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Jane Marie & JJ Newell\n\nOverland Missions \nZambia",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Janet Meyers\n\nGo To Nations",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Jason & Kristi Loper\n\nAssemblies of God\nTibet, Nepal, Himalayas",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Jason and Kim Benedict\n\nGo To Nations",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Jeremiah & Courtenay Bowser\n\nIgnition Point Ministries",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Jeremy & Patricia Israel\n\nCommission to Every Nation\nGuatemala",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Jim & Brenda Puhr\n\nChristian Missions International\nBudapest, Hungary",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Kyle and Ryann Combrink\n\nOverland Missions\nZambia",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Lauren Pizzurro\n\nOverland Missions\nZambia Based",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Pastors Luis & Raquel Gomez\n\nMonte Carmelo School El Plan Honduras",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Rachel and Tapio Tikkala\n\nOverland Missions\nAngola",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sergey Shidlovskiy\n\nGodseekers\nRussia",
+            "path": "/ministries/world-missions",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We are Wesleyan Holiness Arminian in our understanding that mankind has been endowed with free will",
@@ -39,10 +843,28 @@
           }
         ]
       },
+      "scriptureView": {
+        "value": "inerrant",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe the Bible is the inspired, inerrant, infallible, irrevocable and complete Word of God",
+            "path": "/about/statement-of-faith",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe God is Triune: Father, Son, and Holy Spirit, the three in one",
+            "path": "/about/statement-of-faith",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
           {
             "quote": "The Father, Son, and Holy Spirit are distinct Persons. Each Person is fully God. There is only one God.",
             "path": "https://www.jesusisthesubject.org/mission-beliefs/",
@@ -50,9 +872,37 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "traditional"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Violations of this sacred trust include areas such as … homosexuality, bisexuality, transgender",
+            "path": "/about/statement-of-faith",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "sacraments": {
+      "baptismMode": {
+        "value": [
+          "immersion"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe that baptism by immersion in water is an outward sign",
+            "path": "/about/statement-of-faith",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
       "baptismSubjects": {
         "value": "believers_only",
         "badge": "beta",
@@ -70,6 +920,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "baptism by immersion in water is an outward sign of the inward work of salvation",
+            "path": "/about/statement-of-faith",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
             "quote": "The Church of God teaches that baptism is the outward expression of the inward works of salvation.",
             "path": "https://www.jesusisthesubject.org/mission-beliefs/",
             "read": "2026-10-28",
@@ -80,16 +936,121 @@
       "ritesOffered": {
         "value": [
           "baptism",
-          "communion",
-          "foot_washing"
+          "communion"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Water Baptism … The Lord’s Supper",
+            "path": "/about/statement-of-faith",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
           {
             "quote": "The Church of God recognizes three ordinances: communion, baptism, and foot washing.",
             "path": "https://www.jesusisthesubject.org/mission-beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Paul II",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "his son, Paul II, was installed as New Life’s Lead Pastor",
+            "path": "/about/history",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "We exist to lead people to a new life in Christ by the power of the Holy Spirit.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We exist to lead people to a new life in Christ by the power of the Holy Spirit",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are a community of believers living life alongside one another, encouraging each other in faith. Join us as we connect, grow and serve.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a community of believers living life alongside one another, encouraging each other in faith. Join us as we connect, grow and serve",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "New Life Christian Fellowship was founded in 1984 by Bishop Paul and Sharon Zink. In January 2014, Paul II was installed as Lead Pastor.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "New Life Christian Fellowship was founded in 1984 under the leadership of Bishop Paul and Sharon Zink … his son, Paul II, was installed as New Life’s Lead Pastor",
+            "path": "/about/history",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1984,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "New Life Christian Fellowship was founded in 1984",
+            "path": "/about/history",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "true worship",
+          "teaching that pierces the heart",
+          "authentic relationships"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We want to be the church that the Bible talks about … with true worship, teaching that pierces the heart, and authentic relationships",
+            "path": "/about",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "app": {
+        "value": {
+          "provider": "pushpay",
+          "name": "New Life Jax church app"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "New Life Jax church app in the Apple Store and Google Play Store",
+            "path": "/year-end-statements",
+            "read": "2026-10-06",
+            "basis": "stated"
           }
         ]
       }

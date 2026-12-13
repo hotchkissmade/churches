@@ -31,11 +31,636 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "SUNDAY WORSHIP\n10:00 AM",
+            "path": "/worship",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Manhattan Presbyterian Church",
+            "address": {
+              "street": "530 Poyntz Ave.",
+              "city": "Manhattan",
+              "state": "KS",
+              "zip": "66502",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "a beautiful 104 year old building at 530 Poyntz Ave",
+            "path": "/faq",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "nursery provided",
+            "children under 4 welcome in nursery",
+            "children's bulletin and crayons for older children",
+            "children's sermon note sheet for those who can write",
+            "Worship Training for ages 4 to 6 during sermon"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "There is nursery provided at our Worship services … For older children, we provide a children's bulletin and crayons",
+            "path": "/worship",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical",
+          "informal"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our desire is that our worship shows \"reverence and awe\" (Hebrews 12:28) while avoiding rote formalism",
+            "path": "/faq",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns",
+          "piano"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We sing old hymns and new songs using a variety of instruments including piano, acoustic guitar, viola, violin, drums",
+            "path": "/faq",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "We sing historic hymns, some remade to new music, but we also love great new songs",
+            "path": "/worship",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "preachingStyle": {
+        "value": "expository",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our pastor preaches expositional sermons from the Bible (that means verse-by-verse through a book",
+            "path": "/faq",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 75,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "we shape a robust service, and we try our best fit it all into 75 minutes or so",
+            "path": "/worship",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "infant",
+            "max": "4"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "There is nursery provided at our Worship services … Children under 4 years are welcome in the nursery",
+            "path": "/faq",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Children's Worship Training",
+            "ages": {
+              "min": "nursery",
+              "max": "6"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "we have Children’s Worship Training that takes place during the sermon time. This is for ages nursery to age 6",
+            "path": "/faq",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Youth Bible Study / Youth Group",
+            "ages": {
+              "min": "7th grade",
+              "max": "12th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "15:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "For students currently in 7th through 12th grade. This meets Sundays at 3:00pm in the Youth Room",
+            "path": "/youthministry",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "vbsCamps": {
+        "value": [
+          {
+            "name": "Vacation Bible School",
+            "meets": [
+              {
+                "days": [
+                  "thursday",
+                  "friday",
+                  "saturday"
+                ],
+                "time": "18:00",
+                "frequency": "seasonal",
+                "note": "VBS occurs in June."
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "June 11th to 14th (Thursday, Friday, Saturday. from from 6pm to 8pm",
+            "path": "/vbs",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "marriageFamily": {
+        "value": [
+          {
+            "name": "Bridal & Baby Showers"
+          },
+          {
+            "name": "Women’s Ministry & Events"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Bridal & Baby Showers\n[name]",
+            "path": "/leadership",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Women’s Ministry & Events\n[name]",
+            "path": "/leadership",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Sunday After Church",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "biweekly"
+              }
+            ],
+            "kind": "community_group"
+          },
+          {
+            "name": "Wednesday Evening",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "biweekly"
+              }
+            ],
+            "kind": "community_group"
+          },
+          {
+            "name": "Thursday Evening",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "frequency": "biweekly"
+              }
+            ],
+            "kind": "community_group"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday After Church (2 groups)\n\nMeets 2nd and 4th Sundays after worship",
+            "path": "/communitygroups",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Evening (1 group)\n\nMeets 2nd and 4th Wednesday evenings at 6:30p",
+            "path": "/communitygroups",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Thursday Evening (2 groups)\n\nMeets 2nd and 4th Thursday evenings",
+            "path": "/communitygroups",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "kind": "bible_study"
+          },
+          {
+            "name": "Preaching Symposium",
+            "kind": "class"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "When we have weekly Men’s & Women’s Bible Studies",
+            "path": "/communitygroups",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Many years ago Sam Kassing set up an evening where guys who were interested in vocational ministry prepared a 20-30 minute sermon to preach",
+            "path": "/preachinglab",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "women": {
+        "value": [
+          {
+            "name": "Women's Ministry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our women's ministry follows the mandate in Titus 2 to share our wisdom and experiences and grow together as women",
+            "path": "/women",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men's Ministry",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly",
+                "note": "Bible Studies"
+              }
+            ]
+          },
+          {
+            "name": "Men's Bible Study"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Bible Studies: This Summer we’re gathering every Wednesday at 6:30p to study The Sermon On The Mount together",
+            "path": "/men",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Men's Bible Study",
+            "path": "/",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youngAdults": {
+        "value": [
+          {
+            "name": "College Ministry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "COLLEGE MINISTRY\n\n\n\nWe love college students",
+            "path": "/college",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "care": {
+        "value": [
+          {
+            "name": "Deacons"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The deacons provide tangible help to members and regular attenders in times of need",
+            "path": "/leadership",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "name": "Children's Choir & Christmas Program",
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Children’s Choir & Christmas Program: Sonder [name] & [name]",
+            "path": "/whodoeswhat",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mediaTech": {
+        "value": [
+          {
+            "name": "Sound"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sound\n[name]",
+            "path": "/leadership",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "service_projects",
+            "name": "Mexico Mission Trip",
+            "partner": "Children’s Haven International"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Helping with needed projects. CHI relies on TEAMs like us, Grace, and others to come help with the labor for any and all building projects",
+            "path": "/mexiciomissiontrip",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "missions": {
+        "value": [
+          {
+            "kind": "partner_organization",
+            "name": "Children’s Haven International"
+          },
+          {
+            "kind": "missionary",
+            "name": "David Hardy"
+          },
+          {
+            "kind": "missionary",
+            "name": "Jon Dunning"
+          },
+          {
+            "kind": "missionary",
+            "name": "Kathleen McAlister"
+          },
+          {
+            "kind": "short_term_trip",
+            "name": "Mexico Mission Trip",
+            "place": "Reynosa, Mexico"
+          },
+          {
+            "kind": "missionary",
+            "name": "Zach Breshears"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We will be going to Children’s Haven International, an orphanage/school in Reynosa, Mexico",
+            "path": "/mexiciomissiontrip",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "David Hardy",
+            "path": "/missionaries",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Reformed University Fellowship (RUF)\n\n\nJon Dunning",
+            "path": "/missionaries",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Kathleen McAlister (Ireland",
+            "path": "/missionaries",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mexico Mission Trip\n\nSpring Break 2026: March 15-21\n\nWhere are we going?\n\nWe will be going to Children’s Haven International, an orphanage/school in Reynosa, Mexico",
+            "path": "/mexiciomissiontrip",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Zach Breshears",
+            "path": "/missionaries",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "Common Table",
+            "kind": "community_meal"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Common Table … they provide meals for homeless, widows and others in the community",
+            "path": "/servingthcommunity",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "socialJustice": {
+        "value": [
+          "poverty_hunger"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Manhattan has a number of ministries that meet the needs of the community, whether it be an unexpected pregnancy, hunger, foster care, housing or many other needs",
+            "path": "/servingthcommunity",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "As a congregation of the Presbyterian Church in America (PCA",
+            "path": "/what-we-believe",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our Denomination is The Presbyterian Church in America (PCA",
+            "path": "/what-is-the-pca",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Manhattan Pres functions under the Presbyterian form of church government",
+            "path": "/leadership",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "reformed"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "fully committed to living out the Biblical and historic Christian faith recovered at the Protestant Reformation",
+            "path": "/what-we-believe",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "The PCA is committed to the infallibility and authority of the Bible and the primacy of the Great Commission, with our roots in the truths of the Reformation",
+            "path": "/faq",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "subordinate to the Scriptures of the Old and New Testaments, the inerrant Word Of God",
@@ -45,17 +670,79 @@
           }
         ]
       },
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe in the Holy Trinity. There is one God … who exists eternally in three persons",
+            "path": "/what-we-believe",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "His free grace alone provides a way of salvation",
+            "path": "/what-we-believe",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "By this faith alone are God's people justified",
+            "path": "/distinctives",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our hope and vision is to see enemies of God drawn to His grace as He conforms them to become His beloved children through faith in the gospel",
+            "path": "/core-values",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "westminster_standards"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "Our beliefs are best summarized in the Westminster Confession of Faith, Westminster Shorter Catechism & Westminster Larger Catechism",
+            "path": "/what-we-believe",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our confession consists of the Westminster Confession of Faith and the Larger Catechism and Shorter Catechism",
+            "path": "/distinctives",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
           {
             "quote": "consists of its doctrinal standards set forth in the Westminster Confession of Faith, together with the Larger and Shorter Catechisms, and the Book of Church Order",
             "path": "https://pcanet.org/beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "lifestyleStandards": {
+        "value": [
+          "sabbath_keeping"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "God in His Word has called the Church to set apart one day in seven for Christians to worship God and enjoy sabbath rest",
+            "path": "/core-values",
+            "read": "2026-07-05",
+            "basis": "stated"
           }
         ]
       }
@@ -66,7 +753,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "he is to baptize the child with water, by pouring or sprinkling it on the head of the child, without adding any other ceremony",
@@ -88,12 +775,246 @@
           }
         ]
       },
-      "communionAccess": {
-        "value": "baptized_christians",
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "may either invite all those who profess the true religion, and are communicants in good standing in any evangelical church, to participate in the ordinance",
+            "quote": "the administration of the sacraments of Baptism and the Lord’s Supper",
+            "path": "/what-we-believe",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "communionAccess": {
+        "value": "open_to_all",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "All who trust in Jesus Christ alone for the forgiveness of sin are welcome to partake in the Lord's Supper, regardless of whether you are a member at Manhattan Pres or not",
+            "path": "/faq",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We practice the Lord's Supper every Sunday because it is an important sacrament Jesus gave for the church",
+            "path": "/faq",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "We take the Lord’s Supper every week",
+            "path": "/worship",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastorBio": {
+        "value": {
+          "since": 2012,
+          "summary": "Brian Hough served as a Church Planter starting in 2012 and was installed as the Pastor in 2016."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Presbytery approves Brian Hough as Church Planter",
+            "path": "/history-our-story",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Brian Hough was installed as the Pastor",
+            "path": "/history-our-story",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "elder"
+          },
+          {
+            "role": "elder"
+          },
+          {
+            "role": "elder"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Elder [name] DurretT",
+            "path": "/leadership",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Elder [name]",
+            "path": "/leadership",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Elder Over General Areas\n\n * Men’s Ministry: [name]",
+            "path": "/whodoeswhat",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Nursery\n[name] heads up our Nursery ministry",
+            "path": "/leadership",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "5th Sunday Potlucks\n[name] & [name] plan great events for us",
+            "path": "/leadership",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "5th Sunday Potlucks\n[name] & [name] plan great events for us",
+            "path": "/leadership",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Scheduling\n[name] coordinates everyone who volunteers",
+            "path": "/leadership",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sends Out Serving Reminder Text: [name]",
+            "path": "/whodoeswhat",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Children’s Worship Training\n[name]",
+            "path": "/leadership",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Music Ministry\n[name] & [name] head up our music ministry",
+            "path": "/leadership",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Music Ministry\n[name] & [name] head up our music ministry",
+            "path": "/leadership",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Women’s Ministry & Events\n[name]",
+            "path": "/leadership",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Women’s Events: [name]",
+            "path": "/whodoeswhat",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Landscape Care\n[name] & [name]",
+            "path": "/leadership",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Landscape Care\n[name] & [name]",
+            "path": "/leadership",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Updates Calendar on Website: [name]",
+            "path": "/whodoeswhat",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Children’s Worship Training: [name]",
+            "path": "/whodoeswhat",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Young Adults Ministry & Events: [name]",
+            "path": "/whodoeswhat",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "stance": "male_clergy_and_elders",
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "In accord with Scripture, these offices are open to men only.",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
@@ -101,35 +1022,136 @@
         ]
       }
     },
-    "leadership": {
-      "polity": {
-        "value": {
-          "polity": "presbyterian",
-          "bodies": [
-            "session"
-          ]
-        },
-        "badge": "beta",
+    "about": {
+      "name": {
+        "value": "Manhattan Pres",
+        "badge": "published",
         "evidence": [
           {
-            "quote": "These courts are church Sessions, Presbyteries, and the General Assembly.",
-            "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "Manhattan Pres PCA",
+            "path": "/",
+            "read": "2026-07-05",
+            "basis": "stated"
           }
         ]
       },
-      "womenInLeadership": {
-        "value": {
-          "stance": "male_clergy_and_elders"
-        },
+      "mission": {
+        "value": "To grow, to make disciples and to be established in Manhattan; to be a church planting church and missionary-sending people of God.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our goal is to grow, to make disciples and to be established in Manhattan … We have a long term vision to be a church planting church and missionary-sending people of God",
+            "path": "/core-values",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "To all who are spiritually weary and seek rest; to all who mourn and long for comfort; to all who struggle and desire victory; to all who sin and need a Savior; to all who are strangers and want fellowship; to all who hunger and thirst after righteousness; and to all who will come, this church opens wide her doors and offers welcome in the name of the Lord Jesus Christ.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "this church opens wide her doors and offers welcome in the name of the Lord Jesus Christ",
+            "path": "/",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Manhattan Pres was a Mission Church from August 2013 to November 2016, receiving Temporary Elders from the Heartland Presbytery.",
         "badge": "beta",
         "evidence": [
           {
-            "quote": "In accord with Scripture, these offices are open to men only.",
-            "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "The Heartland Presbytery provided us with Temporary Elders when we were a Mission Church from August 2013 to November 2016",
+            "path": "/leadership",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 2013,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Lord established Manhattan Pres in 2013",
+            "path": "/history-our-story",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "presbytery",
+            "name": "Heartland Presbytery"
+          },
+          {
+            "kind": "presbytery",
+            "name": "PCA"
+          },
+          {
+            "kind": "presbytery",
+            "name": "Presbyterian Church in America (PCA)"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Presbytery is called the Heartland Presbytery",
+            "path": "/heartlandpresbytery",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "We became a Particular Church in the PCA",
+            "path": "/history-our-story",
+            "read": "2026-07-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "All ruling and teaching elders in the Presbyterian Church in America (PCA",
+            "path": "/distinctives",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "reverence and awe",
+          "Christian education"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We value Christian education and so we do have Sunday School",
+            "path": "/faq",
+            "read": "2026-07-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "podcast": {
+        "value": {
+          "name": "Manhattan Pres PCA",
+          "platforms": [
+            "apple",
+            "spotify"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "You can also listen on Spotify SoundCloud.com or Apple Podcast or Spotify",
+            "path": "/",
+            "read": "2026-07-05",
+            "basis": "stated"
           }
         ]
       }

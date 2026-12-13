@@ -27,11 +27,95 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "17:30",
+            "kind": "mass",
+            "language": "en",
+            "campus": "Sacred Heart Chapel",
+            "seasonal": false
+          },
+          {
+            "day": "friday",
+            "time": "10:15",
+            "kind": "mass",
+            "language": "en",
+            "campus": "Rockell Care Center",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday 8:00AM",
+            "path": "/",
+            "read": "2026-10-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "Tuesday 5:30PM\n\n\n     (Sacred Heart Chapel",
+            "path": "/",
+            "read": "2026-10-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "Friday 10:15AM\n\n     (Rockell Care Center",
+            "path": "/",
+            "read": "2026-10-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "PO Box 30",
+            "city": "Rockwell",
+            "state": "IA",
+            "zip": "50469",
+            "kind": "mailing"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Sacred Heart Parish - PO Box 30, Rockwell, IA, 50469",
+            "path": "/",
+            "read": "2026-10-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "chapel"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Tuesday 5:30PM\n\n\n     (Sacred Heart Chapel",
+            "path": "/",
+            "read": "2026-10-21",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +127,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +151,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +194,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -146,16 +230,16 @@
       },
       "ritesOffered": {
         "value": [
-          "baptism",
-          "communion",
-          "confirmation",
-          "reconciliation",
-          "anointing_of_sick",
-          "marriage",
-          "holy_orders"
+          "reconciliation"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Sacrament of Penance",
+            "path": "/",
+            "read": "2026-10-21",
+            "basis": "stated"
+          },
           {
             "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
             "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
@@ -166,7 +250,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,13 +262,45 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
             "path": "https://www.vatican.va/archive/ENG0015/__P7O.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "sunday"
+            ],
+            "frequency": "by_appointment"
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "time": "07:30",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "or by appointment",
+            "path": "/",
+            "read": "2026-10-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sacrament of Penance\n\nSunday 7:30AM",
+            "path": "/",
+            "read": "2026-10-21",
+            "basis": "stated"
           }
         ]
       }
@@ -208,13 +324,27 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Sacred Heart Parish",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Sacred Heart Parish, Rockwell, IA",
+            "path": "/",
+            "read": "2026-10-21",
+            "basis": "stated"
           }
         ]
       }

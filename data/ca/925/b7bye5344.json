@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -38,6 +38,13 @@
             "name": "One-Day Meditation Retreat",
             "language": "en",
             "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "09:30",
+            "kind": "other",
+            "language": "en",
+            "seasonal": false
           }
         ],
         "badge": "beta",
@@ -45,6 +52,12 @@
           {
             "quote": "Date: Every first Saturday\n\n                                                                                        Time: 9.00 am – 3.00 pm",
             "path": "/meditation-retreats/one-day-meditation-retreat",
+            "read": "2026-10-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "Join the Meditate With A Monk meditation program every second and fourth Saturday from 9:30 am to 11:00 am in Irvine",
+            "path": "/meditate-with-a-monk",
             "read": "2026-10-21",
             "basis": "stated"
           }
@@ -64,30 +77,6 @@
         "evidence": [
           {
             "quote": "Venue: 9917 Mission Blvd, Jurupa Valley, CA 92509",
-            "path": "/meditation-retreats/one-day-meditation-retreat",
-            "read": "2026-10-21",
-            "basis": "stated"
-          }
-        ]
-      },
-      "locations": {
-        "value": [
-          {
-            "name": "Dhammawood Meditation Center",
-            "address": {
-              "street": "9917 Mission Blvd",
-              "city": "Jurupa Valley",
-              "state": "CA",
-              "zip": "92509",
-              "kind": "physical"
-            },
-            "kind": "main"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Dhammawood Meditation Center, 9917 Mission Blvd, Jurupa Valley, CA 92509",
             "path": "/meditation-retreats/one-day-meditation-retreat",
             "read": "2026-10-21",
             "basis": "stated"
@@ -117,7 +106,19 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Our meditation events usually begin with a little bit of chanting",
+            "quote": "Our meditation events usually begin with a little bit of chanting that you are welcome to join with or just listen silently",
+            "path": "/what-to-expect",
+            "read": "2026-10-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "mixed",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "There’s no dress code, although we recommend modest clothing for both men and women. Some people that come like to wear white. Some people just wear jeans and a hoodie",
             "path": "/what-to-expect",
             "read": "2026-10-21",
             "basis": "stated"
@@ -126,18 +127,10 @@
       },
       "languages": {
         "value": [
-          "en",
-          "eng",
-          "pi"
+          "eng"
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "English programs will be chanted in English along with the ancient Buddhist language of Pali",
-            "path": "/what-to-expect",
-            "read": "2026-10-21",
-            "basis": "stated"
-          },
           {
             "quote": "The monks are very kind they have meditations in English",
             "path": "/programs/sunday-evening-meditation",
@@ -164,7 +157,51 @@
         ]
       }
     },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "special programs for children and youth"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We do have some special programs for children and youth",
+            "path": "/what-to-expect",
+            "read": "2026-10-21",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday Evening Meditation Program",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "16:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "class"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Every Sunday evening from 4:00 to 5:00 pm, join us to embark on a journey of self-discovery and inner peace",
+            "path": "/programs/sunday-evening-meditation",
+            "read": "2026-10-21",
+            "basis": "stated"
+          }
+        ]
+      },
       "recurringEvents": {
         "value": [
           {
@@ -198,14 +235,14 @@
     "beliefs": {
       "statementOfFaith": {
         "value": {
-          "summary": "The monastery focuses on spreading the original teachings of the Buddha, emphasizing the Four Noble Truths, virtue, concentration, mindfulness, and wisdom.",
-          "path": "Mahamevnawa, meaning “Great Cloud Monastery,” was the name of the first monastery established in Sri Lanka..."
+          "summary": "The monastery follows the teachings of the Buddha and the Pāli Canon, focusing on the practice of Dhamma and Vipassana meditation for mental wellbeing.",
+          "path": "https://dhammawoodmeditation.org"
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "its sole purpose is to spread the original teachings of the Buddha",
-            "path": "/mahamevnawa",
+            "quote": "read the Buddha’s discourses in the Pāli Canon; because of this, he abandoned temple life and began to frequent forest monasteries and hermitages, offering his life to the Dhamma",
+            "path": "/",
             "read": "2026-10-21",
             "basis": "stated"
           }
@@ -215,7 +252,7 @@
     "leadership": {
       "leadPastorBio": {
         "value": {
-          "summary": "Founder of Mahamevnawa monastery who has translated the Sutta pitaka from pali language to simple Sinhalese language and written more than 80 Dhamma books."
+          "summary": "Founder of Mahamevnawa monastery who translated the Sutta pitaka from pali language to simple Sinhalese language and written more than 80 Dhamma books."
         },
         "badge": "beta",
         "evidence": [
@@ -266,24 +303,12 @@
         ]
       },
       "history": {
-        "value": "The founder, Most Venerable Kiribathgoda Gnānānanda Thero, was born in Sri Lanka in 1961 and studied at Sri Jayawardhanapura University before dedicating his life to the Dhamma in forest monasteries.",
+        "value": "The founder, Most Venerable Kiribathgoda Gnānānanda Thero, was born in Sri Lanka in 1961 and transitioned from temple life to forest monasteries after studying the Pāli Canon.",
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Most Venerable Kiribathgoda Gnānānanda Thero is the founder of the Mahamevnawa Buddhist Monastic Order. He was born in Sri Lanka in 1961",
+            "quote": "He was born in Sri Lanka in 1961.\n\nAfter a traditional Sri Lankan monastic education … he abandoned temple life and began to frequent forest monasteries and hermitages",
             "path": "/",
-            "read": "2026-10-21",
-            "basis": "stated"
-          }
-        ]
-      },
-      "foundedYear": {
-        "value": 1999,
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Founded in 1999 in Sri Lanka",
-            "path": "/mahamevnawa",
             "read": "2026-10-21",
             "basis": "stated"
           }
@@ -317,6 +342,24 @@
         "evidence": [
           {
             "quote": "both young and old listen to the Dhamma and practice virtue, concentration, mindfulness and wisdom to realize the Four Noble Truths",
+            "path": "/mahamevnawa",
+            "read": "2026-10-21",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "English Youtube channel Buddhism in English",
             "path": "/mahamevnawa",
             "read": "2026-10-21",
             "basis": "stated"

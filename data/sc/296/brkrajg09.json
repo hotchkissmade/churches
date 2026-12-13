@@ -31,11 +31,167 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays at 11 a.m",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Every Sunday @ 11 a.m",
+            "path": "/worship",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 75,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our services typically last an hour and 15 minutes",
+            "path": "/worship",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We have a room in the hallway behind the sanctuary",
+            "path": "/kids",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "0",
+            "max": "3"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Nursery is available for children ages 0-3",
+            "path": "/kids",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Home Groups",
+            "ages": {
+              "min": "all age groups",
+              "max": "all age groups"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday",
+                  "monday",
+                  "tuesday",
+                  "wednesday",
+                  "thursday",
+                  "friday",
+                  "saturday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "life_group"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Home Groups consist of all age groups and meet weekly for about 6-8 weeks at a time at various locations and times",
+            "path": "/homegroups",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We meet together to share a meal, sing, study Scripture, and pray. Usually our Bible study and discussion is based on applying Sunday’s sermon",
+            "path": "/homegroups",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "Share a prayer request"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Share a prayer request",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church follows the doctrines of the faith as expressed in the Baptist Faith & Message 2000, focusing on the authority of the Bible and the mission to share the good news of Christ's death and resurrection.",
+          "path": "Beliefs & Values"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "affirms the Baptist Faith & Message 2000 as its statement of faith",
+            "path": "/beliefs",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "It has God for its author, salvation for its end, and truth, without any mixture of error, for its matter.",
@@ -47,7 +203,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The eternal triune God reveals Himself to us as Father, Son, and Holy Spirit, with distinct personal attributes, but without division of nature, essence, or being.",
@@ -66,6 +222,20 @@
             "path": "https://bfm.sbc.net/bfm2000/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "bfm_2000"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "affirms the Baptist Faith & Message 2000 as its statement of faith",
+            "path": "/beliefs",
+            "read": "2026-07-19",
+            "basis": "stated"
           }
         ]
       },
@@ -89,7 +259,7 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christian baptism is the immersion of a believer in water in the name of the Father, the Son, and the Holy Spirit.",
@@ -140,7 +310,7 @@
       },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Being a church ordinance, it is prerequisite to the privileges of church membership and to the Lord’s Supper.",
@@ -152,6 +322,70 @@
       }
     },
     "leadership": {
+      "clergy": {
+        "value": [
+          {
+            "title": "Associate Pastor",
+            "role": "associate_pastor"
+          },
+          {
+            "title": "Deacon",
+            "role": "deacon"
+          },
+          {
+            "title": "Lay Pastor",
+            "role": "other"
+          },
+          {
+            "title": "Lay Pastor",
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nAssociate Pastor",
+            "path": "/leadership",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Deacons\n\n\n\n[name]",
+            "path": "/leadership",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nLay Pastor",
+            "path": "/leadership",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nLay Pastor",
+            "path": "/leadership",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Secretary & Financial Assistant",
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nSecretary & Financial Assistant",
+            "path": "/leadership",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "congregational"
@@ -163,6 +397,78 @@
             "path": "https://bfm.sbc.net/bfm2000/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "selfDescription": {
+        "value": "One Family of Grace.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "One Family of Grace",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Established on December 8, 1958, after a 1956 survey, Woodfields began in a building at Five Points before moving to its current location in 1967. Following a period of decline, the church began a revitalization process in 2021.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Woodfields was established on December 8, 1958 … In 1967, Woodfields moved into the building where we currently are … the church voted in 2021 to undergo a process of revitalization",
+            "path": "/our-story",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1958,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Woodfields was established on December 8, 1958",
+            "path": "/our-story",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Southern Baptist Convention"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our church is a cooperating member of the Southern Baptist Convention",
+            "path": "/beliefs",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "membershipProcess": {
+        "value": {
+          "steps": [
+            "class"
+          ],
+          "className": "membership class"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "the first step is to attend a membership class",
+            "path": "/membership",
+            "read": "2026-07-19",
+            "basis": "stated"
           }
         ]
       }

@@ -31,11 +31,138 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "bible_study",
+            "name": "Adult Bible Study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:45",
+            "kind": "divine_service",
+            "name": "Divine Service (w/Communion)",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Education Hour at 9:30 Am\nSunday School (K-8) & Adult Bible Study (HS-Adult",
+            "path": "/",
+            "read": "2026-06-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "In-Person Worship Sunday’s at 10:45 Am.\n\nDivine Service (w/Communion",
+            "path": "/",
+            "read": "2026-06-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "At St. Peter’s worship is formal, reverent, and distinctively Lutheran",
+            "path": "/",
+            "read": "2026-06-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "All services are live-streamed via Facebook Live",
+            "path": "/",
+            "read": "2026-06-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Adult Bible Study",
+            "ages": {
+              "min": "high school",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Adult Bible Study (HS-Adult",
+            "path": "/",
+            "read": "2026-06-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Peter’s Evangelical Lutheran Church, Wilkes-Barre, is a confessional, liturgical congregation of the Lutheran Church - Missouri Synod",
+            "path": "/",
+            "read": "2026-06-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "A confessional, liturgical congregation rooted in Holy Scripture and the 16th century reformers' traditions, formalized in the 1580 Book of Concord, focusing on the Word and Sacrament.",
+          "path": "As Lutherans we are inheritors of the rich traditions and clear confession of faith made by the 16th century reformers and formalized in the 1580 Book of Concord."
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "As Lutherans we are inheritors of the rich traditions and clear confession of faith made by the 16th century reformers and formalized in the 1580 Book of Concord",
+            "path": "/",
+            "read": "2026-06-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,7 +174,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -64,7 +191,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -100,9 +227,24 @@
           }
         ]
       },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Which Are These Sacraments?\n\n \n\n\nBaptism … The Sacrament of the Altar",
+            "path": "/our-confession",
+            "read": "2026-06-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -118,13 +260,80 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. Peter’s Evangelical Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Peter’s Evangelical Lutheran Church, Wilkes-Barre",
+            "path": "/",
+            "read": "2026-06-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a confessional, liturgical congregation of the Lutheran Church - Missouri Synod",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Peter’s Evangelical Lutheran Church, Wilkes-Barre, is a confessional, liturgical congregation of the Lutheran Church - Missouri Synod",
+            "path": "/",
+            "read": "2026-06-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Since 1901 the congregation has gathered around Word and Sacrament.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Since 1901 we’ve gathered together around Word and Sacrament in praise, thanksgiving, and prayer to Christ who gives us life",
+            "path": "/",
+            "read": "2026-06-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1901,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Since 1901 we’ve gathered together",
+            "path": "/",
+            "read": "2026-06-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Lutheran Church - Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "a confessional, liturgical congregation of the Lutheran Church - Missouri Synod",
+            "path": "/",
+            "read": "2026-06-01",
+            "basis": "stated"
           }
         ]
       }

@@ -27,14 +27,660 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "other",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Worship Services - 9:30am & 11:00am",
+            "path": "/",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "9:30 & 11:00 am - Worship Service",
+            "path": "/what-to-expect",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship Services - 9:30am & 11:00am",
+            "path": "/",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "9:30 & 11:00 am - Worship Service",
+            "path": "/what-to-expect",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Evenings\n\n7:00 pm\nWe do not meet on Wednesdays during the Summer Months",
+            "path": "/what-to-expect",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "time": "09:00",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Office Hours: Monday-Friday, 9am-1pm",
+            "path": "/contact",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 60,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Services typically last around 60 minutes",
+            "path": "/what-to-expect",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "classrooms"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "the rest of the family remains in the Sanctuary",
+            "path": "/what-to-expect",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "0",
+            "max": "4"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Nursery & Preschool care (Birth - 4) is available throughout the whole morning each Sunday",
+            "path": "/what-to-expect",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Children's Program",
+            "ages": {
+              "min": "K",
+              "max": "5th Grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "11:00",
+                "frequency": "weekly",
+                "note": "Children are dismissed to learn a lesson after the music portion of the 11:00 service."
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "9:30 - 10:30 - Children are separated into age groups for Sunday School",
+            "path": "/children",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "After this, Children are dismissed to learn a Kid-appropriate lesson",
+            "path": "/what-to-expect",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Youth Connect Group [name] Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Youth Group",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:15",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays @ 9:30am - Youth Connect Group [name] Bible Study",
+            "path": "/youth",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesdays @ 6:15pm - Youth Group",
+            "path": "/youth",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "vbsCamps": {
+        "value": [
+          {
+            "name": "Church Camps"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We host Church Camps, Harvest Parties, Easter Egg Hunts, [name] more",
+            "path": "/children",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "safeguarding": {
+        "value": {
+          "program": "other",
+          "backgroundChecks": true,
+          "secureCheckIn": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Every one of our nursery and Kids’ Ministry volunteers are vetted through our denomination’s\n Nazarene Safe program, which includes federal background checks and regular safety training",
+            "path": "/children",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Board Games",
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "18:30",
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "affinity"
+          },
+          {
+            "name": "Book Club",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "18:30",
+                "frequency": "biweekly"
+              }
+            ],
+            "kind": "affinity"
+          },
+          {
+            "name": "Camping",
+            "kind": "affinity"
+          },
+          {
+            "name": "Cornhole",
+            "kind": "affinity"
+          },
+          {
+            "name": "Cycling",
+            "kind": "affinity"
+          },
+          {
+            "name": "Fishing",
+            "kind": "affinity"
+          },
+          {
+            "name": "Fitness [name] Faith with Rae",
+            "kind": "womens"
+          },
+          {
+            "name": "Golfing",
+            "kind": "affinity"
+          },
+          {
+            "name": "Grillmasters",
+            "kind": "affinity"
+          },
+          {
+            "name": "Hiking",
+            "kind": "affinity"
+          },
+          {
+            "name": "Introvert Book Club",
+            "kind": "affinity"
+          },
+          {
+            "name": "Investment Club",
+            "kind": "affinity"
+          },
+          {
+            "name": "Kayaking",
+            "kind": "affinity"
+          },
+          {
+            "name": "Ladies Group - REST, REFRESH, REVIVE",
+            "kind": "womens"
+          },
+          {
+            "name": "Line Dancing",
+            "kind": "affinity"
+          },
+          {
+            "kind": "seniors"
+          },
+          {
+            "kind": "young_adults"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Meeting Day & Time: Monthly on Tuesday evenings at 6:30pm",
+            "path": "/snag",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Meeting every other Thursday evening at 6:30pm",
+            "path": "/snag",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Camping\nLed By: John Hatcliff",
+            "path": "/snag",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Cornhole\nLed by: [name]",
+            "path": "/snag",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Cycling\nLed by: [name]",
+            "path": "/snag",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Fishing\nLed by: [name]",
+            "path": "/snag",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "This S.N.A.G group is a women’s fitness group",
+            "path": "/snag",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Golfing\nLed by: [name]",
+            "path": "/snag",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Grillmasters\nLed by: [name]",
+            "path": "/snag",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Hiking\nLed by: [name]",
+            "path": "/snag",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Introvert Book Club (IBC)\nLed by: [name]",
+            "path": "/snag",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Investment Club\nLed by [name]",
+            "path": "/snag",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Kayaking in nearby streams [name] lakes",
+            "path": "/snag",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Led by [name]",
+            "path": "/snag",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Ladies Group - REST, REFRESH, REVIVE\nLed by: [name]",
+            "path": "/snag",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Line Dancing\nLed by [name]",
+            "path": "/snag",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Senior Adult Ministry",
+            "path": "/calendars",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Young Adult Ministry",
+            "path": "/calendars",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "women": {
+        "value": [
+          {
+            "name": "Women's Ministry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Women's Ministry",
+            "path": "/women",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Women's Ministry",
+            "path": "/calendars",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men's Ministry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Men's Ministry",
+            "path": "/calendars",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "seniors": {
+        "value": [
+          {
+            "name": "Senior Adult Ministry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "I am currently serving as Senior Adult [name] on a part-time basis [name] enjoy being in ministry with the senior adults of MCN",
+            "path": "/our-team",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Senior Adult Ministry",
+            "path": "/women",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "volunteer": {
+        "value": [
+          "hospitality",
+          "kids",
+          "youth",
+          "music",
+          "tech",
+          "facilities",
+          "administration"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Kids Ministry",
+            "path": "/volunteer",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Welcome Team",
+            "path": "/volunteer",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Hospitality Ministry",
+            "path": "/volunteer",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Students Ministry",
+            "path": "/volunteer",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Administration",
+            "path": "/volunteer",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Music Team",
+            "path": "/volunteer",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Tech Team",
+            "path": "/volunteer",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Building Maintenence",
+            "path": "/volunteer",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mediaTech": {
+        "value": [
+          {
+            "name": "Tech Team"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Tech Team",
+            "path": "/volunteer",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "missions": {
+        "value": [
+          {
+            "kind": "missionary",
+            "name": "Floyd Cunningham",
+            "place": "Philippines"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Floyd serves at the Asia-Pacific Nazarene Theological Seminary in the Philippines",
+            "path": "/missions",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "socialJustice": {
+        "value": [
+          "poverty_hunger",
+          "human_trafficking"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "provide food, water, and shelter to those in need. As a community, we work to undo injustice by providing education to children and by fighting human trafficking",
+            "path": "/missions",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Holiness",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We value our Wesleyan-Holiness heritage",
+            "path": "/our-denomination",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We value our Wesleyan-Holiness heritage",
+            "path": "/our-denomination",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
           {
             "quote": "The Church of the Nazarene is a Protestant Christian church in the Wesleyan-Holiness tradition.",
             "path": "https://nazarene.org/what-we-believe",
@@ -43,9 +689,24 @@
           }
         ]
       },
+      "statementOfFaith": {
+        "value": {
+          "summary": "MCN is a community of people saved through the love and grace of God and the work of his Son, collectively working out salvation.",
+          "path": "/what-to-expect"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "MCN is simply a bunch of new creation people saved through the love and grace of God and the work of his Son",
+            "path": "/what-to-expect",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "infallible",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "given by divine inspiration, inerrantly revealing the will of God concerning us in all things necessary to our salvation",
@@ -57,13 +718,31 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "The God who is holy love and light is Triune in essential being, revealed as Father, Son, and Holy Spirit",
+            "path": "/our-denomination",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
           {
             "quote": "WE BELIEVE in one God—the Father, Son, and Holy Spirit.",
             "path": "https://nazarene.org/what-we-believe",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "enabling all who will to turn from sin to righteousness, believe on Jesus Christ for pardon and cleansing from sin",
+            "path": "/our-denomination",
+            "read": "2026-07-09",
+            "basis": "stated"
           }
         ]
       }
@@ -75,7 +754,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism may be administered by sprinkling, pouring, or immersion.",
@@ -111,13 +790,175 @@
       },
       "communionAccess": {
         "value": "believers",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Those who have faith in Christ and love for the saints are invited by Christ to participate as often as possible.",
             "path": "https://nazarene.org/what-we-believe",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "communionFrequency": {
+        "value": "monthly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "On the first Sunday of each month, we observe communion",
+            "path": "/what-to-expect",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Jay Bessmer",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Jay Bessmer\n\n\nLead Pastor",
+            "path": "/our-team",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2001,
+          "summary": "Called to full-time ministry in 2001; previously worked as a State Farm Insurance project manager for 17 years."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "I was called to full-time ministry in 2001. Prior to that I worked for State Farm Insurance for 17 years as a project manager",
+            "path": "/our-team",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "youth"
+          },
+          {
+            "role": "children"
+          },
+          {
+            "role": "children"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] … Youth [name]",
+            "path": "/our-team",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] … Kingdom Kids [name]",
+            "path": "/our-team",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n\nChildren & Worship [name]",
+            "path": "/our-team",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n\nOnline [name]",
+            "path": "/our-team",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "administration"
+          },
+          {
+            "role": "preschool_director"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\n\nOffice Administrator",
+            "path": "/our-team",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n\nKingdom Kids' Childcare Director",
+            "path": "/our-team",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Manhattan Church of the Nazarene",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Manhattan Church of the Nazarene",
+            "path": "/",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "The mission of Manhattan Church of the Nazarene is to strive to be a people who live out their faith in Jesus Christ by acting justly, loving mercy, and walking humbly.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The mission of Manhattan Church of the Nazarene is to strive to be a people who live out their faith in Jesus Christ by acting justly, loving mercy, and walking humbly",
+            "path": "/our-mission",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A place where you feel accepted, loved, and able to connect with others; friendly.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe the Church should be a place where you feel accepted, loved, and able to connect with others. You will not only find us to be friendly",
+            "path": "/",
+            "read": "2026-07-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1936,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our local fellowship was organized with 13 charter members August 23, 1936",
+            "path": "/our-story",
+            "read": "2026-07-09",
+            "basis": "stated"
           }
         ]
       }
