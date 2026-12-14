@@ -27,22 +27,313 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "monday",
+            "time": "18:30",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday Worship 9:00 AM",
+            "path": "/",
+            "read": "2026-08-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Monday Worship 6:30 PM",
+            "path": "/",
+            "read": "2026-08-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Concordia Lutheran Church is an Evangelical, Sacramental, Liturgical, Old-Fashioned Lutheran Christian Church",
+            "path": "/about-us",
+            "read": "2026-08-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School 10:30 AM",
+            "path": "/",
+            "read": "2026-08-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a Confessional Lutheran congregation",
+            "path": "/",
+            "read": "2026-08-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Concordia Lutheran Church is an Evangelical, Sacramental, Liturgical, Old-Fashioned Lutheran Christian Church",
+            "path": "/about-us",
+            "read": "2026-08-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "As orthodox, confessional Lutherans, we embrace as our primary confessions of faith",
+            "path": "/about-us/what-we-believe",
+            "read": "2026-08-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Concordia is a member congregation of the Evangelical Lutheran Synod",
+            "path": "/about-us",
+            "read": "2026-08-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "As orthodox, confessional Lutherans, we embrace as our primary confessions of faith",
+            "path": "/about-us/what-we-believe",
+            "read": "2026-08-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes that sins are forgiven in Jesus Christ, who fulfilled God's Law. They emphasize the importance of the Holy Word, Baptism, Absolution, and Communion. They hold to the hallmarks of the Lutheran Reformation: salvation by grace alone, through faith alone, according to Scripture alone, in Christ alone.",
+          "path": "/about-us"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sins are all forgiven in Jesus Christ",
+            "path": "/about-us",
+            "read": "2026-08-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inerrant",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "THE CANONICAL BOOKS OF THE OLD AND NEW TESTAMENTS ARE THE TRUE, INSPIRED, INERRANT WORD OF GOD",
+            "path": "/about-us/what-we-believe",
+            "read": "2026-08-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are Saved by Grace Alone,\n * We are Saved through Faith Alone",
+            "path": "/about-us",
+            "read": "2026-08-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "We teach that a person is saved (justified) entirely by God’s grace, through faith in the atoning sacrifice of Jesus",
+            "path": "/about-us/what-we-believe",
+            "read": "2026-08-15",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "apostles_creed",
           "nicene_creed",
           "athanasian_creed",
+          "book_of_confessions",
+          "book_of_concord",
           "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We find those truths clearly and faithfully expressed in the Confessions of the historic Lutheran faith",
+            "path": "/about-us",
+            "read": "2026-08-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "the Symbolical Books of the Evangelical Lutheran Church contained in the Book of Concord of 1580, namely, the Apostles’, Nicene, and Athanasian Creeds; the Augsburg Confession",
+            "path": "/about-us/what-we-believe",
+            "read": "2026-08-15",
+            "basis": "stated"
+          },
           {
             "quote": "We Believe, Teach and Confess The Augsburg Confession Luther’s Small Catechism The Three Ecumenical Creeds",
             "path": "https://els.org/beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "sacraments": {
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Holy Word, Holy Baptism, Holy Absolution, and Holy Communion",
+            "path": "/about-us",
+            "read": "2026-08-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "THE SACRAMENTS OF HOLY BAPTISM, HOLY ABSOLUTION, AND THE LORD’S SUPPER DELIVER FORGIVENESS, LIFE, AND SALVATION",
+            "path": "/about-us/what-we-believe",
+            "read": "2026-08-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Paul Webber",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Paul Webber has been the pastor of Concordia Lutheran Church since July 2023",
+            "path": "/people/pastor-paul-webber",
+            "read": "2026-08-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Concordia Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to Concordia Lutheran Church",
+            "path": "/",
+            "read": "2026-08-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Concordia Lutheran Church is an Evangelical, Sacramental, Liturgical, Old-Fashioned Lutheran Christian Church",
+            "path": "/about-us",
+            "read": "2026-08-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A Confessional Lutheran congregation in Eau Claire, Wisconsin, welcoming people to a worship life for all ages.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a Confessional Lutheran congregation in Eau Claire, Wisconsin. We welcome you to join us in a worship life that children can grow into and that adults will never outgrow",
+            "path": "/",
+            "read": "2026-08-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Evangelical Lutheran Synod (The Little Norwegian Synod)"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Concordia is a member congregation of the Evangelical Lutheran Synod  (The Little Norwegian Synod) based in Mankato, Minnesota",
+            "path": "/about-us",
+            "read": "2026-08-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Evangelical",
+          "Sacramental",
+          "Liturgical",
+          "Old-Fashioned Lutheran",
+          "Christian"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Concordia Lutheran Church is an Evangelical, Sacramental, Liturgical, Old-Fashioned Lutheran Christian Church",
+            "path": "/about-us",
+            "read": "2026-08-15",
+            "basis": "stated"
           }
         ]
       }

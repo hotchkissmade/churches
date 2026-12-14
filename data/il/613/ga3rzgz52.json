@@ -31,11 +31,191 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "divine_service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "16:30",
+            "kind": "other",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:00",
+            "kind": "vespers",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Divine Service: Sundays, 9 am",
+            "path": "/",
+            "read": "2026-06-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bible Class: Sundays, 10 am",
+            "path": "/",
+            "read": "2026-06-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Private Confession & Absolution: Thursdays, 4:30-5:30 pm",
+            "path": "/",
+            "read": "2026-06-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Lenten and Advent Vespers (Seasonal): Wednesdays, 6 pm",
+            "path": "/",
+            "read": "2026-06-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "404 E. North Street",
+            "city": "Walnut",
+            "state": "IL",
+            "zip": "61376",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "404 E. North Street\n\nWalnut, IL 61376",
+            "path": "/",
+            "read": "2026-06-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Holy Trinity Lutheran Church",
+            "address": {
+              "street": "404 E. North Street",
+              "city": "Walnut",
+              "state": "IL",
+              "zip": "61376",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Holy Trinity Lutheran Church\n\n404 E. North Street\n\nWalnut, IL 61376",
+            "path": "/",
+            "read": "2026-06-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical",
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our service includes traditional liturgy",
+            "path": "/about-us",
+            "read": "2026-06-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Bible Class",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Bible Class: Sundays, 10 am",
+            "path": "/",
+            "read": "2026-06-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Holy Trinity Lutheran Church",
+            "path": "/",
+            "read": "2026-06-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are a confessional congregation of the Lutheran Church - Missouri Synod",
+            "path": "/about-us",
+            "read": "2026-06-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "confessional congregation of the Lutheran Church - Missouri Synod",
+            "path": "/about-us",
+            "read": "2026-06-19",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,7 +227,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -64,7 +244,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -102,8 +282,14 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "Our service includes traditional liturgy and closed communion",
+            "path": "/about-us",
+            "read": "2026-06-19",
+            "basis": "stated"
+          },
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -111,20 +297,130 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "thursday"
+            ],
+            "time": "16:30",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Private Confession & Absolution: Thursdays, 4:30-5:30 pm",
+            "path": "/",
+            "read": "2026-06-19",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Phillip Fischaber",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Reverend Phillip Fischaber, Pastor",
+            "path": "/about-us",
+            "read": "2026-06-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "Concordia Theological Seminary - Fort Wayne, IN",
+            "Hebrew Union College"
+          ],
+          "summary": "Rev. Fischaber graduated with a Master's of Divinity and a Master's of Philosophy. He is currently working on a Ph.D. in History of Biblical Interpretation."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Fischaber graduated in May of 2017 from Concordia Theological Seminary - Fort Wayne, IN with his Master’s of Divinity",
+            "path": "/about-us",
+            "read": "2026-06-19",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Holy Trinity Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Holy Trinity Lutheran Church",
+            "path": "/",
+            "read": "2026-06-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are a confessional congregation of the Lutheran Church - Missouri Synod located in Walnut, Illinois.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a confessional congregation of the Lutheran Church - Missouri Synod located in Walnut, Illinois",
+            "path": "/about-us",
+            "read": "2026-06-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Lutheran Church - Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are a confessional congregation of the Lutheran Church - Missouri Synod",
+            "path": "/about-us",
+            "read": "2026-06-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "confessional"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a confessional congregation of the Lutheran Church - Missouri Synod",
+            "path": "/about-us",
+            "read": "2026-06-19",
+            "basis": "stated"
           }
         ]
       }

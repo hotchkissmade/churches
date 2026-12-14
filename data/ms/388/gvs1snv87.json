@@ -31,11 +31,72 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "monday",
+            "time": "18:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday Morning Bible Study                 9:00 am",
+            "path": "/welcome",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Monday Evening Bible Study                 6:00 pm",
+            "path": "/welcome",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Holy Trinity Lutheran Church, Tupelo, Mississippi, is a member congregation of the Lutheran Church - Missouri Synod",
+            "path": "/about-us",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Being \"Lutheran\"\n\n     Our congregations accept and preach the Bible-based teachings of Martin Luther",
+            "path": "/about-us",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,8 +108,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "The three persons of the Trinity are coequal and coeternal, one God",
+            "path": "/about-us",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -57,15 +124,34 @@
           }
         ]
       },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The teachings of Luther and the reformers can be summarized in three phrases:  Grace alone, Faith alone, Scripture alone",
+            "path": "/about-us",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "apostles_creed",
           "nicene_creed",
           "athanasian_creed",
-          "book_of_concord"
+          "book_of_concord",
+          "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "namely The Augsburg Confession (1530 … along with the three ecumenical creeds: The Apostles' Creed, The Nicene Creed, and The Athanasian Creed",
+            "path": "/about-us",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -102,7 +188,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -114,17 +200,118 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "David E. Mac Kain",
+          "title": "The Reverend",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Reverend David E. Mac Kain            2010-Present",
+            "path": "/about-us",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2010
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Reverend David E. Mac Kain            2010-Present",
+            "path": "/about-us",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Holy Trinity Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Holy Trinity Lutheran Church, Tupelo, Mississippi",
+            "path": "/about-us",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The church traces its roots to 1956 when two families began exploring the possibility of organizing the first Lutheran Mission in Tupelo. The Reverend F. Zucker held the first service in July 1956, and the Reverend J.C. Henning became the first resident pastor in September 1958.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Holy Trinity Lutheran Church traces her roots to 1956 … In July of 1956, the Reverend F. Zucker … came to Tupelo to hold the first Lutheran service",
+            "path": "/about-us",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1956,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Holy Trinity Lutheran Church traces her roots to 1956",
+            "path": "/about-us",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Lutheran Church - Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "is a member congregation of the Lutheran Church - Missouri Synod",
+            "path": "/about-us",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Grace alone",
+          "Faith alone",
+          "Scripture alone"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The teachings of Luther and the reformers can be summarized in three phrases:  Grace alone, Faith alone, Scripture alone",
+            "path": "/about-us",
+            "read": "2026-07-27",
+            "basis": "stated"
           }
         ]
       }

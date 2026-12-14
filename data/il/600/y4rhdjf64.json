@@ -27,13 +27,92 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "11:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays\n\n11:30 AM",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sundays at 11:30am",
+            "path": "/gathering",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "New Abbey",
+            "address": {
+              "street": "122 N MLK Jr Ave",
+              "city": "Waukegan",
+              "state": "IL",
+              "zip": "60062",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "122 N MLK Jr Ave, Waukegan, IL",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical",
+          "contemporary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Some say we lean liturgical; others say we are contemporary",
+            "path": "/gathering",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Evangelical",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "New Abbey is a member congregation in the Evangelical Covenant Church",
+            "path": "/faith",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "theologicalTradition": {
         "value": [
           "evangelical"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We are evangelical but not exclusive, biblical but not doctrinaire, traditional but not rigid, congregational but not independent.",
@@ -42,9 +121,130 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The congregation emphasizes the authority of the Bible, a faith in Jesus, and a call to love neighbors through word and deed.",
+          "path": "/faq"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "believing in things like the authority of the Bible, the emphasis on a faith in Jesus, and our call to love our neighbors",
+            "path": "/faq",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inspired_authoritative",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe the Bible is the only perfect rule for faith, doctrine, and conduct",
+            "path": "/faith",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "apostles_creed",
+          "nicene_creed"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our core beliefs, then, are summarized in the Apostles’ and Nicene creeds",
+            "path": "/faith",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "sacraments": {
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We observe baptism and Holy Communion as sacraments commanded by Jesus",
+            "path": "/faith",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "communionAccess": {
+        "value": "open_to_all",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "All who love Jesus have the privilege of participating in communion. We practice open communion here at New Abbey",
+            "path": "/faq",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "This table is open to all who follow Jesus",
+            "path": "/gathering",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Why weekly communion? Won’t that diminish its importance",
+            "path": "/faq",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Pastor Jed",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Now under the pastoral care and leadership of Pastor Jed",
+            "path": "/ourstory",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Executive Pastor",
+            "role": "executive_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name], Executive Pastor",
+            "path": "/team",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "congregational"
@@ -56,6 +256,110 @@
             "path": "https://covchurch.org/beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "stance": "all_offices_open",
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "This reliance on the Bible leads us to affirm both men and women as ordained ministers and at every level of leadership",
+            "path": "/faith",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "A community learning to live and love like Jesus together.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "A community learning to live and love like Jesus together",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A church plant rooted in Waukegan. All are welcome.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A church plant rooted in Waukegan.\nAll are welcome",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "What began as an idea is now a group of people journeying together with Jesus.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "What began as an idea is now a group of people journeying together with Jesus",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 2016,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "New Abbey had its first service on September 25, 2016",
+            "path": "/ourstory",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Evangelical Covenant Church"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "New Abbey is a member congregation in the Evangelical Covenant Church",
+            "path": "/faith",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "other",
+          "methods": [
+            "online",
+            "in_person"
+          ],
+          "path": "https://newabbeychurch.life/giving"
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "You can either give in person on Sunday or set up a one-time or recurring gift online by clicking the link below. You can also Zelle/QuickPay us",
+            "path": "/giving",
+            "read": "2026-08-01",
+            "basis": "stated"
           }
         ]
       }

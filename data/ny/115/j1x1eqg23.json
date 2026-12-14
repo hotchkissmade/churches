@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -107,50 +107,6 @@
           }
         ]
       },
-      "address": {
-        "value": [
-          {
-            "street": "886 Jerusalem Avenue",
-            "city": "Uniondale",
-            "state": "NY",
-            "zip": "11553",
-            "kind": "mailing"
-          }
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Mailing Address\n\nGrace Cathedral International\n\n886 Jerusalem Avenue\n\nUniondale, NY 11553",
-            "path": "/contact",
-            "read": "2026-05-17",
-            "basis": "stated"
-          }
-        ]
-      },
-      "locations": {
-        "value": [
-          {
-            "name": "Grace Cathedral International",
-            "address": {
-              "street": "886 Jerusalem Avenue",
-              "city": "Uniondale",
-              "state": "NY",
-              "zip": "11553",
-              "kind": "physical"
-            },
-            "kind": "main"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "886 Jerusalem Avenue Uniondale, NY, 11553 United States",
-            "path": "/new-events",
-            "read": "2026-05-17",
-            "basis": "stated"
-          }
-        ]
-      },
       "officeHours": {
         "value": [
           {
@@ -160,29 +116,30 @@
               "thursday",
               "friday"
             ],
-            "time": "11:00",
-            "frequency": "weekly"
+            "time": "10:00",
+            "frequency": "weekly",
+            "note": "The page specifies calling from 10a – 6p, Tuesday thru Friday."
           }
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "Tue, Wed, Thu, Fri | 11am – 5pm",
-            "path": "/home",
+            "quote": "Call [phone] from 10a – 6p, Tuesday thru Friday",
+            "path": "/contact",
             "read": "2026-05-17",
             "basis": "stated"
           }
         ]
       }
     },
-    "family": {
-      "children": {
+    "ministries": {
+      "adultEducation": {
         "value": [
           {
             "name": "Sunday School",
             "ages": {
-              "min": "child",
-              "max": "child"
+              "min": "adult",
+              "max": "adult"
             },
             "meets": [
               {
@@ -192,7 +149,8 @@
                 "time": "09:30",
                 "frequency": "weekly"
               }
-            ]
+            ],
+            "kind": "sunday_school"
           }
         ],
         "badge": "alpha",
@@ -204,13 +162,14 @@
             "basis": "stated"
           }
         ]
-      }
-    },
-    "ministries": {
+      },
       "women": {
         "value": [
           {
             "name": "Mother Board"
+          },
+          {
+            "name": "Mother's in Touch Prayer"
           }
         ],
         "badge": "beta",
@@ -218,6 +177,44 @@
           {
             "quote": "The Mother board is a strong, vital part of Grace Cathedral ministry",
             "path": "/auxilaries",
+            "read": "2026-05-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mother's in Touch Prayer",
+            "path": "/new-events",
+            "read": "2026-05-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Brotherhood Prayer"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Brotherhood Prayer",
+            "path": "/new-events",
+            "read": "2026-05-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "kind": "dance"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "computer assisted homework help, karate, music lessons, dance, electrical, golf, and conflict resolution",
+            "path": "/bishop",
             "read": "2026-05-17",
             "basis": "stated"
           }
@@ -263,7 +260,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Our church is pleased to participate in Angel Tree®, a Prison Fellowship® program that provides a pathway for incarcerated parents to restore and strengthen relationships",
+            "quote": "Our church is pleased to participate in Angel Tree®, a Prison Fellowship® program",
             "path": "/angel-tree",
             "read": "2026-05-17",
             "basis": "stated"
@@ -344,6 +341,25 @@
       }
     },
     "leadership": {
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "John Jay College Criminal Justice graduate",
+            "graduate of the F.B.I. National Academy",
+            "B.A. Degree in Religious Education and Theology"
+          ],
+          "summary": "A retired Detective Lieutenant and former Commissioner of the Nassau County Conditional Release Commission who has served as a Police Chaplain."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Bishop Harris, a John Jay College Criminal Justice graduate, as well as a graduate of the F.B.I. National Academy … The Bishop holds a B.A. Degree in Religious Education and Theology",
+            "path": "/bishop",
+            "read": "2026-05-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "staff": {
         "value": [
           {
@@ -370,6 +386,18 @@
           {
             "quote": "Welcome to Grace Cathedral International",
             "path": "/home",
+            "read": "2026-05-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bishop and Pastor of Grace Cathedral International",
+            "path": "/bishop",
+            "read": "2026-05-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Grace Cathedral International",
+            "path": "/pastor",
             "read": "2026-05-17",
             "basis": "stated"
           }
@@ -405,20 +433,6 @@
         "evidence": [
           {
             "quote": "founded in 1983 by Pastor and Bishop RW Harris",
-            "path": "/history",
-            "read": "2026-05-17",
-            "basis": "stated"
-          }
-        ]
-      },
-      "coreValues": {
-        "value": [
-          "acceptance over judgment"
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "we seek to embody the spirit of Christ by practicing acceptance over judgment",
             "path": "/history",
             "read": "2026-05-17",
             "basis": "stated"

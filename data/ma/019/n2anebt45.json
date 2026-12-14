@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -70,13 +70,13 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Domingo, 12 de Outubro / Sunday, October 12\n\n11:30am - Santa Missa da Festa / Holy Mass",
+            "quote": "11:30am - Santa Missa da Festa / Holy Mass",
             "path": "/",
             "read": "2026-05-13",
             "basis": "stated"
           },
           {
-            "quote": "and Sunday from 3-4pm",
+            "quote": "Church is open for Adoration on Friday from 5-6pm and Sunday from 3-4pm",
             "path": "/",
             "read": "2026-05-13",
             "basis": "stated"
@@ -88,7 +88,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Church is open for Adoration on Friday from 5-6pm",
+            "quote": "5pm Adoração ao Santíssimo e Terço  / Holy Hour & Rosary",
             "path": "/",
             "read": "2026-05-13",
             "basis": "stated"
@@ -106,7 +106,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Sabado, 11 de Outubro / Saturday, October 11\n\n6pm Santa Missa    /   Holy Mass",
+            "quote": "6pm Santa Missa    /   Holy Mass",
             "path": "/",
             "read": "2026-05-13",
             "basis": "stated"
@@ -198,16 +198,27 @@
       "adultEducation": {
         "value": [
           {
+            "name": "faith formation",
+            "kind": "class"
+          },
+          {
             "name": "RCIA",
             "kind": "discipleship_course"
           },
           {
             "name": "Religious Education",
+            "meets": [],
             "kind": "class"
           }
         ],
         "badge": "alpha",
         "evidence": [
+          {
+            "quote": "Faith formation is a vital element of the Catholic life … Such faith formation is not just for children, but for all of us",
+            "path": "/parish-life",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
           {
             "quote": "The Rite of Christian Initiation for Adults, or RCIA, is a communal process for formal initiation of new members into the Catholic Church",
             "path": "/becoming-catholic",
@@ -257,7 +268,15 @@
       "care": {
         "value": [
           {
-            "name": "Extraordinary Ministers of Communion"
+            "name": "Extraordinary Ministers of Communion",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
           },
           {
             "name": "Outreach to Homebound and Elderly"
@@ -288,33 +307,37 @@
           }
         ]
       },
-      "prayer": {
-        "value": {
-          "requestPath": "Contact Us",
-          "groups": []
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Send us a Message",
-            "path": "/",
-            "read": "2026-05-13",
-            "basis": "stated"
-          }
-        ]
-      },
       "musicArts": {
         "value": [
           {
             "name": "Music Ministry",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "11:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "choir"
+          },
+          {
+            "name": "choir",
             "kind": "choir"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Join together in song, under the talented direction of our choir director",
+            "quote": "Join together in song, under the talented direction of our choir director. Sing at 11:30am Sunday Mass",
             "path": "/ministries",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "liturgical ministries, such as choir member",
+            "path": "/parish-life",
             "read": "2026-05-13",
             "basis": "stated"
           }
@@ -324,47 +347,10 @@
         "value": [
           "outreach",
           "facilities",
-          "administration",
           "liturgical"
         ],
         "badge": "published",
         "evidence": [
-          {
-            "quote": "Altar Server",
-            "path": "/ministries",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "Extraordinary Ministers of Communion",
-            "path": "/ministries",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "Lector",
-            "path": "/ministries",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "Paten Holders",
-            "path": "/ministries",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "Usher",
-            "path": "/ministries",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "Music Ministry",
-            "path": "/ministries",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
           {
             "quote": "Outreach to Homebound and Elderly",
             "path": "/ministries",
@@ -372,32 +358,8 @@
             "basis": "stated"
           },
           {
-            "quote": "Flowers and Grounds",
+            "quote": "Volunteers who care for and beautify the grounds and church",
             "path": "/ministries",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "Offertory Counters",
-            "path": "/ministries",
-            "read": "2026-05-13",
-            "basis": "stated"
-          }
-        ]
-      },
-      "recurringEvents": {
-        "value": [
-          {
-            "kind": "festival",
-            "name": "Festa de Nossa Senhora de Fátima",
-            "when": "October"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Festa de Nossa Senhora de Fátima",
-            "path": "/",
             "read": "2026-05-13",
             "basis": "stated"
           }
@@ -405,6 +367,43 @@
       }
     },
     "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "food",
+            "name": "food pantries"
+          },
+          {
+            "kind": "other",
+            "name": "Outreach to Homebound and Elderly"
+          },
+          {
+            "kind": "service_projects",
+            "name": "St. Vincent de Paul Society"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "serving the poor, volunteering at food pantries",
+            "path": "/parish-life",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Also, each month volunteers participate as we celebrate Mass at local nursing homes",
+            "path": "/ministries",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "social justice ministries, such as … the St. Vincent de Paul Society",
+            "path": "/parish-life",
+            "read": "2026-05-13",
+            "basis": "stated"
+          }
+        ]
+      },
       "socialJustice": {
         "value": [
           "poverty_hunger"
@@ -414,24 +413,6 @@
           {
             "quote": "to care for the poor and helpless",
             "path": "/being-catholic-today",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "To feed the hungry",
-            "path": "/catholic-essentials",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "To clothe the naked",
-            "path": "/catholic-essentials",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "To shelter the homeless",
-            "path": "/catholic-essentials",
             "read": "2026-05-13",
             "basis": "stated"
           }
@@ -444,26 +425,14 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "We are a Roman Catholic Parish of the Archdiocese of Boston",
+            "quote": "We are a Roman Catholic Parish of the Archdiocese of Boston (Massachusetts",
             "path": "/",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "What Do Catholics Believe",
-            "path": "/what-do-catholics-believe4b2232fd",
             "read": "2026-05-13",
             "basis": "stated"
           },
           {
             "quote": "Our Catholic faith comprises what we believe and how we live that belief",
             "path": "/our-faith5ead0619",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "Catholics belong to a Christ-centered faith community",
-            "path": "/being-catholic-today",
             "read": "2026-05-13",
             "basis": "stated"
           },
@@ -500,20 +469,8 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "What Do Catholics Believe",
-            "path": "/what-do-catholics-believe4b2232fd",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
             "quote": "Our Catholic faith comprises what we believe and how we live that belief",
             "path": "/our-faith5ead0619",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "Here are some of the basic beliefs and values of a Catholic",
-            "path": "/being-catholic-today",
             "read": "2026-05-13",
             "basis": "stated"
           },
@@ -530,12 +487,6 @@
             "basis": "stated"
           },
           {
-            "quote": "The Church encourages Catholics to read and meditate on the Sacred Scriptures",
-            "path": "/scripture",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
             "quote": "Portuguese Catholic Mission",
             "path": "/about-our-parish",
             "read": "2026-05-13",
@@ -545,8 +496,8 @@
       },
       "statementOfFaith": {
         "value": {
-          "summary": "Deeply committed to Jesus Christ and the teachings of the Church He founded, striving to be a multi-cultural faith community with a deep devotion to Our Lady.",
-          "path": "ourladyoffatimapeabody.org"
+          "summary": "A multi-ethnic, diverse faith community deeply committed to Jesus Christ and the teachings of the Church He founded, with a deep devotion to Our Lady.",
+          "path": "We are a Roman Catholic Parish of the Archdiocese of Boston (Massachusetts). Deeply committed to Jesus Christ and the teachings of the Church He founded..."
         },
         "badge": "alpha",
         "evidence": [
@@ -690,20 +641,14 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Receive Holy Communion frequently",
-            "path": "/catholic-essentials",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
             "quote": "Through Baptism and Confirmation the Lord himself appoints all to this apostolate. Moreover, by the sacraments, and especially by the sacred Eucharist",
             "path": "/we-are-the-church",
             "read": "2026-05-13",
             "basis": "stated"
           },
           {
-            "quote": "Confess serious sins at least once a year",
-            "path": "/catholic-essentials",
+            "quote": "Based on the Rite of Confirmation, teachings help students to understand the Rite",
+            "path": "/religious-education",
             "read": "2026-05-13",
             "basis": "stated"
           },
@@ -773,31 +718,31 @@
     },
     "about": {
       "mission": {
-        "value": "Spreading faith and love.",
+        "value": "Deeply committed to Jesus Christ and the teachings of the Church He founded, we endeavor to be a multi-cultural faith community.",
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Spreading faith and love",
-            "path": "/",
+            "quote": "Deeply committed to Jesus Christ and the teachings of the Church He founded, we endeavor to be a multi-cultural faith community",
+            "path": "/about-our-parish",
             "read": "2026-05-13",
             "basis": "stated"
           }
         ]
       },
       "selfDescription": {
-        "value": "We are an multi-ethnic, socially, culturally, and educationally diverse faith community.",
+        "value": "a warm and caring parish in which the gifts and talents of all, young and old, are recognized and graciously used to nourish others.",
         "badge": "published",
         "evidence": [
           {
-            "quote": "We are an multi-ethnic, socially, culturally, and educationally diverse faith community",
-            "path": "/",
+            "quote": "we strive to be a warm and caring parish in which the gifts and talents of all, young and old, are recognized and graciously used to nourish others",
+            "path": "/about-our-parish",
             "read": "2026-05-13",
             "basis": "stated"
           }
         ]
       },
       "history": {
-        "value": "Founded in 1965 as a Portuguese Catholic Mission, the community sought to build a house of worship. The church was dedicated on October 11, 1975.",
+        "value": "Founded in 1965 as a Portuguese Catholic Mission, the parish was established to serve Portuguese immigrants. The church building was dedicated on October 11, 1975.",
         "badge": "beta",
         "evidence": [
           {
@@ -807,7 +752,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Finally, on the 11th day of October 1975, the dream came true with solemn dedication of the \"Our Lady of Fatima Church",
+            "quote": "Finally, on the 11th day of October 1975 … solemn dedication of the \"Our Lady of Fatima Church",
             "path": "/about-our-parish",
             "read": "2026-05-13",
             "basis": "stated"

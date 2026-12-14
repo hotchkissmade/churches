@@ -27,10 +27,17 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
+          {
+            "day": "sunday",
+            "time": "08:30",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
           {
             "day": "sunday",
             "time": "09:45",
@@ -41,16 +48,14 @@
           {
             "day": "monday",
             "time": "06:00",
-            "kind": "other",
-            "name": "Hour of Power",
+            "kind": "prayer",
             "language": "en",
             "seasonal": false
           },
           {
             "day": "wednesday",
             "time": "06:00",
-            "kind": "other",
-            "name": "Hour of Power",
+            "kind": "prayer",
             "language": "en",
             "seasonal": false
           },
@@ -58,21 +63,25 @@
             "day": "thursday",
             "time": "19:00",
             "kind": "other",
-            "name": "Baptist Training Union (BTU)",
             "language": "en",
             "seasonal": false
           },
           {
             "day": "friday",
             "time": "06:00",
-            "kind": "other",
-            "name": "Hour of Power",
+            "kind": "prayer",
             "language": "en",
             "seasonal": false
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Sunday School\nSundays at 8:30 am",
+            "path": "/",
+            "read": "2026-05-16",
+            "basis": "stated"
+          },
           {
             "quote": "Worship Services\nSunday at 9:45 am",
             "path": "/",
@@ -112,26 +121,6 @@
           {
             "quote": "Hour of Power\nMonday, Wednesday, & Friday @ 6:00 AM",
             "path": "/",
-            "read": "2026-05-16",
-            "basis": "stated"
-          }
-        ]
-      },
-      "address": {
-        "value": [
-          {
-            "street": "175 Second Aveune",
-            "city": "Bay Shore",
-            "state": "NY",
-            "zip": "11706",
-            "kind": "physical"
-          }
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "175 Second Aveune\n\nBay Shore, NY 11706",
-            "path": "/contact-us",
             "read": "2026-05-16",
             "basis": "stated"
           }
@@ -205,49 +194,20 @@
       }
     },
     "family": {
-      "children": {
-        "value": [
-          {
-            "name": "Sunday School",
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "frequency": "weekly"
-              }
-            ]
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "one being Sunday School",
-            "path": "/about-us",
-            "read": "2026-05-16",
-            "basis": "stated"
-          }
-        ]
-      },
       "marriageFamily": {
         "value": [
           {
-            "name": "Family Life Ministry"
-          },
-          {
-            "name": "Marriage Works"
+            "name": "Youth Ministry",
+            "ages": {
+              "min": "youth",
+              "max": "youth"
+            }
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "1. Family Life Ministry",
-            "path": "/our-ministries",
-            "read": "2026-05-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "The Couples Ministry of First Baptist Church known as Marriage Works meets together in engaging activities, outings and interactive instruction",
+            "quote": "First Baptist Church Youth Ministry encourages our Youth through God’s guidance and fellowships",
             "path": "/our-ministries/family-life-ministry",
             "read": "2026-05-16",
             "basis": "stated"
@@ -259,14 +219,13 @@
       "smallGroups": {
         "value": [
           {
-            "name": "Empower H.E.R.",
-            "kind": "womens"
+            "kind": "bible_study"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "revitalizing the Women’s Ministry at the church called ‘Empower H.E.R",
+            "quote": "weekly bible study",
             "path": "/about-us",
             "read": "2026-05-16",
             "basis": "stated"
@@ -276,20 +235,60 @@
       "adultEducation": {
         "value": [
           {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "08:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          },
+          {
+            "name": "Baptist Training Union (BTU)",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "class"
+          },
+          {
             "name": "Baptist Training Union",
             "kind": "bible_study"
           },
           {
             "name": "New Disciples Orientation",
             "kind": "discipleship_course"
-          },
-          {
-            "name": "Sunday School",
-            "kind": "sunday_school"
           }
         ],
         "badge": "alpha",
         "evidence": [
+          {
+            "quote": "Sunday School\nSundays at 8:30 am",
+            "path": "/",
+            "read": "2026-05-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School is the foundation of the learning ministry of the Church",
+            "path": "/our-ministries/christian-education",
+            "read": "2026-05-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Baptist Training Union (BTU)\nEvery Thursday @ 7:00 pm",
+            "path": "/",
+            "read": "2026-05-16",
+            "basis": "stated"
+          },
           {
             "quote": "Baptist Training Union is one of the primary educational components of First Baptist Church. We believe that Bible study is preventive medicine",
             "path": "/our-ministries/christian-education",
@@ -301,25 +300,17 @@
             "path": "/our-ministries/christian-education",
             "read": "2026-05-16",
             "basis": "stated"
-          },
-          {
-            "quote": "Sunday School is the foundation of the learning ministry of the Church",
-            "path": "/our-ministries/christian-education",
-            "read": "2026-05-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "Sunday School\nSundays at 8:30 am",
-            "path": "/",
-            "read": "2026-05-16",
-            "basis": "stated"
           }
         ]
       },
       "women": {
         "value": [
           {
-            "name": "Empower H.E.R"
+            "name": "Empower H.E.R",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            }
           }
         ],
         "badge": "beta",
@@ -335,7 +326,11 @@
       "men": {
         "value": [
           {
-            "name": "Men for Christ"
+            "name": "Men for Christ",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            }
           }
         ],
         "badge": "beta",
@@ -377,22 +372,10 @@
             "path": "/our-ministries/worship-care",
             "read": "2026-05-16",
             "basis": "stated"
-          }
-        ]
-      },
-      "prayer": {
-        "value": {
-          "groups": [
-            {
-              "name": "Prayer Meeting"
-            }
-          ]
-        },
-        "badge": "alpha",
-        "evidence": [
+          },
           {
-            "quote": "Prayer Meeting\nThursday @ 7:00 pm (if BTU is not meeting) or\nThursday @ 8:30 pm (after BTU ends",
-            "path": "/",
+            "quote": "The altar guild also extends condolences and sends cards to members during bereavement",
+            "path": "/our-ministries/worship-care",
             "read": "2026-05-16",
             "basis": "stated"
           }
@@ -477,20 +460,11 @@
       "mediaTech": {
         "value": [
           {
-            "name": "Technology Management Ministry"
-          },
-          {
             "name": "Website Media Publicity Ministry"
           }
         ],
         "badge": "alpha",
         "evidence": [
-          {
-            "quote": "The Technology Management Ministry manages and maintains all audio and video components of First Baptist Church",
-            "path": "/our-ministries/church-administration",
-            "read": "2026-05-16",
-            "basis": "stated"
-          },
           {
             "quote": "The Website Media Publicity Ministry ensures the management and maintenance of the First Baptist Church website",
             "path": "/our-ministries/church-administration",
@@ -584,23 +558,28 @@
             "basis": "stated"
           },
           {
-            "quote": "renamed First Baptist Church of Bay Shore",
+            "quote": "authorized to perform all the ordinances of the Baptist church",
             "path": "/church-history-20th-century",
+            "read": "2026-05-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "First Baptist Church of Bay Shore, New York",
+            "path": "/church-history-21th-century",
             "read": "2026-05-16",
             "basis": "stated"
           }
         ]
-      },
-      "statementOfFaith": {
-        "value": {
-          "summary": "The church teaches about the Bible, God, Jesus Christ as Savior, and the Holy Spirit.",
-          "path": "/about-us"
-        },
-        "badge": "alpha",
+      }
+    },
+    "sacraments": {
+      "communionFrequency": {
+        "value": "monthly",
+        "badge": "published",
         "evidence": [
           {
-            "quote": "we are taught about the Bible, the God of the Bible, his Son Jesus Christ our Savior, the Holy Spirit",
-            "path": "/about-us",
+            "quote": "Holy Communion and Baptism every First Sunday",
+            "path": "/",
             "read": "2026-05-16",
             "basis": "stated"
           }
@@ -631,7 +610,7 @@
             "Bachelor of Arts degree in Political Science from Cheyney University of Pennsylvania",
             "Master of Arts in Theology at Northeastern Theological Seminary"
           ],
-          "summary": "Daris Dixon-Clark graduated from Cheyney University of Pennsylvania and Northeastern Theological Seminary. He was ordained in 1988 and has served in various capacities including youth counselor, chaplain, and senior pastor at other churches."
+          "summary": "Daris Dixon-Clark graduated from Cheyney University of Pennsylvania and Northeastern Theological Seminary. He was ordained in 1988 and has served in various pastoral roles before being called to First Baptist Church of Bay Shore in 2012."
         },
         "badge": "beta",
         "evidence": [
@@ -681,12 +660,6 @@
             "path": "/",
             "read": "2026-05-16",
             "basis": "stated"
-          },
-          {
-            "quote": "The First Baptist Church of Bay Shore",
-            "path": "/about-us",
-            "read": "2026-05-16",
-            "basis": "stated"
           }
         ]
       },
@@ -703,11 +676,11 @@
         ]
       },
       "selfDescription": {
-        "value": "a beacon of light in the Bay Shore Community through its food pantry, political action committee, weekly bible study, prayer meeting and its spirited weekly worship services",
+        "value": "a beacon of light in the Bay Shore Community",
         "badge": "published",
         "evidence": [
           {
-            "quote": "continues to be a beacon of light in the Bay Shore Community through its food pantry, political action committee, weekly bible study, prayer meeting and its spirited weekly worship services",
+            "quote": "continues to be a beacon of light in the Bay Shore Community",
             "path": "/about-us",
             "read": "2026-05-16",
             "basis": "stated"
@@ -745,23 +718,13 @@
       },
       "coreValues": {
         "value": [
-          "winning souls for Jesus Christ",
-          "introducing Jesus Christ",
-          "empowering Ministries",
-          "equipping the membership",
-          "effective teaching and preaching of the Word"
+          "winning souls for Jesus Christ"
         ],
         "badge": "alpha",
         "evidence": [
           {
             "quote": "We are determined to help win souls for our Savior Jesus Christ",
             "path": "/about-us",
-            "read": "2026-05-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "To introduce/present to all people Jesus Christ through our empowering Ministries by equipping the membership through the effective teaching and preaching of the Word to the glory of God",
-            "path": "/church-history-21th-century",
             "read": "2026-05-16",
             "basis": "stated"
           }

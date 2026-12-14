@@ -31,11 +31,205 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday Morning Worship is 10:00 AM",
+            "path": "/",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "On Sunday mornings at 10 AM, we gather",
+            "path": "/planvisit",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "901 W Woodlawn Ave",
+            "city": "North Augusta",
+            "state": "SC",
+            "zip": "29841",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "901 W Woodlawn Ave, North Augusta, SC 29841",
+            "path": "/",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 75,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our worship gathering lasts around 1 hour and 15 minutes",
+            "path": "/planvisit",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "mixed",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Some will be wearing casual attire. Others will be wearing work clothes. Some like to dress in their Sunday best. Wear whatever you’re comfortable in",
+            "path": "/planvisit",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "parking": {
+        "value": "Drive into the entrance off W. Woodlawn Ave and park in the first parking lot where the signs are.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Drive into the entrance off W. Woodlawn Ave and park in the first parking lot where the signs are",
+            "path": "/planvisit",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "newborn",
+            "max": "2 year old"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We have a clean, safe nursery for newborns through 2 year olds",
+            "path": "/planvisit",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Children's teaching",
+            "ages": {
+              "min": "3 year old",
+              "max": "kindergarten"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Nursery",
+            "ages": {
+              "min": "newborn",
+              "max": "2 years old"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Younger children ages 3 years old through Kindergarten are dismissed during the sermon for a time of children’s teaching",
+            "path": "/nafkids",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Nursery Provided for Newborns through 2 Years Old",
+            "path": "/",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "safeguarding": {
+        "value": {
+          "program": "other",
+          "backgroundChecks": true,
+          "secureCheckIn": false
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "all staff is background checked & trained",
+            "path": "/nafkids",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "our denomination, the Presbyterian Church in America",
+            "path": "/about",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "being part of the Presbyterian Church in America",
+            "path": "/logo",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes the Bible is the authoritative Word of God. They adhere to the historic Christian creeds (Apostles, Nicene, and Athanasian) and the Westminster Standards. Their core narrative is the Good News of Jesus Christ's work in the world.",
+          "path": "/about"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Bible is the Authoritative Word of God, our only rule of faith and practice",
+            "path": "/about",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "subordinate to the Scriptures of the Old and New Testaments, the inerrant Word Of God",
@@ -45,12 +239,33 @@
           }
         ]
       },
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The triangle is an ancient symbol of the Trinity, showing that God is three persons in one",
+            "path": "/logo",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
+          "apostles_creed",
+          "nicene_creed",
+          "athanasian_creed",
           "westminster_standards"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We confess the historic expressions of Christianity, such as the Apostles, Nicene, & Athanasian Creeds … the Westminster Standards",
+            "path": "/about",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
           {
             "quote": "consists of its doctrinal standards set forth in the Westminster Confession of Faith, together with the Larger and Shorter Catechisms, and the Book of Church Order",
             "path": "https://pcanet.org/beliefs/",
@@ -66,7 +281,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "he is to baptize the child with water, by pouring or sprinkling it on the head of the child, without adding any other ceremony",
@@ -90,7 +305,7 @@
       },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "may either invite all those who profess the true religion, and are communicants in good standing in any evangelical church, to participate in the ordinance",
@@ -99,23 +314,49 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "celebrating weekly Communion",
+            "path": "/planvisit",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
-      "polity": {
+      "leadPastor": {
         "value": {
-          "polity": "presbyterian",
-          "bodies": [
-            "session"
-          ]
+          "name": "Jason Cornwell",
+          "role": "lead_pastor"
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "These courts are church Sessions, Presbyteries, and the General Assembly.",
-            "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "Jason Cornwell - Pastor",
+            "path": "/leadership",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] - Ministry Coordinator",
+            "path": "/leadership",
+            "read": "2026-08-09",
+            "basis": "stated"
           }
         ]
       },
@@ -123,13 +364,101 @@
         "value": {
           "stance": "male_clergy_and_elders"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "In accord with Scripture, these offices are open to men only.",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "North Augusta Fellowship",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "North Augusta Fellowship",
+            "path": "/",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Who is North Augusta Fellowship",
+            "path": "/about",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Seeking to participate with God’s work in North Augusta & the CSRA.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Seeking to participate with God’s work in North Augusta & the CSRA",
+            "path": "/",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "For the convinced and unconvinced, for the doubter, skeptic, sojourner, and long-time church-goer, we are here to show and tell the Good News of God’s restorative work in this world and in us through Jesus Christ",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "For the convinced and unconvinced, for the doubter, skeptic, sojourner, and long-time church-goer, we are here to show and tell the Good News",
+            "path": "/",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Formed in Good News",
+          "Engaged in Presence",
+          "Intentional in Care",
+          "Prayerful in Hope",
+          "Smaller Church",
+          "Participatory",
+          "Simple and Accessible"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "1. Formed in Good News (Ephesians 2:4-9",
+            "path": "/about",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "2. Engaged in Presence (Jeremiah 29:4-9, Genesis 1:26-28",
+            "path": "/about",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "3. Intentional in Care (Colossians 3:12-17",
+            "path": "/about",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "4. Prayerful in Hope (Matthew 28:18-20; Ephesians 4:11-16",
+            "path": "/about",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "1. We’re a Smaller Church … 2. We’re participatory … 3. We’re Simple and Accessible",
+            "path": "/planvisit",
+            "read": "2026-08-09",
+            "basis": "stated"
           }
         ]
       }

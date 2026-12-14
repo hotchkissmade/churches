@@ -31,11 +31,167 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "17:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday 8:00 a.m",
+            "path": "/worship",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday 10:30 a.m",
+            "path": "/worship",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday 5:00 p.m",
+            "path": "/worship",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional",
+          "informal"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Informal style",
+            "path": "/worship",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Traditional style",
+            "path": "/worship",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "chant"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Chanted liturgy",
+            "path": "/worship",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "parking": {
+        "value": "Parking lots on the east and west sides of the church (off Jackson and Union Streets), as well as on-street parking.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We have parking lots on the east and west sides of the church (off Jackson and Union Streets), as well as on-street parking",
+            "path": "/worship",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "complete restoration of our historic sanctuary",
+            "path": "/our-story",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We as Lutherans build our lives on Jesus Christ",
+            "path": "/what-we-believe",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Emmanuel follows and teaches the confessional standard of The Lutheran Church—Missouri Synod",
+            "path": "/our-story",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We as Lutherans build our lives on Jesus Christ",
+            "path": "/what-we-believe",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "Belief in Jesus Christ as the Son of God and Savior, salvation through grace alone by faith alone, and the authority of Scripture alone.",
+          "path": "What We Believe"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Grace Alone—God loved the world … Faith Alone—Jesus has provided for our forgiveness … Scripture Alone—The Bible is the only source",
+            "path": "/what-we-believe",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,13 +203,25 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "For it is by grace you have been saved, through faith",
+            "path": "/what-we-believe",
+            "read": "2026-06-15",
+            "basis": "stated"
           }
         ]
       },
@@ -64,7 +232,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -102,7 +270,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -114,17 +282,155 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Thomas Eggold",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Thomas Eggold\n\nSenior Pastor",
+            "path": "/leadership",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "associate_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nAssociate Pastor",
+            "path": "/leadership",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "organist_pianist"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "facilities"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nOrganist",
+            "path": "/leadership",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nDirector of Administration and Finance",
+            "path": "/leadership",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nOffice Manager",
+            "path": "/leadership",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nAdministrative Assistant",
+            "path": "/leadership",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nMaintenance Supervisor",
+            "path": "/leadership",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "selfDescription": {
+        "value": "A caring family of baptized Christians bound together in the forgiveness that God has provided all people through His Son.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A Caring Family Sharing God's Love and Forgiveness",
+            "path": "/our-story",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Founded on July 26, 1867, Emmanuel has maintained strong neighborhood involvement, including founding a school. In 1962, it combined schools with St. Michael, and recently underwent a sanctuary restoration and staff expansion.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Emmanuel Lutheran Church was founded on July 26, 1867. From its beginnings, Emmanuel has maintained a strong involvement with the surrounding neighborhood",
+            "path": "/our-story",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1867,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Emmanuel Lutheran Church was founded on July 26, 1867",
+            "path": "/our-story",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "The Lutheran Church—Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Emmanuel follows and teaches the confessional standard of The Lutheran Church—Missouri Synod",
+            "path": "/our-story",
+            "read": "2026-06-15",
+            "basis": "stated"
           }
         ]
       }

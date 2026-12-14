@@ -31,12 +31,151 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "scriptureView": {
-        "value": "inerrant",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "We meet for worship Sundays at 9:30am",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "the singing of songs, hymns, and spiritual songs",
+            "path": "/about",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "we will be live streaming our 9:30am Sunday service on Facebook Live",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "kind": "community_group"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "community groups",
+            "path": "/about",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Block Party"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We've been having a blast at our weekly block parties",
+            "path": "/author/lindsey",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Providence is a member of the Presbyterian Church in America",
+            "path": "/about",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "reformed"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "As a part of the Protestant Reformed tradition",
+            "path": "/about",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "Providence holds to the absolute authority of the inerrant Scriptures and the historic Reformed faith. They emphasize the centrality of the Gospel of Grace in Jesus Christ and the importance of the local church as a community transformed by Word, Sacraments, Prayer, and Fellowship.",
+          "path": "Our Beliefs"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The absolute authority of the Scriptures of the Old and New Testaments as the inerrant Word of God, the only infallible rule of faith and practice",
+            "path": "/about",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inerrant",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The absolute authority of the Scriptures of the Old and New Testaments as the inerrant Word of God",
+            "path": "/about",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
           {
             "quote": "subordinate to the Scriptures of the Old and New Testaments, the inerrant Word Of God",
             "path": "https://pcanet.org/beliefs/",
@@ -47,10 +186,18 @@
       },
       "creeds": {
         "value": [
+          "apostles_creed",
+          "nicene_creed",
           "westminster_standards"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "holds to the historic faith expressed in the Apostles Creed and Nicene Creed … we also hold to the doctrines set forth in the Westminster Confession of Faith and Catechisms",
+            "path": "/about",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
           {
             "quote": "consists of its doctrinal standards set forth in the Westminster Confession of Faith, together with the Larger and Shorter Catechisms, and the Book of Church Order",
             "path": "https://pcanet.org/beliefs/",
@@ -66,7 +213,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "he is to baptize the child with water, by pouring or sprinkling it on the head of the child, without adding any other ceremony",
@@ -90,7 +237,7 @@
       },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "may either invite all those who profess the true religion, and are communicants in good standing in any evangelical church, to participate in the ordinance",
@@ -99,18 +246,65 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "communionFrequency": {
+        "value": "monthly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We celebrate the Lord’s Supper on the first Sunday of each month",
+            "path": "/visiting",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
-      "polity": {
+      "leadPastor": {
         "value": {
-          "polity": "presbyterian",
-          "bodies": [
-            "session"
-          ]
+          "name": "Brian Waters",
+          "role": "lead_pastor"
         },
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Brian Waters\nPastor",
+            "path": "/about",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "Reformed Theological Seminary in Charlotte"
+          ],
+          "summary": "Brian grew up in Christiansburg and is a graduate of Christiansburg High School. He has been serving as a local pastor in the New River Valley."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Since attending Reformed Theological Seminary in Charlotte, Brian has been serving as a local pastor here in the New River Valley",
+            "path": "/about",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "polity": {
+        "value": {
+          "polity": "presbyterian"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Providence is a member of the Presbyterian Church in America",
+            "path": "/about",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
           {
             "quote": "These courts are church Sessions, Presbyteries, and the General Assembly.",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
@@ -123,13 +317,145 @@
         "value": {
           "stance": "male_clergy_and_elders"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "In accord with Scripture, these offices are open to men only.",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Providence Church aims to gather the least, the lost, and the lonely to love and follow Jesus Christ as we worship, grow, and serve together in Him.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Providence Church aims to gather the least, the lost, and the lonely to love and follow Jesus Christ as we worship, grow, and serve together in Him",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Providence PCA is a growing church in Christiansburg, Virginia.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Providence PCA is a growing church in Christiansburg, Virginia",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Providence began meeting for worship in August of 2012 in a school lunchroom and moved to its current location in the summer of 2019.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Providence began meeting for worship in August of 2012 in a school lunchroom … In the summer of 2019, Providence moved into our current location",
+            "path": "/about",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 2012,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Providence began meeting for worship in August of 2012",
+            "path": "/about",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Presbyterian Church in America"
+          },
+          {
+            "kind": "presbytery",
+            "name": "Blue Ridge Presbytery"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Providence is a member of the Presbyterian Church in America",
+            "path": "/about",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "part of the Blue Ridge Presbytery",
+            "path": "/about",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "A commitment to the historic Reformed faith",
+          "The centrality of the Gospel in the life of the church",
+          "The importance of the local church",
+          "make much of Jesus Christ and His Gospel",
+          "reflect the grace we have received from God to our neighbors"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "A commitment to the historic Reformed faith as expressed in the Westminster Confession of Faith and the Larger and Shorter Catechisms",
+            "path": "/about",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "The centrality of the Gospel in the life of the church",
+            "path": "/about",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "The importance of the local church. The church is the house and family of God",
+            "path": "/about",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are a group of people who want to make much of Jesus Christ and His Gospel. Our hope is to be a church that reflects the grace we have received from God to our neighbors",
+            "path": "/visiting",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube",
+            "facebook"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "we will be live streaming our 9:30am Sunday service on Facebook Live. We will also continue posting a video each week to our YouTube channel",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
           }
         ]
       }

@@ -24,13 +24,160 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Worship Gatherings: Sundays, 10am",
+            "path": "/",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Every Sunday we gather at 10am at the West Central Community Center",
+            "path": "/gather",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "1603 N Belt St.",
+            "city": "Spokane",
+            "state": "WA",
+            "zip": "99205",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "1603 N Belt St. Spokane, WA 99205",
+            "path": "/",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "1603 N Belt St. Spokane, WA 99205",
+            "path": "/gather",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "West Central Community Center",
+            "address": {
+              "street": "1603 N Belt St.",
+              "city": "Spokane",
+              "state": "WA",
+              "zip": "99205",
+              "kind": "physical"
+            },
+            "kind": "rented_venue"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "at the West Central Community Center\n\n1603 N Belt St. Spokane, WA 99205",
+            "path": "/",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Every Sunday we gather at 10am at the West Central Community Center (1603 N Belt St",
+            "path": "/gather",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "gym"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Warm welcome into the spacious, wood-panelled gym that we worship in",
+            "path": "/gather",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "1",
+            "max": "12"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Safe and engaging childcare ages 1-12 (nursery “cry room” available, though baby sounds in service are welcome at The Garden",
+            "path": "/gather",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "kids church",
+            "ages": {
+              "min": "1",
+              "max": "10"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:30",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "after kids join us for worship and kids message they take part in kids church from 10:30-11:30",
+            "path": "/gkids",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "evangelical"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We are evangelical but not exclusive, biblical but not doctrinaire, traditional but not rigid, congregational but not independent.",
@@ -39,9 +186,113 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church is centered on God's love and the way of Jesus, seeking to act justly, love mercy, and walk humbly with God.",
+          "path": "/"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We're all about experiencing and sharing the love of Jesus as we seek to act justly, love mercy, and walk humbly with God",
+            "path": "/",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "apostles_creed"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Apostle’s Creed",
+            "path": "/about",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "sacraments": {
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A ~25 min. interactive sermon from Scripture and sacrament of communion each week",
+            "path": "/gather",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Phil Moore",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Phil, his wife Nina and their two sons love living in the West Central neighborhood",
+            "path": "/about",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "Theology",
+            "Speech Communication",
+            "Master's in Theology"
+          ],
+          "summary": "Phil studied Theology and Speech Communication at Whitworth and also graduated from their Master’s in Theology program."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Phil studied Theology and Speech Communication at Whitworth and also graduated from their Master’s in Theology program",
+            "path": "/about",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "DIRECTOR OF GARDEN KIDS & YOUTH",
+            "role": "youth"
+          },
+          {
+            "title": "DIRECTOR OF WORSHIP & ARTS",
+            "role": "worship_music"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n   \n   DIRECTOR OF GARDEN KIDS & YOUTH",
+            "path": "/about",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   DIRECTOR OF WORSHIP & ARTS",
+            "path": "/about",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "congregational"
@@ -53,6 +304,94 @@
             "path": "https://covchurch.org/beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "We're all about experiencing and sharing the love of Jesus as we seek to act justly, love mercy, and walk humbly with God.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We're all about experiencing and sharing the love of Jesus as we seek to act justly, love mercy, and walk humbly with God",
+            "path": "/",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We’re a neighborhood church plant that’s centered on God’s love and our neighbors’ good.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We’re a neighborhood church plant that’s centered on God’s love and our neighbors’ good",
+            "path": "/",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 2021,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "In the summer of 2021 we planted The Garden from our parent church, Immanuel",
+            "path": "/about",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "The Covenant Church"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Garden is part of the Covenant Church",
+            "path": "/about",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Belonging",
+          "Abundant life in Christ",
+          "God’s dream"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Vision\n\n\nBelonging\n\nAll people are made in the image of God … Abundant life in Christ … God’s dream",
+            "path": "/about",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "app": {
+        "value": {
+          "provider": "other",
+          "name": "The Garden Spokane"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "To dive deeper into The Garden, download our app on the Google Play store or Apple app store as: The Garden Spokane",
+            "path": "/gather",
+            "read": "2026-08-19",
+            "basis": "stated"
           }
         ]
       }

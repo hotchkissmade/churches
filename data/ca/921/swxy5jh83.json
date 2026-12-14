@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -84,7 +84,8 @@
               "friday"
             ],
             "time": "09:00",
-            "frequency": "weekly"
+            "frequency": "weekly",
+            "note": "Office hours are Tuesday-Friday, 9am-3pm."
           }
         ],
         "badge": "published",
@@ -151,6 +152,9 @@
             "kind": "affinity"
           },
           {
+            "kind": "life_group"
+          },
+          {
             "kind": "mens"
           },
           {
@@ -185,14 +189,44 @@
           }
         ]
       },
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Bible Institute",
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Bible Institute\nJoin our study through the book of Hebrews and studying the Doctrine of the Word of God",
+            "path": "/cbc-programs",
+            "read": "2026-03-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "youngAdults": {
         "value": [
+          {
+            "name": "YOUNG ADULT",
+            "ages": {
+              "min": "college",
+              "max": "workplace"
+            }
+          },
           {
             "name": "Young Adults Ministry"
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "YOUNG ADULT\nPutting Christ first as you enter the workplace",
+            "path": "/cbc-programs",
+            "read": "2026-03-18",
+            "basis": "stated"
+          },
           {
             "quote": "overseeing the Young Adult, Youth, and Children’s Ministries",
             "path": "/leadership",
@@ -206,18 +240,22 @@
           {
             "name": "CARE Ministry",
             "kind": "griefshare"
+          },
+          {
+            "name": "CARE Ministry widow's fellowship",
+            "kind": "other"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "CARE Ministry\ngrief share",
+            "quote": "CARE Ministry\ngrief share, widow's fellowship, mentoring, counseling",
             "path": "/cbc-programs",
             "read": "2026-03-18",
             "basis": "stated"
           },
           {
-            "quote": "CARE Ministry … widow's fellowship, mentoring, counseling",
+            "quote": "CARE Ministry\ngrief share, widow's fellowship, mentoring, counseling",
             "path": "/cbc-programs",
             "read": "2026-03-18",
             "basis": "stated"
@@ -242,13 +280,36 @@
       },
       "prayer": {
         "value": {
-          "requestPath": "emailing us your prayer request"
+          "requestPath": "office",
+          "groups": [
+            {
+              "name": "Prayers & Squares quilt ministry",
+              "meets": []
+            }
+          ]
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "if you can't make it, you can get in contact with us by emailing us your prayer request",
+            "quote": "If you know of someone suffering and in need of prayers contact the church office",
             "path": "/prayer",
+            "read": "2026-03-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "name": "Worship",
+            "kind": "band"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Worship\nVocalists/Instrumentalists Welcome",
+            "path": "/cbc-programs",
             "read": "2026-03-18",
             "basis": "stated"
           }
@@ -278,11 +339,7 @@
             "name": "Audio Engineer"
           },
           {
-            "name": "Media",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            }
+            "name": "Media"
           },
           {
             "name": "Media Technician"
@@ -291,7 +348,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "[name]\n\n\nAudio Engineer",
+            "quote": "Duane Moore\n\n\nAudio Engineer",
             "path": "/leadership",
             "read": "2026-03-18",
             "basis": "stated"
@@ -303,8 +360,61 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\n\nMedia Technician",
+            "quote": "Bob Carle\n\n\nMedia Technician",
             "path": "/leadership",
+            "read": "2026-03-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church proclaims the gospel of Jesus Christ, teaching that He redeems every person's story and presents everyone mature in Christ.",
+          "path": "https://sandiegocbc.org/"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The beauty of the gospel is that no matter what your life's story is, Jesus has come to redeem it and give it another ending",
+            "path": "/",
+            "read": "2026-03-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inspired_authoritative",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We proclaim God's Word as authority",
+            "path": "/mission-and-vision",
+            "read": "2026-03-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "There is one eternally existing God who has three distinct persons: God the Father, God the Son, and God the Holy Spirit",
+            "path": "/what-we-believe",
+            "read": "2026-03-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "God raised him from the dead and now, by grace, offers as a free gift eternal life to all who follow Christ, by faith",
+            "path": "/what-we-believe",
             "read": "2026-03-18",
             "basis": "stated"
           }
@@ -335,21 +445,6 @@
         "evidence": [
           {
             "quote": "Scott Lowther\n\n\nSenior Pastor",
-            "path": "/leadership",
-            "read": "2026-03-18",
-            "basis": "stated"
-          }
-        ]
-      },
-      "leadPastorBio": {
-        "value": {
-          "since": 2005,
-          "summary": "Pastor Scott has been studying and teaching the Bible for more than 30 years. He has an extensive background in church leadership."
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Pastor Scott joined CBC in 2005. He has been studying and teaching the Bible for more than 30 years",
             "path": "/leadership",
             "read": "2026-03-18",
             "basis": "stated"
@@ -408,25 +503,13 @@
             "role": "children"
           },
           {
+            "role": "care_visitation"
+          },
+          {
             "role": "administration"
           },
           {
             "role": "facilities"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
           },
           {
             "role": "other"
@@ -447,6 +530,12 @@
             "basis": "stated"
           },
           {
+            "quote": "[name]\n\n\nCARE MINISTRY",
+            "path": "/leadership",
+            "read": "2026-03-18",
+            "basis": "stated"
+          },
+          {
             "quote": "[name]\n\n\nOffice Manager",
             "path": "/leadership",
             "read": "2026-03-18",
@@ -459,37 +548,7 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\n\nCARE MINISTRY",
-            "path": "/leadership",
-            "read": "2026-03-18",
-            "basis": "stated"
-          },
-          {
             "quote": "[name]\n\n\nEVENT COORDINATOR",
-            "path": "/leadership",
-            "read": "2026-03-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\n\nMen's Roundtable",
-            "path": "/leadership",
-            "read": "2026-03-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\n\nMen's Roundtable",
-            "path": "/leadership",
-            "read": "2026-03-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\n\nMedia Technician",
-            "path": "/leadership",
-            "read": "2026-03-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\n\nAudio Engineer",
             "path": "/leadership",
             "read": "2026-03-18",
             "basis": "stated"
@@ -525,11 +584,11 @@
         ]
       },
       "mission": {
-        "value": "Redeem your story",
+        "value": "Him we proclaim, warning everyone and teaching everyone with all wisdom, that we may present everyone mature in Christ.",
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Redeem your story",
+            "quote": "Him we proclaim, warning everyone and teaching everyone with all wisdom, that we may present everyone mature in Christ",
             "path": "/",
             "read": "2026-03-18",
             "basis": "stated"
@@ -541,7 +600,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "We are casual but if you want to dress up that is fine too",
+            "quote": "Wear what you want. We are casual but if you want to dress up that is fine too",
             "path": "/",
             "read": "2026-03-18",
             "basis": "stated"
@@ -553,21 +612,13 @@
           "Evangelism",
           "Passion",
           "Instruction",
-          "Change",
-          "meet Jesus",
-          "engage in life-giving community"
+          "Change"
         ],
         "badge": "alpha",
         "evidence": [
           {
             "quote": "This vision is supported by four distinct areas of focus:\nEvangelism … Passion … Instruction … Change",
             "path": "/mission-and-vision",
-            "read": "2026-03-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "Community Bible Church - Ca is a place where people can meet Jesus,  engage in life-giving community",
-            "path": "/i-m-new",
             "read": "2026-03-18",
             "basis": "stated"
           }
@@ -585,7 +636,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Online Banking … Online Giving … Click here to Donate online",
+            "quote": "Online Banking … If you would like to sign up for Online Giving, simply click here and set up an account",
             "path": "/give",
             "read": "2026-03-18",
             "basis": "stated"

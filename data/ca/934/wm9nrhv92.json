@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -61,12 +61,6 @@
           },
           {
             "quote": "Sunday Worship \n\n\n\n10:30 AM",
-            "path": "/worship-times",
-            "read": "2026-10-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "Our online 10:30 AM worship service is available here",
             "path": "/worship-times",
             "read": "2026-10-29",
             "basis": "stated"
@@ -155,6 +149,7 @@
       },
       "musicStyle": {
         "value": [
+          "contemporary_band",
           "handbells"
         ],
         "badge": "beta",
@@ -170,16 +165,15 @@
       "livestream": {
         "value": {
           "platforms": [
-            "facebook"
+            "church_online"
           ],
-          "url": "https://www.facebook.com/pages/San-Luis-Obispo-United-Methodist-Church/226614927379969",
           "live": true
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Our online 10:30 AM worship service is available here",
-            "path": "/worship-times",
+            "quote": "Please join us in person or online at https://sloumc.online.church for Sunday Worship Service at 10:30am",
+            "path": "/worship",
             "read": "2026-10-29",
             "basis": "stated"
           }
@@ -218,7 +212,7 @@
             "name": "Family Fellowship Group",
             "ages": {
               "min": "young children",
-              "max": "parents"
+              "max": "young children"
             }
           }
         ],
@@ -237,7 +231,6 @@
       "smallGroups": {
         "value": [
           {
-            "name": "Christian Discussion Group",
             "kind": "bible_study"
           }
         ],
@@ -251,20 +244,20 @@
           }
         ]
       },
-      "women": {
+      "youngAdults": {
         "value": [
           {
-            "name": "COSROW",
+            "name": "The Table",
             "ages": {
-              "min": "adult",
-              "max": "adult"
+              "min": "18",
+              "max": "25"
             }
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "COSROW\nA sisterhood and social action group",
+            "quote": "The Table is our college-age fellowship group",
             "path": "/service",
             "read": "2026-10-29",
             "basis": "stated"
@@ -277,7 +270,7 @@
             "name": "The Table",
             "ages": {
               "min": "college age",
-              "max": "young adults"
+              "max": "young adult"
             }
           }
         ],
@@ -352,44 +345,26 @@
       "outreach": {
         "value": [
           {
-            "kind": "prison",
-            "name": "Get On The Bus"
-          },
-          {
-            "kind": "other",
-            "name": "Global Ministries"
-          },
-          {
-            "kind": "other",
-            "name": "Outreach"
-          },
-          {
             "kind": "food",
-            "name": "People's Kitchen"
+            "name": "People's Kitchen",
+            "partner": "Prado Day Center"
+          },
+          {
+            "kind": "prison",
+            "name": "SLOUMC Get On The Bus",
+            "partner": "The Center for Restorative Justice Works"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "SLOUMC Get On The Bus\nSupports The Center for Restorative Justice Works' annual Get On The Bus program that brings children and their guardians/caregivers to visit their mothers and fathers in prison",
+            "quote": "People's Kitchen\nSign up to be on our rotating, monthly call list to bring a dish or serve a hot lunch on the 4th Friday or each month at the Prado Day Center",
             "path": "/service",
             "read": "2026-10-29",
             "basis": "stated"
           },
           {
-            "quote": "Global Ministries",
-            "path": "/",
-            "read": "2026-10-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "Outreach",
-            "path": "/",
-            "read": "2026-10-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "People's Kitchen\nSign up to be on our rotating, monthly call list to bring a dish or serve a hot lunch",
+            "quote": "Supports The Center for Restorative Justice Works' annual Get On The Bus program that brings children and their guardians/caregivers to visit their mothers and fathers in prison",
             "path": "/service",
             "read": "2026-10-29",
             "basis": "stated"
@@ -437,23 +412,6 @@
           },
           {
             "quote": "United Methodist ADVANCE special projects",
-            "path": "/service",
-            "read": "2026-10-29",
-            "basis": "stated"
-          }
-        ]
-      },
-      "foodAssistance": {
-        "value": [
-          {
-            "name": "People's Kitchen",
-            "kind": "community_meal"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "bring a dish or serve a hot lunch on the 4th Friday or each month at the Prado Day Center",
             "path": "/service",
             "read": "2026-10-29",
             "basis": "stated"
@@ -519,6 +477,12 @@
           {
             "quote": "With great joy we welcome individuals and families of all ages, races, abilities,\n\nsexual orientations and gender identities to worship together",
             "path": "/welcome",
+            "read": "2026-10-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "we welcome individuals and families of all ages, races, abilities, sexual orientations, and gender identities to worship together",
+            "path": "/new",
             "read": "2026-10-29",
             "basis": "stated"
           }
@@ -700,7 +664,7 @@
         ]
       },
       "history": {
-        "value": "The church is approaching its 160th anniversary in 2028.",
+        "value": "The church is celebrating its 160th anniversary in 2028.",
         "badge": "beta",
         "evidence": [
           {

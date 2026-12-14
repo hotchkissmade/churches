@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "address": {
         "value": [
@@ -66,6 +66,17 @@
           {
             "name": "Ben David Messianic Jewish Congregation",
             "address": {
+              "street": "1090 N Batavia St, (Please Note: entrance to the building is on Struck Ave)",
+              "city": "Orange",
+              "state": "CA",
+              "zip": "92867",
+              "kind": "physical"
+            },
+            "kind": "main"
+          },
+          {
+            "name": "Ben David Messianic Jewish Congregation",
+            "address": {
               "street": "1090 N Batavia St",
               "city": "Orange",
               "state": "CA",
@@ -78,7 +89,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "We worship Shabbat morning at 10:30am\n\n1090 N Batavia St … Orange CA 92867",
+            "quote": "We worship Shabbat morning at 10:30am\n\n1090 N Batavia St, (Please Note: entrance to the building is on Struck Ave)\nOrange CA 92867",
             "path": "/",
             "read": "2026-03-16",
             "basis": "stated"
@@ -113,49 +124,9 @@
             "basis": "stated"
           }
         ]
-      },
-      "parking": {
-        "value": "entrance to the building is on Struck Ave",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "entrance to the building is on Struck Ave",
-            "path": "/index.php/contact",
-            "read": "2026-03-16",
-            "basis": "stated"
-          }
-        ]
       }
     },
     "family": {
-      "children": {
-        "value": [
-          {
-            "name": "Shabbat School",
-            "ages": {
-              "min": "preschool",
-              "max": "high school"
-            },
-            "meets": [
-              {
-                "days": [
-                  "saturday"
-                ],
-                "frequency": "weekly"
-              }
-            ]
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "We offer Shabbat School classes for children from Preschool through High School",
-            "path": "/",
-            "read": "2026-03-16",
-            "basis": "stated"
-          }
-        ]
-      },
       "school": {
         "value": {
           "name": "Shabbat School",
@@ -178,23 +149,6 @@
       }
     },
     "ministries": {
-      "smallGroups": {
-        "value": [
-          {
-            "name": "Sisterhood",
-            "kind": "womens"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "An active Sisterhood Ministry",
-            "path": "/",
-            "read": "2026-03-16",
-            "basis": "stated"
-          }
-        ]
-      },
       "adultEducation": {
         "value": [
           {
@@ -203,11 +157,12 @@
           },
           {
             "name": "Hebrew Classes",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [],
             "kind": "class"
-          },
-          {
-            "name": "Shabbat School",
-            "kind": "sunday_school"
           }
         ],
         "badge": "alpha",
@@ -223,21 +178,19 @@
             "path": "/",
             "read": "2026-03-16",
             "basis": "stated"
-          },
-          {
-            "quote": "Shabbat School",
-            "path": "/index.php/discipleship-program",
-            "read": "2026-03-16",
-            "basis": "stated"
           }
         ]
       },
       "prayer": {
         "value": {
-          "requestPath": "Email prayer requests at: [email protected]",
+          "requestPath": "Email prayer requests at: [email]",
           "groups": [
             {
               "name": "Prayer Ministry",
+              "ages": {
+                "min": "adult",
+                "max": "adult"
+              },
               "meets": [
                 {
                   "days": [
@@ -264,12 +217,22 @@
           {
             "kind": "holiday",
             "name": "Holocaust Memorial Services"
+          },
+          {
+            "kind": "holiday",
+            "name": "Yom HaShoah Services"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
             "quote": "Every year, we hold Holocaust Memorial Services",
+            "path": "/index.php/pages/testimonies-from-holocaust-survivors",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Several Holocaust Survivors have visited and presented their experiences at our Yom HaShoah Services",
             "path": "/index.php/pages/testimonies-from-holocaust-survivors",
             "read": "2026-03-16",
             "basis": "stated"
@@ -303,6 +266,27 @@
       }
     },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The congregation seeks to restore the Jewishness of the Gospel, following the teachings of Yeshua and studying the entire Word of God as a guide to life. They believe Yeshua of Nazareth is the Messiah promised in the Hebrew Scriptures.",
+          "path": "/index.php/about"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "To restore the Jewishness of the Gospel",
+            "path": "/index.php/about",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "we study and teach the entire Word of God as our guide to life",
+            "path": "/index.php/about",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
         "badge": "published",
@@ -326,24 +310,12 @@
             "basis": "stated"
           }
         ]
-      },
-      "salvation": {
-        "value": "grace_through_faith",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "This salvation is not the result of any human effort or merit but it is the undeserved grace of God",
-            "path": "/index.php/our-beliefs",
-            "read": "2026-03-16",
-            "basis": "stated"
-          }
-        ]
       }
     },
     "leadership": {
       "leadPastorBio": {
         "value": {
-          "summary": "Founder of Ben David - Messianic Rabbi Emeritus"
+          "summary": "Messianic Rabbi Emeritus and Founder"
         },
         "badge": "beta",
         "evidence": [
@@ -437,7 +409,16 @@
       "staff": {
         "value": [
           {
+            "title": "Worship Leader",
             "role": "worship_music"
+          },
+          {
+            "title": "Prison Ministry Coordinator",
+            "role": "outreach_missions"
+          },
+          {
+            "title": "Ministry Coordinator",
+            "role": "outreach_missions"
           }
         ],
         "badge": "published",
@@ -445,6 +426,24 @@
           {
             "quote": "Worship Leader\n\n---- [name]",
             "path": "/index.php/about",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nWorship Leader",
+            "path": "/index.php/sermons/sermon-series",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nPrison Ministry Coordinator",
+            "path": "/index.php/sermons/sermon-series",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Ministry Coordinator",
+            "path": "/index.php/prison-ministry",
             "read": "2026-03-16",
             "basis": "stated"
           }
@@ -524,27 +523,21 @@
     "online": {
       "onlineGiving": {
         "value": {
-          "platform": "paypal",
+          "platform": "zelle",
           "methods": [
-            "online"
+            "bank_transfer"
           ]
         },
         "badge": "published",
         "evidence": [
           {
-            "quote": "PayPal Giving Fund",
+            "quote": "use ZELLE bank to bank transfer",
             "path": "/",
             "read": "2026-03-16",
             "basis": "stated"
           },
           {
-            "quote": "Click the above PayPal Giving Fund logo to Donate through this unique PayPal account",
-            "path": "/index.php/donate",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "use the ZEFFY donate button above using either a credit card of bank to bank transfer",
+            "quote": "use ZELLE bank to bank transfer",
             "path": "/index.php/donate",
             "read": "2026-03-16",
             "basis": "stated"

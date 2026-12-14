@@ -27,11 +27,205 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:15",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "12:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "10:15 AM Morning Service",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "12:30 PM Afternoon Service",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday\n\n7:00 PM Bible Study",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "280 South Revere",
+            "city": "Aurora",
+            "state": "CO",
+            "zip": "80012",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "280 South Revere\nAurora , CO 80012",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "280 South Revere\nAurora , CO 80012",
+            "path": "/about-us",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Apostolic Christian Church",
+            "address": {
+              "street": "280 South Revere",
+              "city": "Aurora",
+              "state": "CO",
+              "zip": "80012",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Apostolic Christian Church\n\nDenver\n\n280 South Revere\nAurora , CO 80012",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Apostolic Christian Church\n\nDenver\n\n280 South Revere\nAurora , CO 80012",
+            "path": "/about-us",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          },
+          {
+            "name": "Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "10:30 AM Sunday School",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday\n\n7:00 PM Bible Study",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "missions": {
+        "value": [
+          {
+            "kind": "short_term_trip",
+            "name": "HarvestCall team",
+            "place": "Magdalena, México"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "sending an annual team in November to Casa Vida y Esperanza in Magdalena, México",
+            "path": "/ministries",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "A Bible-based body of believers focused on following God's teachings, teaching the gospel, nurturing believers, and preserving sound doctrine through the Holy Bible.",
+          "path": "https://denveracchurch.org"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a Bible-based body of believers with a desire to follow God's teachings and to glorify him in our lives",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "infallible",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The doctrine of the church is rooted and grounded in the Bible, which is recognized as God-inspired and infallible.",
@@ -43,7 +237,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "There is one eternal God, the Creator of all things, who exists in three persons: the Father, the Son, and the Holy Spirit.",
@@ -71,7 +265,7 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We perform baptism by immersion as demonstrated by New Testament examples.",
@@ -90,6 +284,114 @@
             "path": "https://www.apostolicchristian.org/statement-of-faith",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Aurora Colorado Apostolic Christian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to the official website of the Aurora Colorado Apostolic Christian Church",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Our mission is to teach the gospel, nurture the believer, preserve sound doctrine, and to serve others in humility and love.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our mission is to teach the gospel, nurture the believer, preserve sound doctrine, and to serve others in humility and love",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A Bible-based body of believers with a desire to follow God's teachings and to glorify him in our lives.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a Bible-based body of believers with a desire to follow God's teachings and to glorify him in our lives",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The Denver Apostolic Christian Church was started in 1981 with services held in a Grange Hall in northeast Aurora. The church moved into the current building on Alameda Ave in 1983.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Denver Apostolic Christian Church was started in 1981 with services held in a Grange Hall in northeast Aurora. The gathering grew quickly and the church moved into the current building on Alameda Ave in 1983",
+            "path": "/about-us",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "sizeBand": {
+        "value": "50_99",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "there are now 90+ people attending on any given Sunday",
+            "path": "/about-us",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Apostolic Christian Church of America"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are a part of the Apostolic Christian Church of America",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are a part of the Apostolic Christian Church of America",
+            "path": "/about-us",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "living out the gospel",
+          "helping each other become more like Jesus",
+          "truth",
+          "salvation"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "committed to living out the gospel and helping each other become more like Jesus",
+            "path": "/about-us",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "the focus is not on money and programs, but rather on truth and salvation",
+            "path": "/about-us",
+            "read": "2026-07-14",
+            "basis": "stated"
           }
         ]
       }

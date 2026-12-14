@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -40,6 +40,13 @@
             "time": "08:15",
             "kind": "main_worship",
             "name": "traditional service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "youth",
             "language": "en",
             "seasonal": false
           },
@@ -84,6 +91,12 @@
           {
             "quote": "Our 8:15 am Sunday service is traditional",
             "path": "/sermons-bible-studies",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Middle and high school are encouraged to attend Sunday School every Sunday from 9:30-10:30 am",
+            "path": "/services",
             "read": "2026-08-04",
             "basis": "stated"
           },
@@ -198,25 +211,47 @@
             "path": "/",
             "read": "2026-08-04",
             "basis": "stated"
-          },
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
           {
-            "quote": "Facebook live\n\n\n\nYoutube",
-            "path": "/sermons-bible-studies",
+            "name": "Children's Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Children's Sunday School meets upstairs in the Family Life Center",
+            "path": "/",
             "read": "2026-08-04",
             "basis": "stated"
           }
         ]
       },
-      "buildings": {
-        "value": [
-          "fellowship_hall",
-          "family_life_center"
-        ],
-        "badge": "published",
+      "school": {
+        "value": {
+          "name": "Christ Memorial Lutheran Church and Preschool",
+          "grades": [
+            "preschool"
+          ]
+        },
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "Adult Sunday School is in the Fellowship Hall or A-112, Children's Sunday School meets upstairs in the Family Life Center",
-            "path": "/",
+            "quote": "Christ Memorial\nLutheran Church and Preschool",
+            "path": "/about-us",
             "read": "2026-08-04",
             "basis": "stated"
           }
@@ -227,6 +262,15 @@
       "smallGroups": {
         "value": [
           {
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:40",
+                "frequency": "weekly"
+              }
+            ],
             "kind": "bible_study"
           }
         ],
@@ -239,13 +283,7 @@
             "basis": "stated"
           },
           {
-            "quote": "TUESDAY EVENING LIFELIGHT STUDY",
-            "path": "/events",
-            "read": "2026-08-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "WEDNESDAY EVENING COED DISCIPLESHIP",
+            "quote": "TUESDAY EVENING LIFELIGHT STUDY\n\nWe have begun a new 9-week study (7:00-9:00 pm on Skype",
             "path": "/events",
             "read": "2026-08-04",
             "basis": "stated"
@@ -266,44 +304,28 @@
             ]
           },
           {
-            "name": "Wednesday Evening Women's Discipleship",
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "frequency": "weekly"
-              }
-            ]
+            "name": "Wednesday Evening Women's Discipleship"
           },
           {
-            "name": "Wednesday Morning Women's Bible Class",
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "frequency": "weekly"
-              }
-            ]
+            "name": "Wednesday Morning Women's Bible Class"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "TUESDAY MORNING WOMEN'S BIBLE CLASS is every 2nd and 4th Tuesday of each month at 9:30 am in A-112. If you plan to participate, please contact [name]",
+            "quote": "TUESDAY MORNING WOMEN'S BIBLE CLASS is every 2nd and 4th Tuesday of each month at 9:30 am",
             "path": "/events",
             "read": "2026-08-04",
             "basis": "stated"
           },
           {
-            "quote": "WEDNESDAY EVENING WOMEN'S DISCIPLESHIP - talk with [name]",
+            "quote": "WEDNESDAY EVENING WOMEN'S DISCIPLESHIP",
             "path": "/events",
             "read": "2026-08-04",
             "basis": "stated"
           },
           {
-            "quote": "WEDNESDAY MORNING WOMEN'S BIBLE CLASS - talk with [name]",
+            "quote": "WEDNESDAY MORNING WOMEN'S BIBLE CLASS",
             "path": "/events",
             "read": "2026-08-04",
             "basis": "stated"
@@ -312,28 +334,6 @@
       },
       "men": {
         "value": [
-          {
-            "name": "Tuesday Evening Men's Discipleship",
-            "meets": [
-              {
-                "days": [
-                  "tuesday"
-                ],
-                "frequency": "weekly"
-              }
-            ]
-          },
-          {
-            "name": "Friday Evening Men's Brewery Night",
-            "meets": [
-              {
-                "days": [
-                  "friday"
-                ],
-                "frequency": "weekly"
-              }
-            ]
-          },
           {
             "name": "Saturday Morning Men's Bible Breakfast",
             "meets": [
@@ -345,24 +345,30 @@
                 "frequency": "weekly"
               }
             ]
+          },
+          {
+            "name": "Friday Evening Men's Brewery Night"
+          },
+          {
+            "name": "Tuesday Evening Men's Discipleship"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "TUESDAY EVENING MEN'S DISCIPLESHIP - talk with [name]",
-            "path": "/events",
-            "read": "2026-08-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "FRIDAY EVENING MEN'S BREWERY NIGHT - talk with [name]",
-            "path": "/events",
-            "read": "2026-08-04",
-            "basis": "stated"
-          },
-          {
             "quote": "SATURDAY MORNING MEN'S BIBLE BREAKFAST is held at 8:30 am on Saturday mornings",
+            "path": "/events",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "FRIDAY EVENING MEN'S BREWERY NIGHT",
+            "path": "/events",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "TUESDAY EVENING MEN'S DISCIPLESHIP",
             "path": "/events",
             "read": "2026-08-04",
             "basis": "stated"
@@ -373,8 +379,7 @@
         "value": [
           {
             "kind": "dinner",
-            "name": "ROCK (Retired Older Christian Kids) dinners",
-            "when": "once a month"
+            "name": "ROCK (Retired Older Christian Kids) dinners"
           }
         ],
         "badge": "beta",
@@ -559,7 +564,6 @@
       "womenInLeadership": {
         "value": {
           "stance": "male_only_clergy",
-          "femaleClergyListed": true,
           "femaleLeadersListed": true
         },
         "badge": "alpha",
@@ -649,24 +653,6 @@
           {
             "quote": "OUR VALUES\n\n\n\nCentered in Jesus (1 Corinthians 15:3-4)\n\nRooted in Scripture (John 5:39)\n\nGiving Hope (Romans 1:16 1 John 3:18)\n\nGrace Filled Relationships (John 13:34-35",
             "path": "/about-us",
-            "read": "2026-08-04",
-            "basis": "stated"
-          }
-        ]
-      }
-    },
-    "online": {
-      "sermonArchive": {
-        "value": {
-          "platforms": [
-            "youtube"
-          ]
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Christ Memorial Church Worship Service Videos:\nYouTube channel for Christ Memorial",
-            "path": "/sermons-bible-studies",
             "read": "2026-08-04",
             "basis": "stated"
           }

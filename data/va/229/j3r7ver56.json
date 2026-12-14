@@ -24,27 +24,193 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "You can join us in person on Sunday mornings at 9:00 AM",
+            "path": "/Worship-Services",
+            "read": "2026-05-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The worship service follows the traditional Lutheran liturgy, but infuses more contemporary music when possible",
+            "path": "/Worship-Services",
+            "read": "2026-05-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Hymnals are used as well and are provided at your seat",
+            "path": "/Worship-Services",
+            "read": "2026-05-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Bible Study groups",
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Bible Study groups (seasonal",
+            "path": "/Ministries",
+            "read": "2026-05-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "name": "Adult Choir",
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Adult Choir",
+            "path": "/Ministries",
+            "read": "2026-05-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "volunteer": {
+        "value": [
+          "outreach",
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Service Ministry Group Members",
+            "path": "/Ministries",
+            "read": "2026-05-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "LOVE Outreach Food Pantry",
+            "path": "/Ministries",
+            "read": "2026-05-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship and Music Ministry Group Members include … Altar Guild … Lay Duties … acolytes, readers, ushers, prayer leaders and communion assistant",
+            "path": "/Ministries",
+            "read": "2026-05-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "food",
+            "name": "LOVE Outreach Food Pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "LOVE Outreach Food Pantry … donations of non-perishable food items",
+            "path": "/Ministries",
+            "read": "2026-05-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "LOVE Outreach Food Pantry",
+            "kind": "food_pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "LOVE Outreach Food Pantry … donations of non-perishable food items",
+            "path": "/Ministries",
+            "read": "2026-05-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Lutheran Church's theology is based on the work of Martin Luther",
+            "path": "/About-Us",
+            "read": "2026-05-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes Jesus Christ is God in the flesh and the fullest expression of God's love. They believe in the power of God's Word, unconditional acceptance by God through grace, and the promise of God through Baptism.",
+          "path": "About Us"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe that Jesus Christ is God in the flesh … We teach that we are accepted by God unconditionally",
+            "path": "/About-Us",
+            "read": "2026-05-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christians know God as the Holy Trinity: Father, Son and Holy Spirit.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
-      "salvation": {
-        "value": "grace_through_faith",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "sinners are justified by grace through faith, not works.",
-            "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/theology",
             "read": "2026-10-28",
             "basis": "denomination_default"
           }
@@ -58,7 +224,7 @@
           "book_of_concord",
           "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Concord gathers the ecumenical creeds and Lutheran confessions, including the Augsburg Confession and Small and Large Catechisms. The ELCA affirms these teachings in its constitution",
@@ -69,18 +235,103 @@
         ]
       }
     },
+    "sacraments": {
+      "communionFrequency": {
+        "value": "twice_monthly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We offer communion 2 Sundays of every month and on special holidays",
+            "path": "/Worship-Services",
+            "read": "2026-05-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Heidi Moore",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Heidi Moore, Pastor",
+            "path": "/",
+            "read": "2026-05-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The first female presiding bishop of the ELCA, Eaton was reelected to a second six-year term in 2019.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/elca-lutherans",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Good Shepherd Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "At Good Shepherd Lutheran Church we strive to follow the example of Jesus",
+            "path": "/About-Us",
+            "read": "2026-05-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Following Jesus Christ, our Good Shepherd; Glorifying God in Worship; Sharing the Good News of the Kingdom; Serving Our Neighbor",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Following\nJesus Christ, our Good Shepherd\nGlorifying\nGod in Worship\nSharing\nthe Good News of the Kingdom\nServing\nOur Neighbor",
+            "path": "/",
+            "read": "2026-05-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A Place for Worship, A Place for Sharing the Good News, A Place for Learning, A Place for Fellowship, A Place for Serving",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A Place for Worship … A Place for Sharing the Good News … A Place for Learning … A Place for Fellowship … A Place for Serving",
+            "path": "/About-Us",
+            "read": "2026-05-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "A Place for Worship",
+          "A Place for Sharing the Good News",
+          "A Place for Learning",
+          "A Place for Fellowship",
+          "A Place for Serving"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "At Good Shepherd Lutheran Church we strive to follow the example of Jesus by making Good Shepherd:\n\n \nA Place for Worship … Sharing the Good News … Learning … Fellowship … Serving",
+            "path": "/About-Us",
+            "read": "2026-05-01",
+            "basis": "stated"
           }
         ]
       }
