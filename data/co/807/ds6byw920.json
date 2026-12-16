@@ -23,12 +23,189 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Join us this Sunday at 10:00 AM",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "library"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Akron Foursquare Church Library",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "ages": {
+              "min": "4 years",
+              "max": "12th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday School, adults … Sundays at 9:00 a.m",
+            "path": "/events",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sundays at 9:00 a.m",
+            "path": "/events",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School, adults",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "women": {
+        "value": [
+          {
+            "name": "Ladies Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "12:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Ladies Bible Study … Thursday, August 6, 2026\n12:00PM - 1:00PM",
+            "path": "/events",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in the inspired Bible, the Triune God, the fall of man due to disobedience, the necessity of new birth in Christ, the gifts and fruit of the Holy Spirit, baptism with the Holy Spirit, water baptism by immersion, and the imminent second coming of Christ.",
+          "path": "/about"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "WHAT WE BELIEVE:\n\nTHE HOLY SCRIPTURES … THE ETERNAL GODHEAD … THE FALL OF MAN … HELL … HEAVEN … THE NEW BIRTH … THE GIFTS AND FRUIT OF THE SPIRIT … BAPTISM WITH THE HOLY SPIRIT … WATER BAPTISM AND THE LORD\"S SUPPER … THE SECOND COMING OF CHRIST",
+            "path": "/about",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "sacraments": {
+      "baptismMode": {
+        "value": [
+          "immersion"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe that baptism by immersion in water is an outward sign of an inward work",
+            "path": "/about",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
       "baptismMeaning": {
         "value": "ordinance_symbol",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "We believe that baptism by immersion in water is an outward sign of an inward work",
+            "path": "/about",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
           {
             "quote": "is a blessed outward sign of an inward work",
             "path": "https://s3.amazonaws.com/foursquare.org/wp-content/uploads/2023/03/28143224/Declaration_of_Faith_2023.pdf",
@@ -45,6 +222,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "WATER BAPTISM AND THE LORD\"S SUPPER",
+            "path": "/about",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
             "quote": "IX. WATER BAPTISM AND THE LORD’S SUPPER We believe that water baptism",
             "path": "https://s3.amazonaws.com/foursquare.org/wp-content/uploads/2023/03/28143224/Declaration_of_Faith_2023.pdf",
             "read": "2026-10-28",
@@ -58,13 +241,45 @@
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "we will intentionally prepare and release men and women across generations and cultures into all positions of leadership and areas of ministry.",
             "path": "https://www.foursquare.org/about/beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Akron Foursquare Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Akron Foursquare Church",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Welcome to Akron Foursquare Church",
+            "path": "/about",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "AFC is a family, rich in growing relationships that matter the most. Growing together, we worship, we serve, we laugh, we cry, we learn, and we reach out to our world with life-transforming truth.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "AFC is a family, rich in growing relationships that matter the most. Growing together, we worship, we serve, we laugh, we cry, we learn",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
           }
         ]
       }

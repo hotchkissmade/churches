@@ -27,13 +27,79 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Worship Service starts at 10am. Each Sunday we come together to celebrate and offer praise and adoration to our King",
+            "path": "/",
+            "read": "2026-05-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "fellowship_hall",
+          "kitchen"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "This building consists of the sanctuary and a full basement … a fellowship hall and education wing were built … included a kitchen",
+            "path": "/history",
+            "read": "2026-05-24",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "youth": {
+        "value": [
+          {
+            "name": "Youth Group",
+            "meets": [
+              {
+                "days": [
+                  "friday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly",
+                "note": "7 - 10p.m."
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Youth Group meets\non Friday evenings\nfrom 7 - 10p.m. in the ECHO Base.\nContact [name]",
+            "path": "/youth-group",
+            "read": "2026-05-24",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "This prepares for the crisis of entire sanctification which is wrought instantaneously when believers present themselves as living sacrifices",
@@ -43,10 +109,31 @@
           }
         ]
       },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church views itself as a body of believers called to love God and others, striving to live as Christ intended through the power of the Holy Spirit.",
+          "path": "https://levantwny.com/about"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are called to be the Church,\n\n\nto be one body … to love God and\n\n\nlove others",
+            "path": "/about",
+            "read": "2026-05-24",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "They are the inspired and infallibly written Word of God, fully inerrant in their original manuscripts",
+            "path": "/core-beliefs",
+            "read": "2026-05-24",
+            "basis": "stated"
+          },
           {
             "quote": "They are the inspired and infallibly written Word of God, fully inerrant in their original manuscripts and superior to all human authority",
             "path": "https://www.wesleyan.org/about/articles-of-religion",
@@ -57,7 +144,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Within this unity there are three persons of one essential nature, power and eternity — the Father, the Son and the Holy Spirit.",
@@ -67,12 +154,44 @@
           }
         ]
       },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "through Jesus Christ the prevenient grace of God makes possible what humans in self effort cannot do",
+            "path": "/core-beliefs",
+            "read": "2026-05-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "articles_of_religion"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Articles of Religion",
+            "path": "/core-beliefs",
+            "read": "2026-05-24",
+            "basis": "stated"
+          }
+        ]
+      },
       "lgbtqStance": {
         "value": {
           "stance": "traditional"
         },
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "God’s plan for human sexuality is that it is to be expressed only in a monogamous lifelong relationship between one man and one woman within the framework of marriage",
+            "path": "/core-beliefs",
+            "read": "2026-05-24",
+            "basis": "stated"
+          },
           {
             "quote": "God’s plan for human sexuality is that it is to be expressed only in a monogamous lifelong relationship between one man and one woman within the framework of marriage.",
             "path": "https://www.wesleyan.org/about/articles-of-religion",
@@ -107,6 +226,73 @@
             "path": "https://www.wesleyan.org/about/articles-of-religion",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "to make disciples of all nations, loving all people across the World.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "we have all been called to make disciples of all nations,\n\nloving all people across the World",
+            "path": "/",
+            "read": "2026-05-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Open to all, we invite you to join us on the journey of faith.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Open to all, we invite you to join us on the journey of faith",
+            "path": "/",
+            "read": "2026-05-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Founded in 1866, the church grew from meetings in a red schoolhouse to a dedicated building in 1871. It has undergone several rebuilds and additions, including a new sanctuary in 1967 and a fellowship hall in 1977.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Levant Wesleyan Methodist Church was organized on April 6th, 1866",
+            "path": "/history",
+            "read": "2026-05-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1866,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Levant Wesleyan Methodist Church was organized on April 6th, 1866",
+            "path": "/history",
+            "read": "2026-05-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "love God",
+          "love others",
+          "devoting ourselves to God",
+          "devoting ourselves to community"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are His and we are to love God and\n\n\nlove others. Devoting ourselves to God and to community",
+            "path": "/about",
+            "read": "2026-05-24",
+            "basis": "stated"
           }
         ]
       }

@@ -31,11 +31,138 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "language": "en",
+            "campus": "Grantsburg",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "CENTRAL UMC IN GRANTSBURG - 9:00 AM",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Grantsburg 9:00 am",
+            "path": "/calendar",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "tuesday"
+            ],
+            "time": "09:00",
+            "frequency": "weekly",
+            "note": "9am - 5pm"
+          },
+          {
+            "days": [
+              "wednesday"
+            ],
+            "time": "15:00",
+            "frequency": "weekly",
+            "note": "3pm - 7pm"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Tuesday: 9am - 5pm at Grantsburg",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday: Mornings by appointment & 3pm - 7pm at Grantsburg",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "zoom"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Click the link to Join Zoom Service",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Coffee Fellowship",
+            "when": "Following Service"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Coffee Fellowship following Service (A",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "food",
+            "name": "Loaves & Fishes"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Jenny Volunteers at Loaves & Fishes in Luck",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -47,7 +174,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
@@ -97,11 +224,16 @@
       },
       "ritesOffered": {
         "value": [
-          "baptism",
           "communion"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Communion Sunday",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
           {
             "quote": "There are two Sacraments ordained of Christ our Lord in the Gospel; that is to say, Baptism and the Supper of the Lord.",
             "path": "https://www.umc.org/en/content/articles-of-religion",
@@ -112,7 +244,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
@@ -128,13 +260,56 @@
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Central UMC in Grantsburg",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "CENTRAL UMC IN GRANTSBURG",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Let us Make Disciples for Jesus Christ in all Generations with Open Hearts, Open Minds and Open Doors for the Transformation of the World.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Let us Make Disciples for Jesus Christ in all Generations with Open Hearts, Open Minds and Open Doors for the Transformation of the World",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "conference",
+            "name": "United Methodist Church"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Upper St. Croix Parish Of the United Methodist Church",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
           }
         ]
       }

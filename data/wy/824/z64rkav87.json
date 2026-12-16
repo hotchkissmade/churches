@@ -27,11 +27,129 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "Call the phone number and leave a message on the visiting extension at least 48 hours before your planned visit",
+            "Receive permission from the monks beforehand"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "If you have a need to visit the monastery, please call our phone number and leave a message on the visiting extension at least 48 hours before your planned visit. In order to visit the monastery you must recieve permission from the monks beforehand",
+            "path": "/Visiting.php",
+            "read": "2026-05-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical",
+          "traditional",
+          "contemplative"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "These young Roman Catholic monks live a full, reverent, and traditional Carmelite liturgical life using the Carmelite Mass in Latin with Gregorian Chant",
+            "path": "/",
+            "read": "2026-05-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "the extraordinary form of the Carmelite Liturgy (i.e. the Rite of the Holy Sepulcher and the Church of Jerusalem",
+            "path": "/UnionWithMary.php",
+            "read": "2026-05-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "chant"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "mastering Gregorian Chant",
+            "path": "/Vocation/FAQs.php",
+            "read": "2026-05-25",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "prayer": {
+        "value": {
+          "requestPath": "Prayer Request"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Prayer Request",
+            "path": "/DivineOffice.php",
+            "read": "2026-05-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "Prayer Request",
+            "path": "/MentalPrayer.php",
+            "read": "2026-05-25",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Catholic",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Monks of the Most Blessed Virgin Mary of Mount Carmel is a monastic, cloistered Roman Catholic community",
+            "path": "/",
+            "read": "2026-05-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "catholic"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A member in good standing of the Catholic Church",
+            "path": "/Vocation/FAQs.php",
+            "read": "2026-05-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "A cloistered Roman Catholic community following the primitive Carmelite Rule and the Discalced Carmelite reform, living in obedience to the Magisterium and the Bishop of Cheyenne.",
+          "path": "The Monks of the Most Blessed Virgin Mary of Mount Carmel is a monastic, cloistered Roman Catholic community... The Carmelite fathers and brothers live in unwavering fidelity to the Magisterium of the Holy Roman Catholic Church"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Monks of the Most Blessed Virgin Mary of Mount Carmel is a monastic, cloistered Roman Catholic community founded in the Rocky Mountains in the Diocese of Cheyenne, Wyoming",
+            "path": "/",
+            "read": "2026-05-25",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,8 +161,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "the Triune God Who has called the monk",
+            "path": "/Cloister.php",
+            "read": "2026-05-25",
+            "basis": "stated"
+          },
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
             "path": "https://www.vatican.va/archive/ENG0015/__P17.HTM",
@@ -67,7 +191,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -102,6 +226,27 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "lifestyleStandards": {
+        "value": [
+          "modest_dress",
+          "dietary"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "You are to fast every day, except Sundays … You are to abstain from meat, except as a remedy for sickness or feebleness",
+            "path": "/Rule.php",
+            "read": "2026-05-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "The monastic tunic, commonly known as a monk's robe, clothes the monk in modesty",
+            "path": "/HolyHabit.php",
+            "read": "2026-05-25",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "sacraments": {
@@ -110,7 +255,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -148,14 +293,16 @@
         "value": [
           "baptism",
           "communion",
-          "confirmation",
-          "reconciliation",
-          "anointing_of_sick",
-          "marriage",
-          "holy_orders"
+          "reconciliation"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "the fathers and brothers find themselves profoundly united through the reception of Holy Communion",
+            "path": "/HolyMass.php",
+            "read": "2026-05-25",
+            "basis": "stated"
+          },
           {
             "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
             "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
@@ -166,7 +313,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,7 +325,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
@@ -208,13 +355,218 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Carmelite Monks",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Carmelite Monks",
+            "path": "/",
+            "read": "2026-05-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "Carmelite Monks",
+            "path": "/UnionWithMary.php",
+            "read": "2026-05-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "Carmelite Monks",
+            "path": "/Cloister.php",
+            "read": "2026-05-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "Carmelite Monks",
+            "path": "/SpiritualFatherhood.php",
+            "read": "2026-05-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "Carmelite Monks",
+            "path": "/ManualLabor.php",
+            "read": "2026-05-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "Carmelite Monks",
+            "path": "/Hermits.php",
+            "read": "2026-05-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "Carmelite Monks",
+            "path": "/HolyHabit.php",
+            "read": "2026-05-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "the Carmelite monks of Wyoming seek to perpetuate the charism of the Blessed Virgin Mary by living the hidden Marian life in vows to the primitive Carmelite Rule and monastic observance for Carmelite men.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "the Carmelite monks of Wyoming seek to perpetuate the charism of the Blessed Virgin Mary by living the hidden Marian life in vows to the primitive Carmelite Rule",
+            "path": "/",
+            "read": "2026-05-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Cloistered. Contemplative. Carmelite Men.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Cloistered. Contemplative. Carmelite Men. Welcome to Carmel",
+            "path": "/",
+            "read": "2026-05-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The Monks of the Most Blessed Virgin Mary of Mount Carmel is a monastic, cloistered Roman Catholic community founded in the Rocky Mountains in the Diocese of Cheyenne, Wyoming.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Monks of the Most Blessed Virgin Mary of Mount Carmel is a monastic, cloistered Roman Catholic community founded in the Rocky Mountains in the Diocese of Cheyenne, Wyoming",
+            "path": "/",
+            "read": "2026-05-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 2003,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The founding of the community took place on October 15, 2003",
+            "path": "/HistoryCommunity.php",
+            "read": "2026-05-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "sizeBand": {
+        "value": "under_50",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Currently the monastery has around 30 members",
+            "path": "/HistoryCommunity.php",
+            "read": "2026-05-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "diocese",
+            "name": "Diocese of Cheyenne"
+          },
+          {
+            "kind": "religious_order",
+            "name": "Order of Carmel"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "in the Diocese of Cheyenne, Wyoming",
+            "path": "/",
+            "read": "2026-05-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Rule of St. Albert is the primary legislative document of the Order of Carmel",
+            "path": "/Rule.php",
+            "read": "2026-05-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Filial Union with the Blessed Virgin",
+          "The Rule of St. Albert",
+          "The Carmelite Rite",
+          "Carmelite Spirituality of Sts. Teresa and John of the Cross",
+          "Mystical Apostolate",
+          "Constitutional Enclosure",
+          "Spiritual Fatherhood"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Four Pillars\nFilial Union with the Blessed Virgin\nThe Rule of St. Albert\nThe Carmelite Rite\nCarmelite Spirituality of Sts. Teresa\nand John of the Cross",
+            "path": "/",
+            "read": "2026-05-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "The particular charism of the Carmelite monks rests upon four pillars that are essential to their identity. The first pillar is filial union with the Blessed Virgin; the second, the Rule of St. Albert; the third, the extraordinary form of the Carmelite Liturgy … and the fourth, the spirituality and way of life of St. Teresa of Jesus and St. John of the Cross",
+            "path": "/UnionWithMary.php",
+            "read": "2026-05-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Four Pillars\nFilial Union with the Blessed Virgin\nThe Rule of St. Albert\nThe Carmelite Rite\nCarmelite Spirituality of Sts. Teresa\nand John of the Cross",
+            "path": "/SpiritualFatherhood.php",
+            "read": "2026-05-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Four Pillars\nFilial Union with the Blessed Virgin\nThe Rule of St. Albert\nThe Carmelite Rite\nCarmelite Spirituality of Sts. Teresa\nand John of the Cross",
+            "path": "/HistoryCarmel.php",
+            "read": "2026-05-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Four Pillars\nFilial Union with the Blessed Virgin\nThe Rule of St. Albert\nThe Carmelite Rite\nCarmelite Spirituality of Sts. Teresa\nand John of the Cross",
+            "path": "/HolyHabit.php",
+            "read": "2026-05-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Four Pillars\nFilial Union with the Blessed Virgin\nThe Rule of St. Albert\nThe Carmelite Rite\nCarmelite Spirituality of Sts. Teresa\nand John of the Cross",
+            "path": "/Visiting.php",
+            "read": "2026-05-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Four Pillars\nFilial Union with the Blessed Virgin\nThe Rule of St. Albert\nThe Carmelite Rite\nCarmelite Spirituality of Sts. Teresa\nand John of the Cross\n\nMystical Apostolate\nConstitutional Enclosure\nSpiritual Fatherhood",
+            "path": "/ManualLabor.php",
+            "read": "2026-05-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Four Pillars\nFilial Union with the Blessed Virgin\nThe Rule of St. Albert\nThe Carmelite Rite\nCarmelite Spirituality of Sts. Teresa\nand John of the Cross\n\nMystical Apostolate\nConstitutional Enclosure\nSpiritual Fatherhood",
+            "path": "/Hermits.php",
+            "read": "2026-05-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mystical Apostolate\nConstitutional Enclosure\nSpiritual Fatherhood",
+            "path": "/HolyHabit.php",
+            "read": "2026-05-25",
+            "basis": "stated"
           }
         ]
       }

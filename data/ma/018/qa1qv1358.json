@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -47,6 +47,14 @@
             "day": "sunday",
             "time": "09:00",
             "kind": "main_worship",
+            "language": "en",
+            "campus": "Burlington",
+            "seasonal": true
+          },
+          {
+            "day": "wednesday",
+            "time": "16:00",
+            "kind": "other",
             "language": "en",
             "campus": "Burlington",
             "seasonal": true
@@ -77,6 +85,12 @@
           {
             "quote": "Easter Services will be held at both locations at 9am & 11am",
             "path": "/easter",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Candlelight Service Times\nWednesday, Dec. 24\n4:00-5:00pm",
+            "path": "/christmas",
             "read": "2026-05-13",
             "basis": "stated"
           },
@@ -121,6 +135,30 @@
           }
         ]
       },
+      "locations": {
+        "value": [
+          {
+            "name": "Mount Hope BURLINGTON",
+            "address": {
+              "street": "3 McGinnis Drive",
+              "city": "Burlington",
+              "state": "MA",
+              "zip": "01803",
+              "kind": "physical"
+            },
+            "kind": "campus"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Mount Hope BURLINGTON\n3 McGinnis Drive",
+            "path": "/easter",
+            "read": "2026-05-13",
+            "basis": "stated"
+          }
+        ]
+      },
       "firstVisit": {
         "value": {
           "steps": [
@@ -159,7 +197,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Mount Hope completes the construction of the Family Life Center, a multi-purpose facility to function as a gymnasium and large meeting space",
+            "quote": "Mount Hope completes the construction of the Family Life Center, a multi-purpose facility to function as a gymnasium",
             "path": "/about/our-story",
             "read": "2026-05-13",
             "basis": "stated"
@@ -200,10 +238,6 @@
                 "frequency": "weekly"
               }
             ]
-          },
-          {
-            "name": "Junior Bible Quiz",
-            "meets": []
           }
         ],
         "badge": "alpha",
@@ -215,7 +249,7 @@
             "basis": "stated"
           },
           {
-            "quote": "We offer programs for children every Sunday at each campus",
+            "quote": "We offer children’s programs at both the Belmont and Burlington campuses for children ages birth through grade 5",
             "path": "/ministries/mount-hope-kids-adventure",
             "read": "2026-05-13",
             "basis": "stated"
@@ -225,27 +259,24 @@
             "path": "/new-here",
             "read": "2026-05-13",
             "basis": "stated"
-          },
-          {
-            "quote": "reach out to our Kids Adventure Director, [name]",
-            "path": "/ministries/mount-hope-kids-adventure",
-            "read": "2026-05-13",
-            "basis": "stated"
           }
         ]
       },
-      "school": {
-        "value": {
-          "name": "The Christian Center Elementary School",
-          "grades": [
-            "elementary"
-          ]
-        },
-        "badge": "alpha",
+      "youth": {
+        "value": [
+          {
+            "name": "IGNITE",
+            "ages": {
+              "min": "6th grade",
+              "max": "12th grade"
+            }
+          }
+        ],
+        "badge": "beta",
         "evidence": [
           {
-            "quote": "The Christian Center Elementary School opens its doors to the community",
-            "path": "/about/our-story",
+            "quote": "IGNITE is Mount Hope’s student ministry for students grades 6-12",
+            "path": "/ministries",
             "read": "2026-05-13",
             "basis": "stated"
           }
@@ -269,6 +300,23 @@
       }
     },
     "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "BASECAMP Course",
+            "kind": "discipleship_course"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "BASECAMP Course … This four-session course will help launch you toward getting connected, growing in your faith, and leading others",
+            "path": "/",
+            "read": "2026-05-13",
+            "basis": "stated"
+          }
+        ]
+      },
       "women": {
         "value": [
           {
@@ -278,7 +326,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Women’s Ministry\n\nAs women, we need each other",
+            "quote": "Women’s Ministry",
             "path": "/ministries",
             "read": "2026-05-13",
             "basis": "stated"
@@ -330,7 +378,24 @@
             "basis": "stated"
           },
           {
-            "quote": "Men’s Ministry\n\nThe vision of Mount Hope’s Men’s Ministry is to build, equip, and raise up men",
+            "quote": "Men’s Ministry",
+            "path": "/ministries",
+            "read": "2026-05-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "supportRecovery": {
+        "value": [
+          {
+            "name": "Embrace Grace",
+            "kind": "other"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Embrace Grace\n\nHas your life been impacted by a surprise pregnancy",
             "path": "/ministries",
             "read": "2026-05-13",
             "basis": "stated"
@@ -366,6 +431,20 @@
           {
             "quote": "Bringing people together to pray as a prayer team, we can lift up these prayer needs",
             "path": "/ministries/care-support",
+            "read": "2026-05-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "Request Prayer"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Request Prayer",
+            "path": "/",
             "read": "2026-05-13",
             "basis": "stated"
           }
@@ -420,7 +499,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Local Outreach",
+            "quote": "Local Outreach\n\nEvangelism Team\nCompassion Ministries\nEmbrace Grace",
             "path": "/connect/serve",
             "read": "2026-05-13",
             "basis": "stated"
@@ -449,46 +528,20 @@
       "outreach": {
         "value": [
           {
-            "kind": "other",
-            "name": "Alive in Christ",
-            "partner": "Alive in Christ"
-          },
-          {
-            "kind": "immigrant_refugee",
-            "name": "Amirah",
-            "partner": "Amirah, Inc."
-          },
-          {
             "kind": "service_projects",
             "name": "Benevolence Ministry"
           },
           {
-            "kind": "other",
-            "name": "New Life Home",
-            "partner": "New Life Home"
+            "kind": "service_projects",
+            "name": "OCC",
+            "partner": "Samaritan’s Purse"
           },
           {
             "kind": "prison"
-          },
-          {
-            "kind": "service_projects",
-            "partner": "Samaritan’s Purse"
           }
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "Alive in Christ is a Christ-centered, discipleship and mentoring ministry",
-            "path": "/ministries/compassion-ministry",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "Amirah exists to provide a refuge for those seeking to break free from exploitation",
-            "path": "/ministries/compassion-ministry",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
           {
             "quote": "The Benevolence Minstry exists to serve those in our community who are in need",
             "path": "/ministries",
@@ -496,20 +549,14 @@
             "basis": "stated"
           },
           {
-            "quote": "New Life Home is a place where women and their children’s broken lives are restored",
-            "path": "/ministries/compassion-ministry",
+            "quote": "we have the opportunity to partner with Samaritan’s Purse to bless children around the world. Join us as we pack our shoe boxes together",
+            "path": "/occ",
             "read": "2026-05-13",
             "basis": "stated"
           },
           {
             "quote": "We can get involved in ongoing ministry in prisons",
             "path": "/ministries/outreach",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "we have the opportunity to partner with Samaritan’s Purse to bless children around the world. Join us as we pack our shoe boxes together",
-            "path": "/occ",
             "read": "2026-05-13",
             "basis": "stated"
           }
@@ -523,7 +570,7 @@
           },
           {
             "kind": "partner_organization",
-            "name": "Amirah, Inc."
+            "name": "Amirah"
           },
           {
             "kind": "partner_organization",
@@ -549,7 +596,7 @@
             "basis": "stated"
           },
           {
-            "quote": "New Life Home is a place where women and their children’s broken lives are restored",
+            "quote": "Our Ministry Partners\n\nNew Life Home is a place where women and their children’s broken lives are restored",
             "path": "/ministries/compassion-ministry",
             "read": "2026-05-13",
             "basis": "stated"
@@ -562,32 +609,15 @@
           }
         ]
       },
-      "foodAssistance": {
-        "value": [
-          {
-            "kind": "financial_assistance"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "To request benevolence assistance please complete a Benevolence Request at the link below",
-            "path": "/ministries/benevolence-ministry",
-            "read": "2026-05-13",
-            "basis": "stated"
-          }
-        ]
-      },
       "socialJustice": {
         "value": [
-          "immigration_refugees",
-          "human_trafficking"
+          "immigration_refugees"
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "caring for homeless or sex-traficked women, college students, international students, refugees or others in our backyard",
-            "path": "/ministries/outreach",
+            "quote": "Who: 3 members of family seeking political asylum",
+            "path": "/ministries/benevolence-ministry",
             "read": "2026-05-13",
             "basis": "stated"
           }
@@ -776,6 +806,22 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Rick Picariello",
+          "title": "Senior Pastor",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Rick serves as the Senior Pastor of Mount Hope Christian Center",
+            "path": "/about/staff",
+            "read": "2026-05-13",
+            "basis": "stated"
+          }
+        ]
+      },
       "leadPastorBio": {
         "value": {
           "since": 2006,
@@ -794,6 +840,15 @@
       "clergy": {
         "value": [
           {
+            "title": "Burlington Location [name]",
+            "role": "associate_pastor"
+          },
+          {
+            "title": "Belmont Location [name]",
+            "role": "associate_pastor"
+          },
+          {
+            "title": "Belmont Associate [name]",
             "role": "associate_pastor"
           },
           {
@@ -803,7 +858,19 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "[name] [name] joined the Mount Hope staff in Belmont in 2024 and supports God’s",
+            "quote": "[name] [name] has been on the pastoral staff since the fall of 2015",
+            "path": "/about/staff",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] [name]\n\nBelmont Location [name]",
+            "path": "/about/staff",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] [name] joined the Mount Hope staff in Belmont in 2024",
             "path": "/about/staff",
             "read": "2026-05-13",
             "basis": "stated"
@@ -819,43 +886,52 @@
       "staff": {
         "value": [
           {
+            "title": "Worship Director & Student Ministries Director",
             "role": "youth"
           },
           {
+            "title": "Burlington Kids Ministry Director",
             "role": "children"
           },
           {
+            "title": "Burlington Nursery Team Leader",
             "role": "children"
           },
           {
+            "title": "Burlington Preschool Team Leader",
             "role": "children"
           },
           {
+            "title": "Belmont Kids Ministry Director",
+            "role": "children"
+          },
+          {
+            "title": "Belmont Music Ministries Director",
             "role": "worship_music"
           },
           {
+            "title": "Assistant to the Pastors",
             "role": "administration"
           },
           {
+            "title": "Operations Assistant",
             "role": "administration"
           },
           {
+            "title": "Director of Operations",
             "role": "administration"
           },
           {
+            "title": "Financial Controller",
             "role": "business_finance"
           },
           {
+            "title": "Accounting Assistant",
             "role": "business_finance"
           },
           {
+            "title": "Facilities Manager",
             "role": "facilities"
-          },
-          {
-            "role": "school_principal"
-          },
-          {
-            "role": "preschool_director"
           }
         ],
         "badge": "published",
@@ -879,6 +955,12 @@
             "basis": "stated"
           },
           {
+            "quote": "[name]\n\nBurlington Preschool Team Leader",
+            "path": "/about/staff",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
             "quote": "[name] serves as the director of Mount Hope Kids Adventure",
             "path": "/about/staff",
             "read": "2026-05-13",
@@ -897,7 +979,7 @@
             "basis": "stated"
           },
           {
-            "quote": "[name] began working at Mount Hope in 2022 and serves the organization",
+            "quote": "[name] began working at Mount Hope in 2022",
             "path": "/about/staff",
             "read": "2026-05-13",
             "basis": "stated"
@@ -925,35 +1007,11 @@
             "path": "/about/staff",
             "read": "2026-05-13",
             "basis": "stated"
-          },
-          {
-            "quote": "[name] is the Principal of Mount Hope School",
-            "path": "/about/staff",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nBurlington Preschool Team Leader",
-            "path": "/about/staff",
-            "read": "2026-05-13",
-            "basis": "stated"
           }
         ]
       }
     },
     "about": {
-      "name": {
-        "value": "Mount Hope Christian Center",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Pastor Rick serves as the Senior Pastor of Mount Hope Christian Center",
-            "path": "/about/staff",
-            "read": "2026-05-13",
-            "basis": "stated"
-          }
-        ]
-      },
       "mission": {
         "value": "We are a community of passionate Jesus followers who desire to grow in our love and knowledge of Jesus Christ and to lead others to do the same.",
         "badge": "alpha",
@@ -1017,7 +1075,13 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "If you want to join us in that mission, join us for BASECAMP!\n\nBASECAMP is a four-session class",
+            "quote": "BASECAMP, a four-session course where you’ll learn the history and heartbeat of Mount Hope and how to get involved",
+            "path": "/new-here",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "BASECAMP is a four-session class that is offered in three times a year at each of our locations",
             "path": "/basecamp",
             "read": "2026-05-13",
             "basis": "stated"

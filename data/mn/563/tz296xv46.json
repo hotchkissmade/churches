@@ -31,11 +31,120 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:15",
+            "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:00",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday morning service 9:00am",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "9am Worship with holy communion",
+            "path": "/calendar",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday morning worship is at 9:00am and is held both in-person and online",
+            "path": "/worship-info",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "11:15-11:45am Morning Praise & Prayer Service (no communion",
+            "path": "/calendar",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship on Wednesdays (WOW) is held during the school year (Sept. – April) from 6-6:30pm",
+            "path": "/worship-info",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday services are live-streamed on our Facebook page",
+            "path": "/worship-info",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "food",
+            "name": "Fare For All",
+            "partner": "Fare For All"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Fare For All, sells packages of fresh produce and frozen meat at once a month at Resurrection Lutheran Church",
+            "path": "/fare-for-all",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Resurrection is an ELCA Lutheran Church",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christians know God as the Holy Trinity: Father, Son and Holy Spirit.",
@@ -65,7 +174,7 @@
           "book_of_concord",
           "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Concord gathers the ecumenical creeds and Lutheran confessions, including the Augsburg Confession and Small and Large Catechisms. The ELCA affirms these teachings in its constitution",
@@ -76,18 +185,143 @@
         ]
       }
     },
+    "sacraments": {
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We celebrate the sacrament of Holy Communion every Sunday",
+            "path": "/worship",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "leadership": {
-      "womenInLeadership": {
+      "leadPastor": {
         "value": {
-          "stance": "all_offices_open"
+          "name": "Sarah Larson",
+          "role": "lead_pastor"
         },
         "badge": "beta",
+        "evidence": [
+          {
+            "quote": "SARAH LARSON, PASTOR",
+            "path": "/support-staff",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "education_discipleship"
+          },
+          {
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name], WORSHIP & MUSIC COORDINATOR",
+            "path": "/support-staff",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], CHRISTIAN EDUCATION COORDINATOR",
+            "path": "/support-staff",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], OFFICE MANAGER",
+            "path": "/support-staff",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "stance": "all_offices_open",
+          "femaleLeadPastor": true,
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The first female presiding bishop of the ELCA, Eaton was reelected to a second six-year term in 2019.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/elca-lutherans",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          },
+          {
+            "quote": "SARAH LARSON, PASTOR",
+            "path": "/support-staff",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Resurrection Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Resurrection Lutheran Church, ELCA",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Resurrection is an ELCA Lutheran Church within the Southwestern Minnesota Synod. We welcome all to come worship, commune and grow in faith with us!",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Resurrection is an ELCA Lutheran Church within the Southwestern Minnesota Synod. We welcome all to come worship, commune and grow in faith with us",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "ELCA"
+          },
+          {
+            "kind": "synod",
+            "name": "Southwestern Minnesota Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Resurrection is an ELCA Lutheran Church",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Resurrection is an ELCA Lutheran Church within the Southwestern Minnesota Synod",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
           }
         ]
       }

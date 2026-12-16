@@ -28,11 +28,162 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "17:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:30",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays @ 9:00am\n\nw/ Holy Communion",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "WEDNESDAY: Bible Study 5 pm",
+            "path": "/home/bulletin",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wed Services @ 6:30pm\n\nw/Holy Communion",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "502 Cedar St.",
+            "city": "Tigerton",
+            "state": "WI",
+            "zip": "54486",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Address:  502 Cedar St., Tigerton, WI 54486",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Bible Study @ 9:30am\n\nWednesdays (Sept-May",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "LWML",
+            "when": "3rd Wednesday of the month"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "LWML @ 10:30am\n\n3rd Wednesday of the month",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Lutheran Church—Missouri Synod accepts the Scriptures as the inspired and inerrant Word of God",
+            "path": "/home/what-we-believe",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. John Lutheran Church in Tigerton was organized",
+            "path": "/home/st-john-history",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "God's command is to believe in the name of His Son Jesus Christ and love one another.",
+          "path": "Welcome to St. John"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "His command is that we \"believe in the name of His Son Jesus Christ, and love one another",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -44,7 +195,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -61,7 +212,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -99,7 +250,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -108,20 +259,160 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Sundays @ 9:00am\n\nw/ Holy Communion",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wed Services @ 6:30pm\n\nw/Holy Communion",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Dean Suehring",
+          "title": "Reverend",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor: Reverend Dean Suehring",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "On July 12, 2020, Reverend Dean Suehring was installed as the new pastor of St. John",
+            "path": "/home/st-john-history",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2020
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "On July 12, 2020, Reverend Dean Suehring was installed as the new pastor of St. John",
+            "path": "/home/st-john-history",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. John",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to St. John",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "We come together with purpose to pray, to worship our Lord, and to be strengthened for life in the world.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We come together with purpose to pray, to worship our Lord, and to be strengthened for life in the world",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We extend a hearty invitation for you to join us, because we care and share Christian fellowship.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We extend a hearty invitation for you to join us, because we care and share Christian fellowship",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1882,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. John Lutheran Church in Tigerton was organized as a German Speaking congregation in July of 1882",
+            "path": "/home/st-john-history",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "The Lutheran Church—Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Lutheran Church—Missouri Synod accepts the Scriptures as the inspired and inerrant Word of God",
+            "path": "/home/what-we-believe",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "vanco",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Vanco Online Offering",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
           }
         ]
       }

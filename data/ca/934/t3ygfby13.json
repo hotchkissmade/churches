@@ -23,7 +23,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -77,12 +77,6 @@
             "basis": "stated"
           },
           {
-            "quote": "Middle School Meets at 10:45am",
-            "path": "/",
-            "read": "2026-03-01",
-            "basis": "stated"
-          },
-          {
             "quote": "SUNDAYS: IN PERSON AT 9:00 & 10:45AM",
             "path": "/location-service-times",
             "read": "2026-03-01",
@@ -122,9 +116,32 @@
           }
         ]
       },
+      "locations": {
+        "value": [
+          {
+            "name": "Element Christian Church",
+            "address": {
+              "street": "4890 Bethany Lane",
+              "city": "Santa Maria",
+              "state": "CA",
+              "zip": "93455",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "4890 Bethany Lane\nSanta Maria, CA 93455",
+            "path": "/contact-us",
+            "read": "2026-03-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "buildings": {
         "value": [
-          "sanctuary",
           "classrooms"
         ],
         "badge": "published",
@@ -180,8 +197,8 @@
           {
             "name": "REACTION",
             "ages": {
-              "min": "6th Grade",
-              "max": "8th Grade"
+              "min": "6th grade",
+              "max": "8th grade"
             },
             "meets": [
               {
@@ -194,12 +211,19 @@
             ]
           },
           {
-            "name": "CATALYST",
+            "name": "Youth Ministry",
             "ages": {
-              "min": "9th Grade",
-              "max": "12+ Grade"
+              "min": "middle school",
+              "max": "high school"
             },
             "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:45",
+                "frequency": "weekly"
+              },
               {
                 "days": [
                   "sunday"
@@ -210,11 +234,20 @@
             ]
           },
           {
-            "name": "Middle School",
+            "name": "CATALYST",
             "ages": {
-              "min": "middle school",
-              "max": "middle school"
-            }
+              "min": "9th grade",
+              "max": "12+ grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ]
           }
         ],
         "badge": "beta",
@@ -232,6 +265,12 @@
             "basis": "stated"
           },
           {
+            "quote": "Middle School Meets at 10:45am & High School at 6pm",
+            "path": "/",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
             "quote": "CATALYST (9th thru 12+ grade",
             "path": "/efamily/youth",
             "read": "2026-03-01",
@@ -240,12 +279,6 @@
           {
             "quote": "Catalyst ministry gathers at 6:00pm most Sundays throughout the year",
             "path": "/efamily/youth",
-            "read": "2026-03-01",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nMiddle School Director",
-            "path": "/who-we-are",
             "read": "2026-03-01",
             "basis": "stated"
           }
@@ -354,22 +387,6 @@
       }
     },
     "ministries": {
-      "smallGroups": {
-        "value": [
-          {
-            "kind": "young_adults"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "[name] Kaub\n\nYoung Adult Minister",
-            "path": "/who-we-are",
-            "read": "2026-03-01",
-            "basis": "stated"
-          }
-        ]
-      },
       "women": {
         "value": [
           {
@@ -466,23 +483,13 @@
             "ages": {
               "min": "adolescents",
               "max": "adults"
-            },
-            "meets": [
-              {
-                "days": [
-                  "tuesday",
-                  "wednesday",
-                  "thursday"
-                ],
-                "frequency": "weekly"
-              }
-            ]
+            }
           }
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "Client sessions are currently scheduled for Tuesday-Thursday each week",
+            "quote": "We provide therapy services for adolescents, adults, couples, and families",
             "path": "/therapy",
             "read": "2026-03-01",
             "basis": "stated"
@@ -491,10 +498,6 @@
       },
       "recurringEvents": {
         "value": [
-          {
-            "kind": "community",
-            "name": "Annual Church Business/Ministry Meeting"
-          },
           {
             "kind": "community",
             "name": "eFamily! events"
@@ -522,12 +525,6 @@
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "we host an annual \"Business Meeting\" and Ministry update",
-            "path": "/blog",
-            "read": "2026-03-01",
-            "basis": "stated"
-          },
           {
             "quote": "Each month, eFamily! aims to host events where families, kids, and adults (of all ages) can interact and participate together",
             "path": "/efamily",
@@ -579,6 +576,21 @@
             "kind": "service_projects",
             "name": "Care Net",
             "partner": "Care Net"
+          },
+          {
+            "kind": "tutoring_school",
+            "name": "Delta High",
+            "partner": "Delta High"
+          },
+          {
+            "kind": "community_events",
+            "name": "Delta High events",
+            "partner": "Delta High"
+          },
+          {
+            "kind": "clothing",
+            "name": "Delta Shed",
+            "partner": "Delta High"
           }
         ],
         "badge": "beta",
@@ -591,6 +603,24 @@
           },
           {
             "quote": "Our local pregnancy resource center seeks to help families in our community thrive",
+            "path": "/missions",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Get involved with a Club or activity such as tutoring",
+            "path": "/missions",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "helping the school put on events such as the Holiday Store, prom, movie nights, etc",
+            "path": "/missions",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "providing an on going shed full of clothing and other basic necessities",
             "path": "/missions",
             "read": "2026-03-01",
             "basis": "stated"
@@ -665,33 +695,12 @@
             "basis": "stated"
           }
         ]
-      },
-      "socialJustice": {
-        "value": [
-          "racial_justice",
-          "human_trafficking"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "all human life, of any ethnicity, color, or national ancestry is valuable and to be honored and respected",
-            "path": "/statement-of-faith",
-            "read": "2026-03-01",
-            "basis": "stated"
-          },
-          {
-            "quote": "break free from the devastation of trauma, domestic violence, human trafficking, and compulsive/destructive behaviors",
-            "path": "/missions",
-            "read": "2026-03-01",
-            "basis": "stated"
-          }
-        ]
       }
     },
     "beliefs": {
       "statementOfFaith": {
         "value": {
-          "summary": "The church believes that everything comes down to Jesus, focusing on redemption, hope, and life through a relationship with Christ. They believe God has called them to glorify Him by living in community and fostering a gospel-centered environment.",
+          "summary": "The church believes that everything comes down to Jesus, focusing on redemption, hope, and life through a relationship with Christ. They believe God has called believers to glorify Him by living in community and fostering a gospel-centered environment.",
           "path": "/faqs"
         },
         "badge": "alpha",
@@ -733,8 +742,28 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "salvation is the gift of God brought to man by grace and received by personal faith in the Lord Jesus Christ",
+            "path": "/statement-of-faith",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
             "quote": "either you die, forever separated from God, or you trust in the provision of God through His Son, who has died for you",
             "path": "/faqs",
+            "read": "2026-03-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "traditional"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "all sexual expression outside of marriage, including but not limited to adultery, premarital sex, homosexuality, and pedophilia, are inconsistent with the clear teaching of Scripture",
+            "path": "/statement-of-faith",
             "read": "2026-03-01",
             "basis": "stated"
           }
@@ -753,8 +782,20 @@
             "basis": "stated"
           },
           {
-            "quote": "the decision to be baptized should be made by one with enough understanding to do so",
+            "quote": "every person who has submitted their life to Jesus as Lord should be baptized",
             "path": "/baptism",
+            "read": "2026-03-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "baptismMeaning": {
+        "value": "ordinance_symbol",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We recognize believer’s baptism and the Lord’s supper as scriptural means of testimony for the church",
+            "path": "/statement-of-faith",
             "read": "2026-03-01",
             "basis": "stated"
           }
@@ -768,18 +809,6 @@
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "so we not only baptize people, but have them write their stories as well",
-            "path": "/baptism",
-            "read": "2026-03-01",
-            "basis": "stated"
-          },
-          {
-            "quote": "In Baptism we are making a making a public statement about our life and commitment",
-            "path": "/baptism-stories",
-            "read": "2026-03-01",
-            "basis": "stated"
-          },
           {
             "quote": "We recognize believer’s baptism and the Lord’s supper as scriptural means of testimony for the church",
             "path": "/statement-of-faith",
@@ -875,6 +904,9 @@
             "role": "children"
           },
           {
+            "role": "children"
+          },
+          {
             "role": "worship_music"
           },
           {
@@ -882,9 +914,6 @@
           },
           {
             "role": "communications"
-          },
-          {
-            "role": "preschool_director"
           },
           {
             "role": "preschool_director"
@@ -905,25 +934,25 @@
             "basis": "stated"
           },
           {
+            "quote": "[name]\n\neLittles! Director & eFamily! Administrator",
+            "path": "/who-we-are",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
             "quote": "[name]\n\nMusic & Response Minister & Maintenance",
             "path": "/who-we-are",
             "read": "2026-03-01",
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nMinister of Community & Care; [name] #161020",
+            "quote": "[name]\n\nMinister of Community & Care",
             "path": "/who-we-are",
             "read": "2026-03-01",
             "basis": "stated"
           },
           {
             "quote": "[name]\n\nDirector of Communications & Assimilation",
-            "path": "/who-we-are",
-            "read": "2026-03-01",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\neLittles! Director & eFamily! Administrator",
             "path": "/who-we-are",
             "read": "2026-03-01",
             "basis": "stated"
@@ -1017,6 +1046,23 @@
       }
     },
     "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "website"
+          ],
+          "path": "/message-archive"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "VIEW ALL OUR SERMONS BY SERIES",
+            "path": "/message-archive",
+            "read": "2026-03-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "podcast": {
         "value": {
           "name": "Element Christian Church Podcast",
@@ -1043,6 +1089,12 @@
         "evidence": [
           {
             "quote": "Download And Join our Church Center App",
+            "path": "/",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Download And Join our Church Center App",
             "path": "/give",
             "read": "2026-03-01",
             "basis": "stated"
@@ -1050,24 +1102,6 @@
           {
             "quote": "Download And Join our Church Center App",
             "path": "/contact-us",
-            "read": "2026-03-01",
-            "basis": "stated"
-          }
-        ]
-      },
-      "onlineGiving": {
-        "value": {
-          "platform": "church_center",
-          "methods": [
-            "online"
-          ],
-          "path": ""
-        },
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Using the Church Center App, you’ll have access to … Giving Portal",
-            "path": "/",
             "read": "2026-03-01",
             "basis": "stated"
           }

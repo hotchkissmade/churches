@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -44,6 +44,7 @@
             "time": "09:30",
             "kind": "mass",
             "language": "en",
+            "campus": "St. Ann",
             "seasonal": false
           },
           {
@@ -63,17 +64,11 @@
             "seasonal": false
           },
           {
-            "day": "sunday",
-            "time": "18:15",
-            "kind": "mass",
-            "language": "en",
-            "seasonal": false
-          },
-          {
             "day": "thursday",
             "time": "09:00",
             "kind": "mass",
             "language": "en",
+            "campus": "St. Ann",
             "seasonal": false
           },
           {
@@ -81,6 +76,7 @@
             "time": "09:00",
             "kind": "mass",
             "language": "en",
+            "campus": "St. Ann",
             "seasonal": false
           },
           {
@@ -88,6 +84,7 @@
             "time": "16:00",
             "kind": "vigil_mass",
             "language": "en",
+            "campus": "St. Ann",
             "seasonal": false
           }
         ],
@@ -102,6 +99,12 @@
           {
             "quote": "Sunday … 9:30 am St. Ann",
             "path": "/im-new-here",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "9:30 AM at St. Ann",
+            "path": "/mass-times",
             "read": "2026-05-12",
             "basis": "stated"
           },
@@ -124,8 +127,20 @@
             "basis": "stated"
           },
           {
+            "quote": "6:15 PM at St. Ann",
+            "path": "/mass-times",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
             "quote": "Thursday 9 am St. Ann",
             "path": "/im-new-here",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "9:00 AM … Thursday and Saturday at St. Ann",
+            "path": "/mass-times",
             "read": "2026-05-12",
             "basis": "stated"
           },
@@ -136,8 +151,20 @@
             "basis": "stated"
           },
           {
+            "quote": "9:00 AM … Thursday and Saturday at St. Ann",
+            "path": "/mass-times",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
             "quote": "Saturday Vigil: 4 pm St. Ann",
             "path": "/im-new-here",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "4:00 PM Saturday at St. Ann",
+            "path": "/mass-times",
             "read": "2026-05-12",
             "basis": "stated"
           }
@@ -255,22 +282,6 @@
           }
         ]
       },
-      "firstVisit": {
-        "value": {
-          "steps": [
-            "talk with an usher when you visit"
-          ]
-        },
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "don't hesitate to … talk with an usher when you visit",
-            "path": "/im-new-here",
-            "read": "2026-05-12",
-            "basis": "stated"
-          }
-        ]
-      },
       "dressCode": {
         "value": "mixed",
         "badge": "alpha",
@@ -314,11 +325,7 @@
       "marriageFamily": {
         "value": [
           {
-            "name": "Family Life Ministry",
-            "ages": {
-              "min": "any",
-              "max": "any"
-            }
+            "name": "Family Life Ministry"
           }
         ],
         "badge": "alpha",
@@ -398,18 +405,20 @@
             "basis": "stated"
           }
         ]
-      },
-      "musicArts": {
+      }
+    },
+    "community": {
+      "outreach": {
         "value": [
           {
-            "name": "Collaborative Choir",
-            "kind": "choir"
+            "kind": "service_projects",
+            "name": "Family Life Ministry service projects"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "COLLABORATIVE CHOIR",
+            "quote": "It will be responsible for planning events for our families, including … service projects",
             "path": "/ministries",
             "read": "2026-05-12",
             "basis": "stated"
@@ -547,7 +556,6 @@
       },
       "ritesOffered": {
         "value": [
-          "communion",
           "confirmation",
           "first_communion",
           "funeral",
@@ -613,6 +621,13 @@
             ],
             "time": "15:00",
             "frequency": "weekly"
+          },
+          {
+            "days": [
+              "saturday"
+            ],
+            "time": "15:00",
+            "frequency": "by_appointment"
           }
         ],
         "badge": "alpha",
@@ -628,6 +643,12 @@
             "path": "/sacraments",
             "read": "2026-05-12",
             "basis": "stated"
+          },
+          {
+            "quote": "Saturdays 3-3:30 PM at St. Ann or by appointment",
+            "path": "/mass-times",
+            "read": "2026-05-12",
+            "basis": "stated"
           }
         ]
       },
@@ -638,7 +659,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "We are eager to work with our engaged couples so that their wedding day is the happiest day of their lives",
+            "quote": "Please contact the rectory to set up an appointment to book you special day BEFORE you book your reception",
             "path": "/marriage-prep",
             "read": "2026-05-12",
             "basis": "stated"
@@ -679,12 +700,22 @@
       "clergy": {
         "value": [
           {
+            "title": "Senior Deacon (Retired)",
+            "role": "deacon"
+          },
+          {
             "title": "Permanent Deacon",
             "role": "deacon"
           }
         ],
         "badge": "published",
         "evidence": [
+          {
+            "quote": "Deacon [name]\n\nSenior Deacon (Retired",
+            "path": "/our-staff",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
           {
             "quote": "Deacon [name]\n\nPermanent Deacon",
             "path": "/our-staff",
@@ -704,16 +735,12 @@
             "role": "administration"
           },
           {
-            "title": "Administrative Assistant- St. John",
-            "role": "administration"
+            "title": "Finance & Operations Manager",
+            "role": "other"
           },
           {
             "title": "Administrative Assistant- St. Ann",
-            "role": "administration"
-          },
-          {
-            "title": "Finance & Operations Manager",
-            "role": "business_finance"
+            "role": "other"
           }
         ],
         "badge": "published",
@@ -721,6 +748,12 @@
           {
             "quote": "For more info contact our music director, [name]",
             "path": "/ministries",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n\nCollaborative Music Director",
+            "path": "/our-staff",
             "read": "2026-05-12",
             "basis": "stated"
           },
@@ -737,19 +770,13 @@
             "basis": "stated"
           },
           {
-            "quote": "Mrs. [name]\n\nAdministrative Assistant- St. John",
+            "quote": "[name]\n\nFinance & Operations Manager",
             "path": "/our-staff",
             "read": "2026-05-12",
             "basis": "stated"
           },
           {
             "quote": "[name]\n\nAdministrative Assistant- St. Ann",
-            "path": "/our-staff",
-            "read": "2026-05-12",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nFinance & Operations Manager",
             "path": "/our-staff",
             "read": "2026-05-12",
             "basis": "stated"
@@ -772,7 +799,8 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "male_only_clergy"
+          "stance": "male_only_clergy",
+          "femaleLeadersListed": true
         },
         "badge": "alpha",
         "evidence": [
@@ -781,6 +809,12 @@
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          },
+          {
+            "quote": "Saint Ann Members\n\n\nLinda Santry\nNancy Maloney\nPatricia Everett\nAnn Smith\nEileen Fitzgerald",
+            "path": "/councils",
+            "read": "2026-05-12",
+            "basis": "stated"
           }
         ]
       }
@@ -835,12 +869,12 @@
         ]
       },
       "selfDescription": {
-        "value": "a diverse community of people united in a common love of Christ",
+        "value": "Welcome to the Together in Christ Collaborative, composed of the parishes of St. John in East Bridgewater and St. Ann in West Bridgewater. Please know that you are most welcome here",
         "badge": "published",
         "evidence": [
           {
-            "quote": "a diverse community of people … united in a common love of Christ",
-            "path": "/pastor-s-note",
+            "quote": "Welcome to the Together in Christ Collaborative, composed of the parishes of St. John in East Bridgewater and St. Ann in West Bridgewater. Please know that you are most welcome here",
+            "path": "/",
             "read": "2026-05-12",
             "basis": "stated"
           }
@@ -857,18 +891,6 @@
             "basis": "stated"
           }
         ]
-      },
-      "sizeBand": {
-        "value": "500_999",
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "A congregation of 589 people observed the opening of the new church",
-            "path": "/history-of-st-ann",
-            "read": "2026-05-12",
-            "basis": "stated"
-          }
-        ]
       }
     },
     "online": {
@@ -877,13 +899,14 @@
           "platform": "other",
           "methods": [
             "online"
-          ]
+          ],
+          "path": "sign up for online giving here"
         },
         "badge": "published",
         "evidence": [
           {
-            "quote": "Give Online",
-            "path": "/",
+            "quote": "you can sign up for online giving here",
+            "path": "/im-new-here",
             "read": "2026-05-12",
             "basis": "stated"
           }

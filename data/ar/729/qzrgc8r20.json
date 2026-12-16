@@ -27,13 +27,140 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "other",
+            "name": "Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:30",
+            "kind": "other",
+            "name": "Adult Small Groups",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday School - 9:30 am",
+            "path": "/plan-your-visit",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship - 10:30 am",
+            "path": "/plan-your-visit",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Adult Small Groups - 6:30 pm",
+            "path": "/plan-your-visit",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Children’s Church - 6:30 pm",
+            "path": "/plan-your-visit",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "welcomed by friendly people in our lobby",
+            "Help yourself to a cup of coffee and a donut"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "When you arrive, you'll be welcomed by friendly people in our lobby. Help yourself to a cup of coffee and a donut",
+            "path": "/plan-your-visit",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 60,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our Sunday worship service begins at 10:30 a.m. and usually concludes around 11:30 a.m",
+            "path": "/plan-your-visit",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "mixed",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "You'll find everything from jeans and T-shirts to dresses and sport coats",
+            "path": "/plan-your-visit",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our sanctuary is just to the left of the lobby",
+            "path": "/plan-your-visit",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Nursery and Children’s Church services are available",
+            "path": "/plan-your-visit",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Church of the Nazarene is a Protestant Christian church in the Wesleyan-Holiness tradition.",
@@ -43,24 +170,33 @@
           }
         ]
       },
-      "scriptureView": {
-        "value": "infallible",
-        "badge": "beta",
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in God the Father, Jesus Christ as His Son and Lord, and the Holy Spirit. They affirm the holy Christian church, the communion of saints, forgiveness of sins, resurrection of the body, and life everlasting.",
+          "path": "Our Beliefs — Van Buren"
+        },
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "given by divine inspiration, inerrantly revealing the will of God concerning us in all things necessary to our salvation",
-            "path": "https://nazarene.org/what-we-believe",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "We believe in God, the Father almighty … We believe in Jesus Christ, his only Son, our Lord",
+            "path": "/what-we-believe",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "We believe in the Holy Spirit",
+            "path": "/what-we-believe",
+            "read": "2026-10-31",
+            "basis": "stated"
           }
         ]
       },
-      "trinity": {
-        "value": "trinitarian",
-        "badge": "beta",
+      "scriptureView": {
+        "value": "infallible",
+        "badge": "published",
         "evidence": [
           {
-            "quote": "WE BELIEVE in one God—the Father, Son, and Holy Spirit.",
+            "quote": "given by divine inspiration, inerrantly revealing the will of God concerning us in all things necessary to our salvation",
             "path": "https://nazarene.org/what-we-believe",
             "read": "2026-10-28",
             "basis": "denomination_default"
@@ -75,7 +211,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism may be administered by sprinkling, pouring, or immersion.",
@@ -111,13 +247,97 @@
       },
       "communionAccess": {
         "value": "believers",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Those who have faith in Christ and love for the saints are invited by Christ to participate as often as possible.",
             "path": "https://nazarene.org/what-we-believe",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "B. J. Keeter",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor B. J. Keeter",
+            "path": "/about-us",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2014,
+          "summary": "B. J. has served Van Buren First Church of the Nazarene since the fall of 2014. He is passionate about helping people discover God and follow Jesus."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor B. J. has served Van Buren First Church of the Nazarene since the fall of 2014",
+            "path": "/about-us",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Van Buren First Church of the Nazarene",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Van Buren First Church of the Nazarene",
+            "path": "/about-us",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "We exist to make Christlike disciples in authentic Christian community.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We exist to make Christlike disciples in authentic Christian community",
+            "path": "/about-us",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "An ordinary group of people following an extraordinary Savior, offering a welcoming community committed to growing together in grace and serving neighbors.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are an ordinary group of people following an extraordinary Savior. We love God, love people, and believe everyone has a place here",
+            "path": "/about-us",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "make Christlike disciples in authentic Christian community"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We exist to make Christlike disciples in authentic Christian community",
+            "path": "/about-us",
+            "read": "2026-10-31",
+            "basis": "stated"
           }
         ]
       }

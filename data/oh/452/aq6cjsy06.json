@@ -31,11 +31,169 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:15",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "divine_service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "10:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "SUNDAY SCHOOL/BIBLE CLASS: 9:15am",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Divine Service 10:30am",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "TUESDAY BIBLE CLASS: 10:00am",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "url": "https://youtube.com/channel/UC0Ts2rml2pTWLtcq-D5M76Q/live",
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are livestreaming the services. If you are unable to attend in person, \n\nplease click the link below at time of the service",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:15",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          },
+          {
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "SUNDAY SCHOOL/BIBLE CLASS: 9:15am",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "TUESDAY BIBLE CLASS: 10:00am",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Psalms: Conversations with God \n\nTuesdays @ 10am",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "LUTHERAN CHURCH - MISSOURI SYNOD",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "evangelical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "LUTHERANS ARE EVANGELICALS! (\"people of the Good News",
+            "path": "/what-is-a-lutheran",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "Lutherans believe that the Bible is the only authority for Christian teaching, that salvation is a gift of God's grace through Jesus Christ's performance rather than human merit, and that Christ's work provides forgiveness and eternal life.",
+          "path": "theology"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "the only authority for Christian teaching and living is Holy Scripture and nothing else … we depend completely on what Christ alone has done",
+            "path": "/what-is-a-lutheran",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,13 +205,25 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "we depend completely on what Christ alone has done, and given, and suffered in our place",
+            "path": "/what-is-a-lutheran",
+            "read": "2026-07-18",
+            "basis": "stated"
           }
         ]
       },
@@ -64,7 +234,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -102,7 +272,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -118,13 +288,63 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Peace Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "DEAR FAMILY AND FRIENDS OF PEACE LUTHERAN",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Lutheran Church - Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "LUTHERAN CHURCH - MISSOURI SYNOD",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "socialMedia": {
+        "value": [
+          {
+            "platform": "youtube",
+            "url": "https://youtube.com/channel/UC0Ts2rml2pTWLtcq-D5M76Q/live"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "youtube.com/channel/UC0Ts2rml2pTWLtcq-D5M76Q/live",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
           }
         ]
       }

@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -60,6 +60,13 @@
             "kind": "prayer",
             "language": "en",
             "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "14:00",
+            "kind": "online_only",
+            "language": "en",
+            "seasonal": false
           }
         ],
         "badge": "beta",
@@ -83,6 +90,12 @@
             "basis": "stated"
           },
           {
+            "quote": "Join us live online at 10:45 am and 2:00 pm",
+            "path": "/",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
             "quote": "Our service typically lasts for about an hour and fifteen minutes (10:45 to Noon",
             "path": "/what-to-expect",
             "read": "2026-02-28",
@@ -90,6 +103,12 @@
           },
           {
             "quote": "1:30 pm — Prayer Meeting & Communion Service",
+            "path": "/",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Join us live online at 10:45 am and 2:00 pm",
             "path": "/",
             "read": "2026-02-28",
             "basis": "stated"
@@ -142,7 +161,8 @@
       },
       "musicStyle": {
         "value": [
-          "hymns"
+          "hymns",
+          "piano"
         ],
         "badge": "beta",
         "evidence": [
@@ -159,6 +179,12 @@
         "badge": "published",
         "evidence": [
           {
+            "quote": "We believe in the primacy of preaching because it is through the reading, exposition and application of the Bible",
+            "path": "/ourworship",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
             "quote": "the systematic reading and expository preaching of God’s Word",
             "path": "/what-to-expect",
             "read": "2026-02-28",
@@ -171,7 +197,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Our service typically lasts for about an hour and fifteen minutes",
+            "quote": "Our service typically lasts for about an hour and fifteen minutes (10:45 to Noon",
             "path": "/what-to-expect",
             "read": "2026-02-28",
             "basis": "stated"
@@ -231,11 +257,30 @@
       "adultEducation": {
         "value": [
           {
+            "name": "Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
             "kind": "sunday_school"
           }
         ],
         "badge": "alpha",
         "evidence": [
+          {
+            "quote": "We have Sunday School classes for all ages on Sunday mornings",
+            "path": "/ministry",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
           {
             "quote": "9:30 am — Sunday School",
             "path": "/",
@@ -303,7 +348,8 @@
                 "days": [
                   "sunday"
                 ],
-                "frequency": "weekly"
+                "frequency": "weekly",
+                "note": "Sunday afternoons"
               }
             ]
           }
@@ -331,6 +377,23 @@
             "basis": "stated"
           }
         ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Titus 2 Fellowships"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Titus 2 Fellowships are for church members and regular attendees. They meet once a quarter",
+            "path": "/midweek-periodic-meetings",
+            "read": "2026-02-28",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "community": {
@@ -338,7 +401,8 @@
         "value": [
           {
             "kind": "service_projects",
-            "name": "Convalescent Home ministry"
+            "name": "Convalescent Home ministry",
+            "partner": "local Convalescent Home"
           }
         ],
         "badge": "beta",
@@ -393,7 +457,7 @@
       },
       "statementOfFaith": {
         "value": {
-          "summary": "The church affirms the final authority of the Holy Scriptures, the pre-eminence of Jesus Christ, the primacy of preaching, the Doctrines of Grace, and the necessity of evangelism.",
+          "summary": "The church affirms the final authority of the Holy Scriptures, the pre-eminence of Jesus Christ, the primacy of preaching God's Word, the Doctrines of Grace, and the necessity of evangelism.",
           "path": "/"
         },
         "badge": "alpha",
@@ -469,42 +533,79 @@
             "basis": "stated"
           }
         ]
+      },
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "It is our custom to observe the Lord’s Supper (Communion) weekly in our Afternoon PM service",
+            "path": "/what-to-expect",
+            "read": "2026-02-28",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
-      "leadPastor": {
-        "value": {
-          "name": "Campbell Colledge",
-          "role": "lead_pastor"
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Pastor Campbell Colledge",
-            "path": "/elders",
-            "read": "2026-02-28",
-            "basis": "stated"
-          }
-        ]
-      },
-      "leadPastorBio": {
-        "value": {
-          "education": [
-            "3-year diploma in Theology at the Bible Institute of South Africa"
-          ],
-          "summary": "Born and raised in South Africa; completed a theology diploma in Cape Town; embraced the Reformed Faith; worked in engineering sales and pastored a small Baptist church bi-vocationally before moving to the USA."
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "After high school, he completed a 3-year diploma in Theology at the Bible Institute of South Africa in Cape Town",
-            "path": "/elders",
-            "read": "2026-02-28",
-            "basis": "stated"
-          }
-        ]
-      },
       "clergy": {
+        "value": [
+          {
+            "title": "Pastor",
+            "role": "elder"
+          },
+          {
+            "title": "Pastor",
+            "role": "elder"
+          },
+          {
+            "title": "Pastor",
+            "role": "elder"
+          },
+          {
+            "title": "Pastor",
+            "role": "elder"
+          },
+          {
+            "title": "Pastor",
+            "role": "elder"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Pastor [name]",
+            "path": "/elders",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Pastor [name]",
+            "path": "/elders",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Pastor [name]",
+            "path": "/elders",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Pastor [name]",
+            "path": "/elders",
+            "read": "2026-02-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Pastor [name]",
+            "path": "/elders",
+            "read": "2026-02-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
         "value": [
           {
             "role": "deacon"
@@ -514,18 +615,6 @@
           },
           {
             "role": "deacon"
-          },
-          {
-            "role": "elder"
-          },
-          {
-            "role": "elder"
-          },
-          {
-            "role": "elder"
-          },
-          {
-            "role": "elder"
           }
         ],
         "badge": "published",
@@ -547,30 +636,6 @@
             "path": "/deacons",
             "read": "2026-02-28",
             "basis": "stated"
-          },
-          {
-            "quote": "Pastor [name]",
-            "path": "/elders",
-            "read": "2026-02-28",
-            "basis": "stated"
-          },
-          {
-            "quote": "Pastor [name]",
-            "path": "/elders",
-            "read": "2026-02-28",
-            "basis": "stated"
-          },
-          {
-            "quote": "Pastor [name]",
-            "path": "/elders",
-            "read": "2026-02-28",
-            "basis": "stated"
-          },
-          {
-            "quote": "Pastor [name]",
-            "path": "/elders",
-            "read": "2026-02-28",
-            "basis": "stated"
           }
         ]
       },
@@ -578,15 +643,14 @@
         "value": {
           "polity": "elder_led",
           "bodies": [
-            "elders",
-            "deacons"
+            "elders"
           ]
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "At Trinity, we believe that Christ rules over and takes care of His church through ordained officers known in Scripture as elders and deacons",
-            "path": "/our-leadership",
+            "quote": "Elders (also known as pastors) are those men whom the congregation chooses to watch over them spiritually",
+            "path": "/elders",
             "read": "2026-02-28",
             "basis": "stated"
           }
@@ -601,12 +665,6 @@
           {
             "quote": "Elders (also known as pastors) are those men whom the congregation chooses to watch over them spiritually",
             "path": "/our-leadership",
-            "read": "2026-02-28",
-            "basis": "stated"
-          },
-          {
-            "quote": "Elders (also known as pastors) are those men whom the congregation chooses to watch over them spiritually",
-            "path": "/elders",
             "read": "2026-02-28",
             "basis": "stated"
           }
@@ -638,8 +696,20 @@
           }
         ]
       },
+      "selfDescription": {
+        "value": "If you are looking for a church that affirms the final authority of the Holy Scriptures... it would be our delight to have you come and visit us!",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "If you are looking for a church that affirms the final authority of the Holy Scriptures for all of faith and practice … it would be our delight",
+            "path": "/",
+            "read": "2026-02-28",
+            "basis": "stated"
+          }
+        ]
+      },
       "history": {
-        "value": "The church grew from a Reformed Baptist assembly that was formed through a merger; one of its retired elders joined the assembly in 1978.",
+        "value": "The church grew from a Reformed Baptist assembly that was formed through a church merger.",
         "badge": "beta",
         "evidence": [
           {
@@ -652,23 +722,11 @@
       },
       "coreValues": {
         "value": [
-          "final authority of the Holy Scriptures",
-          "pre-eminence of the Lord Jesus Christ",
-          "primacy of preaching God’s Word",
-          "Doctrines of Grace",
-          "necessity and responsibility of evangelism",
-          "reverent approach to the joyful worship of God",
           "systematic reading and expository preaching of God’s Word",
           "everything is to be governed and disciplined by Holy Scripture"
         ],
         "badge": "alpha",
         "evidence": [
-          {
-            "quote": "affirms the final authority of the Holy Scriptures for all of faith and practice, the pre-eminence of the Lord Jesus Christ, the primacy of preaching God’s Word, the glorious truths of salvation called the Doctrines of Grace, the necessity and responsibility of evangelism and a serious and reverent approach to the joyful worship of God",
-            "path": "/",
-            "read": "2026-02-28",
-            "basis": "stated"
-          },
           {
             "quote": "We believe that the primary and most important part of worship is the systematic reading and expository preaching of God’s Word.  This is precisely because everything is to be governed and disciplined by Holy Scripture",
             "path": "/what-to-expect",

@@ -31,11 +31,187 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:00",
+            "kind": "main_worship",
+            "name": "Traditional Service",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Traditional Service\n\n8:00 a.m. Sundays",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical",
+          "traditional",
+          "contemporary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our Traditional worship service follows historic liturgy",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "We sing beloved Lutheran hymns alongside contemporary worship songs",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday Morning Adult Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:15",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Come join us for Sunday Morning Adult Bible Study",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "volunteer": {
+        "value": [
+          "outreach"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are so thankful to our faithful volunteers who help serve at our weekly food pantry",
+            "path": "/our-ministries",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "community_events",
+            "name": "Community Lunch"
+          },
+          {
+            "kind": "food",
+            "name": "Lord's Pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Join us for our Free Community Lunch on the fourth Thursday of each month",
+            "path": "/our-ministries",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our Lord’s Pantry and our Community Hospitality programs are two examples of what we do in service to our community",
+            "path": "/our-ministries",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "Community Lunch",
+            "kind": "community_meal"
+          },
+          {
+            "name": "Lord's Pantry",
+            "kind": "food_pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Join us for our Free Community Lunch on the fourth Thursday of each month",
+            "path": "/our-ministries",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Lord’s Pantry is open every Wednesday from 10:00 a.m. to 11:00 a.m",
+            "path": "/our-ministries",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "rooted in the Lutheran tradition",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Whether you are new to the Lutheran faith, returning to church, or simply searching for a place to belong, there is a place for you here",
+            "path": "/about-us",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in salvation by grace through faith in Jesus Christ, the importance of Scripture-based ministry, and following God's Word to know Jesus as the path to eternal life.",
+          "path": "Gospel of salvation by grace through faith in Jesus Christ"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe that the Gospel of salvation by grace through faith in Jesus Christ is the heart of the message of God’s church",
+            "path": "/our-beliefs",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,13 +223,25 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "the Gospel of salvation by grace through faith in Jesus Christ",
+            "path": "/our-beliefs",
+            "read": "2026-10-30",
+            "basis": "stated"
           }
         ]
       },
@@ -64,7 +252,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -102,7 +290,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -118,13 +306,94 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Zion Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to\nZion Lutheran Church",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Zion is all people from all walks of life and from all areas of Akron and beyond, gathered in downtown, seeking to affect change within our city, by the power and grace of God.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Zion is all people from all walks of life and from all areas of Akron and beyond, gathered in downtown, seeking to affect change within our city, by the power and grace of God",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Zion is all people from all walks of life and from all areas of Akron and beyond, gathered in downtown, seeking to affect change within our city, by the power and grace of God.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Zion is all people from all walks of life and from all areas of Akron and beyond, gathered in downtown, seeking to affect change within our city, by the power and grace of God",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Founded in 1854 by a small group of German Lutheran families led by Rev. Peter Jacob Buehl, the congregation established a permanent church home in 1877 and has since expanded its facilities to serve the Akron community.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our story began in 1854, when a small group of German Lutheran families, led by Rev. Peter Jacob Buehl, gathered in Akron",
+            "path": "/about-us",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1854,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our story began in 1854",
+            "path": "/about-us",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "socialMedia": {
+        "value": [
+          {
+            "platform": "facebook",
+            "url": "https://facebook.com/ziononthehill"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "facebook.com/ziononthehill",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
           }
         ]
       }

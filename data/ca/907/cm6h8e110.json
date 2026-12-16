@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -98,7 +98,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Every Wednesday at 6 p.m. on Zoom, Warren Chapel CME Church has an enriched, knowledge-packed education in scripture led by Pastor Adam",
+            "quote": "Every Wednesday at 6 p.m. on Zoom, Warren Chapel CME Church has an enriched, knowledge-packed education in scripture led by [name]",
             "path": "/bible-study",
             "read": "2026-11-06",
             "basis": "stated"
@@ -109,6 +109,10 @@
         "value": [
           {
             "name": "Wednesday Scripture Education",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
             "meets": [
               {
                 "days": [
@@ -124,13 +128,13 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Every Wednesday at 6 p.m. on Zoom, Warren Chapel CME Church has an enriched, knowledge-packed education in scripture",
+            "quote": "Every Wednesday at 6 p.m. on Zoom, Warren Chapel CME Church has an enriched, knowledge-packed education in scripture led by [name]",
             "path": "/",
             "read": "2026-11-06",
             "basis": "stated"
           },
           {
-            "quote": "Bible Study\nWednesdays at 6:00 pm … Every Wednesday at 6 p.m. on Zoom, Warren Chapel CME Church has an enriched, knowledge-packed education in scripture led by Pastor Adam",
+            "quote": "Bible Study\nWednesdays at 6:00 pm … led by [name]",
             "path": "/bible-study",
             "read": "2026-11-06",
             "basis": "stated"
@@ -139,12 +143,26 @@
       },
       "prayer": {
         "value": {
-          "requestPath": "https://wccmechurch.org/prayer"
+          "requestPath": "https://wccmechurch.org/prayer",
+          "groups": [
+            {
+              "name": "Prayer Ministry",
+              "meets": [
+                {
+                  "days": [
+                    "tuesday"
+                  ],
+                  "time": "18:00",
+                  "frequency": "weekly"
+                }
+              ]
+            }
+          ]
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Simply fill out the form below, and we’ll include a prayer for you, a family member, or a friend in our weekly prayer sessions",
+            "quote": "Prayer Ministry\nTuesdays at 6:00 pm",
             "path": "/prayer",
             "read": "2026-11-06",
             "basis": "stated"
@@ -204,13 +222,25 @@
       },
       "statementOfFaith": {
         "value": {
-          "summary": "The church believes in salvation through the grace and mercy of God, achieved through the death and resurrection of Jesus Christ, and expressed through faith and confession.",
+          "summary": "The church believes in salvation through the grace and mercy of God, through the death and resurrection of Jesus Christ, and by declaring Jesus as Lord and believing in the heart.",
           "path": "salvation"
         },
         "badge": "alpha",
         "evidence": [
           {
             "quote": "Through His Son’s death and resurrection have given life for us to live more abundantly",
+            "path": "/salvation-join-us",
+            "read": "2026-11-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The precious grace and mercy of God has covered mankind from the beginning of time",
             "path": "/salvation-join-us",
             "read": "2026-11-06",
             "basis": "stated"
@@ -257,6 +287,24 @@
         "evidence": [
           {
             "quote": "Rev. Adam D. Stevenson\n\n\n\nSENIOR PASTOR",
+            "path": "/about-wccme-church/senior-pastor",
+            "read": "2026-11-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2014,
+          "education": [
+            "Master of Arts in Public Ministry at Garrett-Evangelical Theological Seminary"
+          ],
+          "summary": "A U.S. Navy veteran, he brings a servant’s heart shaped by his military service and his professional work with the Department of Veterans Affairs and the Federal Bureau of Prisons."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Reverend Adam D. Stevenson has served as Pastor of Warren Chapel CME Church in San Pedro since August 2014 … He is currently pursuing a Master of Arts in Public Ministry at Garrett-Evangelical Theological Seminary",
             "path": "/about-wccme-church/senior-pastor",
             "read": "2026-11-06",
             "basis": "stated"

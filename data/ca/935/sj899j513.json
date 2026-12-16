@@ -23,7 +23,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -39,7 +39,6 @@
             "day": "sunday",
             "time": "11:00",
             "kind": "main_worship",
-            "name": "Worship & Word",
             "language": "en",
             "seasonal": false
           },
@@ -47,7 +46,6 @@
             "day": "sunday",
             "time": "12:30",
             "kind": "other",
-            "name": "Community Food Sharing",
             "language": "en",
             "seasonal": false
           },
@@ -200,6 +198,20 @@
       }
     },
     "family": {
+      "nursery": {
+        "value": {
+          "duringService": true
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Children’s classes are offered during both Sunday School (10:00 AM) and Sunday Worship (11:00 AM",
+            "path": "/visit",
+            "read": "2026-03-02",
+            "basis": "stated"
+          }
+        ]
+      },
       "children": {
         "value": [
           {
@@ -210,6 +222,13 @@
                   "sunday"
                 ],
                 "time": "10:00",
+                "frequency": "weekly"
+              },
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "11:00",
                 "frequency": "weekly"
               }
             ]
@@ -222,31 +241,6 @@
             "path": "/visit",
             "read": "2026-03-02",
             "basis": "stated"
-          },
-          {
-            "quote": "Children’s classes are offered during both Sunday School (10:00 AM) and Sunday Worship (11:00 AM",
-            "path": "/visit",
-            "read": "2026-03-02",
-            "basis": "stated"
-          }
-        ]
-      }
-    },
-    "ministries": {
-      "recurringEvents": {
-        "value": [
-          {
-            "kind": "community",
-            "name": "Community Food Sharing"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Every Sunday at 12:30, we share groceries with anyone in our community who needs them",
-            "path": "/",
-            "read": "2026-03-02",
-            "basis": "stated"
           }
         ]
       }
@@ -257,6 +251,10 @@
           {
             "kind": "food",
             "name": "Community Food Sharing"
+          },
+          {
+            "kind": "food",
+            "name": "Food Ministry & Fellowship"
           }
         ],
         "badge": "beta",
@@ -266,6 +264,29 @@
             "path": "/",
             "read": "2026-03-02",
             "basis": "stated"
+          },
+          {
+            "quote": "Food Ministry & Fellowship\n\nEvery Sunday at 12:30 PM",
+            "path": "/food-ministry",
+            "read": "2026-03-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "Food Ministry",
+            "kind": "food_pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Every Sunday at 12:30 PM—right after worship—we share fresh food boxes",
+            "path": "/food-ministry",
+            "read": "2026-03-02",
+            "basis": "stated"
           }
         ]
       }
@@ -273,7 +294,7 @@
     "beliefs": {
       "statementOfFaith": {
         "value": {
-          "summary": "The church holds the Bible as its final authority and the whole counsel of God, aiming to practice its teachings in all aspects of life.",
+          "summary": "The church holds the Bible as its final authority and seeks to practice its teachings. Its doctrine is based on the full text of Scripture.",
           "path": "/about"
         },
         "badge": "alpha",
@@ -290,30 +311,14 @@
     "leadership": {
       "leadPastor": {
         "value": {
-          "name": "Tommy",
+          "name": "Tommy Wakefield",
+          "title": "Pastor",
           "role": "lead_pastor"
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Tommy is our pastor, but he’s really just part of the family",
-            "path": "/",
-            "read": "2026-03-02",
-            "basis": "stated"
-          }
-        ]
-      },
-      "staff": {
-        "value": [
-          {
-            "title": "Pastor",
-            "role": "lead_pastor"
-          }
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Pastor [name]",
+            "quote": "Pastor Tommy Wakefield",
             "path": "/leadership",
             "read": "2026-03-02",
             "basis": "stated"
@@ -326,6 +331,12 @@
         "value": "Lake LA Baptist Church",
         "badge": "published",
         "evidence": [
+          {
+            "quote": "Lake LA Baptist Church is a family of imperfect people",
+            "path": "/about",
+            "read": "2026-03-02",
+            "basis": "stated"
+          },
           {
             "quote": "Lake LA Baptist Church",
             "path": "/leadership",
@@ -379,7 +390,7 @@
           "People Over Programs",
           "Scripture",
           "prayer",
-          "love God and our neighbors"
+          "loves God and our neighbors"
         ],
         "badge": "alpha",
         "evidence": [

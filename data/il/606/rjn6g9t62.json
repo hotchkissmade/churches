@@ -27,11 +27,166 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "other",
+            "name": "SUNDAY SCHOOL",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "SUNDAY SCHOOL                  9:30 AM",
+            "path": "/services",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "SUNDAY WORSHIP              11:00 AM",
+            "path": "/services",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "BIBLE STUDY WEDNESDAY    6:00 PM",
+            "path": "/services",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "1557 W. 115th St.",
+            "city": "Chicago",
+            "state": "IL",
+            "zip": "60643",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "1557 W. 115th St. Chicago, IL 60643",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Greater Pleasant Green MB Church\n\n1557 W. 115th Street\n\nChicago, IL 60643",
+            "path": "/events",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Greater Pleasant Green MB Church",
+            "address": {
+              "street": "1557 W. 115th St.",
+              "city": "Chicago",
+              "state": "IL",
+              "zip": "60643",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "1557 W. 115th St. Chicago, IL 60643",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Greater Pleasant Green MB Church\n\n1557 W. 115th Street\n\nChicago, IL 60643",
+            "path": "/events",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube",
+            "facebook"
+          ],
+          "url": "https://www.facebook.com/greaterpleasant.green.7",
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Stream our Sunday Service Live by clicking the link below",
+            "path": "/services",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "sportsRecreation": {
+        "value": [
+          {
+            "name": "Youth Chess Ministry",
+            "ages": {
+              "min": "7",
+              "max": "15"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "13:00",
+                "frequency": "biweekly"
+              }
+            ]
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Youth Chess Ministry Every 2nd Sunday at 1:00 pm all ages 7 to 15 are invited",
+            "path": "/events",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "As the divinely-inspired word of God, the Bible for us reveals our faith and its mandated practice.",
@@ -43,7 +198,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the most authoritative guide to knowing and serving the triune God: Father, Son and Holy Spirit",
@@ -69,6 +224,22 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Joseph M. Coney",
+          "title": "Rev. Dr.",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Dr. Joseph M. Coney",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "congregational"
@@ -80,6 +251,20 @@
             "path": "https://www.abc-usa.org/what-we-believe-local-churches",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Greater Pleasant Green MBC",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Greater Pleasant Green MBC",
+            "path": "/about-us",
+            "read": "2026-07-06",
+            "basis": "stated"
           }
         ]
       }

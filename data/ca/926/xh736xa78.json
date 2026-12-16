@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -63,14 +63,6 @@
           },
           {
             "day": "sunday",
-            "time": "09:30",
-            "kind": "main_worship",
-            "name": "Cantonese & English Sunday School",
-            "language": "yue",
-            "seasonal": false
-          },
-          {
-            "day": "sunday",
             "time": "10:45",
             "kind": "main_worship",
             "name": "Cantonese Worship",
@@ -88,6 +80,7 @@
             "day": "thursday",
             "time": "19:00",
             "kind": "other",
+            "name": "FirstFruit - Young Adults",
             "language": "en",
             "seasonal": false
           },
@@ -95,6 +88,7 @@
             "day": "friday",
             "time": "19:30",
             "kind": "other",
+            "name": "Iron Men",
             "language": "en",
             "seasonal": false
           }
@@ -145,12 +139,6 @@
           },
           {
             "quote": "Mandarin Worship",
-            "path": "/services",
-            "read": "2026-09-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "Cantonese & English Sunday School",
             "path": "/services",
             "read": "2026-09-07",
             "basis": "stated"
@@ -226,9 +214,7 @@
         "value": [
           "en",
           "yue",
-          "zho",
-          "cmn",
-          "eng"
+          "zho"
         ],
         "badge": "beta",
         "evidence": [
@@ -256,10 +242,18 @@
         "value": [
           "sanctuary",
           "fellowship_hall",
-          "kitchen"
+          "kitchen",
+          "classrooms",
+          "library"
         ],
         "badge": "published",
         "evidence": [
+          {
+            "quote": "Fellowship Hall, Kitchen, Library, Children Center, 2 Classrooms, Tower and 181 Parking Lot",
+            "path": "/our-humble-beginning-2",
+            "read": "2026-09-07",
+            "basis": "stated"
+          },
           {
             "quote": "Our Fellowship Hall is a multi-purpose space used for Sunday worships, Sunday lunch gatherings, events, children classroom, fellowship activities, ping pong and meeting room",
             "path": "/our-humble-beginning-2",
@@ -326,31 +320,34 @@
             "basis": "stated"
           }
         ]
-      },
-      "marriageFamily": {
-        "value": [
-          {
-            "name": "English-speaking adult fellowships",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            }
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Pastor [name] also oversees our English-speaking adult fellowships that include those that are college students, single, married, and married with children",
-            "path": "/ministries",
-            "read": "2026-09-07",
-            "basis": "stated"
-          }
-        ]
       }
     },
     "ministries": {
       "smallGroups": {
         "value": [
+          {
+            "name": "Peace Fellowship 二組",
+            "ages": {
+              "min": "senior",
+              "max": "senior"
+            },
+            "meets": [
+              {
+                "days": [
+                  "friday"
+                ],
+                "time": "13:30",
+                "frequency": "biweekly"
+              },
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "seniors"
+          },
           {
             "name": "Caleb",
             "ages": {
@@ -368,7 +365,7 @@
             "kind": "seniors"
           },
           {
-            "name": "Tuesday Bible Study (Mandarin)",
+            "name": "Tuesday Bible Study",
             "ages": {
               "min": "adult",
               "max": "adult"
@@ -400,23 +397,6 @@
               }
             ],
             "kind": "affinity"
-          },
-          {
-            "name": "Peace Fellowship 一組",
-            "ages": {
-              "min": "senior",
-              "max": "senior"
-            },
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "time": "10:30",
-                "frequency": "monthly"
-              }
-            ],
-            "kind": "seniors"
           },
           {
             "name": "ACW Prayer Meeting",
@@ -504,23 +484,6 @@
             "kind": "young_adults"
           },
           {
-            "name": "ACW Married Fellowship",
-            "ages": {
-              "min": "young adult",
-              "max": "young adult"
-            },
-            "meets": [
-              {
-                "days": [
-                  "friday"
-                ],
-                "time": "19:00",
-                "frequency": "biweekly"
-              }
-            ],
-            "kind": "couples"
-          },
-          {
             "name": "Abound Fellowship",
             "ages": {
               "min": "empty nester",
@@ -535,41 +498,7 @@
                 "frequency": "biweekly"
               }
             ],
-            "kind": "life_group"
-          },
-          {
-            "name": "ACW Men's Fellowship",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
-            "meets": [
-              {
-                "days": [
-                  "friday"
-                ],
-                "time": "19:30",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "mens"
-          },
-          {
-            "name": "ACW Women's Fellowship",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
-            "meets": [
-              {
-                "days": [
-                  "friday"
-                ],
-                "time": "19:30",
-                "frequency": "biweekly"
-              }
-            ],
-            "kind": "womens"
+            "kind": "seniors"
           },
           {
             "name": "Elijah",
@@ -586,7 +515,7 @@
                 "frequency": "monthly"
               }
             ],
-            "kind": "life_group"
+            "kind": "seniors"
           },
           {
             "name": "Joy Fellowship",
@@ -603,7 +532,31 @@
                 "frequency": "biweekly"
               }
             ],
-            "kind": "life_group"
+            "kind": "community_group"
+          },
+          {
+            "name": "Living Spring",
+            "ages": {
+              "min": "newborn",
+              "max": "3rd grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "friday"
+                ],
+                "time": "19:30",
+                "frequency": "monthly"
+              },
+              {
+                "days": [
+                  "saturday"
+                ],
+                "time": "16:00",
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "couples"
           },
           {
             "name": "Living Water",
@@ -657,12 +610,34 @@
             "kind": "young_adults"
           },
           {
-            "name": "Fellowships",
-            "kind": "community_group"
+            "name": "Enoch",
+            "ages": {
+              "min": "retirement",
+              "max": "retirement"
+            },
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "time": "10:00",
+                "frequency": "biweekly"
+              }
+            ],
+            "kind": "seniors"
+          },
+          {
+            "kind": "mens"
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Peace Fellowship 和平團契（長青）二組 - [name] [name] 姜銳姐妹 - 第二週週五下午 1:30-3:00 第三週主日中午餐聚",
+            "path": "/fellowship-groups",
+            "read": "2026-09-07",
+            "basis": "stated"
+          },
           {
             "quote": "Caleb and Tuesday Bible Study = Seniors",
             "path": "/fellowship-groups",
@@ -670,7 +645,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Tuesday Bible Study 成人週二查經班 … 每週二早上 10:00-11:30",
+            "quote": "Tuesday Bible Study 成人週二查經班 - [name] [name] 黃良榮執事 - 每週二早上 10:00-11:30",
             "path": "/fellowship-groups",
             "read": "2026-09-07",
             "basis": "stated"
@@ -682,19 +657,13 @@
             "basis": "stated"
           },
           {
-            "quote": "Peace Fellowship 和平團契（長青）一組 … 第三週週三早上 10:30-12:00",
-            "path": "/fellowship-groups",
-            "read": "2026-09-07",
-            "basis": "stated"
-          },
-          {
             "quote": "ACW Prayer Meeting = Adults\nWednesdays at 7:30 p.m. Zoom",
             "path": "/fellowship-groups",
             "read": "2026-09-07",
             "basis": "stated"
           },
           {
-            "quote": "Rock Sisters 磐石姐妹團契 … 每週四早上 10:00-11:30",
+            "quote": "Rock Sisters 磐石姐妹團契 - [name] [name] 桂汪慧芬姐妹 - 每週四早上 10:00-11:30",
             "path": "/fellowship-groups",
             "read": "2026-09-07",
             "basis": "stated"
@@ -712,43 +681,19 @@
             "basis": "stated"
           },
           {
-            "quote": "Anchor Fellowship = College (Contact: Minister [name])\nThursdays at 5:30 p.m",
+            "quote": "Anchor Fellowship = College (Contact: [name])\nThursdays at 5:30 p.m",
             "path": "/fellowship-groups",
             "read": "2026-09-07",
             "basis": "stated"
           },
           {
-            "quote": "FirstFruits Fellowship = Young Adults (Contact: Anthony Mak or Minister [name])\nThursdays at 7 p.m",
+            "quote": "FirstFruits Fellowship = Young Adults (Contact: [name])\nThursdays at 7 p.m",
             "path": "/fellowship-groups",
             "read": "2026-09-07",
             "basis": "stated"
           },
           {
-            "quote": "ACW Married Fellowship = Young Married Couples (Contact Ryan [name])\n2nd, 3rd, and 4th Fridays at 7:00 p.m",
-            "path": "/fellowship-groups",
-            "read": "2026-09-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "Abound Fellowship 豐盛團契（空巢 … 第一，三週週五晚 7:30-9:00",
-            "path": "/fellowship-groups",
-            "read": "2026-09-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "ACW Men's Fellowship  = Iron Men (Contact: Chris [name])\nFridays at 7:30 p.m",
-            "path": "/fellowship-groups",
-            "read": "2026-09-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "men's and women's groups",
-            "path": "/",
-            "read": "2026-09-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "ACW Women's Fellowship = Women of Worship (Contact Anne Hsing or Lena [name])\n2nd & 4th Fridays at 7:30 p.m",
+            "quote": "Abound Fellowship 豐盛團契（空巢）- [name] [name] 陳重兒弟兄 - 第一，三週週五晚 7:30-9:00",
             "path": "/fellowship-groups",
             "read": "2026-09-07",
             "basis": "stated"
@@ -760,7 +705,13 @@
             "basis": "stated"
           },
           {
-            "quote": "Joy Fellowship 喜樂團契（幼兒與學齡孩子父母 … 第二，四週週五晚 7:30-9:00",
+            "quote": "Joy Fellowship 喜樂團契（幼兒與學齡孩子父母）- [name] [name] 蔡克銘弟兄 - 第二，四週週五晚 7:30-9:00",
+            "path": "/fellowship-groups",
+            "read": "2026-09-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Living Spring = Married Couples with Young Children (Newborn-3rd grade)\n4th Fridays at 7:30 p.m.\nOnce a month on Saturday at 4:00-6:30 p.m",
             "path": "/fellowship-groups",
             "read": "2026-09-07",
             "basis": "stated"
@@ -784,14 +735,20 @@
             "basis": "stated"
           },
           {
-            "quote": "Seeds Fellowship 種子（社青）團契 … 每週五晚上 7:30-9:30",
+            "quote": "Seeds Fellowship 種子（社青）團契  - [name] [name]  陳鏡立弟兄 - 每週五晚上 7:30-9:30",
             "path": "/fellowship-groups",
             "read": "2026-09-07",
             "basis": "stated"
           },
           {
-            "quote": "We believe the best way for people to be connected with one another is through fellowship groups",
-            "path": "/ministries",
+            "quote": "Enoch = Retirement Group … Combined meetings - bi-monthly on 2nd Saturdays at 10.00 am\nFor further information, please contact [name]",
+            "path": "/fellowship-groups",
+            "read": "2026-09-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "men's and women's groups",
+            "path": "/",
             "read": "2026-09-07",
             "basis": "stated"
           }
@@ -800,7 +757,7 @@
       "adultEducation": {
         "value": [
           {
-            "name": "Tuesday Bible Study (Mandarin)",
+            "name": "Tuesday Bible Study 成人週二查經班",
             "ages": {
               "min": "adult",
               "max": "adult"
@@ -817,13 +774,18 @@
             "kind": "bible_study"
           },
           {
+            "name": "ESL program",
+            "kind": "class"
+          },
+          {
+            "name": "Sunday School",
             "kind": "sunday_school"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Tuesday Bible Study 成人週二查經班 … 每週二早上 10:00-11:30",
+            "quote": "Tuesday Bible Study 成人週二查經班 - [name] [name] 黃良榮執事 - 每週二早上 10:00-11:30",
             "path": "/fellowship-groups",
             "read": "2026-09-07",
             "basis": "stated"
@@ -831,6 +793,18 @@
           {
             "quote": "There are Cantonese meetings during the week for Bible Studies",
             "path": "/",
+            "read": "2026-09-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "The ESL program (for adults) has Beginner & Intermediate classes",
+            "path": "/ministries",
+            "read": "2026-09-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School is held every Sunday. Adult classes are held in Cantonese, Mandarin, and English",
+            "path": "/ministries",
             "read": "2026-09-07",
             "basis": "stated"
           },
@@ -851,7 +825,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "We also have Cantonese / English-speaking men and women fellowship groups",
+            "quote": "Fellowships for our Cantonese/English-speaking brothers and sisters range from … Cantonese / English-speaking men and women fellowship groups",
             "path": "/ministries",
             "read": "2026-09-07",
             "basis": "stated"
@@ -870,13 +844,13 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "We also have Cantonese / English-speaking men and women fellowship groups",
+            "quote": "Fellowships for our Cantonese/English-speaking brothers and sisters range from … Cantonese / English-speaking men and women fellowship groups",
             "path": "/ministries",
             "read": "2026-09-07",
             "basis": "stated"
           },
           {
-            "quote": "ranging from young adults to seniors, couples, and men's and women's groups",
+            "quote": "men's and women's groups",
             "path": "/",
             "read": "2026-09-07",
             "basis": "stated"
@@ -887,6 +861,9 @@
         "value": [
           {
             "name": "College and young adults fellowship"
+          },
+          {
+            "name": "Young Adult English Ministry"
           }
         ],
         "badge": "beta",
@@ -894,6 +871,12 @@
           {
             "quote": "Fellowships for our Cantonese/English-speaking brothers and sisters range from college and young adults to seniors",
             "path": "/ministries",
+            "read": "2026-09-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] joined the Chinese Baptist Church of Central Orange County (CBCCOC) in April of 2022 as the Young Adult English [name]",
+            "path": "/our-staff",
             "read": "2026-09-07",
             "basis": "stated"
           }
@@ -956,10 +939,6 @@
           {
             "name": "Youth Choir",
             "kind": "choir"
-          },
-          {
-            "name": "Youth Orchestra",
-            "kind": "orchestra"
           }
         ],
         "badge": "beta",
@@ -971,13 +950,13 @@
             "basis": "stated"
           },
           {
-            "quote": "At Christmas we also include … our Youth Choir and Children’s Choir",
+            "quote": "as well as our Youth Choir and Children’s Choir",
             "path": "/music-ministry",
             "read": "2026-09-07",
             "basis": "stated"
           },
           {
-            "quote": "CHRISTMAS CHOIR … We involve our entire church in this program, from the children to seniors",
+            "quote": "We involve our entire church in this program, from the children to seniors",
             "path": "/music-ministry",
             "read": "2026-09-07",
             "basis": "stated"
@@ -995,19 +974,13 @@
             "basis": "stated"
           },
           {
-            "quote": "The purpose of the CBCCOC Worship Teams is to lead the congregation into the presence of God",
+            "quote": "The purpose of the CBCCOC Worship Teams is to lead the congregation",
             "path": "/music-ministry",
             "read": "2026-09-07",
             "basis": "stated"
           },
           {
-            "quote": "At Christmas we also include … our Youth Choir and Children’s Choir",
-            "path": "/music-ministry",
-            "read": "2026-09-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "Youth Orchestra is part of the music ministry that strives to help our children and youth",
+            "quote": "as well as our Youth Choir and Children’s Choir",
             "path": "/music-ministry",
             "read": "2026-09-07",
             "basis": "stated"
@@ -1020,7 +993,7 @@
         "value": [
           {
             "kind": "community_events",
-            "name": "educational and recreational activities"
+            "name": "Educational and recreational activities"
           }
         ],
         "badge": "beta",
@@ -1037,23 +1010,13 @@
         "value": [
           {
             "kind": "missionary",
-            "name": "missionaries and organizations"
-          },
-          {
-            "kind": "short_term_trip",
-            "name": "short term mission trips"
+            "name": "various missionaries"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
             "quote": "we have been blessed with opportunities to support and partner with around 2 dozen missionaries and organizations",
-            "path": "/ministries",
-            "read": "2026-09-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "also to attempt to have around half a dozen short term mission trips annually to countries outside of northern America",
             "path": "/ministries",
             "read": "2026-09-07",
             "basis": "stated"
@@ -1141,7 +1104,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "In the spirit of Christ, Christians should oppose … all form of sexual immorality, including adultery, homosexuality, and pornography",
+            "quote": "Christians should oppose … all form of sexual immorality, including adultery, homosexuality, and pornography",
             "path": "/statement-of-faith",
             "read": "2026-09-07",
             "basis": "stated"
@@ -1263,7 +1226,7 @@
             "Master in Divinity from Regent College",
             "Doctor of Ministry from Fuller Theological Seminary"
           ],
-          "summary": "Paul Ho joined in 2020. He has served in various capacities in Canada and California, focusing on Spiritual Formation and Mission."
+          "summary": "Paul Ho joined in 2020. He has served as Assistant Pastor in Canada and Senior Pastor in Canada and San Diego."
         },
         "badge": "beta",
         "evidence": [
@@ -1299,19 +1262,19 @@
             "basis": "stated"
           },
           {
-            "quote": "Minister [name]",
+            "quote": "[name]",
             "path": "/our-staff",
             "read": "2026-09-07",
             "basis": "stated"
           },
           {
-            "quote": "Minister [name]",
+            "quote": "[name] [name] - Mandarin Ministry",
             "path": "/our-staff",
             "read": "2026-09-07",
             "basis": "stated"
           },
           {
-            "quote": "Minister [name]",
+            "quote": "[name] [name] - Mandarin [name]",
             "path": "/our-staff",
             "read": "2026-09-07",
             "basis": "stated"
@@ -1322,9 +1285,6 @@
         "value": [
           {
             "role": "assistant_pastor"
-          },
-          {
-            "role": "youth"
           },
           {
             "role": "worship_music"
@@ -1349,13 +1309,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Pastor [name] oversees this ministry",
-            "path": "/ministries",
-            "read": "2026-09-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "directed by Mrs. [name], Minister of Music",
+            "quote": "directed by Mrs. [name], [name] of Music",
             "path": "/ministries",
             "read": "2026-09-07",
             "basis": "stated"
@@ -1407,18 +1361,6 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "The Chinese Baptist Church of Central Orange County (CBCCOC) welcomes you",
-            "path": "/",
-            "read": "2026-09-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "Chinese Baptist Church of Central Orange County (CBCCOC",
-            "path": "/our-staff",
-            "read": "2026-09-07",
-            "basis": "stated"
-          },
-          {
             "quote": "Contact Chinese Baptist Church of Central Orange County",
             "path": "/contact",
             "read": "2026-09-07",
@@ -1451,24 +1393,12 @@
         ]
       },
       "history": {
-        "value": "The Cantonese ministry was established in 1993, and the Mandarin ministry was established in 2002.",
+        "value": "The Cantonese ministry was established in 1993, and the Mandarin ministry was established in 2002. The English ministry (Agape Christian Worship) was established in early 2002.",
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The Cantonese ministry was established in 1993 … The Mandarin ministry was established in 2002",
+            "quote": "The Cantonese ministry was established in 1993 … The Mandarin ministry was established in 2002 … ACW) was established in early 2002",
             "path": "/",
-            "read": "2026-09-07",
-            "basis": "stated"
-          }
-        ]
-      },
-      "foundedYear": {
-        "value": 1993,
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "founded our church (CBCCOC) in 1993",
-            "path": "/our-staff",
             "read": "2026-09-07",
             "basis": "stated"
           }

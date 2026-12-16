@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -161,7 +161,6 @@
       },
       "safeguarding": {
         "value": {
-          "program": "other",
           "backgroundChecks": true,
           "secureCheckIn": true
         },
@@ -180,6 +179,7 @@
       "smallGroups": {
         "value": [
           {
+            "name": "Community Groups",
             "kind": "community_group"
           }
         ],
@@ -366,10 +366,6 @@
             "kind": "missionary",
             "name": "unnamed missionaries",
             "place": "Middle East"
-          },
-          {
-            "kind": "partner_organization",
-            "name": "Urban Youth Collective"
           }
         ],
         "badge": "beta",
@@ -421,12 +417,6 @@
             "path": "/globaloutreach",
             "read": "2026-08-25",
             "basis": "stated"
-          },
-          {
-            "quote": "UYC exists to win students to Christ, connect them to the local church, and equip them as disciple-makers",
-            "path": "/localoutreach",
-            "read": "2026-08-25",
-            "basis": "stated"
           }
         ]
       }
@@ -434,13 +424,19 @@
     "beliefs": {
       "statementOfFaith": {
         "value": {
-          "summary": "The church believes in one triune God (Father, Son, and Holy Spirit), the divinity and sinless humanity of Jesus Christ, and the inspiration and inerrancy of the Bible. They teach that salvation is a free gift of grace received through faith in Jesus Christ, which redeems the whole person.",
-          "path": "/core-beliefs"
+          "summary": "The church believes in one triune God (Father, Son, and Holy Spirit), the divinity and humanity of Jesus Christ, the inspiration and authority of the Bible, and salvation through grace alone by faith in Christ.",
+          "path": "I. God; II. Jesus Christ; III. The Holy Spirit; IV. The Scriptures; V. Man; VI. Salvation"
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "We believe the Holy Bible is inspired by God, authoritative, without error in the original writing … The eternal triune God reveals Himself to us as Father, Son, and Holy Spirit",
+            "quote": "The eternal triune God reveals Himself to us as Father, Son, and Holy Spirit",
+            "path": "/core-beliefs",
+            "read": "2026-08-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "We believe salvation is received by grace alone through faith in Jesus Christ",
             "path": "/core-beliefs",
             "read": "2026-08-25",
             "basis": "stated"
@@ -451,6 +447,12 @@
         "value": "inspired_authoritative",
         "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe the Holy Bible is inspired by God, authoritative, without error in the original writing and is divine instruction for all Christian life",
+            "path": "/core-beliefs",
+            "read": "2026-08-25",
+            "basis": "stated"
+          },
           {
             "quote": "We believe God actually wrote a book called the Bible, and that people are radically changed by hearing its truth’s proclaimed",
             "path": "/mission-values",
@@ -464,6 +466,12 @@
         "badge": "published",
         "evidence": [
           {
+            "quote": "The eternal triune God reveals Himself to us as Father, Son, and Holy Spirit, with distinct personal attributes, but without division of nature, essence, or being",
+            "path": "/core-beliefs",
+            "read": "2026-08-25",
+            "basis": "stated"
+          },
+          {
             "quote": "The eternal triune God reveals Himself to us as Father, Son, and Holy Spirit, with distinct personal attributes, but without division of nature, essence, or being.",
             "path": "https://bfm.sbc.net/bfm2000/",
             "read": "2026-10-28",
@@ -475,6 +483,12 @@
         "value": "grace_through_faith",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "We believe salvation is received by grace alone through faith in Jesus Christ as Lord and Savior",
+            "path": "/core-beliefs",
+            "read": "2026-08-25",
+            "basis": "stated"
+          },
           {
             "quote": "There is no salvation apart from personal faith in Jesus Christ as Lord.",
             "path": "https://bfm.sbc.net/bfm2000/",
@@ -717,18 +731,6 @@
       }
     },
     "about": {
-      "name": {
-        "value": "King’s Cross Church",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "King’s Cross Church Staff",
-            "path": "/the-team",
-            "read": "2026-08-25",
-            "basis": "stated"
-          }
-        ]
-      },
       "mission": {
         "value": "A Church Family on Mission with Jesus so that all may glorify God",
         "badge": "alpha",
@@ -768,14 +770,16 @@
       "membershipProcess": {
         "value": {
           "steps": [
-            "class"
+            "class",
+            "interview",
+            "covenant"
           ],
           "className": "Membership Interest Class"
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "First, A prospective member attends Membership Class to understand the heartbeat of our church",
+            "quote": "1. Attend Membership Interest Class … 2. Meet with a Leader … 3. Membership Covenant … 4. Public Affirmation",
             "path": "/membership",
             "read": "2026-08-25",
             "basis": "stated"
@@ -786,7 +790,8 @@
     "online": {
       "app": {
         "value": {
-          "provider": "pushpay"
+          "provider": "pushpay",
+          "name": "Pushpay"
         },
         "badge": "alpha",
         "evidence": [
@@ -802,15 +807,14 @@
         "value": {
           "platform": "pushpay",
           "methods": [
-            "online",
-            "app"
+            "online"
           ]
         },
         "badge": "published",
         "evidence": [
           {
-            "quote": "You can give online, through the Pushpay app below",
-            "path": "/give",
+            "quote": "ONLINE: Give online through Pushpay by 11:59PM on Sunday, December 31",
+            "path": "/yearendgiving",
             "read": "2026-08-25",
             "basis": "stated"
           }

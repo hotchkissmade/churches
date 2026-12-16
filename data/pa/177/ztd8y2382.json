@@ -27,27 +27,185 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "07:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "friday",
+            "time": "07:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "17:30",
+            "kind": "vigil_mass",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday 9:30AM Mass",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Thursday & Friday 7:00AM Mass",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Thursday & Friday 7:00AM Mass",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday (Vigil) 5:30PM Mass",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "shift St. Ann’s to 5:30pm",
+            "path": "/linkage",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "1220 NORTHWAY ROAD",
+            "city": "WILLIAMSPORT",
+            "state": "PA",
+            "zip": "17701",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "1220 NORTHWAY ROAD WILLIAMSPORT, PA 17701",
+            "path": "/about",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "SAINT ANN CATHOLIC CHURCH",
+            "address": {
+              "street": "1220 NORTHWAY ROAD",
+              "city": "WILLIAMSPORT",
+              "state": "PA",
+              "zip": "17701",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "SAINT ANN CATHOLIC CHURCH\n1220 NORTHWAY ROAD WILLIAMSPORT, PA 17701",
+            "path": "/about",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Catholic",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Saint Ann Roman Catholic Church",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saint Ann Roman Catholic Church",
+            "path": "/about",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "catholic"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Saint Ann Roman Catholic Church",
+            "path": "/about",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saint Ann Catholic Church",
+            "path": "/allarewelcome",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church follows the Apostles' Creed and the precepts of the Church, emphasizing the importance of Mass, confession, the Eucharist, and the Great Commandments to love God and neighbor.",
+          "path": "https://stannrcc.org/about"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Apostles' Creed … The Precepts of the Church",
+            "path": "/about",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Great Commandments",
+            "path": "/about",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
             "path": "https://www.vatican.va/archive/ENG0015/__PL.HTM",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
-      "trinity": {
-        "value": "trinitarian",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
-            "path": "https://www.vatican.va/archive/ENG0015/__P17.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
           }
@@ -65,9 +223,23 @@
           }
         ]
       },
+      "creeds": {
+        "value": [
+          "apostles_creed"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Apostles' Creed",
+            "path": "/about",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +282,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -144,29 +316,9 @@
           }
         ]
       },
-      "ritesOffered": {
-        "value": [
-          "baptism",
-          "communion",
-          "confirmation",
-          "reconciliation",
-          "anointing_of_sick",
-          "marriage",
-          "holy_orders"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
-            "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,7 +330,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
@@ -187,9 +339,46 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "thursday"
+            ],
+            "time": "17:30",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Thursday 5:30-7:00PM Confessions & Adoration",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "clergy": {
+        "value": [
+          {
+            "title": "assistant pastor",
+            "role": "assistant_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "appointment of the new assistant pastor, Fr. [name]",
+            "path": "/linkage",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "hierarchical"
@@ -208,13 +397,105 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "SAINT ANN CATHOLIC CHURCH",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "SAINT ANN CATHOLIC CHURCH",
+            "path": "/about",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Saint Ann Roman Catholic Church is a welcoming community that encourages and empowers our family of believers to use their unique talents to become active disciples of the Lord Jesus Christ.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Mission: Saint Ann Roman Catholic Church is a welcoming community that encourages and empowers\nour family of believers to use their unique talents to become active disciples of the Lord Jesus Christ",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saint Ann Roman Catholic Church is a welcoming community that encourages and empowers our family of believers to use their unique talents to become active disciples of the Lord Jesus Christ",
+            "path": "/about",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a welcoming community that encourages and empowers our family of believers to use their unique talents to become active disciples of the Lord Jesus Christ",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Saint Ann Roman Catholic Church is a welcoming community that encourages and empowers\nour family of believers to use their unique talents to become active disciples of the Lord Jesus Christ",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "diocese",
+            "name": "Diocese of Scranton"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "As part of the Diocese of Scranton’s Vision 2030 pastoral planning process",
+            "path": "/linkage",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "membershipProcess": {
+        "value": {
+          "steps": [
+            "parish_registration"
+          ],
+          "className": "Parish Registration"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "You may fill out the \"Parish Registration\" form below, or call or come to the Parish Office",
+            "path": "/allarewelcome",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Casting a wide net to gather as many people as possible for the Kingdom of God"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Casting a wide net to gather as many people as possible for the Kingdom of God",
+            "path": "/about",
+            "read": "2026-06-04",
+            "basis": "stated"
           }
         ]
       }

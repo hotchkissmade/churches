@@ -31,11 +31,127 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "other",
+            "name": "Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday School - 9:30AM",
+            "path": "/welcome",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship Service - 10:30 AM",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship Service - 10:30AM",
+            "path": "/welcome",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Evenings\n\n\nAdults/Youth/Kids - 7:00PM",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Evenings\n\n7:00PM",
+            "path": "/welcome",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 90,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A typical service will last about 90 minutes",
+            "path": "/welcome",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "youth": {
+        "value": [
+          {
+            "name": "BFA YTH",
+            "ages": {
+              "min": "6th grade",
+              "max": "12th grade"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "BFA YTH is the youth ministry of Benton First Assembly, created for students in 6th–12th grade",
+            "path": "/bfa-yth",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our Leaders:\n[name] & [name]\n\n\n[name] and [name] recently got married and love serving in ministry together",
+            "path": "/bfa-yth",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The Bible is the all-sufficient rule for faith and practice, following the Assemblies of God Statement of Fundamental Truths.",
+          "path": "https://ag.org/Beliefs/Statement-of-Fundamental-Truths"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Bible is our all-sufficient rule for faith and practice",
+            "path": "/welcome",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "infallible",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Scriptures, both the Old and New Testaments, are verbally inspired of God and are the revelation of God to man, the infallible, authoritative rule of faith and conduct.",
@@ -47,8 +163,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "There is one eternally existing God who has three distinct persons: God the Father, God the Son, and God the Holy Spirit",
+            "path": "/what-we-believe",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
           {
             "quote": "We therefore may speak with propriety of the Lord our God who is One Lord, as a trinity or as one Being of three persons, and still be absolutely scriptural.",
             "path": "https://ag.org/Beliefs/Statement-of-Fundamental-Truths",
@@ -62,6 +184,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "God raised him from the dead and now, by grace, offers as a free gift eternal life to all who follow Christ, by faith",
+            "path": "/what-we-believe",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
             "quote": "By the washing of regeneration and renewing of the Holy Spirit, being justified by grace through faith, man becomes an heir of God, according to the hope of eternal life.",
             "path": "https://ag.org/Beliefs/Statement-of-Fundamental-Truths",
             "read": "2026-10-28",
@@ -73,7 +201,7 @@
         "value": [
           "ag_fundamental_truths"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "This Statement of Fundamental Truths is intended simply as a basis of fellowship among us",
@@ -97,7 +225,7 @@
       },
       "eschatology": {
         "value": "premillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The second coming of Christ includes the rapture of the saints, which is our blessed hope, followed by the visible return of Christ with His saints to reign on earth for one thousand years.",
@@ -127,7 +255,7 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The ordinance of baptism by immersion is commanded by the Scriptures. All who repent and believe on Christ as Saviour and Lord are to be baptized.",
@@ -161,6 +289,199 @@
             "path": "https://ag.org/Beliefs/Statement-of-Fundamental-Truths",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Gene Huskey",
+          "title": "Senior Pastor",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Gene & Sheila Huskey\n\n\nSenior Pastor",
+            "path": "/meet-the-team",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 1998,
+          "summary": "Gene & Sheila Huskey have been pastoring Benton First Assembly since September of 1998."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Gene & Sheila Huskey have been pastoring Benton First Assembly since September of 1998",
+            "path": "/meet-the-team",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "Associate Pastor",
+            "role": "associate_pastor"
+          },
+          {
+            "title": "Youth Pastor",
+            "role": "youth"
+          },
+          {
+            "title": "Youth Pastor",
+            "role": "youth"
+          },
+          {
+            "title": "Children's Pastor",
+            "role": "children"
+          },
+          {
+            "title": "Children's Pastor",
+            "role": "children"
+          },
+          {
+            "title": "Worship Pastor",
+            "role": "worship_music"
+          },
+          {
+            "title": "Worship Pastor",
+            "role": "worship_music"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] & Edna [name]\n\n\nAssociate Pastor",
+            "path": "/meet-the-team",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n\nYouth Pastors",
+            "path": "/meet-the-team",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n\nYouth Pastors",
+            "path": "/meet-the-team",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] & [name]\n\n\nChildren's Pastors",
+            "path": "/meet-the-team",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] & [name]\n\n\nChildren's Pastors",
+            "path": "/meet-the-team",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] & [name]\n\n\nWorship Pastors",
+            "path": "/meet-the-team",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] & [name]\n\n\nWorship Pastors",
+            "path": "/meet-the-team",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Administrative Assistant",
+            "role": "administration"
+          },
+          {
+            "title": "Secretary",
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\n\nAdministrative Assistant",
+            "path": "/meet-the-team",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n\nSecretary",
+            "path": "/meet-the-team",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Benton First Assembly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Benton First Assembly",
+            "path": "/meet-the-team",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The mission of Benton First is the same mission Jesus gave his followers: Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit",
+            "path": "/mission-and-vision",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We love our families, our church, and our community.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We love our families, our church, and our community",
+            "path": "/meet-the-team",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "meet Jesus",
+          "engage in life-giving community",
+          "everyone is welcome",
+          "creating a space where people can have authentic encounters with Christ",
+          "discover their gifts and use them for God's glory"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Benton First is a place where people can meet Jesus,  engage in life-giving community, and everyone is welcome",
+            "path": "/welcome",
+            "read": "2026-07-31",
+            "basis": "stated"
           }
         ]
       }

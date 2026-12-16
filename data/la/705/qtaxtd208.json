@@ -31,11 +31,172 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Holy Communion\nSundays at 10am",
+            "path": "/",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "busy bags available for parents to grab before the service"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "So we have “busy bags” available for parents to grab before the service",
+            "path": "/worship",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our liturgy is taken directly from the Book of Common Prayer 2019",
+            "path": "/worship",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We sing psalms, hymns, and spiritual songs that span the entirety of Church history",
+            "path": "/worship",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "housing_homeless",
+            "name": "Gifting Grace",
+            "partner": "Gifting Grace"
+          },
+          {
+            "kind": "other",
+            "name": "The Hub",
+            "partner": "The Hub"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "organizing supplies for homeless children with Gifting Grace",
+            "path": "/outreach",
+            "read": "2026-08-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "serving the impoverished at The Hub",
+            "path": "/outreach",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "missions": {
+        "value": [
+          {
+            "kind": "denominational_offering",
+            "name": "Anglican Relief and Development Fund"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "sending disaster relief supplies through the Anglican Relief and Development Fund",
+            "path": "/outreach",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Anglican",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Lydia’s Anglican Church",
+            "path": "/thegospel",
+            "read": "2026-08-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. Lydia’s Anglican Church was founded as a mission of the Diocese",
+            "path": "/whoweare",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "anglican"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "a group of faithful Christians from the Anglican Diocese of the Western Gulf Coast",
+            "path": "/whoweare",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "God created humanity for relationship, but sin has separated us from Him. Salvation is found through Jesus Christ, who died for sins and rose bodily to restore us to God, enabling us through the Holy Spirit to repent and live in union with Him.",
+          "path": "the gospel"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The good news of the Gospel is that God took loving action in Jesus Christ to save us from this dire situation",
+            "path": "/thegospel",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We confess the canonical books of the Old and New Testaments to be the inspired Word of God, containing all things necessary for salvation, and to be the final authority and unchangeable standard for Christian faith and life.",
@@ -53,7 +214,7 @@
           "thirty_nine_articles",
           "book_of_common_prayer"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We confess as proved by most certain warrants of Holy Scripture the historic faith of the undivided church as declared in the three Catholic Creeds: the Apostles’, the Nicene, and the Athanasian. Concerning the seven Councils of the undivided Church, we affirm the teaching of the first four Councils and the Christological clarifications of the fifth, sixth and seventh Councils, in so far as they are agreeable to the Holy Scriptures. We receive The Book of Common Prayer as set forth by the Church of England in 1662, together with the Ordinal attached to the same, as a standard for Anglican doctrine and discipline, and, with the Books which preceded it, as the standard for the Anglican tradition of worship. We receive the Thirty-Nine Articles of Religion of 1571",
@@ -67,11 +228,16 @@
     "sacraments": {
       "ritesOffered": {
         "value": [
-          "baptism",
           "communion"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Holy Communion",
+            "path": "/",
+            "read": "2026-08-10",
+            "basis": "stated"
+          },
           {
             "quote": "We confess Baptism and the Supper of the Lord to be Sacraments ordained by Christ Himself in the Gospel",
             "path": "https://anglicanchurch.net/about/",
@@ -79,20 +245,86 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "communionAccess": {
+        "value": "baptized_christians",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "the Table is open to any baptized Christian who comes in faith and repentance",
+            "path": "/worship",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We participate in the Sacrament of Holy Communion every Sunday",
+            "path": "/worship",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
-      "polity": {
+      "leadPastor": {
         "value": {
-          "polity": "episcopal"
+          "name": "Adam Hunter",
+          "role": "lead_pastor"
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "We confess the godly historic Episcopate as an inherent part of the apostolic faith and practice",
-            "path": "https://anglicanchurch.net/about/",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "Fr. Adam is the founding pastor of St. Lydia’s",
+            "path": "/leadership",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "summary": "The founding pastor of St. Lydia's who has held various leadership positions within the Church for much of his life."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Fr. Adam is the founding pastor of St. Lydia’s. He has been in various positions of leadership within the Church for much of his life",
+            "path": "/leadership",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Senior Lay Leader",
+            "role": "other"
+          },
+          {
+            "title": "Council Member/Treasurer",
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n   \n   SENIOR LAY LEADER",
+            "path": "/leadership",
+            "read": "2026-08-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   COUNCIL MEMBER/TREASURER",
+            "path": "/leadership",
+            "read": "2026-08-10",
+            "basis": "stated"
           }
         ]
       },
@@ -100,13 +332,133 @@
         "value": {
           "stance": "local_option"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The Province shall make no canon abridging the authority of any member dioceses, clusters or networks (whether regional or affinity-based) and those dioceses banded together as jurisdictions with respect to its practice regarding the ordination of women to the diaconate or presbyterate",
             "path": "https://anglicanchurch.net/about/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "ST. LYDIA’S",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "WELCOME TO ST. LYDIA’S",
+            "path": "/",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Our heart is to invite the weary and hurting people of our city and parish into the life and rest of Christ, see them formed by the power of the Holy Spirit through worship, fellowship and prayer, and then send them out as his faithful witnesses to a broken world.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our heart is to invite the weary and hurting people of our city and parish into the life and rest of Christ",
+            "path": "/",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "By God’s grace, we do this with patience, hospitality, and generosity.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "By God’s grace, we do this with patience, hospitality, and generosity",
+            "path": "/",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "A group of Christians began meeting in a house in December 2023, and the church was founded as a mission of the Anglican Diocese of the Western Gulf Coast in April 2024.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In December 2023, a group of faithful Christians … began meeting together in a house … in April 2024, St. Lydia’s Anglican Church was founded as a mission of the Diocese",
+            "path": "/whoweare",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "diocese",
+            "name": "Anglican Diocese of the Western Gulf Coast"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "St. Lydia’s Anglican Church was founded as a mission of the Diocese",
+            "path": "/whoweare",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "patience",
+          "hospitality",
+          "generosity"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "By God’s grace, we do this with patience, hospitality, and generosity",
+            "path": "/",
+            "read": "2026-08-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "PATIENCE\n   \n   The Scriptures teach us that it is God who sustains and grows his Church",
+            "path": "/whoweare",
+            "read": "2026-08-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "HOSPITALITY\n   \n   As God has welcomed us, so are we to welcome others into our church, our lives, and our homes",
+            "path": "/whoweare",
+            "read": "2026-08-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "GENEROSITY\n   \n   As Christians, we believe that all that we have belongs not to us but to God",
+            "path": "/whoweare",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "church_center",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Secure online payments by card or bank draft through our Church Center website (linked below",
+            "path": "/giving",
+            "read": "2026-08-10",
+            "basis": "stated"
           }
         ]
       }

@@ -31,10 +31,17 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
+          {
+            "day": "sunday",
+            "time": "09:15",
+            "kind": "divine_liturgy",
+            "language": "en",
+            "seasonal": false
+          },
           {
             "day": "sunday",
             "time": "17:00",
@@ -59,6 +66,12 @@
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Sunday\nDivine Liturgy at 9:15AM",
+            "path": "/menu/connect/plan-a-visit",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
           {
             "quote": "Vespers & Compline at 5PM",
             "path": "/",
@@ -236,22 +249,6 @@
       }
     },
     "family": {
-      "children": {
-        "value": [
-          {
-            "name": "Sunday School"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Sunday School",
-            "path": "/menu/ministries/grow-ministry",
-            "read": "2026-10-31",
-            "basis": "stated"
-          }
-        ]
-      },
       "youth": {
         "value": [
           {
@@ -260,8 +257,8 @@
           {
             "name": "Middle School Ministry",
             "ages": {
-              "min": "middle school",
-              "max": "middle school"
+              "min": "6th grade",
+              "max": "8th grade"
             }
           }
         ],
@@ -278,12 +275,6 @@
             "path": "/menu/ministries/grow-ministry",
             "read": "2026-10-31",
             "basis": "stated"
-          },
-          {
-            "quote": "Middle School Ministry",
-            "path": "/menu/ministries/mgocsm",
-            "read": "2026-10-31",
-            "basis": "stated"
           }
         ]
       }
@@ -292,21 +283,20 @@
       "smallGroups": {
         "value": [
           {
-            "name": "Bible Study",
             "kind": "bible_study"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Bible Study",
-            "path": "/menu/ministries/acolytes",
+            "quote": "Our priest leads the members of our church family in a monthly Bible Study via zoom",
+            "path": "/menu/ministries/bible-study",
             "read": "2026-10-31",
             "basis": "stated"
           },
           {
-            "quote": "Bible Studies are held on the third Wednesday evening of every month via zoom",
-            "path": "/menu/ministries/bible-study",
+            "quote": "Bible Study",
+            "path": "/menu/ministries/acolytes",
             "read": "2026-10-31",
             "basis": "stated"
           }
@@ -316,6 +306,10 @@
         "value": [
           {
             "name": "Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
             "kind": "bible_study"
           }
         ],
@@ -334,7 +328,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Our priest leads the members of our church family in a monthly Bible Study via zoom",
+            "quote": "Bible Studies are held on the third Wednesday evening of every month via zoom",
             "path": "/menu/ministries/bible-study",
             "read": "2026-10-31",
             "basis": "stated"
@@ -344,14 +338,14 @@
       "men": {
         "value": [
           {
-            "name": "Men's Ministry"
+            "name": "Men’s Ministry"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Men's Ministry",
-            "path": "/menu/ministries/acolytes",
+            "quote": "Men’s Ministry",
+            "path": "/",
             "read": "2026-10-31",
             "basis": "stated"
           },
@@ -374,28 +368,22 @@
       "outreach": {
         "value": [
           {
+            "kind": "housing_homeless",
+            "name": "care packages for the homeless",
+            "partner": "One Love Mission"
+          },
+          {
             "kind": "community_events",
             "name": "Community Outreach"
           },
           {
-            "kind": "housing_homeless",
-            "name": "organizing care packages for the homeless",
-            "partner": "One Love Mission"
-          },
-          {
             "kind": "food",
-            "name": "serving the hungry",
+            "name": "North Shore Soup Kitchen",
             "partner": "North Shore Soup Kitchen"
           }
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "Community Outreach",
-            "path": "/",
-            "read": "2026-10-31",
-            "basis": "stated"
-          },
           {
             "quote": "organizing care packages for the homeless with One Love Mission, on a quarterly basis",
             "path": "/menu/ministries/community-outreach",
@@ -403,27 +391,19 @@
             "basis": "stated"
           },
           {
-            "quote": "Faithful of our parish have been serving the hungry at the North Shore Soup Kitchen in Glen Cove on a weekly basis",
-            "path": "/menu/ministries/community-outreach",
-            "read": "2026-10-31",
-            "basis": "stated"
-          }
-        ]
-      },
-      "socialJustice": {
-        "value": [
-          "poverty_hunger"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "serving the hungry at the North Shore Soup Kitchen",
-            "path": "/menu/ministries/community-outreach",
+            "quote": "Community Outreach",
+            "path": "/",
             "read": "2026-10-31",
             "basis": "stated"
           },
           {
-            "quote": "organizing care packages for the homeless",
+            "quote": "Community Outreach",
+            "path": "/menu/ministries/mgocsm",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Faithful of our parish have been serving the hungry at the North Shore Soup Kitchen in Glen Cove on a weekly basis",
             "path": "/menu/ministries/community-outreach",
             "read": "2026-10-31",
             "basis": "stated"
@@ -438,7 +418,19 @@
         "evidence": [
           {
             "quote": "Saint Andrew Malankara Orthodox Church",
+            "path": "/menu/about-us/our-patron-saint",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saint Andrew Malankara Orthodox Church",
             "path": "/menu/about-us/our-parish",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saint Andrew Malankara Orthodox Church",
+            "path": "/menu/orthodoxy/what-is-the-gospel",
             "read": "2026-10-31",
             "basis": "stated"
           },
@@ -463,12 +455,6 @@
           {
             "quote": "Saint Andrew Malankara Orthodox Church",
             "path": "/menu/about-us/our-people",
-            "read": "2026-10-31",
-            "basis": "stated"
-          },
-          {
-            "quote": "Saint Andrew Malankara Orthodox Church",
-            "path": "/menu/about-us/our-priest",
             "read": "2026-10-31",
             "basis": "stated"
           }
@@ -499,7 +485,7 @@
             "basis": "stated"
           },
           {
-            "quote": "a champion for the cause of icons and for Orthodox Christianity",
+            "quote": "champion for the cause of icons and for Orthodox Christianity",
             "path": "/menu/orthodoxy/no-graven-image",
             "read": "2026-10-31",
             "basis": "stated"
@@ -532,16 +518,34 @@
       },
       "statementOfFaith": {
         "value": {
-          "summary": "The church is rooted in the ancient Orthodox Christian faith, expressing it in an American cultural context, and follows the faith handed down by Saint Thomas.",
+          "summary": "The church is rooted in the ancient Orthodox Christian faith, following the tradition handed down by Saint Thomas.",
           "path": "/menu/about-us/our-parish"
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "We are a church rooted in the ancient Orthodox Christian faith, while expressing it in an American cultural context",
+            "quote": "We are a church rooted in the ancient Orthodox Christian faith … discover our faith as handed to us by Saint Thomas",
             "path": "/menu/about-us/our-parish",
             "read": "2026-10-31",
             "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "scripture_and_tradition",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "As we attempt to face up to Mary honestly and openly, let us turn first to the Bible, the source book of all true Christian doctrine",
+            "path": "/menu/orthodoxy/facing-up-to-mary",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "The teachings of The Church are derived from two sources: Holy Scripture and Sacred Tradition.",
+            "path": "https://ds-wa.org/our-faith/",
+            "read": "2026-10-28",
+            "basis": "denomination_default"
           }
         ]
       },
@@ -632,6 +636,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "After baptism, the new Christian remains faithful through worship, through receiving the Holy Eucharist (and other sacraments as appropriate",
+            "path": "/menu/orthodoxy/what-is-the-gospel",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
             "quote": "After being baptized and chrismated into the Orthodox Christian Church, the newly illumined Christian, receives precious Body and Blood of Jesus Christ, the Holy Eucharist",
             "path": "/menu/connect/join-our-church",
             "read": "2026-10-31",
@@ -685,34 +695,6 @@
         "value": [
           {
             "title": "Ministry Lead",
-            "role": "youth"
-          },
-          {
-            "title": "Secretary",
-            "role": "administration"
-          },
-          {
-            "title": "Treasurer",
-            "role": "business_finance"
-          },
-          {
-            "title": "Committee Member",
-            "role": "volunteer_leader"
-          },
-          {
-            "title": "Committee Member",
-            "role": "volunteer_leader"
-          },
-          {
-            "title": "Committee Member",
-            "role": "volunteer_leader"
-          },
-          {
-            "title": "Committee Member",
-            "role": "volunteer_leader"
-          },
-          {
-            "title": "Committee Member",
             "role": "volunteer_leader"
           },
           {
@@ -724,55 +706,13 @@
         "evidence": [
           {
             "quote": "[name]\n\nMinistry Lead",
-            "path": "/menu/ministries/mgocsm",
-            "read": "2026-10-31",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nSecretary",
-            "path": "/menu/about-us/our-people",
-            "read": "2026-10-31",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nTreasurer",
-            "path": "/menu/about-us/our-people",
-            "read": "2026-10-31",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nCommittee Member",
-            "path": "/menu/about-us/our-people",
-            "read": "2026-10-31",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nCommittee Member",
-            "path": "/menu/about-us/our-people",
-            "read": "2026-10-31",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nCommittee Member",
-            "path": "/menu/about-us/our-people",
-            "read": "2026-10-31",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nCommittee Member",
-            "path": "/menu/about-us/our-people",
-            "read": "2026-10-31",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nCommittee Member",
-            "path": "/menu/about-us/our-people",
+            "path": "/menu/ministries/grow-ministry",
             "read": "2026-10-31",
             "basis": "stated"
           },
           {
             "quote": "[name]\n\nMinistry Lead",
-            "path": "/menu/ministries/grow-ministry",
+            "path": "/menu/ministries/mgocsm",
             "read": "2026-10-31",
             "basis": "stated"
           }
@@ -832,12 +772,6 @@
           },
           {
             "quote": "Saint Andrew Malankara Orthodox Church",
-            "path": "/menu/about-us/our-people",
-            "read": "2026-10-31",
-            "basis": "stated"
-          },
-          {
-            "quote": "Saint Andrew Malankara Orthodox Church",
             "path": "/menu/about-us/our-priest",
             "read": "2026-10-31",
             "basis": "stated"
@@ -863,6 +797,12 @@
           {
             "quote": "If you are without a spiritual home, we welcome you to ours",
             "path": "/menu/about-us/our-patron-saint",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "If you are without a spiritual home, we welcome you to ours",
+            "path": "/menu/about-us/our-people",
             "read": "2026-10-31",
             "basis": "stated"
           },
@@ -914,7 +854,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "with the blessing of Metropolitan Zachariah Mar Nicholovos of the Northeast American Diocese of the Malankara Orthodox Syrian Church",
+            "quote": "Metropolitan Zachariah Mar Nicholovos of the Northeast American Diocese of the Malankara Orthodox Syrian Church",
             "path": "/menu/about-us/our-parish",
             "read": "2026-10-31",
             "basis": "stated"

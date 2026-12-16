@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -156,12 +156,24 @@
             ],
             "time": "09:00",
             "frequency": "weekly"
+          },
+          {
+            "days": [
+              "saturday"
+            ],
+            "frequency": "by_appointment"
           }
         ],
         "badge": "published",
         "evidence": [
           {
             "quote": "Mon\n\n09:00 am – 04:00 pm\n\nTue\n\n09:00 am – 04:00 pm\n\nWed\n\n09:00 am – 04:00 pm\n\nThu\n\n09:00 am – 04:00 pm\n\nFri\n\n09:00 am – 04:00 pm",
+            "path": "/",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sat\n\nBy Appointment",
             "path": "/",
             "read": "2026-05-13",
             "basis": "stated"
@@ -188,7 +200,7 @@
         "value": {
           "duringService": true,
           "ages": {
-            "min": "baby",
+            "min": "infant",
             "max": "toddler"
           }
         },
@@ -204,18 +216,6 @@
       },
       "children": {
         "value": [
-          {
-            "name": "Sunday School",
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "09:30",
-                "frequency": "weekly"
-              }
-            ]
-          },
           {
             "name": "Children's Church",
             "ages": {
@@ -251,12 +251,6 @@
         ],
         "badge": "alpha",
         "evidence": [
-          {
-            "quote": "Sunday School classes offered between services from 9:30-10:30 AM for all ages",
-            "path": "/",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
           {
             "quote": "Children’s Church is for kids in 1st through 5th grade and takes place during our 11:00am Sunday service",
             "path": "/childrens-ministry",
@@ -312,11 +306,18 @@
       "smallGroups": {
         "value": [
           {
+            "name": "Life Group",
             "kind": "life_group"
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Whether through joining a Life Group",
+            "path": "/",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
           {
             "quote": "Life Groups are small, welcoming communities where we grow together in Christ through Scripture, prayer, and authentic fellowship",
             "path": "/life-groups",
@@ -341,11 +342,7 @@
             "kind": "sunday_school"
           },
           {
-            "name": "Women's Ministry Bible studies",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
+            "name": "Women's Ministry Bible Studies",
             "meets": [
               {
                 "days": [
@@ -383,10 +380,6 @@
         "value": [
           {
             "name": "Women's Ministry",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
             "meets": [
               {
                 "days": [
@@ -417,10 +410,6 @@
         "value": [
           {
             "name": "Men's Breakfast",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
             "meets": [
               {
                 "days": [
@@ -457,23 +446,6 @@
             "basis": "stated"
           }
         ]
-      },
-      "recurringEvents": {
-        "value": [
-          {
-            "kind": "community",
-            "name": "Neighborhood English (ESL) program"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "We have two semesters each year, September to December and January to May",
-            "path": "/neighborhood-english",
-            "read": "2026-05-13",
-            "basis": "stated"
-          }
-        ]
       }
     },
     "community": {
@@ -499,16 +471,12 @@
             "kind": "service_projects",
             "name": "Reach The Beach",
             "partner": "many churches"
-          },
-          {
-            "kind": "service_projects",
-            "partner": "The Cross in Eerie, PA"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "our Caring Hearts ministry goes to Revere Beach and provides food and essentials to those in need",
+            "quote": "Caring Hearts ministry goes to Revere Beach and provides food and essentials to those in need",
             "path": "/other-ministries",
             "read": "2026-05-13",
             "basis": "stated"
@@ -532,7 +500,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Reach the Beach … A weeklong outreach on Revere Beach where faith meets action",
+            "quote": "A weeklong outreach on Revere Beach where faith meets action",
             "path": "/",
             "read": "2026-05-13",
             "basis": "stated"
@@ -540,30 +508,6 @@
           {
             "quote": "Reach the Beach is a weeklong outreach event where believers from many churches come together to share the gospel through personal connection, prayer, acts of service, music, and drama",
             "path": "/reach-the-beach",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "Our Church is partnering with The Cross in Eerie, PA from July 19-25 to serve among the poorest zip codes in the nation",
-            "path": "/mission-trip",
-            "read": "2026-05-13",
-            "basis": "stated"
-          }
-        ]
-      },
-      "missions": {
-        "value": [
-          {
-            "kind": "short_term_trip",
-            "name": "Missions Trip",
-            "place": "Eerie, PA"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Our Church is partnering with The Cross in Eerie, PA from July 19-25 to serve among the poorest zip codes in the nation",
-            "path": "/mission-trip",
             "read": "2026-05-13",
             "basis": "stated"
           }
@@ -604,14 +548,14 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The First Congregational Church of Revere Food Pantry was established in 1983 under the leadership of Jan Dempsey to address hunger in our community",
-            "path": "/food-pantry",
+            "quote": "We are intentionally involved in Revere by caring for the needs and concerns of the city, especially the homeless, immigrants, and the poor",
+            "path": "/what-we-believe",
             "read": "2026-05-13",
             "basis": "stated"
           },
           {
-            "quote": "We are intentionally involved in Revere by caring for the needs and concerns of the city, especially the homeless, immigrants, and the poor",
-            "path": "/what-we-believe",
+            "quote": "The First Congregational Church of Revere Food Pantry was established in 1983 under the leadership of Jan Dempsey to address hunger in our community",
+            "path": "/food-pantry",
             "read": "2026-05-13",
             "basis": "stated"
           }
@@ -747,20 +691,6 @@
             "basis": "stated"
           }
         ]
-      },
-      "womenInLeadership": {
-        "value": {
-          "femaleLeadersListed": true
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Loralei Lauranzano … She joined the church staff in October 2018",
-            "path": "/our-team",
-            "read": "2026-05-13",
-            "basis": "stated"
-          }
-        ]
       }
     },
     "about": {
@@ -771,6 +701,12 @@
           {
             "quote": "First Congregational Church of Revere",
             "path": "/",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "First Congregational Church of Revere",
+            "path": "/our-team",
             "read": "2026-05-13",
             "basis": "stated"
           },
@@ -807,18 +743,12 @@
         ]
       },
       "selfDescription": {
-        "value": "Extending Jesus to a broken and Searching world",
+        "value": "A community devoted to heartfelt worship, authentic faith, and compassionate service, seeking to share the hope of Christ with a world that is broken and searching.",
         "badge": "published",
         "evidence": [
           {
-            "quote": "Extending Jesus to a broken and Searching world",
-            "path": "/our-team",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "Extending Jesus to a broken and Searching world",
-            "path": "/pastors-study-room-1",
+            "quote": "We are a community devoted to heartfelt worship, authentic faith, and compassionate service, seeking to share the hope of Christ with a world that is broken and searching",
+            "path": "/our-story",
             "read": "2026-05-13",
             "basis": "stated"
           }
@@ -835,24 +765,6 @@
         "evidence": [
           {
             "quote": "as a member of the Conservative Congregational Christian Conference (CCCC",
-            "path": "/our-story",
-            "read": "2026-05-13",
-            "basis": "stated"
-          }
-        ]
-      },
-      "coreValues": {
-        "value": [
-          "authority of God’s Word",
-          "saving lordship of Jesus Christ",
-          "heartfelt worship",
-          "authentic faith",
-          "compassionate service"
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "committed to the same core convictions that shaped our beginnings: the authority of God’s Word and the saving lordship of Jesus Christ. We are a community devoted to heartfelt worship, authentic faith, and compassionate service",
             "path": "/our-story",
             "read": "2026-05-13",
             "basis": "stated"

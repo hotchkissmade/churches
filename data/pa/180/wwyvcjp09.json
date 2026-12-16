@@ -27,11 +27,129 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "other",
+            "name": "Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "08:15",
+            "kind": "main_worship",
+            "language": "en",
+            "campus": "Chapel",
+            "seasonal": true
+          },
+          {
+            "day": "sunday",
+            "time": "10:45",
+            "kind": "main_worship",
+            "language": "en",
+            "campus": "Sanctuary",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday School for all ages at 9:30 a.m",
+            "path": "/services",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship at 8:15 a.m. in the Chapel",
+            "path": "/services",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "and 10:45 a.m. in the Sanctuary",
+            "path": "/services",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "singing of hymns",
+            "path": "/services",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Streamed live over our YouTube channel at 10:45 a.m",
+            "path": "/services",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "chapel",
+          "fellowship_hall",
+          "kitchen",
+          "classrooms"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "8:15 a.m. in the Chapel or 10:45 a.m. in the Sanctuary",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Inside, we have a Fellowship Hall, kitchen, and Sunday School classrooms on the lowest level; a Chapel, Tower Room, meeting and Sunday School rooms",
+            "path": "/history",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Moravian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a congregation of the Moravian Church in  America, Northern Province",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Scripture is the sole standard of the doctrine and faith of the Unitas Fratrum and therefore shapes our life.",
@@ -43,7 +161,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "With the whole of Christendom we share faith in God the Father, the Son, and the Holy Spirit.",
@@ -59,7 +177,7 @@
           "nicene_creed",
           "athanasian_creed"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the following creeds in particular gained special importance, because in them the main doctrines of the Christian faith find clear and simple expression: The Apostles’ Creed The Athanasian Creed The Nicene Creed",
@@ -76,7 +194,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "In the Moravian church in North America, baptism is customarily done by sprinkling or pouring.",
@@ -128,14 +246,139 @@
         ]
       },
       "communionAccess": {
-        "value": "believers",
+        "value": "baptized_christians",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "All  baptized followers of Jesus Christ are invited to partake of both cup and bread",
+            "path": "/services",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Derek French",
+          "role": "lead_pastor"
+        },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Since we believe Holy Communion is a gift of God’s grace, it is intended for Christians of all denominations.",
-            "path": "https://www.moravian.org/wp-content/uploads/2021/03/2020-Final-Approved-Catechism-for-posting.pdf",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "Pastor Derek French",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Nazareth Moravian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Nazareth Moravian Church is located at 4 South Main Street",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "To Minister, as Living Witnesses, to the Saving Grace of Jesus Christ.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our Mission: \"To Minister, as Living Witnesses, to the Saving Grace of Jesus Christ",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "For over 275 years members of the congregation have been bearing witness to Jesus Christ.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "For over 275 years members of our congregation have been bearing witness to Jesus Christ",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Moravian Church in America, Northern Province"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are a congregation of the Moravian Church in  America, Northern Province",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "God creates, redeems, and blesses",
+          "We respond in faith, hope, and love",
+          "The love of God",
+          "The love of Christ",
+          "faith",
+          "hope",
+          "love"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "GOD CREATES, REDEEMS, AND BLESSES \n\n\n\nWE RESPOND IN FAITH, HOPE, AND LOVE",
+            "path": "/about-us",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "The foundations and guiding principle is the love of God; the love of Christ",
+            "path": "/about-us",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "we seek to grow in faith, hope, and love",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "other",
+          "methods": [
+            "online",
+            "bank_transfer"
+          ],
+          "path": "Moravian Ministries Foundation"
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Give through the Moravian Ministries Foundation by selecting the button below",
+            "path": "/donate",
+            "read": "2026-06-04",
+            "basis": "stated"
           }
         ]
       }

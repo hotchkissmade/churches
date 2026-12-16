@@ -31,11 +31,214 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday's 10:30am - 11:45am",
+            "path": "/",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "let the greeters at the church entrance know"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "let the greeters at the church entrance know",
+            "path": "/welcome",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns",
+          "contemporary_band"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We sing both the great hymns of the Christian faith … and newer music written by contemporary composers",
+            "path": "/welcome",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 75,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our worship services are typically 75 minutes in length",
+            "path": "/welcome",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "casual",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Dress is casual for our services so don’t worry about “dressing the kids up” on Sunday morning",
+            "path": "/welcome",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "zoom"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "meeting indoors in person and also meeting on Zoom",
+            "path": "/",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "infant",
+            "max": "2 years old"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "If you would like to use our nursery service for infants through two-year-old, let the greeters at the church entrance know",
+            "path": "/welcome",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Children's Church",
+            "ages": {
+              "min": "3 years old",
+              "max": "Grade 2"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "nursery",
+              "max": "grade school"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:20",
+                "frequency": "seasonal"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "If you have children ages three through Grade 2, they are welcome to attend the Children’s Church service",
+            "path": "/welcome",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School: Available from September through mid-June for children (nursery through grade school … at 9:20am",
+            "path": "/welcome",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:15",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Adult Sunday School 9:15-10:15 a.m",
+            "path": "/",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Faith Presbyterian Church is a congregation of the Associated Reformed Presbyterian (ARP) Church",
+            "path": "/our-beliefs",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The position of the Associate Reformed Presbyterian Church on Scripture is that the Bible alone, being God-breathed, is the word of God written, infallible in all that it teaches, and inerrant in the original manuscripts.",
@@ -47,8 +250,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "The worship of the Triune God",
+            "path": "/our-beliefs",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
           {
             "quote": "That there is one God, eternally existent in three persons: Father, Son, and Holy Spirit.",
             "path": "https://arpchurch.org/what-we-believe/",
@@ -66,6 +275,134 @@
             "path": "https://arpchurch.org/what-we-believe/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "William Sutherland",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "William Sutherland  - Pastor",
+            "path": "/william-sutherland-senior-pastor",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2005
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In 2005 we welcomed Pastor Bill Sutherland as our new Pastor",
+            "path": "/about",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] - Administrative Assistant",
+            "path": "/william-sutherland-senior-pastor",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Faith Presbyterian Church of Olney",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Faith Presbyterian\nChurch of Olney",
+            "path": "/",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Enjoying God's Grace, Extending God's Glory",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Enjoying God's Grace,\n\n          Extending God's Glory",
+            "path": "/",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Faith was born on September 25, 1988, from an initial core group of pioneers. It grew from a mission congregation to a fully organized church on March 20, 1994, and moved into its current building in June 2003.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Faith was born on September 25, 1988 … We grew from being a mission congregation to being a fully organized church, with our service of organization on March 20, 1994",
+            "path": "/about",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1988,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Faith was born on September 25, 1988",
+            "path": "/about",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Associated Reformed Presbyterian (ARP) Church"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Faith Presbyterian Church is a congregation of the Associated Reformed Presbyterian (ARP) Church",
+            "path": "/our-beliefs",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Christ-centered"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our worship services are Christ-centered",
+            "path": "/welcome",
+            "read": "2026-07-17",
+            "basis": "stated"
           }
         ]
       }

@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -159,17 +159,10 @@
       },
       "buildings": {
         "value": [
-          "chapel",
-          "classrooms"
+          "chapel"
         ],
         "badge": "published",
         "evidence": [
-          {
-            "quote": "Inside the Ministry Center\n * Immanuel Baptist Church offices\n * Immanuel Christian Child Development Center\n * All-age Sunday School classrooms\n * Chapel",
-            "path": "/Home/WhoWeAre",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
           {
             "quote": "The IMC houses our Church Office, Child Development Center, Meeting Rooms, Dining Hall, and Chapel",
             "path": "/Home/CommonQuestions",
@@ -196,14 +189,26 @@
             ]
           },
           {
-            "name": "Child Development Center"
-          },
-          {
             "name": "Immanuel Christian Child Development Center",
             "ages": {
               "min": "2 months",
               "max": "10 years"
-            }
+            },
+            "meets": [
+              {
+                "days": [
+                  "monday",
+                  "tuesday",
+                  "wednesday",
+                  "thursday",
+                  "friday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Child Development Center"
           },
           {
             "name": "Immanuel Christian School",
@@ -222,14 +227,14 @@
             "basis": "stated"
           },
           {
-            "quote": "Child Development Center for early childhood care",
-            "path": "/Home/CommonQuestions",
+            "quote": "Immanuel Christian Child Development Center(ICCDC) is an accredited Christian based Early Childhood Care and Education Center. ICCDC offers care and education services to children from 2 months to 10 years of age",
+            "path": "/Home/WhoWeAre",
             "read": "2026-03-17",
             "basis": "stated"
           },
           {
-            "quote": "Immanuel Christian Child Development Center(ICCDC) is an accredited Christian based Early Childhood Care and Education Center. ICCDC offers care and education services to children from 2 months to 10 years of age",
-            "path": "/Home/WhoWeAre",
+            "quote": "Child Development Center for early childhood care",
+            "path": "/Home/CommonQuestions",
             "read": "2026-03-17",
             "basis": "stated"
           },
@@ -259,38 +264,6 @@
                 "note": "The time 9:00 - 10:30 AM is provided for the Sunday School session."
               }
             ]
-          },
-          {
-            "name": "Jr. High Youth Group",
-            "ages": {
-              "min": "middle school",
-              "max": "middle school"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "17:00",
-                "frequency": "weekly"
-              }
-            ]
-          },
-          {
-            "name": "Sr. High Youth Group",
-            "ages": {
-              "min": "high school",
-              "max": "high school"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "18:30",
-                "frequency": "weekly"
-              }
-            ]
           }
         ],
         "badge": "beta",
@@ -300,15 +273,20 @@
             "path": "/Ministry/Youth",
             "read": "2026-03-17",
             "basis": "stated"
-          },
+          }
+        ]
+      },
+      "school": {
+        "value": {
+          "name": "Immanuel Christian School",
+          "grades": [
+            "k_12"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
           {
-            "quote": "Jr. High Youth Group at 5:00 p.m",
-            "path": "/Home/WhoWeAre",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Sr. High Youth Group at 6:30 p.m",
+            "quote": "At the Graaf Avenue campus is our school for grades K through 12: Immanuel Christian School",
             "path": "/Home/WhoWeAre",
             "read": "2026-03-17",
             "basis": "stated"
@@ -340,18 +318,11 @@
       "smallGroups": {
         "value": [
           {
-            "name": "Life Group",
             "kind": "life_group"
           }
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "Join a Life Group",
-            "path": "/",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
           {
             "quote": "We call our small groups Life Groups because anywhere we are gathered together to study the Bible, pray and care about each other there is life",
             "path": "/Ministry/LifeGroups",
@@ -523,18 +494,19 @@
             "basis": "stated"
           }
         ]
-      }
-    },
-    "community": {
-      "socialJustice": {
+      },
+      "recurringEvents": {
         "value": [
-          "religious_liberty"
+          {
+            "kind": "holiday",
+            "name": "Mother's Day Tea"
+          }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "each church is independent and must be free from interference by any ecclesiastical or political authority",
-            "path": "/Home/Beliefs",
+            "quote": "Mother's Day Tea",
+            "path": "/Ministry/Women",
             "read": "2026-03-17",
             "basis": "stated"
           }
@@ -565,7 +537,7 @@
             "basis": "stated"
           },
           {
-            "quote": "We believe that the Bible is the Word of God, fully inspired and without error in the original manuscripts",
+            "quote": "the Bible is the Word of God, fully inspired and without error in the original manuscripts",
             "path": "/Home/CommonQuestions",
             "read": "2026-03-17",
             "basis": "stated"
@@ -649,7 +621,7 @@
             "basis": "stated"
           },
           {
-            "quote": "We believe that Christian baptism is the immersion of a believer in water into the name of the triune God",
+            "quote": "We believe that Christian baptism is the immersion of a believer in water",
             "path": "/Home/CommonQuestions",
             "read": "2026-03-17",
             "basis": "stated"
@@ -668,6 +640,24 @@
         "evidence": [
           {
             "quote": "Christian baptism is the immersion of a believer in water in the name of the Father, the Son, and the Holy Spirit.",
+            "path": "https://bfm.sbc.net/bfm2000/",
+            "read": "2026-10-28",
+            "basis": "denomination_default"
+          }
+        ]
+      },
+      "baptismMeaning": {
+        "value": "ordinance_symbol",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "public declaration of their faith in baptism",
+            "path": "/Home/Beliefs",
+            "read": "2026-03-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "It is an act of obedience symbolizing the believer’s faith in a crucified, buried, and risen Saviour",
             "path": "https://bfm.sbc.net/bfm2000/",
             "read": "2026-10-28",
             "basis": "denomination_default"
@@ -709,6 +699,21 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Bill Logan",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Bill Logan",
+            "path": "/Home/Messages",
+            "read": "2026-03-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "staff": {
         "value": [
           {
@@ -825,6 +830,25 @@
           {
             "quote": "we will: Reach out to the Lost, Disciple the Saved, Minister to All, Fellowship with the Body, and Worship our Lord Jesus Christ",
             "path": "/Home/WhoWeAre",
+            "read": "2026-03-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "podcast": {
+        "value": {
+          "name": "Immanuel Sunday Messages",
+          "platforms": [
+            "website"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Thanks for checking out the Immanuel videos and podcast",
+            "path": "/Home/Messages",
             "read": "2026-03-17",
             "basis": "stated"
           }

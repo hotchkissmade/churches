@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -218,6 +218,21 @@
       "children": {
         "value": [
           {
+            "name": "Children's Ministry",
+            "ages": {
+              "min": "4 months",
+              "max": "5 years"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
             "name": "Elementary",
             "ages": {
               "min": "6 years",
@@ -266,22 +281,30 @@
             ]
           },
           {
-            "name": "Children's Ministry",
-            "ages": {
-              "min": "4 months",
-              "max": "5 years"
-            }
-          },
-          {
             "name": "Preschool",
             "ages": {
               "min": "4 months",
               "max": "5 years"
-            }
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:30",
+                "frequency": "weekly"
+              }
+            ]
           }
         ],
         "badge": "alpha",
         "evidence": [
+          {
+            "quote": "we also offer classes for children ages 4 months to 5 years during the service",
+            "path": "/visit",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
           {
             "quote": "Our Elementary serves children in grades 1st through 5th … Both Elementary classes meet at 9 am",
             "path": "/children",
@@ -301,13 +324,7 @@
             "basis": "stated"
           },
           {
-            "quote": "we also offer classes for children ages 4 months to 5 years during the service",
-            "path": "/visit",
-            "read": "2026-07-22",
-            "basis": "stated"
-          },
-          {
-            "quote": "Our Preschool ministry serves children ages 4 months old through 5 years old",
+            "quote": "Our Preschool ministry serves children ages 4 months old through 5 years old. Preschool is divided into four classrooms that meet during the Worship Service at 10:30 am",
             "path": "/children",
             "read": "2026-07-22",
             "basis": "stated"
@@ -366,15 +383,62 @@
       "smallGroups": {
         "value": [
           {
-            "name": "Neighborhood Parishes",
-            "kind": "community_group"
+            "name": "Adult Bible Study (Psalms of the King)",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "Men’s Discipleship (Disciplines of a Godly Man)",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "06:00",
+                "frequency": "biweekly"
+              }
+            ],
+            "kind": "mens"
+          },
+          {
+            "name": "Women’s Bible Study (Exodus)",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "19:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "womens"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Our primary venue for community at Christ Our Hope is the neighborhood parish—a smaller expression of our church",
-            "path": "/parishes",
+            "quote": "Adult Bible Study (Psalms of the King) – Sunday mornings, 9:00–10:00 am",
+            "path": "/classes-studies",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "Men’s Discipleship (Disciplines of a Godly Man) – ***Starting September 4*** Every other Thursday morning, 6:00–7:00 am",
+            "path": "/classes-studies",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "Women’s Bible Study (Exodus) – ***Starting September 4*** Thursday evenings, 7:30–9:00 pm",
+            "path": "/classes-studies",
             "read": "2026-07-22",
             "basis": "stated"
           }
@@ -697,18 +761,6 @@
       }
     },
     "sacraments": {
-      "baptismSubjects": {
-        "value": "believers_only",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "We only baptize individuals who have made a credible profession of faith in the Lord Jesus",
-            "path": "/beliefs",
-            "read": "2026-07-22",
-            "basis": "stated"
-          }
-        ]
-      },
       "ritesOffered": {
         "value": [
           "baptism"
@@ -716,7 +768,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "We acknowledge one baptism for the forgiveness of sins",
+            "quote": "We only baptize individuals who have made a credible profession of faith in the Lord Jesus",
             "path": "/beliefs",
             "read": "2026-07-22",
             "basis": "stated"
@@ -759,10 +811,10 @@
       "staff": {
         "value": [
           {
-            "role": "children"
+            "role": "youth"
           },
           {
-            "role": "worship_music"
+            "role": "children"
           },
           {
             "role": "administration"
@@ -774,13 +826,13 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "[name]\nDirector of Children’s Ministry",
+            "quote": "[name]\nDirector OF WORSHIP & YOUTH",
             "path": "/leadership",
             "read": "2026-07-22",
             "basis": "stated"
           },
           {
-            "quote": "[name]\nDirector OF WORSHIP & YOUTH",
+            "quote": "[name]\nDirector of Children’s Ministry",
             "path": "/leadership",
             "read": "2026-07-22",
             "basis": "stated"
@@ -844,11 +896,11 @@
         ]
       },
       "history": {
-        "value": "Originally launched as Sojourn Community Church in 2010, the congregation grew through a network of plants before the Sojourn Houston network dissolved in 2024. In 2025, the congregation reconstituted as Christ Our Hope Community Church.",
+        "value": "Originally launched as Sojourn Community Church in 2010, the congregation grew through a network of plants before reconstituting as Christ Our Hope Community Church in 2025.",
         "badge": "beta",
         "evidence": [
           {
-            "quote": "On December 31, 2024, the Sojourn Houston network dissolved, and in 2025 we reconstituted as Christ Our Hope Community Church",
+            "quote": "Sojourn Community Church officially launched its first public worship gathering on October 10, 2010 … On December 31, 2024, the Sojourn Houston network dissolved, and in 2025 we reconstituted as Christ Our Hope Community Church",
             "path": "/story",
             "read": "2026-07-22",
             "basis": "stated"
@@ -905,7 +957,7 @@
             "basis": "stated"
           },
           {
-            "quote": "We are a partner church with the Houston Church Planting Network (HCPN",
+            "quote": "We are a partner church with the Houston Church Planting Network",
             "path": "/affiliations",
             "read": "2026-07-22",
             "basis": "stated"

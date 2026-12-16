@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -118,12 +118,6 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Contemporary Worship",
-            "path": "/",
-            "read": "2026-05-31",
-            "basis": "stated"
-          },
-          {
             "quote": "10:00 AM Traditional Worship … 12:30 PM Contemporary Worship",
             "path": "/plan-your-visit",
             "read": "2026-05-31",
@@ -174,15 +168,16 @@
       "livestream": {
         "value": {
           "platforms": [
-            "zoom"
+            "youtube",
+            "facebook"
           ],
           "live": true
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Sunday Evening Prayer\n   \n   Sundays | 9:00 PM | Zoom",
-            "path": "/",
+            "quote": "We livestream our services every Sunday. Be sure to check them out here or on Facebook and YouTube",
+            "path": "/worship-services-1",
             "read": "2026-05-31",
             "basis": "stated"
           }
@@ -196,7 +191,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Handicapped Parking is also available … if you need wheelchair accessibility",
+            "quote": "Handicapped Parking is also available in front of the church … if you need wheelchair accessibility",
             "path": "/plan-your-visit",
             "read": "2026-05-31",
             "basis": "stated"
@@ -213,13 +208,19 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "in the Chapel",
-            "path": "/plan-your-visit",
+            "quote": "Traditional Worship | 10 AM | Sanctuary",
+            "path": "/",
             "read": "2026-05-31",
             "basis": "stated"
           },
           {
-            "quote": "in our Café 225",
+            "quote": "Contemporary Worship | 12:30 PM | Café 225",
+            "path": "/",
+            "read": "2026-05-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Café 225",
             "path": "/plan-your-visit",
             "read": "2026-05-31",
             "basis": "stated"
@@ -249,6 +250,23 @@
       "children": {
         "value": [
           {
+            "name": "Sunday Nursery",
+            "ages": {
+              "min": "0",
+              "max": "5"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "08:00",
+                "frequency": "weekly",
+                "note": "Open 8:00 AM - 12:00 PM"
+              }
+            ]
+          },
+          {
             "name": "Godly Play",
             "ages": {
               "min": "K",
@@ -260,13 +278,20 @@
                   "sunday"
                 ],
                 "time": "09:40",
-                "frequency": "weekly"
+                "frequency": "weekly",
+                "note": "9:40 AM - 10:30 AM"
               }
             ]
           }
         ],
         "badge": "alpha",
         "evidence": [
+          {
+            "quote": "Nursery Care is open on Sunday mornings from 8:00 AM - 12:00 PM upstairs for children ages 0-5",
+            "path": "/childrens-ministry",
+            "read": "2026-05-31",
+            "basis": "stated"
+          },
           {
             "quote": "Students K-5th Grade are invited to join us each Sunday from 9:40 AM - 10:30 AM upstairs for Godly Play",
             "path": "/childrens-ministry",
@@ -289,7 +314,8 @@
                   "sunday"
                 ],
                 "time": "09:40",
-                "frequency": "weekly"
+                "frequency": "weekly",
+                "note": "9:40 AM - 10:30 AM"
               }
             ]
           },
@@ -305,7 +331,8 @@
                   "sunday"
                 ],
                 "time": "09:40",
-                "frequency": "weekly"
+                "frequency": "weekly",
+                "note": "9:40 AM - 10:30 AM"
               }
             ]
           },
@@ -321,7 +348,8 @@
                   "sunday"
                 ],
                 "time": "17:30",
-                "frequency": "weekly"
+                "frequency": "weekly",
+                "note": "5:30-7:00 PM"
               }
             ]
           }
@@ -347,50 +375,40 @@
             "basis": "stated"
           }
         ]
+      },
+      "marriageFamily": {
+        "value": [
+          {
+            "name": "Families, Youth, & Innovative Worship",
+            "ages": {
+              "min": "children",
+              "max": "youth"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "[name] (she/her)\n   \n   Associate Pastor for Families, Youth, & Innovative Worship",
+            "path": "/staff-photos",
+            "read": "2026-05-31",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "ministries": {
       "adultEducation": {
         "value": [
           {
-            "name": "Wednesday Bible Study",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "time": "19:00",
-                "frequency": "weekly"
-              }
-            ],
             "kind": "bible_study"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Wednesday Bible Study\n   \n   Wednesdays | 7:00 PM | Zoom",
+            "quote": "Wednesday Bible Study",
             "path": "/",
-            "read": "2026-05-31",
-            "basis": "stated"
-          }
-        ]
-      },
-      "specialNeeds": {
-        "value": [
-          {
-            "name": "Neurodivergent-affirming ministry"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Our contemporary service is uniquely creative, intentionally intergenerational, LGBTQ+-friendly, and neurodivergent-affirming",
-            "path": "/plan-your-visit",
             "read": "2026-05-31",
             "basis": "stated"
           }
@@ -412,19 +430,18 @@
           }
         ]
       },
-      "prayer": {
-        "value": {
-          "groups": [
-            {
-              "name": "Sunday Evening Prayer"
-            }
-          ]
-        },
-        "badge": "alpha",
+      "musicArts": {
+        "value": [
+          {
+            "name": "Music Ministry",
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
         "evidence": [
           {
-            "quote": "Sunday Evening Prayer\n   \n   Sundays | 9:00 PM | Zoom",
-            "path": "/",
+            "quote": "[name] (he/him)\n   \n   Director of Music Ministry",
+            "path": "/staff-photos",
             "read": "2026-05-31",
             "basis": "stated"
           }
@@ -436,43 +453,43 @@
         "value": [
           {
             "kind": "other",
-            "name": "Caring Ministry bus pass program"
+            "name": "bus pass program"
           },
           {
             "kind": "food",
             "name": "Caring Ministry food pantry"
           },
           {
-            "kind": "other",
-            "name": "Caring Ministry job assistance"
-          },
-          {
-            "kind": "other",
-            "name": "Caring Ministry prescription medication assistance"
-          },
-          {
             "kind": "food",
-            "name": "Caring Ministry senior food box program"
-          },
-          {
-            "kind": "other",
-            "name": "Caring Ministry utility relief"
-          },
-          {
-            "kind": "food",
-            "name": "Chrystal's Place"
-          },
-          {
-            "kind": "community_events",
             "name": "Community Dinners"
           },
           {
+            "kind": "disaster_relief",
+            "name": "Disaster Relief"
+          },
+          {
+            "kind": "other",
+            "name": "job assistance program"
+          },
+          {
             "kind": "community_events",
-            "name": "Neighborhood Events"
+            "name": "Neighborhood Event"
+          },
+          {
+            "kind": "other",
+            "name": "prescription medication assistance"
+          },
+          {
+            "kind": "food",
+            "name": "senior food box program"
           },
           {
             "kind": "community_events",
             "name": "Small Wonders"
+          },
+          {
+            "kind": "other",
+            "name": "utility relief opportunities"
           }
         ],
         "badge": "beta",
@@ -490,7 +507,25 @@
             "basis": "stated"
           },
           {
+            "quote": "Each year, FPC serves over 500 Thanksgiving meals",
+            "path": "/missions",
+            "read": "2026-05-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Disaster Relief\n   \n   Click below to donate to disaster relief for the recent flooding",
+            "path": "/",
+            "read": "2026-05-31",
+            "basis": "stated"
+          },
+          {
             "quote": "a job assistance program",
+            "path": "/missions",
+            "read": "2026-05-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "FPC hosts events that are free to the neighborhood",
             "path": "/missions",
             "read": "2026-05-31",
             "basis": "stated"
@@ -508,37 +543,13 @@
             "basis": "stated"
           },
           {
+            "quote": "Children ages 5 - 12 are welcome to join us for creative arts-based community events",
+            "path": "/missions",
+            "read": "2026-05-31",
+            "basis": "stated"
+          },
+          {
             "quote": "utility relief opportunities",
-            "path": "/missions",
-            "read": "2026-05-31",
-            "basis": "stated"
-          },
-          {
-            "quote": "Chrystal’s Place is a food and clothing pantry located on Chestnut Street",
-            "path": "/missions",
-            "read": "2026-05-31",
-            "basis": "stated"
-          },
-          {
-            "quote": "Chrystal’s Place is a food and clothing pantry located on Chestnut Street",
-            "path": "/missions",
-            "read": "2026-05-31",
-            "basis": "stated"
-          },
-          {
-            "quote": "Each year, FPC serves over 500 Thanksgiving meals",
-            "path": "/missions",
-            "read": "2026-05-31",
-            "basis": "stated"
-          },
-          {
-            "quote": "FPC hosts events that are free to the neighborhood.  Past events have included talent shows, self-defense seminars, and more",
-            "path": "/missions",
-            "read": "2026-05-31",
-            "basis": "stated"
-          },
-          {
-            "quote": "Children ages 5 - 12 are welcome to join us for creative arts-based community events throughout the year",
             "path": "/missions",
             "read": "2026-05-31",
             "basis": "stated"
@@ -548,11 +559,7 @@
       "foodAssistance": {
         "value": [
           {
-            "name": "Caring Ministry food pantry",
-            "kind": "food_pantry"
-          },
-          {
-            "name": "Chrystal's Place",
+            "name": "Caring Ministry",
             "kind": "food_pantry"
           }
         ],
@@ -563,17 +570,23 @@
             "path": "/missions",
             "read": "2026-05-31",
             "basis": "stated"
-          },
-          {
-            "quote": "Chrystal’s Place is a food and clothing pantry",
-            "path": "/missions",
-            "read": "2026-05-31",
-            "basis": "stated"
           }
         ]
       }
     },
     "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Although an exact date when the Colonial Christians who would become First Presbyterian Church of York",
+            "path": "/history",
+            "read": "2026-05-31",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "apostles_creed",
@@ -671,12 +684,30 @@
         "value": [
           {
             "role": "associate_pastor"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
           }
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "Rev. [name] (she/her)\n   \n   Associate Pastor for Families, Youth, & Innovative Worship",
+            "quote": "[name] (she/her)\n   \n   Associate Pastor for Families, Youth, & Innovative Worship",
+            "path": "/staff-photos",
+            "read": "2026-05-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Rev. Dr. [name] (she/her)\n   \n   Spiritual Care Pastor",
+            "path": "/staff-photos",
+            "read": "2026-05-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Rev. [name] (she/her)\n   \n   Spiritual Care Pastor",
             "path": "/staff-photos",
             "read": "2026-05-31",
             "basis": "stated"
@@ -811,6 +842,12 @@
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          },
+          {
+            "quote": "Rev. Leslie Mott (she/her)\n   \n   Interim Head of Staff",
+            "path": "/staff-photos",
+            "read": "2026-05-31",
+            "basis": "stated"
           }
         ]
       }

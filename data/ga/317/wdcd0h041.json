@@ -31,24 +31,428 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "scriptureView": {
-        "value": "inerrant",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "other",
+            "name": "Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "17:00",
+            "kind": "other",
+            "name": "Wednesday Night Meal",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "18:30",
+            "kind": "other",
+            "name": "Tuesday Night Meal",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "It has God for its author, salvation for its end, and truth, without any mixture of error, for its matter.",
-            "path": "https://bfm.sbc.net/bfm2000/",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "Sunday School | 9:30am",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School | 9:30 am",
+            "path": "/welcome",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Service | 10:30am",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Service | 10:30 am",
+            "path": "/welcome",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Night Meal | 5:00 pm",
+            "path": "/welcome",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bible Studies | 6:00 pm - 7:30 pm",
+            "path": "/welcome",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Tuesday Night Meal | 6:30 pm",
+            "path": "/welcome",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 75,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A typical service will last about 1 hour and 15 minutes",
+            "path": "/welcome",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "classrooms"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Cameras are positioned in each of our classrooms",
+            "path": "/children",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "There is childcare available",
+            "path": "/welcome",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Elementary",
+            "ages": {
+              "min": "1st Grade",
+              "max": "5th Grade"
+            }
+          },
+          {
+            "name": "Preschool Ministry",
+            "ages": {
+              "min": "birth",
+              "max": "kindergarten"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "1st - 5th Grade",
+            "path": "/children",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Preschool Ministry Leader\n\n\nBirth - Kindergarten",
+            "path": "/children",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Student Ministry",
+            "ages": {
+              "min": "6th Grade",
+              "max": "12th Grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly",
+                "note": "Youth Worship is held on Wednesdays at 6:00pm"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Youth Ministry is for all 6th-12th Grade students … Youth Worship - Wednesdays @ 6:00pm",
+            "path": "/students",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n\nStudent Pastor",
+            "path": "/students",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "safeguarding": {
+        "value": {
+          "program": "other",
+          "backgroundChecks": true,
+          "secureCheckIn": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "All volunteers in our children’s ministry must pass background checks … When you arrive, you will be greeted at the Preschool Check-in Counter",
+            "path": "/children",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Sunday Morning Small Groups",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "community_group"
+          },
+          {
+            "kind": "life_group"
+          },
+          {
+            "kind": "mens"
+          },
+          {
+            "kind": "womens"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday Morning Small Groups are age and life-stage community groups that meet immediately after our morning worship service",
+            "path": "/discipleship",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Small Groups | 9:30",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "We also have different men’s and women’s groups that meet throughout the week",
+            "path": "/discipleship",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "We also have different men’s and women’s groups that meet throughout the week",
+            "path": "/discipleship",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "frequency": "seasonal"
+              }
+            ],
+            "kind": "class"
+          },
+          {
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Wednesday Night classes start in August and go through May",
+            "path": "/discipleship",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School | 9:30am",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "women": {
+        "value": [
+          {
+            "name": "Northside Women"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Northside Women's purpose is to walk alongside women, helping them grow in a deeper relationship with God",
+            "path": "/women",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men's Ministry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Men's Ministry seeks to help men strengthen their walk with God",
+            "path": "/men",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youngAdults": {
+        "value": [
+          {
+            "name": "college ministry",
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly",
+                "note": "Supper starts at 6:30pm"
+              }
+            ]
+          },
+          {
+            "name": "College and Discipleship"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We meet during the school year every Tuesday evening. Supper starts at 6:30 and worship begins around 7:00",
+            "path": "/college",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n\nCollege and Discipleship  Pastor",
+            "path": "/staff",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "specialNeeds": {
+        "value": [
+          {
+            "name": "Champion's Clubhouse for Special Needs"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Champion's Clubhouse for Special Needs",
+            "path": "/children",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Baptist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "THE BAPTIST FAITH AND MESSAGE",
+            "path": "/beliefs",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inspired_authoritative",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Bible, God’s inspired word is the first and final authority in all matters of teaching and guidance",
+            "path": "/who-we-are",
+            "read": "2026-07-19",
+            "basis": "stated"
           }
         ]
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "The eternal triune God reveals Himself to us as Father, Son, and Holy Spirit",
+            "path": "/beliefs",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
           {
             "quote": "The eternal triune God reveals Himself to us as Father, Son, and Holy Spirit, with distinct personal attributes, but without division of nature, essence, or being.",
             "path": "https://bfm.sbc.net/bfm2000/",
@@ -61,6 +465,12 @@
         "value": "grace_through_faith",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Salvation involves the redemption of the whole man, and is offered freely to all who accept Jesus Christ as Lord and Saviour",
+            "path": "/beliefs",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
           {
             "quote": "There is no salvation apart from personal faith in Jesus Christ as Lord.",
             "path": "https://bfm.sbc.net/bfm2000/",
@@ -89,8 +499,14 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "Christian baptism is the immersion of a believer in water",
+            "path": "/beliefs",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
           {
             "quote": "Christian baptism is the immersion of a believer in water in the name of the Father, the Son, and the Holy Spirit.",
             "path": "https://bfm.sbc.net/bfm2000/",
@@ -122,36 +538,129 @@
             "basis": "denomination_default"
           }
         ]
-      },
-      "ritesOffered": {
-        "value": [
-          "baptism",
-          "communion"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Being a church ordinance, it is prerequisite to the privileges of church membership and to the Lord’s Supper. The Lord’s Supper is a symbolic act of obedience whereby members of the church",
-            "path": "https://bfm.sbc.net/bfm2000/",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
-      "communionAccess": {
-        "value": "baptized_christians",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Being a church ordinance, it is prerequisite to the privileges of church membership and to the Lord’s Supper.",
-            "path": "https://bfm.sbc.net/bfm2000/",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Stacy Phillips",
+          "title": "Senior Pastor",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Stacy Phillips\n\n\nSenior Pastor",
+            "path": "/staff",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "College and Discipleship Pastor",
+            "role": "associate_pastor"
+          },
+          {
+            "title": "Worship Pastor",
+            "role": "associate_pastor"
+          },
+          {
+            "title": "Student Pastor",
+            "role": "associate_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\n\nCollege and Discipleship  Pastor",
+            "path": "/staff",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n\nWorship Pastor",
+            "path": "/staff",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n\nStudent Pastor",
+            "path": "/staff",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Children's Director",
+            "role": "children"
+          },
+          {
+            "title": "Church Administrator",
+            "role": "administration"
+          },
+          {
+            "title": "Administrative Assistant",
+            "role": "administration"
+          },
+          {
+            "title": "Facilities",
+            "role": "facilities"
+          },
+          {
+            "title": "Preschool Ministry Leader",
+            "role": "preschool_director"
+          },
+          {
+            "title": "Director Of Women's Ministry",
+            "role": "volunteer_leader"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\n\nChildren's Director",
+            "path": "/staff",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] \n\n\nChurch Administrator",
+            "path": "/staff",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] \n\n\nAdministrative Assistant",
+            "path": "/staff",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n\nFacilities",
+            "path": "/staff",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n\nPreschool Ministry Leader",
+            "path": "/staff",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n\nDirector Of Women's Ministry",
+            "path": "/staff",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "congregational"
@@ -159,10 +668,149 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "A New Testament church of the Lord Jesus Christ is an autonomous local congregation",
+            "path": "/beliefs",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
             "quote": "Each congregation operates under the Lordship of Christ through democratic processes.",
             "path": "https://bfm.sbc.net/bfm2000/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "stance": "male_only_clergy"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "While both men and women are gifted for service in the church, the office of pastor is limited to men as qualified by Scripture",
+            "path": "/beliefs",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "to be a place for people to BELONG in a relationship with God and others, GROW spiritually, and IMPACT the World for Jesus.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our mission is to be a place for people to BELONG in a relationship with God and others, GROW spiritually, and IMPACT the World for Jesus",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A place to belong, grow, and impact the world for jesus.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A place to belong, grow, and impact the world for jesus",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "membershipProcess": {
+        "value": {
+          "steps": [
+            "class"
+          ],
+          "className": "Discover Northside"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We have a quarterly class called \"Discover Northside\" for anyone who is interested in learning more about our church",
+            "path": "/welcome",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "The Priority of God’s Word",
+          "The Priority of Spirit Leadership and Empowerment",
+          "The Priority of a Caring Community",
+          "The Priority of Generous Stewardship",
+          "The Priority of Prayer",
+          "Belong",
+          "Grow",
+          "Impact the World for Jesus",
+          "worshipping through prayer",
+          "song",
+          "teaching of God's Word"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "1. The Priority of God’s Word",
+            "path": "/who-we-are",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "5. The Priority of Prayer",
+            "path": "/who-we-are",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "To be a place for you to Belong, Grow, and Impact the world for\nJesus",
+            "path": "/who-we-are",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "We do this  by worshipping through prayer,  song, and the teaching of God's Word",
+            "path": "/welcome",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "app": {
+        "value": {
+          "provider": "subsplash"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Through our partnership with Subsplash, we are able to offer you online options to give as well as an app for your phone",
+            "path": "/give",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "onlineGiving": {
+        "value": {
+          "platform": "subsplash",
+          "methods": [
+            "online",
+            "app"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Through our partnership with Subsplash, we are able to offer you online options to give as well as an app for your phone",
+            "path": "/give",
+            "read": "2026-07-19",
+            "basis": "stated"
           }
         ]
       }

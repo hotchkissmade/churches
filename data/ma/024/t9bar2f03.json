@@ -27,10 +27,17 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
           {
             "day": "sunday",
             "time": "10:00",
@@ -49,19 +56,25 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "Bible Study\n\nSundays: 9:00 a.m.\nAdult Bible Study",
+            "path": "/service",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
             "quote": "Sunday 10:00 am",
             "path": "/",
             "read": "2026-05-13",
             "basis": "stated"
           },
           {
-            "quote": "Sundays: 10:00 am\nWorship",
+            "quote": "Worship\n\nSundays: 10:00 am",
             "path": "/service",
             "read": "2026-05-13",
             "basis": "stated"
           },
           {
-            "quote": "Sundays: 10:00 am\nJunior Church for Youth",
+            "quote": "Junior Church for Youth\n\nSundays: 10:00 am",
             "path": "/service",
             "read": "2026-05-13",
             "basis": "stated"
@@ -73,7 +86,7 @@
             "basis": "stated"
           },
           {
-            "quote": "11:15 a.m: Fellowship Time",
+            "quote": "Bible Study - Christianity Essentials I\n\nWhen: 11:15 am - 12:00 pm",
             "path": "/service",
             "read": "2026-05-13",
             "basis": "stated"
@@ -136,21 +149,6 @@
           }
         ]
       },
-      "musicStyle": {
-        "value": [
-          "organ",
-          "choir"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Ms. Elizabeth Keusch is our organist and choir director … Our organ was refurbished a little over a year ago",
-            "path": "/about",
-            "read": "2026-05-13",
-            "basis": "stated"
-          }
-        ]
-      },
       "languages": {
         "value": [
           "spa"
@@ -158,7 +156,59 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "Spanish Service",
+            "path": "/",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
             "quote": "Spanish Services",
+            "path": "/ministries",
+            "read": "2026-05-13",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Junior Church for Youth",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Children Group",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly",
+                "note": "Part of Spanish Services"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Junior Church for Youth\n\nSundays\n10:00 am",
+            "path": "/ministries",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Children Group",
             "path": "/ministries",
             "read": "2026-05-13",
             "basis": "stated"
@@ -170,7 +220,7 @@
       "adultEducation": {
         "value": [
           {
-            "name": "Christianity Essentials I",
+            "name": "Bible Study",
             "ages": {
               "min": "adult",
               "max": "adult"
@@ -184,28 +234,38 @@
                 "frequency": "weekly"
               }
             ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "Christianity Essentials I",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "11:15",
+                "frequency": "weekly",
+                "note": "After the Sunday worship service"
+              }
+            ],
             "kind": "discipleship_course"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Bible Study - Christianity Essentials I\n\n\n\nWhen: 11:15 am – 12:00 pm",
-            "path": "/ministries",
+            "quote": "Bible Study\n\n\nSunday 11:15 - 12:00",
+            "path": "/",
             "read": "2026-05-13",
             "basis": "stated"
-          }
-        ]
-      },
-      "prayer": {
-        "value": {
-          "requestPath": "Contact Us form or email"
-        },
-        "badge": "alpha",
-        "evidence": [
+          },
           {
-            "quote": "If you need any spiritual help or just want to get in touch,\nWe are ready to hear from you",
-            "path": "/",
+            "quote": "Bible Study - Christianity Essentials I\n\n\n\nWhen: 11:15 am – 12:00 pm (after the Sunday worship service)\nWhere: Millennials’ Room on the 2nd Floor (above the church office)\nLeader: [name]",
+            "path": "/ministries",
             "read": "2026-05-13",
             "basis": "stated"
           }
@@ -220,6 +280,12 @@
           {
             "quote": "First Baptist Church in Waltham",
             "path": "/",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "to be held under the direction of the Baptist denomination",
+            "path": "/about",
             "read": "2026-05-13",
             "basis": "stated"
           }
@@ -284,7 +350,10 @@
       "leadPastorBio": {
         "value": {
           "since": 2023,
-          "summary": "A native of South Carolina and retired Major of the US Air Force, he was installed as Settled Pastor in 2023."
+          "education": [
+            "Ordination in 2020"
+          ],
+          "summary": "Pastor Al is a native of Rock Hill, South Carolina. He was installed as the Settled Pastor on March 5, 2023."
         },
         "badge": "beta",
         "evidence": [
@@ -306,7 +375,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Associate Pastor\n\n\n\nRev. [name]",
+            "quote": "Associate [name]\n\n\n\nRev. [name]",
             "path": "/about",
             "read": "2026-05-13",
             "basis": "stated"
@@ -316,17 +385,19 @@
       "staff": {
         "value": [
           {
-            "title": "Ms.",
+            "title": "Organist and Choir Director",
             "role": "organist_pianist"
           },
           {
-            "title": "Mrs.",
+            "title": "Office Administrator",
             "role": "administration"
           },
           {
+            "title": "Custodian",
             "role": "facilities"
           },
           {
+            "title": "Custodian",
             "role": "facilities"
           },
           {
@@ -348,19 +419,19 @@
             "basis": "stated"
           },
           {
-            "quote": "[name] and [name]. \n\nOur church is blessed with two custodians",
+            "quote": "Our church is blessed with two custodians, [name] and [name]",
             "path": "/about",
             "read": "2026-05-13",
             "basis": "stated"
           },
           {
-            "quote": "[name] and [name]. \n\nOur church is blessed with two custodians",
+            "quote": "Our church is blessed with two custodians, [name] and [name]",
             "path": "/about",
             "read": "2026-05-13",
             "basis": "stated"
           },
           {
-            "quote": "Leader: Pastor [name]",
+            "quote": "Leader: [name]",
             "path": "/ministries",
             "read": "2026-05-13",
             "basis": "stated"
@@ -392,12 +463,6 @@
             "path": "/",
             "read": "2026-05-13",
             "basis": "stated"
-          },
-          {
-            "quote": "First Baptist Church in Waltham",
-            "path": "/about",
-            "read": "2026-05-13",
-            "basis": "stated"
           }
         ]
       },
@@ -406,7 +471,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "The Mission of the First Baptist Church in Waltham is to spread the Good News of Jesus Christ through witness, prayer, and service",
+            "quote": "The Mission of the First Baptist Church in Waltham is to spread the Good News of Jesus Christ through witness, prayer, and service; and to make a spiritual home where all will feel welcome",
             "path": "/about",
             "read": "2026-05-13",
             "basis": "stated"
@@ -414,7 +479,7 @@
         ]
       },
       "history": {
-        "value": "Organized on November 4, 1852, with Reverend Martin Bickford as the first pastor. The church building was erected in 1855 and a new site was dedicated in 1964.",
+        "value": "A church was organized on November 4, 1852, with Reverend Martin Bickford as its first pastor. The current site at 400 Lexington Street was dedicated in 1964.",
         "badge": "beta",
         "evidence": [
           {
@@ -455,7 +520,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "the free fellowship of the American Baptist Convention [now the American Baptist Churches, USA (ABC-USA.org",
+            "quote": "free fellowship of the American Baptist Convention [now the American Baptist Churches, USA (ABC-USA.org",
             "path": "/about",
             "read": "2026-05-13",
             "basis": "stated"

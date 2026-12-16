@@ -31,11 +31,164 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays @ 10:30",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Weekly on Sundays @ 10:30 a.m",
+            "path": "/gracedearbornevents",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Day and Time: Sundays at 10:30 am",
+            "path": "/what-to-expect-1",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "warmly greeted by our volunteers at the door",
+            "directed to our worship space"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "You can expect to be warmly greeted by our volunteers at the door and directed to our worship space",
+            "path": "/what-to-expect-1",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 80,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our services typically last for an hour and twenty minutes",
+            "path": "/what-to-expect-1",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Bible study will be taking a break for the summer",
+            "path": "/gracedearbornevents",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "women": {
+        "value": [
+          {
+            "name": "Women's Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "friday"
+                ],
+                "time": "19:30",
+                "frequency": "monthly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The women’s ministry has a once-a-month study and time of fellowship. We meet each “First Friday” of the month at 7:30 p.m",
+            "path": "/gracedearbornevents",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A Work of the Presbyterian Church in America",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Grace is a church of the Presbyterian Church in America (PCA",
+            "path": "/beliefs",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "reformed"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "we are committed to the rich heritage of the Protestant Reformation with its emphasis on God’s sovereignty and grace",
+            "path": "/beliefs",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church emphasizes God's sovereignty and grace, adhering to the Westminster Confession of Faith and the Apostle's Creed.",
+          "path": "Our Beliefs"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "we are committed to the rich heritage of the Protestant Reformation with its emphasis on God’s sovereignty and grace",
+            "path": "/beliefs",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "subordinate to the Scriptures of the Old and New Testaments, the inerrant Word Of God",
@@ -47,10 +200,17 @@
       },
       "creeds": {
         "value": [
+          "apostles_creed",
           "westminster_standards"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "The confessions of faith we embrace … are the Westminster Confession of Faith … as well as the Apostle’s Creed",
+            "path": "/beliefs",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
           {
             "quote": "consists of its doctrinal standards set forth in the Westminster Confession of Faith, together with the Larger and Shorter Catechisms, and the Book of Church Order",
             "path": "https://pcanet.org/beliefs/",
@@ -66,7 +226,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "he is to baptize the child with water, by pouring or sprinkling it on the head of the child, without adding any other ceremony",
@@ -90,7 +250,7 @@
       },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "may either invite all those who profess the true religion, and are communicants in good standing in any evangelical church, to participate in the ordinance",
@@ -102,20 +262,68 @@
       }
     },
     "leadership": {
-      "polity": {
+      "leadPastor": {
         "value": {
-          "polity": "presbyterian",
-          "bodies": [
-            "session"
-          ]
+          "name": "Jerry Riendeau",
+          "role": "lead_pastor"
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "These courts are church Sessions, Presbyteries, and the General Assembly.",
-            "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "Jerry Riendeau\n\nPastor",
+            "path": "/staff",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "assistant_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nAssistant Pastor",
+            "path": "/staff",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "children"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nNursery Coordinator",
+            "path": "/staff",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nMusic Director",
+            "path": "/staff",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nAdministrative Coordinator",
+            "path": "/staff",
+            "read": "2026-08-07",
+            "basis": "stated"
           }
         ]
       },
@@ -123,13 +331,63 @@
         "value": {
           "stance": "male_clergy_and_elders"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "In accord with Scripture, these offices are open to men only.",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Grace Presbyterian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to Grace Presbyterian Church",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Gospel-centered living in the city of Dearborn.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Gospel-centered living in the city of Dearborn",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a church in the city of Dearborn committed to loving God through worship, loving one another through community, and loving the city through service.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "a church in the city of Dearborn committed to loving God through worship, loving one another through community, and loving the city through service",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Jerry and Katherine moved to Dearborn in the summer of 2022 to plant Grace Presbyterian in connection with the Detroit Project.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Jerry and Katherine moved to Dearborn in the summer of 2022 to plant Grace Presbyterian in connection with the Detroit Project",
+            "path": "/staff",
+            "read": "2026-08-07",
+            "basis": "stated"
           }
         ]
       }
