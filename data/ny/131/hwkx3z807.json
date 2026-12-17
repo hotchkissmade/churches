@@ -27,11 +27,140 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:30",
+            "kind": "mass",
+            "language": "en",
+            "campus": "St. Patrick’s Church",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "mass",
+            "language": "en",
+            "campus": "St. Joseph’s Church",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "08:30",
+            "kind": "other",
+            "name": "Confessions",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "09:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "8:30am Mass at St. Patrick’s Church",
+            "path": "/",
+            "read": "2026-05-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:30am Mass at St. Joseph’s Church",
+            "path": "/",
+            "read": "2026-05-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "8:30am Confessions at St. Patrick, Cato",
+            "path": "/",
+            "read": "2026-05-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "9:00am Mass at St. Patrick, Cato",
+            "path": "/",
+            "read": "2026-05-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "299 Clark St",
+            "city": "Auburn",
+            "state": "NY",
+            "zip": "13021",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "visit in-person the parish office at 299 Clark St, Auburn, NY",
+            "path": "/",
+            "read": "2026-05-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "time": "09:00",
+            "frequency": "weekly",
+            "note": "Closes at 16:30"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "visit in-person the parish office at 299 Clark St, Auburn, NY Monday to Friday, 9:00 am to 4:30 pm",
+            "path": "/",
+            "read": "2026-05-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "school": {
+        "value": {
+          "name": "St. Albert the Great Academy",
+          "grades": [
+            "pre_k",
+            "elementary"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "St. Albert the Great Academy preK-6",
+            "path": "/",
+            "read": "2026-05-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +172,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +196,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +239,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -146,16 +275,24 @@
       },
       "ritesOffered": {
         "value": [
-          "baptism",
           "communion",
-          "confirmation",
-          "reconciliation",
-          "anointing_of_sick",
-          "marriage",
-          "holy_orders"
+          "first_communion",
+          "reconciliation"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Students in 2nd grade can begin preparing to receive their 1st Holy Communion in January",
+            "path": "/sacramental-life/eucharist",
+            "read": "2026-05-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Celebrate God’s love and forgiveness in the Sacrament of Reconciliation",
+            "path": "/sacramental-life/reconciliation",
+            "read": "2026-05-23",
+            "basis": "stated"
+          },
           {
             "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
             "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
@@ -166,7 +303,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,7 +315,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
@@ -187,9 +324,183 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "wednesday"
+            ],
+            "time": "08:30",
+            "frequency": "weekly",
+            "note": "in Cato"
+          },
+          {
+            "days": [
+              "saturday"
+            ],
+            "time": "15:00",
+            "frequency": "weekly",
+            "note": "at St Hyacinth in the Children’s Room"
+          },
+          {
+            "days": [
+              "saturday"
+            ],
+            "time": "16:00",
+            "frequency": "weekly",
+            "note": "at St Mary’s"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "8:30am Confessions at St. Patrick, Cato",
+            "path": "/",
+            "read": "2026-05-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Week Day: Wednesday at 8:30am in Cato",
+            "path": "/sacramental-life/reconciliation",
+            "read": "2026-05-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday: 3:00pm at St Hyacinth in the Children’s Room",
+            "path": "/sacramental-life/reconciliation",
+            "read": "2026-05-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "and 4:00pm at St Mary’s",
+            "path": "/sacramental-life/reconciliation",
+            "read": "2026-05-23",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Daniel E. White",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Fr. Daniel E. White,\nPastor",
+            "path": "/about/staff",
+            "read": "2026-05-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "parochial_vicar"
+          },
+          {
+            "role": "deacon"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Fr. [name]\nParochial Vicar",
+            "path": "/about/staff",
+            "read": "2026-05-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Deacon [name]",
+            "path": "/about/staff",
+            "read": "2026-05-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "education_discipleship"
+          },
+          {
+            "role": "business_finance"
+          },
+          {
+            "role": "facilities"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name], DMA\nMusic Director",
+            "path": "/about/staff",
+            "read": "2026-05-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nFaith Formation/Sacramental Preparation",
+            "path": "/about/staff",
+            "read": "2026-05-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nFinance Director",
+            "path": "/about/staff",
+            "read": "2026-05-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nFacilities",
+            "path": "/about/staff",
+            "read": "2026-05-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nPastoral Minister & Wedding Coordinator",
+            "path": "/about/staff",
+            "read": "2026-05-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nSacramental records for St. Mary’s and Our Lady of the Snow",
+            "path": "/about/staff",
+            "read": "2026-05-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nSacramental records for Saints Mary and Martha",
+            "path": "/about/staff",
+            "read": "2026-05-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nFuneral Preparations",
+            "path": "/about/staff",
+            "read": "2026-05-23",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "hierarchical"
@@ -206,15 +517,42 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "male_only_clergy"
+          "stance": "male_only_clergy",
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "history": {
+        "value": "The parish was formed through the merger of several churches, officially becoming the incorporated Our Lady of the Snow on July 7, 2005. It currently consists of St. Joseph Church in Weedsport and St. Patrick Church in Cato.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "On July 7, 2005, they officially became one incorporated parish under the name of Our Lady of the Snow",
+            "path": "/about/history-of-our-lady-of-the-snow",
+            "read": "2026-05-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 2005,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "On July 7, 2005, they officially became one incorporated parish under the name of Our Lady of the Snow",
+            "path": "/about/history-of-our-lady-of-the-snow",
+            "read": "2026-05-23",
+            "basis": "stated"
           }
         ]
       }

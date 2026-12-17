@@ -31,13 +31,48 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "08:30",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our primary worship service is the Holy Eucharist (aka Holy Communion, the Lord’s Supper, or Mass), at 9:30 am on Sunday mornings",
+            "path": "/worship",
+            "read": "2026-10-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "A midweek service of the Eucharist is held on Wednesday mornings at 8:30 am in the Chapel",
+            "path": "/worship",
+            "read": "2026-10-28",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "creeds": {
         "value": [
           "book_of_common_prayer"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "A catechism is a set of questions and answers that teach the foundational truths of a church’s faith. The catechism of The Episcopal Church is contained in the Book of Common Prayer.",
@@ -54,7 +89,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "we believe that baptism—through immersion or the pouring of water—marks a formal entrance into the body of Christ, the church.",
@@ -75,24 +110,186 @@
             "basis": "denomination_default"
           }
         ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Charles Wilson",
+          "title": "The Rev’d",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Rev’d Charles Wilson, Rector",
+            "path": "/staff",
+            "read": "2026-10-28",
+            "basis": "stated"
+          }
+        ]
       },
-      "ritesOffered": {
+      "leadPastorBio": {
+        "value": {
+          "since": 2024,
+          "education": [
+            "Bexley Hall Seminary"
+          ],
+          "summary": "A graduate of Bexley Hall Seminary with professional interests in public ministry, ecumenism, and liturgy. He has served as priest-in-charge, rector, and chaplain."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Fr. Wilson joined the parish on October 1st of 2024 … he is a graduate of Bexley Hall Seminary",
+            "path": "/staff",
+            "read": "2026-10-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
         "value": [
-          "baptism",
-          "communion",
-          "confirmation",
-          "reconciliation",
-          "anointing_of_sick",
-          "marriage",
-          "holy_orders"
+          {
+            "title": "Organist",
+            "role": "organist_pianist"
+          },
+          {
+            "title": "Parish Administrator",
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] is an accomplished musician who supports the worship life of our parish as organist (and pianist",
+            "path": "/staff",
+            "read": "2026-10-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] is the friendly, knowledgeable, and highly experienced administrator",
+            "path": "/staff",
+            "read": "2026-10-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "polity": {
+        "value": {
+          "polity": "episcopal"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our congregation is a parish of the Diocese of Ohio of the Episcopal Church",
+            "path": "/about-us",
+            "read": "2026-10-28",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. Paul’s, Mount Vernon",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Paul’s, Mount Vernon is a closely knit community",
+            "path": "/about-us",
+            "read": "2026-10-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a closely knit community of highly engaged believers who seek to deepen our grounding in Scripture and grow in Christ as we continue our strong tradition of active servanthood. We are a warm and welcoming parish that openly embraces diversity.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Paul’s, Mount Vernon is a closely knit community of highly engaged believers who seek to deepen our grounding in Scripture and grow in Christ as we continue our strong tradition of active servanthood. We are a warm and welcoming parish that openly embraces diversity",
+            "path": "/about-us",
+            "read": "2026-10-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "St. Paul’s has a strong history of involvement in the local community, including active work with Interchurch Social Services since the 1970s and founding a men's homeless shelter in 2008.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "St. Paul’s has a strong history of involvement in our local community. Since the 1970s we have been active with the local Interchurch Social Services agency",
+            "path": "/about-us",
+            "read": "2026-10-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "The Episcopal Church"
+          },
+          {
+            "kind": "diocese",
+            "name": "Diocese of Ohio"
+          }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "We recognize baptism and Eucharist as the two sacraments Christ gave the church. Our journey of faith and worship also commonly includes these sacramental markers: confirmation, confession, marriage, ordination, and anointing with oil those who are sick or dying.",
-            "path": "https://www.episcopalchurch.org/who-we-are/what-we-believe/",
+            "quote": "Our congregation is a parish of the Diocese of Ohio of the Episcopal Church",
+            "path": "/about-us",
             "read": "2026-10-28",
-            "basis": "denomination_default"
+            "basis": "stated"
+          },
+          {
+            "quote": "Our congregation is a parish of the Diocese of Ohio of the Episcopal Church",
+            "path": "/about-us",
+            "read": "2026-10-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "active servanthood",
+          "diversity"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "grow in Christ as we continue our strong tradition of active servanthood. We are a warm and welcoming parish that openly embraces diversity",
+            "path": "/about-us",
+            "read": "2026-10-28",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "tithely",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "You may make an online gift to St. Paul’s and set up recurring gifts through the giving site Tithe.ly",
+            "path": "/giving",
+            "read": "2026-10-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "You may also give online to St. Paul’s through the Episcopal Diocese of Ohio’s website",
+            "path": "/giving",
+            "read": "2026-10-28",
+            "basis": "stated"
           }
         ]
       }

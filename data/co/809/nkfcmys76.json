@@ -27,13 +27,185 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "monday",
+            "time": "18:00",
+            "kind": "bible_study",
+            "name": "Monday Essentials",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "10:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We meet weekly in-person at 9:30 am",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Monday Essentials (every Monday at 6pm) is a time where we look at the basics of the Bible",
+            "path": "/visit",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Monday Essentials (every Monday at 6 PM",
+            "path": "/faqs",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Women’s Bible Study Meets on Thursdays at 10 AM",
+            "path": "/visit",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "3195 Airport Road",
+            "city": "Colorado Springs",
+            "state": "CO",
+            "zip": "80910",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Church Address:\n\n3195 Airport Road\n\nColorado Springs, CO 80910",
+            "path": "/visit",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional",
+          "contemporary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The service will feature both traditional hymns on the pipe organ as well as contemporary songs led by guitar",
+            "path": "/faqs",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns",
+          "organ",
+          "contemporary_band"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The service will feature both traditional hymns on the pipe organ as well as contemporary songs led by guitar",
+            "path": "/faqs",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "preachingStyle": {
+        "value": "expository",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The message style is expository focusing on a specific section of Scripture and learning from it together",
+            "path": "/faqs",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "casual",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Dress in clothing that is comfortable to you",
+            "path": "/faqs",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "parking": {
+        "value": "There is plenty of onsite parking.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "There is plenty of onsite parking",
+            "path": "/visit",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Kids’ Church",
+            "ages": {
+              "min": "preschool",
+              "max": "5th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Kids’ Church (Preschool-5th gr) is offered every Sunday",
+            "path": "/faqs",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Church of the Nazarene is a Protestant Christian church in the Wesleyan-Holiness tradition.",
@@ -45,8 +217,14 @@
       },
       "scriptureView": {
         "value": "infallible",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe the Bible is the infallible word of God",
+            "path": "/what-we-believe",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
           {
             "quote": "given by divine inspiration, inerrantly revealing the will of God concerning us in all things necessary to our salvation",
             "path": "https://nazarene.org/what-we-believe",
@@ -57,13 +235,31 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "He exists in three persons: Father, Son and Holy Spirit (The Holy Trinity",
+            "path": "/what-we-believe",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
           {
             "quote": "WE BELIEVE in one God—the Father, Son, and Holy Spirit.",
             "path": "https://nazarene.org/what-we-believe",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "salvation is only through Jesus' death on the cross and that all who put their faith in Him will be saved",
+            "path": "/what-we-believe",
+            "read": "2026-08-20",
+            "basis": "stated"
           }
         ]
       }
@@ -75,7 +271,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism may be administered by sprinkling, pouring, or immersion.",
@@ -109,15 +305,172 @@
           }
         ]
       },
-      "communionAccess": {
-        "value": "believers",
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Jesus has given two ordinances to the local church: baptism and communion",
+            "path": "/what-we-believe",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "communionAccess": {
+        "value": "believers",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "baptism and communion, which are given to all believers",
+            "path": "/what-we-believe",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
           {
             "quote": "Those who have faith in Christ and love for the saints are invited by Christ to participate as often as possible.",
             "path": "https://nazarene.org/what-we-believe",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "communionFrequency": {
+        "value": "twice_monthly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Communion is shared twice a month (first and third Sunday) using grape juice and bread",
+            "path": "/faqs",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Eugene Saunders",
+          "title": "Interim Pastor",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Interim Pastor: Eugene Saunders",
+            "path": "/who-our-leaders-are",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "Doctorate in Biblical and ministry studies"
+          ],
+          "summary": "A Messianic Jew, pastor-teacher, disciple-maker, professor, and student of the WORD of GOD. He has served as a lead pastor for over 30 years and a chaplain in the U.S. Army Reserve."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Eugene served as a lead pastor for over 30 years … He also holds several earned degrees including a Doctorate in Biblical and ministry studies",
+            "path": "/who-our-leaders-are",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "children"
+          },
+          {
+            "role": "worship_music"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\n[ Children’s Ministry Director",
+            "path": "/who-our-leaders-are",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n[ Worship Leader",
+            "path": "/who-our-leaders-are",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "selfDescription": {
+        "value": "a friendly church made up of down-to-earth people",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a friendly church made up of down-to-earth people",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Converge"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are an official church of Converge",
+            "path": "/what-we-believe",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "love",
+          "service",
+          "laughter",
+          "Embrace the Mess",
+          "love for Jesus",
+          "heart for our community",
+          "prayer",
+          "mission sharing the Gospel through lives of love, service & laughter"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "one more value we couldn’t leave out … Embrace the Mess",
+            "path": "/what-we-care-about",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are a multi-generational church family with a love for Jesus & a heart for our community",
+            "path": "/visit",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are a people of prayer … We want to be part of a mission sharing the Gospel through lives of love, service & laughter",
+            "path": "/faqs",
+            "read": "2026-08-20",
+            "basis": "stated"
           }
         ]
       }

@@ -31,11 +31,782 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:15",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "18:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "17:00",
+            "kind": "other",
+            "name": "Wed. Night Supper",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "10:15AM - Worship Service",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Livestream Worship Services available Sundays at 10:15AM",
+            "path": "/watch",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "6:00PM - Evening Service",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "6:00PM - Bible Study & Prayer",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "6PM church-wide Bible Study & Prayer",
+            "path": "/wed-nights",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "6-6:45PM WORSHIP & BIBLE STUDY - Youth Floor Worship Room",
+            "path": "/wed-nights",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "5:00PM - Wed. Night Supper\n(Aug.–May",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday"
+            ],
+            "time": "08:00",
+            "frequency": "weekly",
+            "note": "Closes at 16:30"
+          },
+          {
+            "days": [
+              "friday"
+            ],
+            "time": "08:00",
+            "frequency": "weekly",
+            "note": "Closes at 13:00"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "office during office hours M–TH 8AM–4:30PM",
+            "path": "/wed-nights",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "FRI. 8AM–1PM",
+            "path": "/wed-nights",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Through psalms, hymns, and spiritual songs—both old and new—we join our voices together",
+            "path": "/music-amp-worship",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "10:15AM   Worship Service (Sanctuary",
+            "path": "/sunday-school",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "0",
+            "max": "1"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "During the Sunday school hour, we provide Nursery for children birth–1 yr",
+            "path": "/sunday-school",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "2",
+              "max": "5th Grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "9:00AM\nSunday School  | 2 years–5th Grade",
+            "path": "/kids",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Calvary Students",
+            "ages": {
+              "min": "6th Grade",
+              "max": "12th Grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Calvary Students: Discipleship | 6th–12th Grade",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "vbsCamps": {
+        "value": [
+          {
+            "name": "summer camp"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We offer a variety of programs on Sundays and Wednesdays with classes for all ages: Bible Drill, summer camp, children’s music, and more",
+            "path": "/kids",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "preschool": {
+        "value": {
+          "name": "Calvary Weekday Education Program",
+          "ages": {
+            "min": "1",
+            "max": "Kindergarten"
+          },
+          "hours": "August–May, M–F"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Calvary Weekday Education Program: August–May, M–F, age 1–Kindergarten",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "marriageFamily": {
+        "value": [
+          {
+            "name": "Mom's In Prayer",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "12:00",
+                "frequency": "weekly",
+                "note": "Meets via Zoom"
+              }
+            ]
+          },
+          {
+            "name": "Hey Mama: We See You!",
+            "meets": []
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Moms and grandmothers come together weekly on Wednesdays at noon to pray for students, schools, teachers, and administrators",
+            "path": "/women",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Hey, Mama: We See You!” is a ministry of Calvary Women, with the goal of encouraging moms in all phases of parenting",
+            "path": "/women",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Sunday School Small Groups",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "9:00AM   Sunday School Small Groups",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          },
+          {
+            "name": "Adult Bible Study & Prayer",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Join us at 9AM on Sundays",
+            "path": "/discipleship",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "6:00PM   Adult Bible Study & Prayer",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "A D-Group is a group of 3–5 believers who meet weekly to intentionally engage in spiritual growth through accountability, bible study, and prayer",
+            "path": "/discipleship",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "women": {
+        "value": [
+          {
+            "name": "Calvary Women's Ministry"
+          },
+          {
+            "name": "women's ministries"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our mission at Calvary Tupelo is to Come, Serve, & Go Together. We have several ways for ladies to join us",
+            "path": "/women",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our seniors are heavily involved in Sunday school, missions, music, children, and both women's and men’s ministries at Calvary",
+            "path": "/senior-adults",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "men's ministries"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our seniors are heavily involved in Sunday school, missions, music, children, and both women's and men’s ministries at Calvary",
+            "path": "/senior-adults",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "seniors": {
+        "value": [
+          {
+            "name": "Singin' Saints Choir",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "10:00",
+                "frequency": "biweekly"
+              }
+            ]
+          },
+          {
+            "name": "Calvary Friends",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "10:00",
+                "frequency": "monthly"
+              }
+            ]
+          },
+          {
+            "name": "Calvary Senior Adults"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Singin’ Saints Choir is for adults age 55 and older … Join us for rehearsals monthly every 1st and 3rd Wednesdays 10–10:45AM",
+            "path": "/senior-adults",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Calvary Friends meet the fourth Thursday of each month at 10AM in the Fellowship Hall",
+            "path": "/senior-adults",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Calvary Senior Adults have the most fun, no doubt—all for the glory of the Lord",
+            "path": "/senior-adults",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "specialNeeds": {
+        "value": [
+          {
+            "name": "Calvary STARS class"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Calvary STARS class is for those with special needs",
+            "path": "/sunday-school",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "groups": [
+            {
+              "name": "24-hour Day of Prayer",
+              "meets": [
+                {
+                  "days": [
+                    "saturday"
+                  ],
+                  "time": "07:00",
+                  "frequency": "seasonal"
+                }
+              ]
+            }
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Beginning Sat., Nov. 7 - 7AM",
+            "path": "/calvary90",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "fish_fry",
+            "name": "Fish Fry Fellowship"
+          },
+          {
+            "kind": "dinner",
+            "name": "Man Church"
+          },
+          {
+            "kind": "community",
+            "name": "Outreach Breakfast",
+            "when": "last Sunday each month"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our annual Fellowship at the Barn for our men is typically a Fish Fry each May",
+            "path": "/men",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Look for Man Church: Steak Dinners & Wild Game Suppers each spring and fall",
+            "path": "/men",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "7:30AM Outreach Breakfast: feeding the hungry (last Sunday each month",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mediaTech": {
+        "value": [
+          {
+            "name": "Media"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "[name]\n\nDirector of Media",
+            "path": "/our-team",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "service_projects",
+            "name": "Compelled By Love"
+          },
+          {
+            "kind": "disaster_relief"
+          },
+          {
+            "kind": "other",
+            "name": "mission trips abroad"
+          },
+          {
+            "kind": "food",
+            "name": "Outreach Breakfast"
+          },
+          {
+            "kind": "service_projects",
+            "name": "Tupelo Outreach Breakfast"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Compelled By Love: Church-wide In-reach & Outreach Missions",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "We also deploy teams for Disaster Relief",
+            "path": "/missions",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "mission trips abroad",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "7:30AM Outreach Breakfast: feeding the hungry",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "We serve an outreach breakfast on the last Sunday of each month",
+            "path": "/missions",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "missions": {
+        "value": [
+          {
+            "kind": "partner_organization",
+            "name": "Arnold Road Evangelical Church"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "Baptist Friendship House"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "Beautiful Feet Ministries"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "Global Gates Ministries"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "Immanuel Community Church of New Orleans"
+          },
+          {
+            "kind": "church_plant",
+            "name": "Living Valley Church"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "The Church Missions Network"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We partner with Arnold Road Evangelical Church in Nottingham",
+            "path": "/missions",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "we partner with Baptist Friendship House to minister to and alongside those working and living there",
+            "path": "/missions",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our mission partner is Beautiful Feet Ministries",
+            "path": "/missions",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our mission partner is a missionary through Global Gates Ministries",
+            "path": "/missions",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "We have a connection with Immanuel Community Church of New Orleans",
+            "path": "/missions",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "We have recently partnered with Living Valley Church of Yreka, CA",
+            "path": "/missions",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "We partner with The Church Missions Network to help train pastors in southeast Africa",
+            "path": "/missions",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "07:30",
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "community_meal"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We begin serving breakfast to our community at 7:30AM",
+            "path": "/missions",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "socialJustice": {
+        "value": [
+          "poverty_hunger"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our goal is to not only provide for our community's physical hunger, but to share the Gospel with them",
+            "path": "/missions",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Baptist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Calvary Baptist Tupelo",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in Jesus Christ as the Way, Truth, and Life, the importance of the Bible as God's perfect Word, and that Jesus came to save the world through love and service.",
+          "path": "Jesus is the Way, the Truth, and the Life... the Bible is God’s true and perfect Word... Jesus came into the world not to condemn the world, but to save it."
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe that Jesus is the Way, the Truth, and the Life … We believe that the Bible is God’s true and perfect Word",
+            "path": "/we-believe",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "It has God for its author, salvation for its end, and truth, without any mixture of error, for its matter.",
@@ -47,7 +818,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The eternal triune God reveals Himself to us as Father, Son, and Holy Spirit, with distinct personal attributes, but without division of nature, essence, or being.",
@@ -89,7 +860,7 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christian baptism is the immersion of a believer in water in the name of the Father, the Son, and the Holy Spirit.",
@@ -140,7 +911,7 @@
       },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Being a church ordinance, it is prerequisite to the privileges of church membership and to the Lord’s Supper.",
@@ -152,6 +923,166 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "John Boler",
+          "title": "Dr.",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Dr. John Boler\n\nSenior Pastor",
+            "path": "/our-team",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "Associate Pastor of Missions & Outreach",
+            "role": "associate_pastor"
+          },
+          {
+            "title": "Associate Pastor of Music",
+            "role": "associate_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nAssociate Pastor of Missions & Outreach",
+            "path": "/our-team",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nAssociate Pastor of Music",
+            "path": "/our-team",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Director of Childhood Ministries",
+            "role": "children"
+          },
+          {
+            "title": "Pianist",
+            "role": "organist_pianist"
+          },
+          {
+            "title": "Organist",
+            "role": "organist_pianist"
+          },
+          {
+            "title": "Director of Weekday Education",
+            "role": "education_discipleship"
+          },
+          {
+            "title": "Missions & Outreach - Ministry Assistant",
+            "role": "outreach_missions"
+          },
+          {
+            "title": "Pastoral Secretary & Receptionist",
+            "role": "administration"
+          },
+          {
+            "title": "Financial Secretary",
+            "role": "business_finance"
+          },
+          {
+            "title": "Director of Media",
+            "role": "communications"
+          },
+          {
+            "title": "Design & Communications - Ministry Assistant",
+            "role": "communications"
+          },
+          {
+            "title": "Operations Supervisor",
+            "role": "facilities"
+          },
+          {
+            "title": "Mother's Day Out & Nursery Coordinator",
+            "role": "preschool_director"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nDirector of Childhood Ministries",
+            "path": "/our-team",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nPianist",
+            "path": "/our-team",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nOrganist",
+            "path": "/our-team",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nDirector of Weekday Education",
+            "path": "/our-team",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nMissions & Outreach - Ministry Assistant",
+            "path": "/our-team",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nPastoral Secretary & Receptionist",
+            "path": "/our-team",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nFinancial Secretary",
+            "path": "/our-team",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nDirector of Media",
+            "path": "/our-team",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nDesign & Communications - Ministry Assistant",
+            "path": "/our-team",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nOperations Supervisor",
+            "path": "/our-team",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nMother's Day Out & Nursery Coordinator",
+            "path": "/our-team",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "congregational"
@@ -163,6 +1094,68 @@
             "path": "https://bfm.sbc.net/bfm2000/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Calvary Baptist Tupelo",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to Calvary Tupelo",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "To Come, Serve, & Go TOGETHER, as the Body of Christ, for the glory of the Lord!",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "At Calvary Baptist Tupelo, we have a simple aim—to Come, Serve, & Go TOGETHER, as the Body of Christ, for the glory of the Lord",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Calvary is located in the heart of downtown Tupelo, MS. From students to professionals, preschoolers to senior adults, we have ministries tailored specifically to you and every member of your family.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Calvary is located in the heart of downtown Tupelo, MS. From students to professionals, preschoolers to senior adults, we have ministries tailored specifically to you and every member of your family",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Give Online\n\nOnline giving is easier than ever",
+            "path": "/give",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Give Online\n\nOnline giving is easier than ever",
+            "path": "/offering",
+            "read": "2026-11-01",
+            "basis": "stated"
           }
         ]
       }

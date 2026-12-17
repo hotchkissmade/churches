@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -91,9 +91,7 @@
       "languages": {
         "value": [
           "zho",
-          "cmn",
-          "spa",
-          "es"
+          "spa"
         ],
         "badge": "beta",
         "evidence": [
@@ -124,7 +122,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The Preschool Ministry offers free childcare for the Sunday Morning Bible studies and Sunday Morning Service",
+            "quote": "The Preschool Ministry offers free childcare for the Sunday Morning Bible studies and Sunday Morning Service on the 2nd floor of the Youth Building",
             "path": "/children",
             "read": "2026-03-17",
             "basis": "stated"
@@ -134,18 +132,22 @@
       "children": {
         "value": [
           {
-            "name": "Preschool Ministry",
-            "ages": {
-              "min": "0",
-              "max": "6"
-            }
+            "name": "Child Care",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "The Preschool Ministry offers free childcare for the Sunday Morning Bible studies and Sunday Morning Service",
-            "path": "/children",
+            "quote": "Child Care provided on 2nd Floor of the Youth Building",
+            "path": "/",
             "read": "2026-03-17",
             "basis": "stated"
           }
@@ -189,19 +191,6 @@
             "kind": "prayer"
           },
           {
-            "name": "Alpha Course",
-            "meets": [
-              {
-                "days": [
-                  "friday"
-                ],
-                "time": "17:30",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "bible_study"
-          },
-          {
             "name": "Alpha (English)",
             "kind": "life_group"
           },
@@ -229,12 +218,6 @@
             "basis": "stated"
           },
           {
-            "quote": "Friday Bible Study … As we dive into the Alpha Course which is an introduction to Christianity",
-            "path": "/mandarin-ministry",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
             "quote": "Are you interested in any of these groups?\nAlpha (English",
             "path": "/small-groups",
             "read": "2026-03-17",
@@ -255,38 +238,6 @@
           {
             "quote": "We offer a range of small groups everything from Mandarin to Spanish speaking groups",
             "path": "/",
-            "read": "2026-03-17",
-            "basis": "stated"
-          }
-        ]
-      },
-      "adultEducation": {
-        "value": [
-          {
-            "kind": "discipleship_course"
-          },
-          {
-            "name": "Mandarin Bible Study",
-            "kind": "bible_study"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "you'll learn discipleship and how to disciple others in the community",
-            "path": "/small-groups",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Providing Bible studies both in English and Mandarin",
-            "path": "/mandarin-ministry",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Adult Bible Study",
-            "path": "/small-groups",
             "read": "2026-03-17",
             "basis": "stated"
           }
@@ -320,56 +271,6 @@
             "basis": "stated"
           }
         ]
-      },
-      "sportsRecreation": {
-        "value": [
-          {
-            "name": "Health & Wellness Class",
-            "meets": [
-              {
-                "days": [
-                  "monday"
-                ],
-                "time": "18:00",
-                "frequency": "weekly"
-              }
-            ]
-          },
-          {
-            "name": "Zumba",
-            "meets": [
-              {
-                "days": [
-                  "tuesday"
-                ],
-                "time": "06:30",
-                "frequency": "weekly"
-              },
-              {
-                "days": [
-                  "thursday"
-                ],
-                "time": "06:30",
-                "frequency": "weekly"
-              }
-            ]
-          }
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Health & Wellness Class\n\nMondays in room 209 at 6PM",
-            "path": "/spanish-ministry",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Zumba\n\nTuesdays and Thursdays in the gym at 6:30PM",
-            "path": "/spanish-ministry",
-            "read": "2026-03-17",
-            "basis": "stated"
-          }
-        ]
       }
     },
     "beliefs": {
@@ -377,12 +278,6 @@
         "value": "Baptist",
         "badge": "published",
         "evidence": [
-          {
-            "quote": "First Baptist Church Alhambra",
-            "path": "/",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
           {
             "quote": "Baptist Distinctive - The following traditional Baptist distinctive has given churches their identity",
             "path": "/what-we-believe",
@@ -434,18 +329,6 @@
           }
         ]
       },
-      "baptismSubjects": {
-        "value": "believers_only",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "We practice baptism only upon profession of faith in Jesus Christ as Lord and Savior",
-            "path": "/what-we-believe",
-            "read": "2026-03-17",
-            "basis": "stated"
-          }
-        ]
-      },
       "ritesOffered": {
         "value": [
           "baptism"
@@ -490,11 +373,11 @@
           },
           {
             "title": "Director of Spanish Ministry",
-            "role": "volunteer_leader"
+            "role": "other"
           },
           {
             "title": "Director of the Mandarin Ministry",
-            "role": "volunteer_leader"
+            "role": "other"
           }
         ],
         "badge": "published",

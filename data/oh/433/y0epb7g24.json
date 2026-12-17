@@ -27,12 +27,371 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:15",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "8:30am",
+            "path": "/visit",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:00am",
+            "path": "/visit",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "11:15am",
+            "path": "/visit",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional",
+          "contemporary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "8:30 service usually consists of worship through hymns and the 10:00 and 11:15 services are more contemporary",
+            "path": "/visit",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "8:30 service usually consists of worship through hymns",
+            "path": "/visit",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 60,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Services typically last an hour",
+            "path": "/visit",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "casual",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Come as you are! You'll find anything from nice suits to shorts and t-shirts",
+            "path": "/visit",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "classrooms"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "small group worship through the use of the Special Needs classroom",
+            "path": "/children/special-needs",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "0",
+            "max": "PreK"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "At all three services, we offer childcare for ages 0-PreK",
+            "path": "/visit",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Nursery and Preschool programming",
+            "ages": {
+              "min": "0",
+              "max": "5"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Grade K-5 programming",
+            "ages": {
+              "min": "5",
+              "max": "10"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Kids Club",
+            "ages": {
+              "min": "kindergarten",
+              "max": "5th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "17:00",
+                "frequency": "weekly",
+                "note": "Sunday evenings 5:00 - 6:30"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Nursery and Preschool programming is offered at all 3 services",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Grade K-5 programming is available at 10:00 service",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "At Kids Club, we offer high-energy, age appropriated lessons with songs, games, and creative teaching for children in Kindergarten through 5th grade Sunday evenings 5:00 - 6:30",
+            "path": "/children",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "At Kids Club, we offer high-energy, age appropriated lessons with songs, games, and creative teaching for children in Kindergarten through 5th grade Sunday evenings 5:00 - 6:30",
+            "path": "/children/kids-club",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "vbsCamps": {
+        "value": [
+          {
+            "name": "Beulah on the Road",
+            "ages": {
+              "min": "Kindergarten",
+              "max": "5th Grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "monday",
+                  "tuesday",
+                  "wednesday",
+                  "thursday"
+                ],
+                "frequency": "seasonal"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Beulah on the Road (BOTR) is a four day camp of non-stop action and insane amounts of fun",
+            "path": "/children/beulah-on-the-road-2026",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "preschool": {
+        "value": {
+          "name": "STEPS Preschool",
+          "ages": {
+            "min": "3",
+            "max": "6"
+          }
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Serving Trinity Evangelical Preschoolers (STEPS) is dedicated to providing biblically based Christian programs … We currently offer Preschool Classes to children ages three to six years old",
+            "path": "/steps-preschool",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "safeguarding": {
+        "value": {
+          "program": "other",
+          "backgroundChecks": true,
+          "secureCheckIn": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Volunteers have completed background checks",
+            "path": "/children",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "ease the Sunday morning sign in process",
+            "path": "/children",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Moms group",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "09:00",
+                "frequency": "biweekly"
+              }
+            ],
+            "kind": "womens"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "This is a Christ-centered community of Moms encouraging each other … 2nd & 4th Tuesdays at 9:00 am",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mediaTech": {
+        "value": [
+          {
+            "name": "Technical Arts",
+            "meets": []
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "join the Trinity staff as Technical Arts Director",
+            "path": "/about-us/our-staff",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "community_events",
+            "name": "Upward Sports"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Upward Sports is where kids can come and learn to play the game and learn of God's love for them",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe the Bible is the inspired, inerrant and authoritative Word of God",
+            "path": "/about-us/what-we-believe",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
             "path": "https://www.umc.org/en/content/articles-of-religion",
@@ -43,8 +402,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe there is one God who eternally exists as three persons: Father, Son and Holy Spirit",
+            "path": "/about-us/what-we-believe",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
             "path": "https://www.umc.org/en/content/articles-of-religion",
@@ -57,6 +422,12 @@
         "value": "grace_through_faith",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "We believe that salvation is by grace alone through faith alone in Jesus",
+            "path": "/about-us/what-we-believe",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
           {
             "quote": "Wherefore, that we are justified by faith, only, is a most wholesome doctrine, and very full of comfort.",
             "path": "https://www.umc.org/en/content/articles-of-religion",
@@ -108,7 +479,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
@@ -120,17 +491,164 @@
       }
     },
     "leadership": {
+      "leadPastorBio": {
+        "value": {
+          "since": 2009,
+          "education": [
+            "Bowling Green State University",
+            "Asbury Theological Seminary"
+          ],
+          "summary": "Jim has been serving at Trinity since 2009. He is a graduate of Bowling Green State University and Asbury Theological Seminary."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Jim has been serving at Trinity since 2009 … Jim is a graduate of Wapakoneta High School, Bowling Green State University and Asbury Theological Seminary",
+            "path": "/about-us/our-staff",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "Pastor",
+            "role": "youth"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Pastor [name] says",
+            "path": "/about-us/our-staff",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Worship Director",
+            "role": "worship_music"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "title": "Technical Arts Director",
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] came on staff here at Trinity late October of 2021 as the Worship Director",
+            "path": "/about-us/our-staff",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] came on staff in 2011",
+            "path": "/about-us/our-staff",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] came on staff in 2014",
+            "path": "/about-us/our-staff",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "join the Trinity staff as Technical Arts Director",
+            "path": "/about-us/our-staff",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] joined the Trinity staff in June 2024",
+            "path": "/about-us/our-staff",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] joined the Trinity staff in January 2025",
+            "path": "/about-us/our-staff",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "To Know Christ and Make Him Known",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "To Know Christ and Make Him Known",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Know Christ and Make Him Known",
+          "Be and Build Fully Devoted Followers of Christ"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our Mission:\n\nKnow Christ and Make Him Known\n\nOur Goal:\n\nBe and Build Fully Devoted Followers of Christ",
+            "path": "/visit",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "socialMedia": {
+        "value": [
+          {
+            "platform": "facebook",
+            "url": "https://www.facebook.com/trinityevangelical"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Keep up with community + church events regularly posted on our Facebook page! https://www.facebook.com/trinityevangelical",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
           }
         ]
       }

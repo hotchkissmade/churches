@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -164,18 +164,24 @@
           }
         ]
       },
-      "livestream": {
-        "value": {
-          "platforms": [
-            "youtube"
-          ],
-          "url": "https://www.youtube.com/channel/UCccp2dHmwlT-HAxYuk-730g",
-          "live": true
-        },
+      "locations": {
+        "value": [
+          {
+            "name": "The Episcopal Church of St. Alban the Martyr",
+            "address": {
+              "street": "116-42 Farmers Boulevard",
+              "city": "St. Albans",
+              "state": "NY",
+              "zip": "11412",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Watch live streaming worship",
+            "quote": "Our Address:\n116-42 Farmers Boulevard\nSt. Albans, NY 11412",
             "path": "/",
             "read": "2026-05-16",
             "basis": "stated"
@@ -200,9 +206,31 @@
             "path": "/about-us",
             "read": "2026-05-16",
             "basis": "stated"
-          },
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
           {
-            "quote": "disperse into separate classrooms to learn about the lesson for the day",
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly",
+                "note": "From September to June"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "our Sunday School is a reflection of how important they are to our community life. \n\nFrom September to June, our children gather each Sunday at 9:00 AM",
             "path": "/sunday-school",
             "read": "2026-05-16",
             "basis": "stated"
@@ -219,13 +247,14 @@
               "min": "adult",
               "max": "adult"
             },
+            "meets": [],
             "kind": "life_group"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Adult Formation is a dynamic group of men and women who are avid readers and concentrate on reading and discussing many recommended best sellers",
+            "quote": "Adult Formation is a dynamic group of men and women who are avid readers and concentrate on reading and discussing",
             "path": "/about-us",
             "read": "2026-05-16",
             "basis": "stated"
@@ -262,7 +291,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Episcopalians and Anglicans stand and affirm our faith in the Nicene and Apostle’s Creeds",
+            "quote": "As Anglicans in the catholic tradition",
             "path": "/our-faith",
             "read": "2026-05-16",
             "basis": "stated"
@@ -276,7 +305,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "As Anglicans in the catholic tradition, we believe in the power of tradition to transform and shape our lives",
+            "quote": "As Anglicans in the catholic tradition",
             "path": "/our-faith",
             "read": "2026-05-16",
             "basis": "stated"
@@ -285,25 +314,13 @@
       },
       "statementOfFaith": {
         "value": {
-          "summary": "Christians believe in the Resurrection of Jesus Christ, the Son of God and Messiah. The church affirms the Nicene and Apostle's Creeds, views Holy Scripture as divinely-inspired, and believes Christ is present in the Eucharist. Salvation involves sharing in Christ's death through baptism and partaking in his body and blood to share in his resurrection.",
-          "path": "the life of Jesus Christ, the Resurrection, the Nicene and Apostle's Creeds, and the sacraments of baptism and Holy Communion"
+          "summary": "Christians believe in the Resurrection of Jesus Christ, the son of God and Messiah. The church affirms the Nicene and Apostle's Creeds, views Holy Scripture as divinely-inspired, and believes Christ is present in the Eucharist. Participation in baptism and Holy Communion allows believers to share in Christ's resurrection.",
+          "path": "the life of Jesus Christ"
         },
         "badge": "alpha",
         "evidence": [
           {
             "quote": "Our lives as Christians are centered around this proclamation: that Jesus Christ, the son of God, died and rose again",
-            "path": "/our-faith",
-            "read": "2026-05-16",
-            "basis": "stated"
-          }
-        ]
-      },
-      "scriptureView": {
-        "value": "inspired_authoritative",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "We believe that the Holy Scriptures (or the Bible) is the divinely-inspired record of God’s faithful people",
             "path": "/our-faith",
             "read": "2026-05-16",
             "basis": "stated"
@@ -338,6 +355,21 @@
       }
     },
     "sacraments": {
+      "baptismMode": {
+        "value": [
+          "immersion",
+          "pouring"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "we believe that baptism—through immersion or the pouring of water—marks a formal entrance into the body of Christ, the church.",
+            "path": "https://www.episcopalchurch.org/who-we-are/what-we-believe/",
+            "read": "2026-10-28",
+            "basis": "denomination_default"
+          }
+        ]
+      },
       "baptismSubjects": {
         "value": "infants_and_believers",
         "badge": "beta",
@@ -380,6 +412,18 @@
             "path": "https://www.episcopalchurch.org/who-we-are/what-we-believe/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "communionAccess": {
+        "value": "baptized_christians",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Holy Communion may be received by anyone who has been baptized (regardless of denomination",
+            "path": "/worship",
+            "read": "2026-05-16",
+            "basis": "stated"
           }
         ]
       },
@@ -435,6 +479,18 @@
           }
         ]
       },
+      "history": {
+        "value": "Organized as a mission in 1921, the church transitioned from a diocesan mission to an incorporated parish in 1940. It moved into its current building after being consecrated in the early 1990s.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "incorporated in 1940 … This building was finally constructed and consecrated in the early 1990s",
+            "path": "/about-us",
+            "read": "2026-05-16",
+            "basis": "stated"
+          }
+        ]
+      },
       "foundedYear": {
         "value": 1921,
         "badge": "published",
@@ -449,13 +505,22 @@
       },
       "coreValues": {
         "value": [
-          "traditional values"
+          "traditional values",
+          "faith",
+          "self-sacrifice",
+          "love"
         ],
         "badge": "alpha",
         "evidence": [
           {
             "quote": "where traditional values are encouraged",
             "path": "/",
+            "read": "2026-05-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "the church and the Ministry grew out of faith, self-sacrifice and love",
+            "path": "/about-us",
             "read": "2026-05-16",
             "basis": "stated"
           }

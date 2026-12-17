@@ -31,12 +31,167 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "scriptureView": {
-        "value": "inerrant",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:15",
+            "kind": "divine_service",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Join us for Bible Study at 8:00am before service",
+            "path": "/church",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Join us for Divine Service at 9:15 a.m. this Sunday",
+            "path": "/",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our Divine Service is held every Sunday at 9:15 am",
+            "path": "/church",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "or you can watch on our Facebook page",
+            "path": "/church",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "school": {
+        "value": {
+          "name": "Bethlehem Lutheran School",
+          "grades": [
+            "preschool",
+            "elementary",
+            "middle",
+            "k_8"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our school includes Preschool through eighth grade",
+            "path": "/",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Bible Study: Sunday 8:00am",
+            "path": "/church",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "other",
+            "name": "Christian education"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our mission is to proclaim the Gospel of our Lord Jesus Christ through witness, mercy, and Christian education",
+            "path": "/",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a congregation of the Lutheran Church-Missouri Synod",
+            "path": "/",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "We believe, teach, and confess the Lutheran faith",
+            "path": "/church",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe, teach, and confess the Lutheran faith",
+            "path": "/church",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inerrant",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "That all Scriptures are inerrant and inspired Word of God",
+            "path": "/church",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -47,8 +202,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "In one God, the Holy Trinity, Father, Son, and Holy Spirit",
+            "path": "/church",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -57,15 +218,30 @@
           }
         ]
       },
-      "creeds": {
-        "value": [
-          "apostles_creed",
-          "nicene_creed",
-          "athanasian_creed",
-          "book_of_concord"
-        ],
+      "salvation": {
+        "value": "grace_through_faith",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "That man is made right before God (justified) freely for Christ’s sake, through faith",
+            "path": "/church",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "book_of_concord"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "confess the Lutheran faith as confessed in the Book of Concord 1580",
+            "path": "/church",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -100,9 +276,24 @@
           }
         ]
       },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "These gifts are given through the Word of God, Holy Baptism, and the Lord’s Supper",
+            "path": "/church",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -118,13 +309,82 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Bethlehem Lutheran Church and School",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Bethlehem Lutheran Church and School",
+            "path": "/",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "To proclaim the Gospel of our Lord Jesus Christ through witness, mercy, and Christian education.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our mission is to proclaim the Gospel of our Lord Jesus Christ through witness, mercy, and Christian education",
+            "path": "/",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are here to serve and proclaim the gifts of our Lord Jesus Christ to all.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are here to serve and proclaim the gifts of our Lord Jesus Christ to all",
+            "path": "/church",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Lutheran Church-Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are a congregation of the Lutheran Church-Missouri Synod",
+            "path": "/",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "serve and proclaim the gifts of our Lord Jesus Christ to all"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are here to serve and proclaim the gifts of our Lord Jesus Christ to all",
+            "path": "/church",
+            "read": "2026-08-19",
+            "basis": "stated"
           }
         ]
       }

@@ -27,11 +27,191 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "07:00",
+            "kind": "mass",
+            "language": "pl",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "08:30",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday:\n7:00 AM - Polish",
+            "path": "/live-stream",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "8:30 AM - English",
+            "path": "/live-stream",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "church",
+            "address": {
+              "street": "3101 North Mason Ave",
+              "city": "Chicago",
+              "state": "IL",
+              "zip": "60634",
+              "kind": "physical"
+            },
+            "kind": "main"
+          },
+          {
+            "name": "school",
+            "address": {
+              "street": "3131 North Mason Ave",
+              "city": "Chicago",
+              "state": "IL",
+              "zip": "60634",
+              "kind": "physical"
+            },
+            "kind": "campus"
+          },
+          {
+            "name": "chapel",
+            "address": {
+              "street": "3117 North Mason Ave",
+              "city": "Chicago",
+              "state": "IL",
+              "zip": "60634",
+              "kind": "physical"
+            },
+            "kind": "chapel"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "church\n\n3101 North Mason Ave\n\nChicago, IL 60634",
+            "path": "/visit-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "school\n\n3131 North Mason Ave \n\nChicago, IL 60634",
+            "path": "/visit-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "chapel\n\n3117 North Mason Ave \n\nChicago, IL 60634",
+            "path": "/visit-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "languages": {
+        "value": [
+          "en",
+          "pl"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Currently, we celebrate eight Masses each weekend in two languages - English and Polish",
+            "path": "/about-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "chapel",
+          "prayer_garden"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Saint Ferdinand Statue\nand Garden are located on Mason Avenue at the northwest side of our\n\nparish property",
+            "path": "/about-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "chapel\n\n3117 North Mason Ave",
+            "path": "/visit-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Bible Study in Spanish",
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "[name] [name]\n\nBible Study in Spanish",
+            "path": "/about-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Catholic",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Archdiocese of Chicago requires that employees and volunteers working in Catholic parishes",
+            "path": "/about-6",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Saint Ferdinand Catholic Community",
+            "path": "/about-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "catholic"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Saint Ferdinand Catholic Community",
+            "path": "/about-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +223,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +247,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +290,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -148,14 +328,17 @@
         "value": [
           "baptism",
           "communion",
-          "confirmation",
           "reconciliation",
-          "anointing_of_sick",
-          "marriage",
-          "holy_orders"
+          "marriage"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Holy Eucharist, Confession, Baptism and Marriage",
+            "path": "/sacraments",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
           {
             "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
             "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
@@ -166,7 +349,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,7 +361,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
@@ -187,9 +370,164 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "sunday",
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "frequency": "weekly",
+            "note": "30 minutes before Mass if priest is available"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Monday - Sunday\n\n30 minutes before Mass\n\nIf priest is available",
+            "path": "/sacraments",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Peter Gnoinski",
+          "title": "Fr.",
+          "role": "priest"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Fr. Peter Gnoinski\n\nPastor",
+            "path": "/about-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "Fr.",
+            "role": "priest"
+          },
+          {
+            "title": "[name]",
+            "role": "[name]"
+          },
+          {
+            "title": "[name]",
+            "role": "[name]"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Fr. [name]\n\nResident Helper",
+            "path": "/about-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]",
+            "path": "/about-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] [name]",
+            "path": "/about-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Br. Dr.",
+            "role": "worship_music"
+          },
+          {
+            "title": "Operations Director",
+            "role": "administration"
+          },
+          {
+            "title": "Secretary",
+            "role": "administration"
+          },
+          {
+            "title": "Wednesday Secretary",
+            "role": "administration"
+          },
+          {
+            "title": "Sr.",
+            "role": "religious_sister"
+          },
+          {
+            "title": "Sr.",
+            "role": "religious_sister"
+          },
+          {
+            "role": "volunteer_leader"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Br. Dr. [name]\n\nDirector of Music & English Liturgy",
+            "path": "/about-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nOperations Director",
+            "path": "/about-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nSecretary",
+            "path": "/about-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nSacramental records\n\nWednesday Secretary",
+            "path": "/about-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sr. [name]",
+            "path": "/about-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sr. [name]",
+            "path": "/about-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nParish Virtus Coordinator",
+            "path": "/about-6",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "hierarchical"
@@ -206,15 +544,130 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "male_only_clergy"
+          "stance": "male_only_clergy",
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Saint Ferdinand Catholic Community",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Saint Ferdinand Catholic Community",
+            "path": "/about-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "to be united with one another in building up the Kingdom of God here on the northwest side of Chicago.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "His life and work serves as a daily reminder to us to be united with one another in building up the Kingdom of God here on the northwest side of Chicago",
+            "path": "/about-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "St. Ferdinand is made up of numerous ethnic groups, each with its own unique culture and traditions.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Ferdinand is made up of numerous ethnic groups, each with its own unique culture and traditions",
+            "path": "/about-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The parish celebrated its 75th Anniversary and has commissioned a statue of its patron, Saint Ferdinand of Castile.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "At the conclusion of our parish's 75th Anniversary, a statue of our\npatron was commissioned and dedicated",
+            "path": "/about-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "culturalIdentity": {
+        "value": [
+          "multiethnic"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "St. Ferdinand is made up of numerous ethnic groups, each with its own unique culture and traditions",
+            "path": "/about-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "diocese",
+            "name": "Archdiocese of Chicago"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Archdiocese of Chicago requires that employees and volunteers working in Catholic parishes",
+            "path": "/about-6",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "celebrating diversity"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe diversity should be celebrated by highlighting each group and its own special identity",
+            "path": "/about-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "paypal",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "You can click the \"Donate\" button below and make your donation via the encrypted and secure PayPal system",
+            "path": "/give",
+            "read": "2026-06-18",
+            "basis": "stated"
           }
         ]
       }

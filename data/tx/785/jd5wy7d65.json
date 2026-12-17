@@ -27,11 +27,177 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:00",
+            "kind": "mass",
+            "language": "es",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "12:00",
+            "kind": "mass",
+            "language": "es",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday\n8:00 am-Spanish",
+            "path": "/mass-schedule",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:00 am-English",
+            "path": "/mass-schedule",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "12:00 pm -Spanish",
+            "path": "/mass-schedule",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "216 West 1st. Street",
+            "city": "San Juan",
+            "state": "TX",
+            "zip": "78589",
+            "kind": "physical"
+          },
+          {
+            "street": "P.O. Box 1269",
+            "city": "San Juan",
+            "state": "TX",
+            "zip": "78589",
+            "kind": "mailing"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "216 West 1st. Street\nSan Juan, Texas 78589",
+            "path": "/ourchurch",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "P.O. Box 1269\n216 West 1st. Street\nSan Juan, Texas 78589",
+            "path": "/ourchurch",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "St. John the Baptist Catholic Church",
+            "address": {
+              "street": "216 West 1st. Street",
+              "city": "San Juan",
+              "state": "TX",
+              "zip": "78589",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "St. John the Baptist Catholic Church",
+            "path": "/ourchurch",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "time": "08:00",
+            "frequency": "weekly",
+            "note": "Morning hours"
+          },
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "time": "13:00",
+            "frequency": "weekly",
+            "note": "Afternoon hours"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "8:00 am to Noon",
+            "path": "/office-hours",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "1:00 pm to 5 pm",
+            "path": "/office-hours",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Catholic",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. John the Baptist Catholic Church",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. John the Baptist Catholic Church",
+            "path": "/ourchurch",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +209,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +233,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +276,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -147,15 +313,17 @@
       "ritesOffered": {
         "value": [
           "baptism",
-          "communion",
-          "confirmation",
           "reconciliation",
-          "anointing_of_sick",
-          "marriage",
-          "holy_orders"
+          "quinceanera"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "BAPTISMS: Please call the office for information.\nWEDDINGS: Please register with the pastor at least six to twelve months prior to wedding date.\nRECONCILIATION: Before all weekend masses in our parish, during the week upon request.\nQINCEAÑERAS: (15th Birthday): Please register at the Religious Education Office",
+            "path": "/sacraments-and-other-events",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
           {
             "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
             "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
@@ -166,7 +334,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,7 +346,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
@@ -187,9 +355,85 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "sunday",
+              "saturday"
+            ],
+            "frequency": "weekly",
+            "note": "30 minutes before each Mass"
+          },
+          {
+            "days": [
+              "sunday",
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "frequency": "by_appointment"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Weekends, 30 minutes before each Mass",
+            "path": "/confessions",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "during the week upon request",
+            "path": "/sacraments-and-other-events",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "clergy": {
+        "value": [
+          {
+            "title": "Rev.",
+            "role": "parochial_vicar"
+          },
+          {
+            "title": "Deacon",
+            "role": "deacon"
+          },
+          {
+            "title": "Deacon",
+            "role": "deacon"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Rev. [name], Vicar",
+            "path": "/ourchurch",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Deacon [name], H.O.M.I",
+            "path": "/ourchurch",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Deacon [name]",
+            "path": "/ourchurch",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "hierarchical"
@@ -208,13 +452,76 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. John the Baptist Catholic Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. John the Baptist Catholic Church",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. John the Baptist Catholic Church",
+            "path": "/ourchurch",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "St. John the Baptist Parish is a welcoming Catholic community. We celebrate our faith with a spirit of worship which empowers us to grow spiritually, share the Good News, reach out to those in need, serve the poor and work for justice. We lovingly hono r our traditions, especially devotion to the Blessed Virgin Mary .",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Parish Mission Statement: St. John the Baptist Parish is a welcoming Catholic community. We celebrate our faith with a spirit of worship which empowers us to grow spiritually, share the Good News, reach out to those in need, serve the poor and work for justice",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a welcoming Catholic community",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. John the Baptist Parish is a welcoming Catholic community",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "other",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Just click on the donate link in the top menu or just click on the above image",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
           }
         ]
       }

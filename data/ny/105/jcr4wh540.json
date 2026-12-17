@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -41,8 +41,15 @@
           {
             "day": "sunday",
             "time": "10:00",
+            "kind": "main_worship",
+            "language": "cmn",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
             "kind": "bible_study",
-            "language": "en",
+            "language": "eng",
             "seasonal": false
           },
           {
@@ -56,7 +63,14 @@
             "day": "sunday",
             "time": "11:30",
             "kind": "bible_study",
-            "language": "zh",
+            "language": "cmn",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:30",
+            "kind": "main_worship",
+            "language": "eng",
             "seasonal": false
           }
         ],
@@ -87,13 +101,13 @@
             "basis": "stated"
           },
           {
-            "quote": "崇拜 Worship 11:30am – 1:00pm",
+            "quote": "成人主日學 Adult Sunday School 11:30am – 1:00pm",
             "path": "/worship-times",
             "read": "2026-05-21",
             "basis": "stated"
           },
           {
-            "quote": "成人主日學 Adult Sunday School 11:30am – 1:00pm",
+            "quote": "崇拜 Worship 11:30am – 1:00pm",
             "path": "/worship-times",
             "read": "2026-05-21",
             "basis": "stated"
@@ -170,40 +184,100 @@
       "smallGroups": {
         "value": [
           {
+            "name": "Adult English Bible Study",
+            "kind": "bible_study"
+          },
+          {
+            "name": "南威查經班",
+            "kind": "bible_study"
+          },
+          {
+            "name": "婦女查經班",
+            "kind": "womens"
+          },
+          {
             "name": "恩典團契",
-            "kind": "online"
+            "kind": "life_group"
+          },
+          {
+            "name": "教會查經班",
+            "kind": "bible_study"
           },
           {
             "name": "磐石團契",
-            "kind": "online"
+            "kind": "life_group"
           },
           {
             "name": "種子團契",
-            "kind": "online"
+            "kind": "life_group"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "恩典團契",
+            "quote": "Adult English Bible Study Jim Anderson",
             "path": "/ministries",
             "read": "2026-05-21",
             "basis": "stated"
           },
           {
-            "quote": "線上聚會（online",
+            "quote": "南威查經班 閔光",
             "path": "/ministries",
             "read": "2026-05-21",
             "basis": "stated"
           },
           {
-            "quote": "磐石團契 … 線上聚會",
+            "quote": "婦女查經班 線上聚會（online） 10:00 AM 每隔一週週三",
             "path": "/ministries",
             "read": "2026-05-21",
             "basis": "stated"
           },
           {
-            "quote": "種子團契",
+            "quote": "恩典團契 曾晖/ Hu Zeng",
+            "path": "/ministries",
+            "read": "2026-05-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "教會查經班 杨平/Ping Yang",
+            "path": "/ministries",
+            "read": "2026-05-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "磐石團契 楊峰/Feng Yang",
+            "path": "/ministries",
+            "read": "2026-05-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "種子團契\n( 康州大學Stamford ) 郭虹 Hong Guo",
+            "path": "/ministries",
+            "read": "2026-05-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Adult English Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "20:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Adult English Bible Study Jim Anderson … 8:00 PM 每週三",
             "path": "/ministries",
             "read": "2026-05-21",
             "basis": "stated"
@@ -230,7 +304,7 @@
     "beliefs": {
       "statementOfFaith": {
         "value": {
-          "summary": "The church believes in one God in three persons, the deity and substitutionary sacrifice of Jesus Christ, and the indwelling Holy Spirit. They hold that Scripture is the inerrant, inspired word of God and the only rule of faith. Salvation is provided through Christ to those who repent and believe, resulting in being born again. They believe in the bodily resurrection and a personal, visible, premillennial second coming of Christ.",
+          "summary": "The church believes in one God in three persons, the deity and substitutionary atonement of Jesus Christ, the indwelling Holy Spirit, and the inerrancy of the Bible. They teach that salvation is through repentance and belief in Christ, resulting in eternal life, and that the Holy Spirit empowers believers for holy living. They also observe baptism and the Lord's Supper.",
           "path": "/our-beliefs"
         },
         "badge": "alpha",
@@ -248,12 +322,6 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "The Old and New Testaments, inerrant as originally given, were verbally inspired by God",
-            "path": "/our-beliefs",
-            "read": "2026-05-21",
-            "basis": "stated"
-          },
-          {
             "quote": "The Old and New Testaments, inerrant as originally given, were verbally inspired by God and are a complete revelation of His will for our salvation.",
             "path": "https://101.cmalliance.org/module-3/what-we-believe/",
             "read": "2026-10-28",
@@ -265,12 +333,6 @@
         "value": "trinitarian",
         "badge": "published",
         "evidence": [
-          {
-            "quote": "existing eternally in three persons: Father, Son, and Holy Spirit",
-            "path": "/our-beliefs",
-            "read": "2026-05-21",
-            "basis": "stated"
-          },
           {
             "quote": "who is infinitely perfect (3), existing eternally in three persons: Father, Son, and Holy Spirit.",
             "path": "https://101.cmalliance.org/module-3/what-we-believe/",
@@ -284,12 +346,6 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "those who repent and believe in Him are born again of the Holy Spirit, receive the gift of eternal life",
-            "path": "/our-beliefs",
-            "read": "2026-05-21",
-            "basis": "stated"
-          },
-          {
             "quote": "Those who repent and believe in Him are justified by grace through faith",
             "path": "https://101.cmalliance.org/module-3/what-we-believe/",
             "read": "2026-10-28",
@@ -301,12 +357,6 @@
         "value": "premillennial",
         "badge": "published",
         "evidence": [
-          {
-            "quote": "The second coming of the Lord Jesus Christ is imminent and will be personal, visible, and premillennial",
-            "path": "/our-beliefs",
-            "read": "2026-05-21",
-            "basis": "stated"
-          },
           {
             "quote": "The second coming of the Lord Jesus Christ is imminent (51) and will be personal, visible, and premillennial.",
             "path": "https://101.cmalliance.org/module-3/what-we-believe/",
@@ -327,6 +377,35 @@
           {
             "quote": "observance of the ordinances of Baptism and the Lord’s Supper",
             "path": "/our-beliefs",
+            "read": "2026-05-21",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "clergy": {
+        "value": [
+          {
+            "title": "牧師",
+            "role": "priest"
+          },
+          {
+            "title": "Pastor",
+            "role": "priest"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Dr [name] [name] 鄭貽富牧師",
+            "path": "/category/sermons/sermons-special",
+            "read": "2026-05-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "Speaker: Pastor [name]",
+            "path": "/category/sermons/sermons-special",
             "read": "2026-05-21",
             "basis": "stated"
           }
@@ -359,6 +438,12 @@
           {
             "quote": "Sermon Archive",
             "path": "/",
+            "read": "2026-05-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sermon Archive",
+            "path": "/category/sermons",
             "read": "2026-05-21",
             "basis": "stated"
           }

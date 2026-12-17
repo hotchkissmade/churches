@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -96,6 +96,25 @@
           }
         ]
       },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "greeters to greet you",
+            "welcoming community to worship with you",
+            "connections cards to get to know you better",
+            "Bible provided if you don't have one"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We have greeters to greet you, a welcoming community to worship with you and connections cards to get to know you better. If you don’t have a Bible, we can provide one",
+            "path": "/faq",
+            "read": "2026-03-22",
+            "basis": "stated"
+          }
+        ]
+      },
       "serviceDuration": {
         "value": 90,
         "badge": "published",
@@ -132,6 +151,21 @@
           }
         ]
       },
+      "accessibility": {
+        "value": [
+          "wheelchair_access",
+          "accessible_parking"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We provide easily accessible facilities and parking",
+            "path": "/faq",
+            "read": "2026-03-22",
+            "basis": "stated"
+          }
+        ]
+      },
       "buildings": {
         "value": [
           "sanctuary"
@@ -158,7 +192,7 @@
         "value": {
           "duringService": true,
           "ages": {
-            "min": "under 2.5 years",
+            "min": "0",
             "max": "2.5 years"
           }
         },
@@ -172,54 +206,63 @@
           }
         ]
       },
-      "youth": {
+      "children": {
         "value": [
           {
-            "name": "Lamplighters",
+            "name": "K.V. Jr.",
             "ages": {
-              "min": "High School",
-              "max": "High School"
-            },
-            "meets": [
-              {
-                "days": [
-                  "friday"
-                ],
-                "time": "19:00",
-                "frequency": "weekly",
-                "note": "Meetings occur every Friday except for the first Friday of the month."
-              }
-            ]
+              "min": "2.5 years",
+              "max": "5 years"
+            }
           },
           {
-            "name": "Side by Side",
+            "name": "KidVenture",
             "ages": {
-              "min": "Middle School",
-              "max": "Middle School"
-            },
-            "meets": [
-              {
-                "days": [
-                  "friday"
-                ],
-                "time": "19:00",
-                "frequency": "weekly",
-                "note": "Meetings occur every Friday except for the first Friday of the month."
-              }
-            ]
+              "min": "Kindergarten",
+              "max": "5th grade"
+            }
+          },
+          {
+            "name": "Little Lambs",
+            "ages": {
+              "min": "0",
+              "max": "2.5 years"
+            }
           }
         ],
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "We consist of students in Middle School (Side by Side) and High School (Lamplighters",
-            "path": "/youth",
+            "quote": "we have the K.V. Jr. ministry (2.5 years - 5 years",
+            "path": "/faq",
             "read": "2026-03-22",
             "basis": "stated"
           },
           {
-            "quote": "We consist of students in Middle School (Side by Side) and High School (Lamplighters",
-            "path": "/youth",
+            "quote": "Our KidVenture ministry is for children in Kindergarten through 5th grade",
+            "path": "/faq",
+            "read": "2026-03-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "Little Lambs nursery care (children under 2.5 years",
+            "path": "/faq",
+            "read": "2026-03-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "safeguarding": {
+        "value": {
+          "program": "protect_my_ministry",
+          "backgroundChecks": true,
+          "secureCheckIn": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "All staff have been screened and trained through an organization called “Protect My Ministry” to ensure the safety of the children",
+            "path": "/children",
             "read": "2026-03-22",
             "basis": "stated"
           }
@@ -230,33 +273,11 @@
       "adultEducation": {
         "value": [
           {
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "09:00",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "sunday_school"
-          },
-          {
             "kind": "class"
           }
         ],
         "badge": "alpha",
         "evidence": [
-          {
-            "quote": "9:00 am\n\n\nAdult Christian Education",
-            "path": "/",
-            "read": "2026-03-22",
-            "basis": "stated"
-          },
           {
             "quote": "Our Adult Education Classes are designed to explore the essentials of the Christian faith",
             "path": "/education",
@@ -284,7 +305,7 @@
       "youngAdults": {
         "value": [
           {
-            "name": "College — Crossway Church of the San Fernando Valley (formerly SFVHC)",
+            "name": "24/7",
             "meets": [
               {
                 "days": [
@@ -308,7 +329,7 @@
       },
       "prayer": {
         "value": {
-          "requestPath": "Prayer Request form"
+          "requestPath": "https://crosswaysfv.org/prayer"
         },
         "badge": "alpha",
         "evidence": [
@@ -343,10 +364,12 @@
         "value": [
           {
             "kind": "service_projects",
-            "name": "Good News Club"
+            "name": "Good News Club",
+            "partner": "Child Evangelism Fellowship"
           },
           {
             "kind": "housing_homeless",
+            "name": "Rescue Ministry",
             "partner": "San Fernando Rescue Mission"
           }
         ],
@@ -361,40 +384,6 @@
           {
             "quote": "The Rescue Ministry is an outreach to the homeless in the San Fernando Valley through the Rescue Mission, a Christian shelter and program",
             "path": "/local-outreach",
-            "read": "2026-03-22",
-            "basis": "stated"
-          }
-        ]
-      },
-      "missions": {
-        "value": [
-          {
-            "kind": "partner_organization",
-            "name": "Child Evangelism Fellowship"
-          },
-          {
-            "kind": "short_term_trip",
-            "name": "short-term opportunities",
-            "place": "Japan"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Good News Club is a ministry of Child Evangelism Fellowship",
-            "path": "/local-outreach",
-            "read": "2026-03-22",
-            "basis": "stated"
-          },
-          {
-            "quote": "We currently have short-term opportunities to Japan and Thailand",
-            "path": "/global-outreach",
-            "read": "2026-03-22",
-            "basis": "stated"
-          },
-          {
-            "quote": "We currently have short-term opportunities to Japan and Thailand",
-            "path": "/global-outreach",
             "read": "2026-03-22",
             "basis": "stated"
           }
@@ -429,18 +418,6 @@
           }
         ]
       },
-      "trinity": {
-        "value": "trinitarian",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "one in essence, eternally existing in three Persons—Father, Son, and Holy Spirit",
-            "path": "/beliefs",
-            "read": "2026-03-22",
-            "basis": "stated"
-          }
-        ]
-      },
       "salvation": {
         "value": "grace_through_faith",
         "badge": "beta",
@@ -448,12 +425,6 @@
           {
             "quote": "Faith is transferring your trust from your own efforts to the efforts of Christ",
             "path": "/thegospel",
-            "read": "2026-03-22",
-            "basis": "stated"
-          },
-          {
-            "quote": "salvation is wholly of God by grace on the basis of the redemption of Jesus Christ, the merit of His shed blood, and not on the basis of human merit or works",
-            "path": "/beliefs",
             "read": "2026-03-22",
             "basis": "stated"
           }
@@ -507,7 +478,7 @@
       "leadPastor": {
         "value": {
           "name": "Lukas Suarez",
-          "title": "Preaching and Teaching Pastor - English",
+          "title": "Preaching and Teaching Pastor",
           "role": "lead_pastor"
         },
         "badge": "beta",
@@ -520,29 +491,10 @@
           }
         ]
       },
-      "leadPastorBio": {
-        "value": {
-          "since": 2024,
-          "education": [
-            "Bachelor of Science in Communication from San Diego State University",
-            "Master of Divinity in Biblical and Theological Studies from Phoenix Seminary"
-          ],
-          "summary": "A San Diego native who grew up in a small Baptist Filipino-American church. He served as a pastoral resident at Trinity Bible Church and San Diego Christian Fellowship before becoming the Preaching and Teaching Pastor in November 2024."
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Lukas became the Preaching and Teaching Pastor of our English service in November of 2024 and moved to the Valley (San Fernando Valley",
-            "path": "/leadership",
-            "read": "2026-03-22",
-            "basis": "stated"
-          }
-        ]
-      },
       "clergy": {
         "value": [
           {
-            "title": "Preaching and Teaching Pastor - Japanese",
+            "title": "Preaching and Teaching Pastor",
             "role": "associate_pastor"
           }
         ],
@@ -747,11 +699,11 @@
         ]
       },
       "mission": {
-        "value": "Gather, Grow and Send Disciples of Christ. We exist to live out the mission of God by gathering, growing and sending disciples of Jesus Christ. We are called to bring Christ in word and deed to those in our church family and through our church family we are called to bring Christ to the world. We exist to glorify God by bringing Christ to every heart.",
+        "value": "Gather, Grow and Send Disciples of Christ",
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Our Mission\n\nGather, Grow and Send Disciples of Christ\n\nWe exist to live out the mission of God by gathering, growing and sending disciples of Jesus Christ",
+            "quote": "Our Mission\n\nGather, Grow and Send Disciples of Christ",
             "path": "/",
             "read": "2026-03-22",
             "basis": "stated"
@@ -759,11 +711,11 @@
         ]
       },
       "selfDescription": {
-        "value": "Crossway Church can best be described as a gospel shaped community or family in Christ. God saved us and adopted us, making us a family. We are a multi-generational and multi-ethnic community of faith growing in our love for Christ, each other and the world.",
+        "value": "Crossway Church can best be described as a gospel shaped community or family in Christ. We are a multi-generational and multi-ethnic community of faith growing in our love for Christ, each other and the world.",
         "badge": "published",
         "evidence": [
           {
-            "quote": "Crossway Church can best be described as a gospel shaped community or family in Christ. God saved us and adopted us, making us a family",
+            "quote": "Crossway Church can best be described as a gospel shaped community or family in Christ … We are a multi-generational and multi-ethnic community of faith",
             "path": "/",
             "read": "2026-03-22",
             "basis": "stated"
@@ -775,7 +727,7 @@
           "steps": [
             "class"
           ],
-          "className": "“Membership at Crossway” seminar"
+          "className": "Membership at Crossway seminar"
         },
         "badge": "alpha",
         "evidence": [
@@ -815,7 +767,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "With online giving through Tithe.ly, you can make a one-time donation, customize regular donations",
+            "quote": "With online giving through Tithe.ly, you can make a one-time donation, customize regular donations … you may also give using the Tithe.ly mobile application",
             "path": "/giving",
             "read": "2026-03-22",
             "basis": "stated"

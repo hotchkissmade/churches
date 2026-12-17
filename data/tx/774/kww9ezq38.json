@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -68,18 +68,6 @@
           }
         ]
       },
-      "serviceDuration": {
-        "value": 75,
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Our worship service begins at 10:00 and ends at 11:15",
-            "path": "/a-sunday-morning-at-cinco",
-            "read": "2026-08-21",
-            "basis": "stated"
-          }
-        ]
-      },
       "dressCode": {
         "value": "casual",
         "badge": "alpha",
@@ -94,13 +82,47 @@
       }
     },
     "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "under 2",
+            "max": "under 2"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Children under 2 will be in the nursery in the Main Building",
+            "path": "/a-sunday-morning-at-cinco",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
       "children": {
         "value": [
           {
+            "name": "Children’s Church",
+            "ages": {
+              "min": "3YO",
+              "max": "1st grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly",
+                "note": "Offered during the Sermon."
+              }
+            ]
+          },
+          {
             "name": "Cow Class",
             "ages": {
-              "min": "2",
-              "max": "3"
+              "min": "2 years old",
+              "max": "3 years old"
             },
             "meets": [
               {
@@ -131,7 +153,7 @@
           {
             "name": "Pig Class",
             "ages": {
-              "min": "4",
+              "min": "4 years old",
               "max": "1st grade"
             },
             "meets": [
@@ -148,19 +170,43 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "2 years old- 3 years old kiddos meet in the Education Building … They meet in the Cow Class",
+            "quote": "Available for children 3YO (Potty Trained) up through 1st grade in the Children’s Building. This class is offered during the Sermon",
+            "path": "/cr-kids",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "2 years old- 3 years old kiddos meet in the Education Building",
             "path": "/a-sunday-morning-at-cinco",
             "read": "2026-08-21",
             "basis": "stated"
           },
           {
-            "quote": "2nd grade- 5th grade kiddos meet in the Education Building … They meet in the Owl Class",
+            "quote": "Starting at 9:00",
             "path": "/a-sunday-morning-at-cinco",
             "read": "2026-08-21",
             "basis": "stated"
           },
           {
-            "quote": "4 years old- 1st grade kiddos meet in the Education Building … They meet in the Pig Class",
+            "quote": "2nd grade- 5th grade kiddos meet in the Education Building",
+            "path": "/a-sunday-morning-at-cinco",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "Starting at 9:00",
+            "path": "/a-sunday-morning-at-cinco",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "4 years old- 1st grade kiddos meet in the Education Building",
+            "path": "/a-sunday-morning-at-cinco",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "Starting at 9:00",
             "path": "/a-sunday-morning-at-cinco",
             "read": "2026-08-21",
             "basis": "stated"
@@ -170,11 +216,20 @@
       "vbsCamps": {
         "value": [
           {
+            "name": "Summer"
+          },
+          {
             "name": "VBS"
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "There are several Children’s Ministry events throughout the year. Like Big Bunny, Treat Street, VBS, [name] a full Summer",
+            "path": "/cr-kids",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
           {
             "quote": "There are several Children’s Ministry events throughout the year. Like Big Bunny, Treat Street, VBS, [name] a full Summer",
             "path": "/cr-kids",
@@ -187,6 +242,22 @@
     "ministries": {
       "smallGroups": {
         "value": [
+          {
+            "name": "DeLancey - Day Group",
+            "ages": {
+              "min": "infant",
+              "max": "high school"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "biweekly"
+              }
+            ],
+            "kind": "life_group"
+          },
           {
             "name": "Cooper Life Group",
             "ages": {
@@ -276,6 +347,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "This Life Group is comprised of families [name] couples in their 30's-40's whose children range from infant up through high school. This group meets on the 1st [name] 3rd Sundays",
+            "path": "/life-groups",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
             "quote": "The group will meet on the first 3 Sundays each month from 5:00-7:00 at the main building",
             "path": "/life-groups",
             "read": "2026-08-21",
@@ -294,7 +371,7 @@
             "basis": "stated"
           },
           {
-            "quote": "This group meets on the first [name] third Wednesday at 10:00 am at the church building",
+            "quote": "Members of this Life Group are from the retired senior (65+) population of the congregation. This group meets on the first [name] third Wednesday at 10:00 am",
             "path": "/life-groups",
             "read": "2026-08-21",
             "basis": "stated"
@@ -310,11 +387,34 @@
       "adultEducation": {
         "value": [
           {
+            "name": "Bible Classes",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "class"
+          },
+          {
             "kind": "bible_study"
           }
         ],
         "badge": "alpha",
         "evidence": [
+          {
+            "quote": "Bible Classes begin at 9am [name] end at 9:45am on Sunday mornings",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
           {
             "quote": "Life Groups focus on LOVING GOD through Bible study [name] prayer",
             "path": "/life-groups",
@@ -335,20 +435,6 @@
           {
             "quote": "The Cinco Ranch Men’s Ministry is a life-impacting ministry to men, by men [name] with men",
             "path": "/mens-ministry",
-            "read": "2026-08-21",
-            "basis": "stated"
-          }
-        ]
-      },
-      "prayer": {
-        "value": {
-          "requestPath": "website"
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "CLICK HERE TO REQUEST PRAYER",
-            "path": "/",
             "read": "2026-08-21",
             "basis": "stated"
           }

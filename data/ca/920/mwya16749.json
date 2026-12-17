@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -80,28 +80,42 @@
       }
     },
     "family": {
-      "nursery": {
-        "value": {
-          "duringService": true,
-          "ages": {
-            "min": "0",
-            "max": "3"
-          }
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "NURSERY FOR KIDS 0 TO 3 YEARS OLD",
-            "path": "/children-s",
-            "read": "2026-10-29",
-            "basis": "stated"
-          }
-        ]
-      },
       "children": {
         "value": [
           {
-            "name": "Preschool",
+            "name": "New Life Kidz",
+            "ages": {
+              "min": "6",
+              "max": "11"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Nursery",
+            "ages": {
+              "min": "0",
+              "max": "3"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Preschool [name] Kindergarten",
             "ages": {
               "min": "4",
               "max": "5"
@@ -127,6 +141,18 @@
         "badge": "alpha",
         "evidence": [
           {
+            "quote": "for 6 to 11 years old",
+            "path": "/children-s",
+            "read": "2026-10-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "NURSERY\nFOR kids from 0 TO 3 Years old",
+            "path": "/children-s",
+            "read": "2026-10-29",
+            "basis": "stated"
+          },
+          {
             "quote": "Preschool [name] Kindergarten FOR KIDS 4 [name] 5 YEARS OLD",
             "path": "/children-s",
             "read": "2026-10-29",
@@ -145,8 +171,8 @@
           {
             "name": "New Life YOUTH",
             "ages": {
-              "min": "6th",
-              "max": "12th"
+              "min": "6th Grade",
+              "max": "12th Grade"
             },
             "meets": [
               {
@@ -179,8 +205,7 @@
                   "wednesday"
                 ],
                 "time": "09:30",
-                "frequency": "monthly",
-                "note": "Meets on the 1st [name] 3rd Wednesdays."
+                "frequency": "biweekly"
               }
             ]
           }
@@ -188,7 +213,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "the momco at New Life is for all of our mommas. you are welcome here",
+            "quote": "Join us from 9:30-11 am on the 1st [name] 3rd Wednesdays the month for meetups",
             "path": "/momco",
             "read": "2026-10-29",
             "basis": "stated"
@@ -213,6 +238,19 @@
             "kind": "life_group"
           },
           {
+            "name": "ONLINE ZOOM BIBLE STUDY",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "online"
+          },
+          {
             "name": "Life groups",
             "kind": "life_group"
           }
@@ -226,7 +264,13 @@
             "basis": "stated"
           },
           {
-            "quote": "Life groups are our weekly groups of folks who meet to connect together, [name] to connect with God",
+            "quote": "THURSDAYS EVENINGS AT 6:30PM\nWe utilize Pastor's SUNDAYS sermon to guide our conversation [name] our study each week",
+            "path": "/life-groups",
+            "read": "2026-10-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "Life groups are our weekly groups of folks who meet to connect together",
             "path": "/",
             "read": "2026-10-29",
             "basis": "stated"
@@ -284,40 +328,14 @@
             "basis": "stated"
           },
           {
-            "quote": "Thursdays 6:30pm … [name]",
+            "quote": "BIBLE STUDY\n\n[name]\nThursdays 6:30pm",
             "path": "/life-groups",
             "read": "2026-10-29",
             "basis": "stated"
           },
           {
-            "quote": "ONLINE  ZOOM\nBIBLE STUDY … [name] … THURSDAYS EVENINGS AT 6:30PM",
+            "quote": "THURSDAYS EVENINGS AT 6:30PM\nWe utilize Pastor's SUNDAYS sermon to guide our conversation [name] our study each week",
             "path": "/life-groups",
-            "read": "2026-10-29",
-            "basis": "stated"
-          }
-        ]
-      },
-      "women": {
-        "value": [
-          {
-            "name": "MomCo",
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "time": "09:30",
-                "frequency": "monthly",
-                "note": "Meets on the 1st [name] 3rd Wednesdays."
-              }
-            ]
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "the momco at New Life is for all of our mommas. you are welcome here",
-            "path": "/momco",
             "read": "2026-10-29",
             "basis": "stated"
           }
@@ -326,15 +344,31 @@
       "musicArts": {
         "value": [
           {
-            "name": "worship team",
-            "kind": "band"
+            "kind": "media_tech"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Get involved here in our worship team",
+            "quote": "tech/media team. Our tech/media team works diligently to help make our online church the best it can be",
             "path": "/worship-media-team",
+            "read": "2026-10-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "MomCo meetups"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Join us from 9:30-11 am on the 1st and 3rd Wednesdays the month for meetups",
+            "path": "/momco",
             "read": "2026-10-29",
             "basis": "stated"
           }
@@ -376,28 +410,18 @@
           {
             "kind": "short_term_trip",
             "name": "mission to homer Alaska"
-          },
-          {
-            "kind": "denominational_offering",
-            "name": "World Evangelism Fund"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The Alabaster Offering provides funds for property and buildings around the world",
+            "quote": "the entire Alabaster Offering goes toward the purchase of land and construction of churches, schools, medical facilities, and homes for missionaries and national workers",
             "path": "/global-mission",
             "read": "2026-10-29",
             "basis": "stated"
           },
           {
             "quote": "this is the group to go on a mission to homer Alaska from the socal district to homer Alaska",
-            "path": "/global-mission",
-            "read": "2026-10-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "Every month a portion of our tithes and offering goes toward the World Evangelism Fund",
             "path": "/global-mission",
             "read": "2026-10-29",
             "basis": "stated"
@@ -428,17 +452,11 @@
       },
       "statementOfFaith": {
         "value": {
-          "summary": "Belief in one God in three persons, the fall of humanity, salvation through Jesus Christ by grace through faith, and the eventual return of Christ to judge the world.",
-          "path": "God, Humankind, the fall, Revelation, salvation, Resurrection"
+          "summary": "God is a Trinitarian creator who reveals himself through Jesus Christ and holy scriptures. Salvation is a free gift of grace through faith in Christ, who will return to judge the world and establish God's kingdom.",
+          "path": "God, Revelation, salvation, Resurrection"
         },
         "badge": "alpha",
         "evidence": [
-          {
-            "quote": "There is one eternally existing God who has three distinct persons",
-            "path": "/what-we-believe",
-            "read": "2026-10-29",
-            "basis": "stated"
-          },
           {
             "quote": "Jesus Christ came to reconcile us with God … God raised him from the dead and now, by grace, offers as a free gift eternal life",
             "path": "/what-we-believe",
@@ -488,8 +506,14 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "God raised him from the dead and now, by grace, offers as a free gift eternal life to all who follow Christ, by faith",
+            "quote": "by grace, offers as a free gift eternal life to all who follow Christ, by faith, as their Lord and Savior",
             "path": "/what-we-believe",
+            "read": "2026-10-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "In Jesus Christ and through the Holy Spirit, God the Father offers forgiveness of sin and reconciliation to all the world",
+            "path": "/our-denomination",
             "read": "2026-10-29",
             "basis": "stated"
           }
@@ -619,12 +643,8 @@
       "affiliations": {
         "value": [
           {
-            "kind": "convention",
+            "kind": "network",
             "name": "Church of the Nazarene"
-          },
-          {
-            "kind": "district",
-            "name": "socal district"
           }
         ],
         "badge": "beta",
@@ -634,29 +654,43 @@
             "path": "/global-mission",
             "read": "2026-10-29",
             "basis": "stated"
-          },
-          {
-            "quote": "this is the group to go on a mission to homer Alaska from the socal district",
-            "path": "/global-mission",
-            "read": "2026-10-29",
-            "basis": "stated"
           }
         ]
       },
       "coreValues": {
         "value": [
+          "meet Jesus",
+          "engage in life-giving community",
+          "discover the calling God has placed over their lives",
           "ALL PEOPLE matter to God and therefore matter to us.",
           "The church should be culturally relevant while remaining Biblically pure.",
           "We are FAMILY.",
           "Ministry is best accomplished in TEAMS.",
           "Excellence HONORS God and INSPIRES people.",
-          "We are to GROW in Christlikeness one step at a time."
+          "We are to GROW in Christlikeness one step at a time.",
+          "multiply",
+          "mission",
+          "reach",
+          "care",
+          "teach"
         ],
         "badge": "alpha",
         "evidence": [
           {
+            "quote": "It is a place where people can meet Jesus, engage in life-giving community, and discover the calling God has placed over their lives",
+            "path": "/i-am-new",
+            "read": "2026-10-29",
+            "basis": "stated"
+          },
+          {
             "quote": "ALL PEOPLE matter to God and therefore matter to us.\nThe church should be culturally relevant while remaining Biblically pure.\n We are FAMILY. Ministry is best accomplished in TEAMS.\nExcellence HONORS God and INSPIRES people.\nWe are to GROW in Christlikeness one step at a time",
             "path": "/mission",
+            "read": "2026-10-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "We have five core ways of serving; multiply, mission, reach, care, and teach",
+            "path": "/next-steps",
             "read": "2026-10-29",
             "basis": "stated"
           }

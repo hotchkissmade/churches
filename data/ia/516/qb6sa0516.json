@@ -35,11 +35,131 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "18:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday Mornings: 10:30am",
+            "path": "/",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday Evenings: 6:00pm",
+            "path": "/",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "301 North 13th Street",
+            "city": "Clarinda",
+            "state": "IA",
+            "zip": "51632",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "301 North 13th Street, Clarinda, IA 51632",
+            "path": "/",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "St. John Lutheran Church",
+            "address": {
+              "street": "301 North 13th Street",
+              "city": "Clarinda",
+              "state": "IA",
+              "zip": "51632",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Address: 301 North 13th Street, Clarinda, IA",
+            "path": "/",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "men": {
+        "value": [
+          {
+            "name": "Men's Hour",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "07:30",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Men's Hour\n\nStart: 7:30 am\nEnd: 8:30 am",
+            "path": "/",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "according to the teachings of Holy Scripture and the Lutheran Confessions",
+            "path": "/page/meet-our-staff",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -51,7 +171,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -68,7 +188,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -106,7 +226,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -118,17 +238,106 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Mitchel Schuessler",
+          "title": "Pastor",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Mitchel Schuessler\n\nRev. Dr. Mitchel Schuessler has been the pastor of St. John Lutheran Church since March 2019",
+            "path": "/page/meet-our-staff",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2019,
+          "education": [
+            "Concordia Seminary, St. Louis, MO"
+          ],
+          "summary": "Pastor Schuessler seeks to lead the congregation in God's Word and Sacraments according to the teachings of Holy Scripture and the Lutheran Confessions."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Dr. Mitchel Schuessler has been the pastor of St. John Lutheran Church since March 2019. He came to St. John after having served parishes in Illinois since graduating from Concordia Seminary, St. Louis, MO in 1987",
+            "path": "/page/meet-our-staff",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. John Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. John Lutheran Church",
+            "path": "/",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "WORSHIP, WITNESS, LEARN, and SERVE, our God and His people.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "join us as we WORSHIP, WITNESS, LEARN, and SERVE, our God and His people",
+            "path": "/",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "The family of God at St. John Lutheran Church is pleased to have you worship with us",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The family of God at St. John Lutheran Church is pleased to have you worship with us",
+            "path": "/",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "WORSHIP",
+          "WITNESS",
+          "LEARN",
+          "SERVE"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "join us as we WORSHIP, WITNESS, LEARN, and SERVE",
+            "path": "/",
+            "read": "2026-06-28",
+            "basis": "stated"
           }
         ]
       }

@@ -27,12 +27,134 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "13:00",
+            "kind": "main_worship",
+            "language": "spa",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Servicios son todos los domingos a la 1PM",
+            "path": "/",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "440 N Hunt Club Rd",
+            "city": "Gurnee",
+            "state": "IL",
+            "zip": "60031",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "440 N Hunt Club Rd\n\nGurnee, IL 60031",
+            "path": "/",
+            "read": "2026-07-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "440 Hunt Club Rd, Gurnee, IL 60031",
+            "path": "/contacto",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Viña Gurnee",
+            "address": {
+              "street": "440 Hunt Club Rd",
+              "city": "Gurnee",
+              "state": "IL",
+              "zip": "60031",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "440 Hunt Club Rd, Gurnee, IL 60031",
+            "path": "/contacto",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Youtube",
+            "path": "/",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Grupo unido",
+            "meets": [
+              {
+                "days": [
+                  "friday"
+                ],
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "life_group"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Grupo unido se realiza el ultimo viernes de cada mes",
+            "path": "/eventos-y-actividades",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "Sin falla en su manuscrito, y en todos los aspectos de la doctrina \n\ny practica se encuentra centrada en la persona y obra de Jesucristo",
+            "path": "/nuestras-creencias",
+            "read": "2026-07-07",
+            "basis": "stated"
+          },
           {
             "quote": "We believe that the Holy Spirit inspired the human authors of Holy Scripture so that the Bible is without error in the original manuscripts.",
             "path": "https://vineyardusa.org/Vineyard-Core-Values-Beliefs.pdf",
@@ -43,8 +165,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "Creemos en un Dios eterno que se manifiesta en 3 personas; Padre, Hijo y Espíritu Santo iguales en naturaleza, poder y gloria",
+            "path": "/nuestras-creencias",
+            "read": "2026-07-07",
+            "basis": "stated"
+          },
           {
             "quote": "From all eternity He exists as the One Living and True God in three persons of one substance, the Father, the Son, and the Holy Spirit, equal in power and glory.",
             "path": "https://vineyardusa.org/Vineyard-Core-Values-Beliefs.pdf",
@@ -58,6 +186,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "Creemos que la salvación es un regalo de Dios traído a la humanidad por gracia y recibida por tener fé personal en Jesus",
+            "path": "/nuestras-creencias",
+            "read": "2026-07-07",
+            "basis": "stated"
+          },
+          {
             "quote": "God regenerates, justifies, adopts, and sanctifies, through Jesus by the Spirit, all who repent of their sins and trust in Jesus Christ as Lord and Savior.",
             "path": "https://vineyardusa.org/Vineyard-Core-Values-Beliefs.pdf",
             "read": "2026-10-28",
@@ -70,7 +204,80 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "Creemos que Dios es soberano y nos ha dado dones espirituales",
+            "path": "/nuestras-creencias",
+            "read": "2026-07-07",
+            "basis": "stated"
+          },
+          {
             "quote": "We believe that the Spirit distributes His gifts to us, resulting in prophecy, prayer languages, healing, miracles, and many other gifts",
+            "path": "https://vineyardusa.org/Vineyard-Core-Values-Beliefs.pdf",
+            "read": "2026-10-28",
+            "basis": "denomination_default"
+          }
+        ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "traditional"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Creemos que el matrimonio es compuesto de un hombre y una mujer como lo dice la Santa Escritura",
+            "path": "/nuestras-creencias",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "sacraments": {
+      "baptismSubjects": {
+        "value": "believers_only",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Reconocemos el bautismo del creyente",
+            "path": "/nuestras-creencias",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "baptismMeaning": {
+        "value": "ordinance_symbol",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Reconocemos el bautismo del creyente y la comunión como medios de testimonio para la Iglesia",
+            "path": "/nuestras-creencias",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Reconocemos el bautismo del creyente y la comunión como medios de testimonio para la Iglesia",
+            "path": "/nuestras-creencias",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "communionAccess": {
+        "value": "believers",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "two ordinances to the Church: water baptism and the Lord’s Supper. Both are available to all believers.",
             "path": "https://vineyardusa.org/Vineyard-Core-Values-Beliefs.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
@@ -78,16 +285,182 @@
         ]
       }
     },
-    "sacraments": {
-      "communionAccess": {
-        "value": "believers",
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Daniel Mercado",
+          "role": "lead_pastor"
+        },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "two ordinances to the Church: water baptism and the Lord’s Supper. Both are available to all believers.",
-            "path": "https://vineyardusa.org/Vineyard-Core-Values-Beliefs.pdf",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "Pastor Daniel Mercado",
+            "path": "/",
+            "read": "2026-07-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Nuestros Pastores\n\n----------------------------------------\n\nDaniel y Leticia Mercado",
+            "path": "/quienes-somos",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Viña Gurnee",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Viña Gurnee",
+            "path": "/quienes-somos",
+            "read": "2026-07-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Viña Gurnee",
+            "path": "/contacto",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "ser la iglesia de Jesus en los lugares y tiempos donde Dios nos ha puesto, alcanzando a aquellos que no tienen una relación con Cristo para hacerlos sus discipulos.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Nuestra misión es ser la iglesia de Jesus en los lugares y tiempos donde Dios nos ha puesto, alcanzando a aquellos que no tienen una relación con Cristo para hacerlos sus discipulos",
+            "path": "/quienes-somos",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Somos una iglesia hispana que invitamos a todo tipo de personas que vengan así como son. Queremos que la gente se sienta cómoda al venir a conocernos.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Desde el inicio somos una iglesia que invitamos a todo tipo de personas que vengan así como son. Queremos que la gente se sienta cómoda al venir a conocernos",
+            "path": "/",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Founded in 2013, the church began meeting in the homes of pastors Daniel and Leticia Mercado before growing and moving to the Lakeland Church building in Gurnee.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Fundada en el 2013, la Viña Gurnee comenzó sus reuniones en casa de los pastores Daniel y Leticia Mercado. Después de crecimiento en las familias \n\ny asistentes; comenzaron a utilizar el edificio de la iglesia Lakeland",
+            "path": "/",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 2013,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Fundada en el 2013",
+            "path": "/",
+            "read": "2026-07-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "se fundó la Viña Gurnee junto con otras 6 personas en Noviembre de 2013",
+            "path": "/quienes-somos",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "culturalIdentity": {
+        "value": [
+          "hispanic_latino"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "plantar una iglesia hispana a travez de Vineyard en el area de Gurnee",
+            "path": "/quienes-somos",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "network",
+            "name": "Vineyard"
+          },
+          {
+            "kind": "network",
+            "name": "Vineyard USA"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "asociación de iglesias Viña (Vineyard en español",
+            "path": "/quienes-somos",
+            "read": "2026-07-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "pertenece a Vineyard USA",
+            "path": "/",
+            "read": "2026-07-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Family",
+          "Palabra De Dios",
+          "Comunidad",
+          "Oración",
+          "Alabanza"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Creemos que la familia es muy importante y que el ministerio familiar es vital",
+            "path": "/",
+            "read": "2026-07-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Palabra De Dios: Creemos que la predicación de la palabra de Dios es para edificar a la Iglesia",
+            "path": "/quienes-somos",
+            "read": "2026-07-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Comunidad: Así como la comunidad de creyentes convivian en Hechos 2, creemos que esto es importante",
+            "path": "/quienes-somos",
+            "read": "2026-07-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Oración: Creemos que Dios escucha nuestras oraciónes y es nuestro medio a comunicarnos con Él",
+            "path": "/quienes-somos",
+            "read": "2026-07-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Alabanza: En todos nuestros servicios tenemos tiempo para alabar a Dios con cantos y alabanzas",
+            "path": "/quienes-somos",
+            "read": "2026-07-07",
+            "basis": "stated"
           }
         ]
       }
