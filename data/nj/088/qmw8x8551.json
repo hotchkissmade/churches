@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -66,7 +66,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Sunday Mornings\nServices begin at 10:00 am in our sanctuary",
+            "quote": "Services begin at 10:00 am in our sanctuary",
             "path": "/newsandevents.php",
             "read": "2026-05-31",
             "basis": "stated"
@@ -90,7 +90,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Saturday Evenings\nWorship Service begins at 6:00 pm in our sanctuary",
+            "quote": "Worship Service begins at 6:00 pm in our sanctuary",
             "path": "/newsandevents.php",
             "read": "2026-05-31",
             "basis": "stated"
@@ -274,6 +274,12 @@
             "path": "/church-history.php",
             "read": "2026-05-31",
             "basis": "stated"
+          },
+          {
+            "quote": "The new education building was dedicated May 10, 1959",
+            "path": "/church-history.php",
+            "read": "2026-05-31",
+            "basis": "stated"
           }
         ]
       }
@@ -314,11 +320,38 @@
             "basis": "stated"
           }
         ]
+      },
+      "safeguarding": {
+        "value": {
+          "program": "other"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Safe Sanctuary Policy",
+            "path": "/sunday-school.php",
+            "read": "2026-05-31",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "ministries": {
       "smallGroups": {
         "value": [
+          {
+            "name": "Adult Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
           {
             "name": "Spirituality Group",
             "meets": [
@@ -330,20 +363,34 @@
                 "frequency": "weekly"
               }
             ],
-            "kind": "bible_study"
+            "kind": "prayer"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The spirituality group led by [name] will continue during the summer, every Wednesday at 7 p.m",
+            "quote": "Every Wednesday at 6:30 p.m., we welcome you to join us for a time of spiritual growth",
             "path": "/newsandevents.php",
             "read": "2026-05-31",
             "basis": "stated"
           },
           {
-            "quote": "Adult Bible Study is held in the library on Wednesday evenings",
+            "quote": "The spirituality group led by [name] will continue during the summer, every Wednesday at 7 p.m",
             "path": "/newsandevents.php",
+            "read": "2026-05-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "/request-prayer.php"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Request Prayer\n\nWe would love to pray for you. Your request will be lifted up in prayer and God answers prayer",
+            "path": "/request-prayer.php",
             "read": "2026-05-31",
             "basis": "stated"
           }
@@ -444,21 +491,11 @@
       "outreach": {
         "value": [
           {
-            "kind": "food",
-            "name": "food pantry"
-          },
-          {
             "kind": "service_projects"
           }
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "Missions would like to thank everyone for their continued support of the food pantry",
-            "path": "/missions-and-ministry.php",
-            "read": "2026-05-31",
-            "basis": "stated"
-          },
           {
             "quote": "we take part in service groups, we sign up for special action projects",
             "path": "/ministries-overview.php",
@@ -470,6 +507,14 @@
       "missions": {
         "value": [
           {
+            "kind": "denominational_offering",
+            "name": "global ministries of the church"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "Marty's Place for Senior Dogs"
+          },
+          {
             "kind": "partner_organization",
             "name": "The Make a Wish Foundation",
             "place": "Monroe NJ"
@@ -477,6 +522,18 @@
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "expand concepts of mission through participation in the global ministries of the church",
+            "path": "/umc-at-milltown.php",
+            "read": "2026-05-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "support of the Lenten Project for Marty's Place for Senior Dogs",
+            "path": "/missions-and-ministry.php",
+            "read": "2026-05-31",
+            "basis": "stated"
+          },
           {
             "quote": "The communion offering for June is for The Make a Wish Foundation in Monroe NJ",
             "path": "/missions-and-ministry.php",
@@ -487,7 +544,8 @@
       },
       "socialJustice": {
         "value": [
-          "poverty_hunger"
+          "poverty_hunger",
+          "creation_care"
         ],
         "badge": "beta",
         "evidence": [
@@ -525,13 +583,13 @@
           },
           {
             "quote": "United Methodist Church at Milltown",
-            "path": "/churchstaff.php",
+            "path": "/umc-at-milltown.php",
             "read": "2026-05-31",
             "basis": "stated"
           },
           {
             "quote": "United Methodist Church at Milltown",
-            "path": "/umc-at-milltown.php",
+            "path": "/pastors-note.php",
             "read": "2026-05-31",
             "basis": "stated"
           }
@@ -540,7 +598,7 @@
       "statementOfFaith": {
         "value": {
           "summary": "The church seeks to follow the way of Christ through faith, community, and service, emphasizing personal faith expressed through concrete actions and compassion.",
-          "path": "following the way of Christ"
+          "path": "follow the way of Christ"
         },
         "badge": "alpha",
         "evidence": [
@@ -557,6 +615,12 @@
         "badge": "published",
         "evidence": [
           {
+            "quote": "We believe that the Bible is the primary authority for our faith and practice",
+            "path": "/the-united-methodist-church.php",
+            "read": "2026-05-31",
+            "basis": "stated"
+          },
+          {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
             "path": "https://www.umc.org/en/content/articles-of-religion",
             "read": "2026-10-28",
@@ -568,6 +632,12 @@
         "value": "trinitarian",
         "badge": "published",
         "evidence": [
+          {
+            "quote": "We describe God in three persons. Father, Son, and Holy Spirit",
+            "path": "/the-united-methodist-church.php",
+            "read": "2026-05-31",
+            "basis": "stated"
+          },
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
             "path": "https://www.umc.org/en/content/articles-of-religion",
@@ -590,6 +660,22 @@
       }
     },
     "sacraments": {
+      "baptismMode": {
+        "value": [
+          "immersion",
+          "pouring",
+          "sprinkling"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We baptize by sprinkling, immersion or pouring",
+            "path": "/the-united-methodist-church.php",
+            "read": "2026-05-31",
+            "basis": "stated"
+          }
+        ]
+      },
       "baptismSubjects": {
         "value": "infants_and_believers",
         "badge": "beta",
@@ -617,10 +703,17 @@
       "ritesOffered": {
         "value": [
           "baptism",
+          "communion",
           "confirmation"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "we recognize the two sacraments in which Christ himself participated: Baptism and the Lord's Supper",
+            "path": "/the-united-methodist-church.php",
+            "read": "2026-05-31",
+            "basis": "stated"
+          },
           {
             "quote": "at baptism followed by confirmation",
             "path": "/why-church.php",
@@ -639,6 +732,12 @@
         "value": "open_to_all",
         "badge": "published",
         "evidence": [
+          {
+            "quote": "We practice \"open Communion,\" welcoming all who love Christ, repent of their sin, and seek to live in peace with one another",
+            "path": "/the-united-methodist-church.php",
+            "read": "2026-05-31",
+            "basis": "stated"
+          },
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
             "path": "https://www.umc.org/content/an-open-table-how-united-methodists-understand-communion",
@@ -670,7 +769,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Senior Pastor,\nReverend, Daeil Min",
+            "quote": "Reverend, Daeil Min\n\nSenior Pastor",
             "path": "/pastors-note.php",
             "read": "2026-05-31",
             "basis": "stated"
@@ -680,12 +779,15 @@
       "staff": {
         "value": [
           {
+            "title": "Music Director",
             "role": "worship_music"
           },
           {
+            "title": "Administrative Assistant",
             "role": "administration"
           },
           {
+            "title": "Custodian",
             "role": "facilities"
           }
         ],
@@ -731,6 +833,12 @@
         "value": "United Methodist Church at Milltown",
         "badge": "published",
         "evidence": [
+          {
+            "quote": "United Methodist Church at Milltown",
+            "path": "/",
+            "read": "2026-05-31",
+            "basis": "stated"
+          },
           {
             "quote": "United Methodist Church at Milltown",
             "path": "/churchstaff.php",
@@ -789,14 +897,43 @@
       },
       "coreValues": {
         "value": [
+          "welcoming",
+          "worshiping",
+          "nurturing",
+          "sending",
           "Love God",
           "Grow as Family"
         ],
         "badge": "alpha",
         "evidence": [
           {
+            "quote": "We could abbreviate our mission as one of welcoming-worshiping-nurturing-sending",
+            "path": "/mission-statement.php",
+            "read": "2026-05-31",
+            "basis": "stated"
+          },
+          {
             "quote": "Love God & Grow as Family",
             "path": "/worship-whatto-expect.php",
+            "read": "2026-05-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "other",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Give Online",
+            "path": "/welcome.php",
             "read": "2026-05-31",
             "basis": "stated"
           }

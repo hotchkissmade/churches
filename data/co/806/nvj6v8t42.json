@@ -27,11 +27,176 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Service Begins at 10am Every Sunday",
+            "path": "/",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "1115 1st Street",
+            "city": "Fort Lupton",
+            "state": "CO",
+            "zip": "80621",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "1115 1st Street, Fort Lupton, Colorado 80621, United States",
+            "path": "/",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "1st Street Church",
+            "address": {
+              "street": "1115 1st Street",
+              "city": "Fort Lupton",
+              "state": "CO",
+              "zip": "80621",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "1115 1st Street, Fort Lupton, Colorado 80621, United States",
+            "path": "/",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "url": "https://YouTube.com/@1ststreetchurch",
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our sermons can be found at YouTube.com/@1ststreetchurch",
+            "path": "/sermons",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "prayer": {
+        "value": {
+          "requestPath": "Text us at [phone]",
+          "groups": []
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "It can be used to contact the staff, ask questions, and request prayer",
+            "path": "/connect",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "volunteer": {
+        "value": [
+          "hospitality",
+          "kids",
+          "music",
+          "tech",
+          "outreach"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Every kid who walks through our doors deserves to feel seen, safe, and loved — and our Kids Church team makes that happen",
+            "path": "/volunteer",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "food",
+            "name": "From His Hands Food Bank"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "From His Hands Food Bank is one of the ways we put that belief into practice",
+            "path": "/food-bank",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "From His Hands Food Bank",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly",
+                "note": "Does not operate on the fifth Wednesday of a month"
+              }
+            ],
+            "kind": "food_pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Every Wednesday | 10:00 AM to 12:00 PM",
+            "path": "/food-bank",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "As the divinely-inspired word of God, the Bible for us reveals our faith and its mandated practice.",
@@ -43,8 +208,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "Our God eternally exists in three persons: Father, Son, and Holy Spirit",
+            "path": "/about-us-1",
+            "read": "2026-08-10",
+            "basis": "stated"
+          },
           {
             "quote": "the most authoritative guide to knowing and serving the triune God: Father, Son and Holy Spirit",
             "path": "https://www.abc-usa.org/what-we-believe-the-bible",
@@ -52,13 +223,51 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "This possibility is realized by entering into the family of God through faith in the lordship of Christ Jesus",
+            "path": "/about-us-1",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "sacraments": {
+      "baptismMode": {
+        "value": [
+          "immersion"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "believer’s baptism by immersion in water",
+            "path": "/about-us-1",
+            "read": "2026-08-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "That's why we practice full submersion baptism in front of the whole congregation",
+            "path": "/baptism",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
       "baptismSubjects": {
         "value": "believers_only",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Baptism is for anyone who has decided to follow Jesus and is ready to declare that faith publicly",
+            "path": "/baptism",
+            "read": "2026-08-10",
+            "basis": "stated"
+          },
           {
             "quote": "American Baptists share a tradition that has emphasized the Lordship and atoning sacrifice of Jesus Christ, believers' baptism",
             "path": "https://www.abc-usa.org/what-we-believe",
@@ -66,9 +275,106 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "1st Street Church engages in two ordinances: believer’s baptism by immersion in water, and the Lord’s Supper",
+            "path": "/about-us-1",
+            "read": "2026-08-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "Baptism at 1st Street Church",
+            "path": "/baptism",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Jasmine Khang",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Jasmine Khang\n\nLead Pastor",
+            "path": "/about-us-1",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "education_discipleship"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nFamily Ministry Director",
+            "path": "/about-us-1",
+            "read": "2026-08-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nModerator, Board Member",
+            "path": "/about-us-1",
+            "read": "2026-08-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nTreasurer, Board Member",
+            "path": "/about-us-1",
+            "read": "2026-08-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nBoard Member",
+            "path": "/about-us-1",
+            "read": "2026-08-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nBoard Member",
+            "path": "/about-us-1",
+            "read": "2026-08-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nBoard Member",
+            "path": "/about-us-1",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "congregational"
@@ -80,6 +386,141 @@
             "path": "https://www.abc-usa.org/what-we-believe-local-churches",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "1st Street Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to 1st Street Church",
+            "path": "/",
+            "read": "2026-08-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "we relaunched as 1st Street Church",
+            "path": "/about-us-1",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "We exist to worship Jesus and bring hope to our community.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We exist to worship Jesus and bring hope to our community",
+            "path": "/",
+            "read": "2026-08-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "We exist to worship Jesus and bring hope to our community",
+            "path": "/about-us-1",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We would love to serve you as your church and walk beside you on your journey of following Jesus.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We would love to serve you as your church and walk beside you on your journey of following Jesus",
+            "path": "/",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Since 1921 the church has served the hometown of Fort Lupton.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Since 1921 we have served our hometown of Fort Lupton",
+            "path": "/",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1921,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Since 1921 we have served our hometown of Fort Lupton",
+            "path": "/",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Only Worship Jesus",
+          "Truth of the Bible",
+          "Integrity",
+          "Our Neighbor",
+          "Simple but Meaningful"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Only Worship Jesus",
+            "path": "/about-us-1",
+            "read": "2026-08-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "Truth of the Bible",
+            "path": "/about-us-1",
+            "read": "2026-08-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "Integrity",
+            "path": "/about-us-1",
+            "read": "2026-08-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "our neighbor",
+            "path": "/about-us-1",
+            "read": "2026-08-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "Simple but Meaningful",
+            "path": "/about-us-1",
+            "read": "2026-08-10",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "path": "https://YouTube.com/@1ststreetchurch"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our sermons can be found at YouTube.com/@1ststreetchurch",
+            "path": "/sermons",
+            "read": "2026-08-10",
+            "basis": "stated"
           }
         ]
       }

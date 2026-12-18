@@ -23,11 +23,144 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "08:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "11:00 am Sunday",
+            "path": "/",
+            "read": "2026-06-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "8:00 am Tuesday",
+            "path": "/",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "1107 Summit Dr.",
+            "city": "Catawissa",
+            "state": "MO",
+            "zip": "63015",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. James\n\n\n1107 Summit Dr. \nCatawissa, MO 63015",
+            "path": "/",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "St. James",
+            "address": {
+              "street": "1107 Summit Dr.",
+              "city": "Catawissa",
+              "state": "MO",
+              "zip": "63015",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "St. James\n\n\n1107 Summit Dr. \nCatawissa, MO 63015",
+            "path": "/",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "friday"
+            ],
+            "time": "09:00",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "9:00-2:00 / Mon, Tues, & Fri",
+            "path": "/",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "parish_hall"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "This piece of property enlarged the parish plant considerably and allowed the people to build a parish hall later",
+            "path": "/copy-of-st-james",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Catholic",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Catholic Mass Live-Streamed and Televised Masses",
+            "path": "/",
+            "read": "2026-06-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "living tribute to the deep and enduring faith of the catholic faith",
+            "path": "/copy-of-st-james",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -39,7 +172,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -63,7 +196,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -106,7 +239,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -162,7 +295,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -174,13 +307,34 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
             "path": "https://www.vatican.va/archive/ENG0015/__P7O.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "saturday"
+            ],
+            "time": "07:00",
+            "frequency": "weekly",
+            "note": "Saturday morning confession"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Saint James Saturday mornings 7am to 7:45am",
+            "path": "/",
+            "read": "2026-06-29",
+            "basis": "stated"
           }
         ]
       }
@@ -204,13 +358,63 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St James",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St James",
+            "path": "/",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A living tribute to the deep and enduring faith of the catholic families of the area.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "stands today as a  living tribute to the deep and enduring faith of the catholic faith of the catholic families of the area",
+            "path": "/copy-of-st-james",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "St. James was established in 1913.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "St James\n\n\n\nCatawissa, MO.\n\n\n\nEst. 1913",
+            "path": "/",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1913,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Church of St. James in Catawissa, Missouri was dedicated on September 1st, 1913",
+            "path": "/copy-of-st-james",
+            "read": "2026-06-29",
+            "basis": "stated"
           }
         ]
       }

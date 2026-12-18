@@ -31,11 +31,131 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Sunday Worship begins  begins at 11:00 a.m",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship - Sundays at 11:00 AM",
+            "path": "/about",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "319 West Court Street",
+            "city": "Cambridge",
+            "state": "IL",
+            "zip": "61238",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "319 West Court Street, Cambridge, Illinois 61238, United States",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "youth": {
+        "value": [
+          {
+            "name": "Confirmation",
+            "ages": {
+              "min": "7th grade",
+              "max": "8th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "seasonal"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Confirmation classes are offered during the school year after worship on select Sundays for both 7th and 8th grade students",
+            "path": "/about",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "womens"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Women of the ELCA, the \"Morning Marthas\" meet on the first Wednesday of each month",
+            "path": "/about",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Cambridge Lutheran Church",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christians know God as the Holy Trinity: Father, Son and Holy Spirit.",
@@ -65,7 +185,7 @@
           "book_of_concord",
           "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Concord gathers the ecumenical creeds and Lutheran confessions, including the Augsburg Confession and Small and Large Catechisms. The ELCA affirms these teachings in its constitution",
@@ -76,18 +196,100 @@
         ]
       }
     },
+    "sacraments": {
+      "ritesOffered": {
+        "value": [
+          "confirmation"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Confirmation classes are offered during the school year",
+            "path": "/about",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Stacy Christianson",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor: Stacy Christianson",
+            "path": "/about",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The first female presiding bishop of the ELCA, Eaton was reelected to a second six-year term in 2019.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/elca-lutherans",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Cambridge Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Cambridge Lutheran Church",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Cambridge Lutheran Church",
+            "path": "/about",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Cambridge Lutheran Church, located in Cambridge, Illinois, is a community of Christians actively living out our faith in Jesus Christ.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Cambridge  Lutheran Church, located in Cambridge, Illinois, is a community of Christians actively living out our faith in Jesus Christ",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "tithely",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "make a secure financial contribution online by using the link below … You can also view your complete online giving history from anywhere using the Tithe.ly website",
+            "path": "/giving",
+            "read": "2026-06-18",
+            "basis": "stated"
           }
         ]
       }

@@ -27,11 +27,833 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:15",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "07:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "8:30 service",
+            "path": "/calendar",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "8:30am",
+            "path": "/easter",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:15 service",
+            "path": "/calendar",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunrise Service: 7:00am",
+            "path": "/easter",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "700 Automation Dr",
+            "city": "Windsor",
+            "state": "CO",
+            "zip": "80550",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Windsor Community Church, 700 Automation Dr, Windsor, CO 80550, USA",
+            "path": "/calendar",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "700 Automation Dr. Windsor, CO. 80550",
+            "path": "/easter",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Windsor Community Church",
+            "address": {
+              "street": "700 Automation Dr",
+              "city": "Windsor",
+              "state": "CO",
+              "zip": "80550",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Windsor Community Church, 700 Automation Dr, Windsor, CO 80550, USA",
+            "path": "/calendar",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Join us at one of our three services held at Windsor Community Church",
+            "path": "/easter",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "0 months",
+            "max": "3 years"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The nursery and waddler rooms are open during our worship services, where we generally provide a Nursery for children 0-18 months and Waddlers for children 18 months-3 years",
+            "path": "/connect/wcc-kids",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "High School Crew",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Middle School Crew",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "High School\n\nMeets Sundays from 6:30-8:30 at WCC Unit M",
+            "path": "/connect/student-ministry",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Middle School meets every Wednesday from 6:30-8:00 PM at Unit M",
+            "path": "/connect/student-ministry",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "[name] Group",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "16:00",
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "community_group"
+          },
+          {
+            "name": "[name] / Zwiep Group",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "17:00",
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "community_group"
+          },
+          {
+            "name": "Livingstone/Mackmiller Group",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "17:30",
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "community_group"
+          },
+          {
+            "name": "Brown / Cromley Group",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "community_group"
+          },
+          {
+            "name": "Alison / McCall Group",
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "18:30",
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "community_group"
+          },
+          {
+            "name": "Dugas Group",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "13:30",
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "community_group"
+          },
+          {
+            "name": "[name] Group",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:00",
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "community_group"
+          },
+          {
+            "name": "Blake / Roy / Fischer Group",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "community_group"
+          },
+          {
+            "name": "Delventhal / Hummel Group",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "community_group"
+          },
+          {
+            "name": "Beck / Smith Group",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "17:30",
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "community_group"
+          },
+          {
+            "name": "[name] / Heidbreder Group",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "18:00",
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "community_group"
+          },
+          {
+            "name": "[name] Group",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "18:00",
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "community_group"
+          },
+          {
+            "name": "[name] / Faurer Group",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "18:00",
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "community_group"
+          },
+          {
+            "name": "Grubb / DeWitt Group",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "18:00",
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "community_group"
+          },
+          {
+            "name": "Kirch/ [name] Group",
+            "meets": [
+              {
+                "days": [
+                  "friday"
+                ],
+                "time": "18:00",
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "community_group"
+          },
+          {
+            "name": "Community Groups",
+            "kind": "community_group"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Meets the first three Sundays of the month from 4:00-5:30pm in Windsor/Severance",
+            "path": "/connect/community-groups",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Meets the first three Sundays of the month from 5:00-7:30pm in Windsor",
+            "path": "/connect/community-groups",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Meets the first and third Sundays of the month from 5:30-7:30pm in Timnath/Windsor",
+            "path": "/connect/community-groups",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Meets weekly on Sundays at 6:00pm in Windsor",
+            "path": "/connect/community-groups",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Meets the first, third, and fourth Tuesdays of the month from 6:30-8:30pm in West Greeley",
+            "path": "/connect/community-groups",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Blake/Roy/Fischer Community Group",
+            "path": "/calendar",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Delventhal/Hummel Community Group",
+            "path": "/calendar",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]/Heidbreder Community Group",
+            "path": "/calendar",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Beck/Smith Community Group",
+            "path": "/calendar",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] Community Group",
+            "path": "/calendar",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]/Faurer CG",
+            "path": "/calendar",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "DeWitt/Grubb CG",
+            "path": "/calendar",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Kirch/[name] CG",
+            "path": "/calendar",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] Community Group",
+            "path": "/calendar",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] Community Group",
+            "path": "/calendar",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Meets the first four Wednesdays of the month from 1:30-3:00pm at WCC",
+            "path": "/connect/community-groups",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Meets the second and fourth Wednesday of the month from 6:00-8:00pm in Windsor",
+            "path": "/connect/community-groups",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Meets weekly on Wednesdays from 6:30-8:30pm in Greeley/Windsor",
+            "path": "/connect/community-groups",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Meets the first three Wednesdays of the month from 6:30-8:00pm in Windsor",
+            "path": "/connect/community-groups",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Meets the first three Thursdays of the month from 5:30-7:30pm in Windsor",
+            "path": "/connect/community-groups",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Meets the first three Thursdays of the month from 6:00-8:00pm in Windsor/Severance",
+            "path": "/connect/community-groups",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Meets the first and third Thursday of the month from 6:00-7:30pm in Windsor/Severance",
+            "path": "/connect/community-groups",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Meets the first three Thursdays of the month from 6:00-8:00pm in Windsor & West Greeley",
+            "path": "/connect/community-groups",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Meets the first three Thursdays of the month from 6:00-8:00pm in Windsor",
+            "path": "/connect/community-groups",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Meets the first three Fridays of the month from 6:00-8:00pm in Windsor",
+            "path": "/connect/community-groups",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our focus on biblical community is structured primarily around Community Groups at WCC",
+            "path": "/ministries",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "women": {
+        "value": [
+          {
+            "name": "Women"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Women\n\nWe believe that transformation is affected by the Spirit of God",
+            "path": "/ministries",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Men\n\nOur focus on biblical community is structured primarily around Community Groups at WCC",
+            "path": "/ministries",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "fill out the form",
+          "groups": []
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "If you would like to connect with WCC, receive information about our ministries, or talk with one of the pastors, please fill out this form",
+            "path": "/get-connected",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "retreat",
+            "name": "annual mountain retreat"
+          },
+          {
+            "kind": "dinner",
+            "name": "men's breakfasts"
+          },
+          {
+            "kind": "retreat",
+            "name": "WCC women retreats"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Each spring, we endeavor to have an annual mountain retreat",
+            "path": "/ministries/mens-ministry",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "we typically have 4 – 6 men’s breakfasts a year",
+            "path": "/ministries/mens-ministry",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "We provide WCC women the opportunity to get away for an extended time each year",
+            "path": "/connect/women",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "service_projects",
+            "name": "A Friend for You",
+            "partner": "A Friend for You"
+          },
+          {
+            "kind": "service_projects",
+            "name": "Backpack Campaign",
+            "partner": "Weld County Foster Services"
+          },
+          {
+            "kind": "community_events",
+            "name": "Caring Connections",
+            "partner": "local care facilities"
+          },
+          {
+            "kind": "service_projects",
+            "name": "Hearts & Hands",
+            "partner": "UC Health/MCR, A Women’s Place (shelter), Stork Support, Caring Connections"
+          },
+          {
+            "kind": "prison",
+            "partner": "Babangida and Maimuna"
+          },
+          {
+            "kind": "service_projects",
+            "name": "Serve 6.8",
+            "partner": "Serve 6.8"
+          },
+          {
+            "kind": "service_projects"
+          },
+          {
+            "kind": "service_projects",
+            "name": "The Resource Center for Pregnancy & Personal Health",
+            "partner": "The Resource Center"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "A Friend for You (AFFY) is a Christian nonprofit organization supporting pregnant women by pairing them with volunteers for friendship-based support",
+            "path": "/missions/local",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "WCC participates in the annual Backpack Campaign for kids through Weld County Foster Services",
+            "path": "/missions/local",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Outreach to local care facilities by facilitating sing-alongs, themed parties, and games",
+            "path": "/missions/local",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sewing, knitting, quilting, and crocheting projects are donated in the name of Christ to UC Health/MCR, A Women’s Place (shelter), Stork Support, Caring Connections",
+            "path": "/missions/local",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Reaching the Fulani in Niger through church planting, prison and hospital ministries",
+            "path": "/missions/international",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "There are volunteer opportunities in their resource center, collecting Christmas gifts for children and families",
+            "path": "/missions/local",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "This will happen as we are intentional in building relationships, serving, and sharing the gospel with our neighbors, co-workers, family members, classmates, and others",
+            "path": "/missions",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "WCC joins them through prayer, mentoring, the Baby-Bottle Campaign, and other events and volunteer opportunities",
+            "path": "/missions/local",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "missions": {
+        "value": [
+          {
+            "kind": "partner_organization",
+            "name": "A Friend for You"
+          },
+          {
+            "kind": "missionary",
+            "name": "Babangida and Maimuna",
+            "place": "Niger"
+          },
+          {
+            "kind": "missionary",
+            "name": "D and N",
+            "place": "Middle East"
+          },
+          {
+            "kind": "church_plant",
+            "name": "Majak Network of Churches",
+            "place": "Czech Republic"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "Serve 6.8"
+          },
+          {
+            "kind": "missionary",
+            "name": "Stuart and Lisa Bell",
+            "place": "East and South Asia"
+          },
+          {
+            "kind": "missionary",
+            "name": "Sunday and Blessing",
+            "place": "Nigeria"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "The Resource Center for Pregnancy & Personal Health"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "A Friend for You (AFFY) is a Christian nonprofit organization supporting pregnant women",
+            "path": "/missions/local",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Babangida and Maimuna \n\nReaching the Fulani in Niger",
+            "path": "/missions/international",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "D and N\n\nReaching frontier people groups in the Middle East",
+            "path": "/missions/international",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Majak Network of Churches\n\nPlanting gospel-proclaiming churches in the Czech Republic",
+            "path": "/missions/international",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Serve 6.8’s mission is to mobilize, resource, and connect the local church",
+            "path": "/missions/local",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Stuart and Lisa Bell\n\nCaring for global workers on the field as Member Care Associates with Reaching and Teaching International Ministries in East and South Asia",
+            "path": "/missions/international",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday and Blessing\n\nReaching the Fulani in Nigeria",
+            "path": "/missions/international",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Resource Center is committed to providing evidence-based information, cost-free services, and practical support to women and families",
+            "path": "/missions/local",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes that Jesus is the hope of the world and the only source of lasting peace, comfort, and fulfillment. They focus on loving and living for Jesus and His Kingdom rather than following man-made rules.",
+          "path": "/about"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe that Jesus is the hope of the world and that only in Him do we find lasting peace, comfort and fulfillment",
+            "path": "/about",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We remain fully committed to the inerrancy of Scripture and the authority of the Word of God.",
@@ -47,7 +869,7 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "it should be administered by immersion whenever possible.",
@@ -78,6 +900,276 @@
             "path": "https://mcusa.org/about",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "ritesOffered": {
+        "value": [
+          "baptism"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Baptism is a key step of obedience in the life of every Christian",
+            "path": "/about/what-we-believe",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "clergy": {
+        "value": [
+          {
+            "role": "associate_pastor"
+          },
+          {
+            "role": "associate_pastor"
+          },
+          {
+            "role": "associate_pastor"
+          },
+          {
+            "role": "associate_pastor"
+          },
+          {
+            "role": "associate_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] and [name] became pastors that year",
+            "path": "/about",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nStaff Pastor –\nPreaching; Men’s Ministry",
+            "path": "/about/leadership",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nStaff Pastor –\nMissions, Compassion, Finances",
+            "path": "/about/leadership",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nBi-Vocational Pastor –\nHuman Resources",
+            "path": "/about/leadership",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nStaff Pastor –\nNext Gen; Operations",
+            "path": "/about/leadership",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nStaff Pastor –\nPreaching; Mission; Vision",
+            "path": "/about/leadership",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "children"
+          },
+          {
+            "role": "children"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "communications"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] & [name]\nWCC Kids Ministry Directors",
+            "path": "/about/leadership",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] & [name]\nWCC Kids Ministry Directors",
+            "path": "/about/leadership",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nWorship Arts Director",
+            "path": "/about/leadership",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nAdministrative Assistant & Connections Director",
+            "path": "/about/leadership",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nCreative Content Manager",
+            "path": "/about/leadership",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nWomen’s Ministry Director",
+            "path": "/about/leadership",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nChurch Hospitality",
+            "path": "/about/leadership",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Windsor Community Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Windsor Community Church is a community of people just like you",
+            "path": "/about",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Windsor Community Church has a heart to reach our local community",
+            "path": "/about/crossway-network",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Contact Windsor Community Church",
+            "path": "/contact",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "to KNOW Jesus, to GROW together in our relationship with Him and GO tell others.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Windsor Community Church was born with a desire to see many come to KNOW Jesus, to GROW together in our relationship with Him and GO tell others",
+            "path": "/about",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a community of people just like you... a church family made up of moms, dads, sons, daughters, brothers, sisters and grandparents.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Windsor Community Church is a community of people just like you. We are a church family made up of moms, dads, sons, daughters, brothers, sisters and grandparents",
+            "path": "/about",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 2001,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "In July of 2001, the growing family at Mountain View Community Church in Fort Collins unleashed three small groups to plant Windsor Community Church",
+            "path": "/about",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "network",
+            "name": "Crossway Network"
+          },
+          {
+            "kind": "network",
+            "name": "The Gospel Coalition"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "But we are also part of a church planting network that facilitates the multiplication of healthy churches",
+            "path": "/about/crossway-network",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Crossway Network",
+            "path": "/missions",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "everything about Windsor Community Church and the Crossway Network would reflect this",
+            "path": "/missions/church-planting",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Windsor Community Church is a regional member of the Gospel Coalition",
+            "path": "/about/crossway-network",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "KNOW Jesus",
+          "GROW together",
+          "GO tell others",
+          "KNOW God through the gospel",
+          "GROW together in our faith",
+          "GO on mission"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Windsor Community Church was born with a desire to see many come to KNOW Jesus, to GROW together in our relationship with Him and GO tell others",
+            "path": "/about",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "We seek to KNOW God through the gospel, GROW together in our faith, and GO on mission to the places we live, work, learn, and play",
+            "path": "/about",
+            "read": "2026-08-04",
+            "basis": "stated"
           }
         ]
       }

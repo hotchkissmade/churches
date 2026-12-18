@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -97,6 +97,17 @@
               "kind": "physical"
             },
             "kind": "main"
+          },
+          {
+            "name": "Home of Tom & Cynthia Jamison",
+            "address": {
+              "street": "1321 Clover Dr.",
+              "city": "Angleton",
+              "state": "TX",
+              "zip": "77515",
+              "kind": "physical"
+            },
+            "kind": "rented_venue"
           }
         ],
         "badge": "alpha",
@@ -114,7 +125,13 @@
             "basis": "stated"
           },
           {
-            "quote": "10:30am Sunday Morning Service\n329 N Anderson St, Angleton, TX 77515",
+            "quote": "329 N Anderson St.\nAngleton, TX 77515",
+            "path": "/contact",
+            "read": "2026-08-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "7:00pm Grow Group at\n1321 Clover Dr.\nHome of Tom & Cynthia Jamison",
             "path": "/contact",
             "read": "2026-08-24",
             "basis": "stated"
@@ -146,13 +163,15 @@
                 "days": [
                   "sunday"
                 ],
-                "frequency": "weekly"
+                "frequency": "weekly",
+                "note": "Sunday mornings"
               },
               {
                 "days": [
                   "wednesday"
                 ],
-                "frequency": "weekly"
+                "frequency": "weekly",
+                "note": "Wednesday nights"
               }
             ]
           }
@@ -166,59 +185,24 @@
             "basis": "stated"
           }
         ]
-      },
-      "youth": {
-        "value": [
-          {
-            "name": "BYM",
-            "ages": {
-              "min": "6th grade",
-              "max": "12th grade"
-            }
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "BYM is a high-energy ministry for students in grades 6-12",
-            "path": "/",
-            "read": "2026-08-24",
-            "basis": "stated"
-          }
-        ]
       }
     },
     "ministries": {
-      "smallGroups": {
-        "value": [
-          {
-            "name": "Set Apart Ministry",
-            "ages": {
-              "min": "18",
-              "max": "30"
-            },
-            "kind": "young_adults"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Set Apart Ministry is for our single young adults ages 18-30 years",
-            "path": "/",
-            "read": "2026-08-24",
-            "basis": "stated"
-          }
-        ]
-      },
       "adultEducation": {
         "value": [
           {
             "name": "Adult Ministries",
-            "kind": "class"
+            "kind": "discipleship_course"
           }
         ],
         "badge": "alpha",
         "evidence": [
+          {
+            "quote": "Our adult ministry team is passionate about helping men and women make the most of their journey with Christ through lifelong discipleship",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          },
           {
             "quote": "Adult Ministries",
             "path": "/ministries",
@@ -243,39 +227,17 @@
           }
         ]
       },
-      "musicArts": {
+      "youngAdults": {
         "value": [
           {
-            "name": "worship team",
-            "kind": "band"
+            "name": "College & Career"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Theresa has a passion for worship and leads a talented team at Angleton First Church",
-            "path": "/about/team",
-            "read": "2026-08-24",
-            "basis": "stated"
-          }
-        ]
-      },
-      "volunteer": {
-        "value": [
-          "hospitality",
-          "kids"
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Volunteer Daisy and Prims Teacher, Sunday nights\n\nVolunteer Friends Teacher (Junior High) Sunday nights\n\nVolunteer Girls Only Teacher (High School), Sunday nights",
-            "path": "/serve",
-            "read": "2026-08-24",
-            "basis": "stated"
-          },
-          {
-            "quote": "Volunteer BYM Kitchen workers, Wednesday nights",
-            "path": "/serve",
+            "quote": "College & Career",
+            "path": "/ministries",
             "read": "2026-08-24",
             "basis": "stated"
           }
@@ -285,26 +247,14 @@
     "beliefs": {
       "statementOfFaith": {
         "value": {
-          "summary": "The church believes in the inspired Word of God, a Trinitarian God (Father, Son, and Holy Spirit), and that salvation is found only through Jesus Christ, who defeated sin through His death and resurrection.",
-          "path": "/about/what-we-believe"
+          "summary": "The church believes in salvation through Jesus, growing in salvation through God's Word, and serving others with spiritual gifts.",
+          "path": "https://angletonfirst.org"
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "We believe the Bible is the inspired Word of God … God",
-            "path": "/about/what-we-believe",
-            "read": "2026-08-24",
-            "basis": "stated"
-          },
-          {
-            "quote": "exists in three persons: Father, Son, and Holy Spirit",
-            "path": "/about/what-we-believe",
-            "read": "2026-08-24",
-            "basis": "stated"
-          },
-          {
-            "quote": "There is salvation in none other",
-            "path": "/about/what-we-believe",
+            "quote": "we connect with God by salvation through Jesus.\n\n \n\nSalvation is only the beginning of our journey with God",
+            "path": "/",
             "read": "2026-08-24",
             "basis": "stated"
           }
@@ -440,6 +390,7 @@
       "leadPastor": {
         "value": {
           "name": "Mike Hammonds",
+          "title": "Lead Pastor",
           "role": "lead_pastor"
         },
         "badge": "beta",
@@ -454,7 +405,7 @@
       },
       "leadPastorBio": {
         "value": {
-          "summary": "Michael and Theresa first met at the church where they now pastor. They married in 1988."
+          "summary": "Michael and Theresa first met at the church where they now pastor. They married in 1988 and have four grownchildren and two dogs."
         },
         "badge": "beta",
         "evidence": [
@@ -469,7 +420,6 @@
       "staff": {
         "value": [
           {
-            "title": "Church Office Manager",
             "role": "administration"
           }
         ],
@@ -502,7 +452,7 @@
             "basis": "stated"
           },
           {
-            "quote": "First Assembly of God, Angleton, Inc, DBA Angleton First Church",
+            "quote": "DBA Angleton First Church",
             "path": "/contact",
             "read": "2026-08-24",
             "basis": "stated"
@@ -539,6 +489,18 @@
           }
         ]
       },
+      "history": {
+        "value": "The Pentecostal movement came to Angleton, Texas in 1906. First Assembly of God has been officially recognized by the General Council of the Assemblies of God since 1932. The church has been at its current location since 1946 and in the current building since 1990.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Pentecostal movement came to Angleton, Texas in 1906 … officially recognized by the General Council of the Assemblies of God since 1932. The church has been at its current location since 1946 and in the current building since 1990",
+            "path": "/about",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
       "affiliations": {
         "value": [
           {
@@ -560,8 +522,7 @@
         "value": [
           "Love God",
           "Love People",
-          "Do Your Part",
-          "Do Your Part!!!"
+          "Do Your Part"
         ],
         "badge": "alpha",
         "evidence": [
@@ -574,12 +535,6 @@
           {
             "quote": "LOVE GOD. LOVE PEOPLE. DO YOUR PART",
             "path": "/about",
-            "read": "2026-08-24",
-            "basis": "stated"
-          },
-          {
-            "quote": "Love God, Love People, Do Your Part",
-            "path": "/about/vision",
             "read": "2026-08-24",
             "basis": "stated"
           }

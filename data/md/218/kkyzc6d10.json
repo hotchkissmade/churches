@@ -31,17 +31,228 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "bible_study",
+            "name": "Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "19:00",
+            "kind": "bible_study",
+            "name": "Digging Deep",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "friday",
+            "time": "22:00",
+            "kind": "prayer",
+            "name": "Praise Night",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "name": "Thanksgiving Service",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Every Sunday\n\n@ 9:30AM\n\n\nSunday School",
+            "path": "/service-times",
+            "read": "2026-07-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Digging Deep (Tuesdays) @ 7:00PM",
+            "path": "/",
+            "read": "2026-07-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Every Tuesday\n\n@ 7:00PM\n\n\nDigging Deep",
+            "path": "/service-times",
+            "read": "2026-07-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "1st Tuesday of the Month\n\n@ 7:00PM\n\n\nCommunion Service",
+            "path": "/service-times",
+            "read": "2026-07-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Third Friday of every month\n\n@ 10:00PM\n\n\nPraise Night",
+            "path": "/service-times",
+            "read": "2026-07-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Worship Service @ 10:00AM",
+            "path": "/",
+            "read": "2026-07-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Every Sunday\n\n@ 10:00AM\n\n\nWorship Services",
+            "path": "/service-times",
+            "read": "2026-07-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "1st Sunday of Every Month\n\n@ 10:00AM\n\n\nThanksgiving Service",
+            "path": "/service-times",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "6130 Hobbs Road",
+            "city": "Salisbury",
+            "state": "MD",
+            "zip": "21804",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "WORSHIP CENTER: 6130 Hobbs Road, Salisbury, MD 21804",
+            "path": "/",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          },
+          {
+            "name": "Digging Deep",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School @ 9:30AM",
+            "path": "/",
+            "read": "2026-07-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Digging Deep (Tuesdays) @ 7:00PM",
+            "path": "/",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "Prayer Request"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Prayer Request",
+            "path": "/",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in the Holy Trinity (Father, Son, and Holy Spirit), the infallibility of the Bible, and salvation through grace and faith in Jesus Christ. They emphasize the blood of Jesus, justification, sanctification, the baptism of the Holy Spirit with the evidence of tongues, divine healing, and the resurrection of both the spirit and the body.",
+          "path": "The Holy Bible is the infallible and authoritative word of God... God the Father... God the Son... The Holy Spirit... The Holy Trinity... Salvation... Baptism of the Holy Spirit... Divine Healing... Resurrection"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe In:\n\nThe Holy Bible … God the Father … God the Son … The Holy Spirit … The Holy Trinity",
+            "path": "/the-church/our-beliefs",
+            "read": "2026-07-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Salvation … Baptism of the Holy Spirit … Divine Healing … Resurrection",
+            "path": "/the-church/our-beliefs",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "infallible",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We receive the sixty-six books of the Old and New Testament as eternal, authoritative, coherent, complete and all sufficient, and the only infallible rule of faith.",
             "path": "https://www.rccgna.org/statement-of-faith/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart … thou shall be saved",
+            "path": "/connect/salvation-story",
+            "read": "2026-07-30",
+            "basis": "stated"
           }
         ]
       },
@@ -54,6 +265,168 @@
             "path": "https://www.rccgna.org/statement-of-faith/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "sacraments": {
+      "baptismMode": {
+        "value": [
+          "immersion"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe that water baptism is by immersion",
+            "path": "/the-church/our-beliefs",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "ritesOffered": {
+        "value": [
+          "baptism"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Water Baptism … We believe that water baptism is by immersion",
+            "path": "/the-church/our-beliefs",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "communionFrequency": {
+        "value": "monthly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "1st Tuesday of the Month\n\n@ 7:00PM\n\n\nCommunion Service",
+            "path": "/service-times",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Bolaji Okulate",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Bolaji Okulate is the Senior Pastor of the Redeemed Christian Church of God (RCCG), Jesus House Eastern Shore",
+            "path": "/",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Redeemed Christian Church of God, Jesus House Eastern Shore",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "You are welcome to the Redeemed Christian Church of God, Jesus House Eastern Shore",
+            "path": "/",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Abounding In Love, Serving One Another",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Abounding In Love, Serving One Another",
+            "path": "/",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A Bible believing church, where teachings and a missionary approach emphasize the proper conduct and moral behavior of people.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "It is a Bible believing church, where teachings and a missionary approach emphasize the proper conduct and moral behavior of people",
+            "path": "/the-church",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Jesus House Eastern Shore is a mission of The Redeemed Christian Church of God (RCCG) and was planted in 2005 in Salisbury, Maryland.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Jesus House Eastern Shore is a mission of The Redeemed Christian Church of God (RCCG). The Church was planted in 2005",
+            "path": "/the-church",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 2005,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Church was planted in 2005",
+            "path": "/the-church",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "network",
+            "name": "Redeemed Christian Church of God"
+          },
+          {
+            "kind": "network",
+            "name": "The Redeemed Christian Church of God (RCCG)"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Bolaji Okulate is the Senior Pastor of the Redeemed Christian Church of God (RCCG",
+            "path": "/",
+            "read": "2026-07-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Jesus House Eastern Shore is a mission of The Redeemed Christian Church of God (RCCG",
+            "path": "/the-church",
+            "read": "2026-07-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "The Pursuit Of God"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We Value The Pursuit Of God",
+            "path": "/",
+            "read": "2026-07-30",
+            "basis": "stated"
           }
         ]
       }

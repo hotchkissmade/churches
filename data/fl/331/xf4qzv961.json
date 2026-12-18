@@ -31,13 +31,208 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "12:00",
+            "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "17:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday                  8 a.m. - In-person",
+            "path": "/worship-times",
+            "read": "2026-10-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "10 a.m. - In-person and Live Via YouTube",
+            "path": "/worship-times",
+            "read": "2026-10-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday           Noon prayers with healing - via Zoom",
+            "path": "/worship-times",
+            "read": "2026-10-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday                5:30 p.m. - In-person",
+            "path": "/worship-times",
+            "read": "2026-10-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "choir",
+          "handbells"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "CHANCEL CHOIR Thursdays 7:30 p.m. and Sundays at 10 a.m",
+            "path": "/music",
+            "read": "2026-10-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "HANDBELL CHOIR Thursdays at 5:30 p.m. and some Sundays at 10 a.m",
+            "path": "/music",
+            "read": "2026-10-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "10 a.m. - In-person and Live Via YouTube",
+            "path": "/worship-times",
+            "read": "2026-10-21",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "vbsCamps": {
+        "value": [
+          {
+            "name": "Vacation Bible School",
+            "ages": {
+              "min": "4",
+              "max": "10"
+            },
+            "meets": [
+              {
+                "days": [
+                  "monday",
+                  "tuesday",
+                  "wednesday",
+                  "thursday",
+                  "friday"
+                ],
+                "frequency": "seasonal"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "VBS is a week-long summer camp for kids aged 4 through 10",
+            "path": "/sunday-school-covid",
+            "read": "2026-10-21",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "musicArts": {
+        "value": [
+          {
+            "name": "Chancel Choir",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "19:30",
+                "frequency": "weekly"
+              },
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "choir"
+          },
+          {
+            "name": "Handbell Choir",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "17:30",
+                "frequency": "weekly"
+              },
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly",
+                "note": "some Sundays"
+              }
+            ],
+            "kind": "handbells"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "CHANCEL CHOIR Thursdays 7:30 p.m. and Sundays at 10 a.m",
+            "path": "/music",
+            "read": "2026-10-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "HANDBELL CHOIR Thursdays at 5:30 p.m. and some Sundays at 10 a.m",
+            "path": "/music",
+            "read": "2026-10-21",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "creeds": {
         "value": [
           "book_of_common_prayer"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "A catechism is a set of questions and answers that teach the foundational truths of a church’s faith. The catechism of The Episcopal Church is contained in the Book of Common Prayer.",
@@ -54,7 +249,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "we believe that baptism—through immersion or the pouring of water—marks a formal entrance into the body of Christ, the church.",
@@ -79,20 +274,115 @@
       "ritesOffered": {
         "value": [
           "baptism",
-          "communion",
-          "confirmation",
-          "reconciliation",
-          "anointing_of_sick",
           "marriage",
-          "holy_orders"
+          "funeral"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Weddings, Baptisms & Funerals",
+            "path": "/weddings-baptisms-funerals",
+            "read": "2026-10-21",
+            "basis": "stated"
+          },
           {
             "quote": "We recognize baptism and Eucharist as the two sacraments Christ gave the church. Our journey of faith and worship also commonly includes these sacramental markers: confirmation, confession, marriage, ordination, and anointing with oil those who are sick or dying.",
             "path": "https://www.episcopalchurch.org/who-we-are/what-we-believe/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Spencer Potter Jr.",
+          "title": "The Rev.",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "THE REV. SPENCER POTTER JR., Rector",
+            "path": "/staff",
+            "read": "2026-10-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2009,
+          "education": [
+            "Virginia Theological Seminary"
+          ],
+          "summary": "Fr. Spencer has been the Rector of St Andrew's since January 25, 2009. He is a graduate of Virginia Theological Seminary."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Fr. Spencer, has been the Rector of St Andrew's since January 25, 2009 … He is a graduate of Virginia Theological Seminary",
+            "path": "/staff",
+            "read": "2026-10-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Music Director",
+            "role": "worship_music"
+          },
+          {
+            "title": "Organist",
+            "role": "organist_pianist"
+          },
+          {
+            "title": "Parish Administrator",
+            "role": "administration"
+          },
+          {
+            "title": "Bookkeeper",
+            "role": "business_finance"
+          },
+          {
+            "title": "Volunteer Director of Parish Life",
+            "role": "volunteer_leader"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name], Music Director",
+            "path": "/staff",
+            "read": "2026-10-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Organist",
+            "path": "/staff",
+            "read": "2026-10-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Parish Administrator",
+            "path": "/staff",
+            "read": "2026-10-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Bookkeeper",
+            "path": "/staff",
+            "read": "2026-10-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Volunteer Director of Parish Life",
+            "path": "/staff",
+            "read": "2026-10-21",
+            "basis": "stated"
           }
         ]
       }

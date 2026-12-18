@@ -31,11 +31,194 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "monday",
+            "time": "18:30",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Monday at 6:30pm",
+            "path": "/home",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional",
+          "contemporary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Traditional Worship\nSunday at 8am\nMonday at 6:30pm\n\nContemporary Worship\nSunday at 10:45am",
+            "path": "/home",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Traditional Worship … Contemporary Worship",
+            "path": "/im-new",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns",
+          "organ",
+          "praise_team"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Experience the beauty of traditional hymns, the church’s pipe organ … featuring a mix of praise music led by our worship teams",
+            "path": "/im-new",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "mixed",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Dress is casual or traditional",
+            "path": "/im-new",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "in our sanctuary",
+            "path": "/im-new",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "0",
+            "max": "2"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "a nursery is available for little ones under three",
+            "path": "/im-new",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "GriefShare",
+            "kind": "recovery"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "GriefShare is a caring, Christ-centered support group where you’ll find comfort, understanding, and hope",
+            "path": "/events",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Trinity Lutheran Church & School",
+            "path": "/home",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "As a proud member of the Lutheran Church – Missouri Synod",
+            "path": "/who-we-are",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Trinity Lutheran Church in Crown Point is part of the Lutheran Church—Missouri Synod",
+            "path": "/what-we-believe",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "As a proud member of the Lutheran Church – Missouri Synod",
+            "path": "/who-we-are",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Trinity Lutheran Church in Crown Point is part of the Lutheran Church—Missouri Synod",
+            "path": "/what-we-believe",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church is rooted in the good news of Jesus Christ, offering salvation through faith. They are grounded in God's Word as a guide for life and participate in worship and Sacraments.",
+          "path": "What we believe"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "At Trinity, we are joyfully rooted in the good news of Jesus Christ, the heart of the Bible’s message that God freely offers salvation through faith in Him",
+            "path": "/home",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,13 +230,31 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe in one God, made up of three persons:\n\n * God the Father … Jesus, God’s Son … The Holy Spirit",
+            "path": "/what-we-believe",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Those who hear this Good News and believe it receive the eternal life it promises",
+            "path": "/what-we-believe",
+            "read": "2026-06-15",
+            "basis": "stated"
           }
         ]
       },
@@ -64,7 +265,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -102,7 +303,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -111,20 +312,227 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We celebrate Holy Communion each week, the gift of Christ’s forgiveness for all",
+            "path": "/im-new",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "We celebrate Holy Communion at every service",
+            "path": "/im-new",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Hal Toenjes",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Hal Toenjes\n   \n   Senior Pastor",
+            "path": "/who-we-are",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "associate_pastor"
+          },
+          {
+            "role": "deacon"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n   \n   Associate Pastor",
+            "path": "/who-we-are",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Deaconess",
+            "path": "/who-we-are",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "administration"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "business_finance"
+          },
+          {
+            "role": "communications"
+          },
+          {
+            "role": "facilities"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n   \n   Director of Operations & Technology",
+            "path": "/who-we-are",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Church Secretary",
+            "path": "/who-we-are",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Bookkeeper",
+            "path": "/who-we-are",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Director of Communications",
+            "path": "/who-we-are",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Facilties Manager",
+            "path": "/who-we-are",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Trinity Lutheran Church & School",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Trinity Lutheran Church & School",
+            "path": "/home",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Growing in faith, together.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Growing in faith, together",
+            "path": "/home",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "At Trinity, you’re invited to experience the hope and forgiveness found in Jesus Christ. Together, we grow in faith through God’s Word and joyfully use our gifts to serve others in His name.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "At Trinity Lutheran Church & School, you’re invited to experience the hope and forgiveness found in Jesus Christ",
+            "path": "/home",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1868,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Founded in 1868",
+            "path": "/who-we-are",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Lutheran Church – Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "As a proud member of the Lutheran Church – Missouri Synod",
+            "path": "/who-we-are",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Trinity Lutheran Church in Crown Point is part of the Lutheran Church—Missouri Synod",
+            "path": "/what-we-believe",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "growing together in God’s Word",
+          "serving our neighbor to witness Christ’s love",
+          "God’s Word",
+          "worship",
+          "fellowship"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Trinity is a family growing together, learning God’s Word, serving our neighbor to witness Christ’s love",
+            "path": "/who-we-are",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "At Trinity, we grow together through God’s Word, worship, and fellowship, supporting one another in His grace",
+            "path": "/im-new",
+            "read": "2026-06-15",
+            "basis": "stated"
           }
         ]
       }

@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -195,32 +195,23 @@
             "basis": "stated"
           }
         ]
-      },
-      "livestream": {
-        "value": {
-          "platforms": [
-            "youtube"
-          ],
-          "live": true
-        },
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Free Chapel Preschool",
+            "ages": {
+              "min": "toddler",
+              "max": "preschool"
+            }
+          }
+        ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "FCY Online streams Sunday nights on YouTube",
-            "path": "/watchparties",
-            "read": "2026-03-01",
-            "basis": "stated"
-          }
-        ]
-      },
-      "buildings": {
-        "value": [
-          "cafe"
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Free Chapel Café",
+            "quote": "Free Chapel Preschool",
             "path": "/oc",
             "read": "2026-03-01",
             "basis": "stated"
@@ -259,7 +250,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Whether you're a couple or an entire family, couples groups are for fellowship, Bible study, and just doing life together",
+            "quote": "couples groups are for fellowship, Bible study, and just doing life together",
             "path": "/smallgroups",
             "read": "2026-03-01",
             "basis": "stated"
@@ -283,7 +274,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Gather together through worship, learning, and experiencing community in connect groups, joining with other young adults",
+            "quote": "joining with other young adults",
             "path": "/smallgroups",
             "read": "2026-03-01",
             "basis": "stated"
@@ -310,7 +301,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Whether you're a couple or an entire family, couples groups are for fellowship, Bible study, and just doing life together",
+            "quote": "couples groups are for fellowship, Bible study, and just doing life together",
             "path": "/smallgroups",
             "read": "2026-03-01",
             "basis": "stated"
@@ -408,12 +399,21 @@
         "value": [
           {
             "name": "Free Chapel Counseling"
+          },
+          {
+            "name": "Victorious Minds"
           }
         ],
         "badge": "published",
         "evidence": [
           {
             "quote": "Free Chapel Counseling utilizes professional counselors and referral services to address the following types of counseling: Addictions, pre-marital, marriage, grief, family crisis, divorce care, adolescent, and depression",
+            "path": "/counseling",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Victorious Minds\n\nBecome equipped with the tools and mindset to overcome challenges, cultivate resilience, and achieve personal triumph",
             "path": "/counseling",
             "read": "2026-03-01",
             "basis": "stated"
@@ -501,22 +501,6 @@
           }
         ]
       },
-      "foodAssistance": {
-        "value": [
-          {
-            "kind": "food_pantry"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "We're able to provide fresh groceries 3 times per month, every month all year to thousands of families in need",
-            "path": "/outreach",
-            "read": "2026-03-01",
-            "basis": "stated"
-          }
-        ]
-      },
       "socialJustice": {
         "value": [
           "pro_life_advocacy",
@@ -540,21 +524,6 @@
       }
     },
     "beliefs": {
-      "statementOfFaith": {
-        "value": {
-          "summary": "Salvation is achieved by believing that Jesus is the Son of God, died for sins, and rose again, and calling on Him for forgiveness.",
-          "path": "salvation"
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "I believe that Jesus is the Son of God, He died for my sins and rose again on the third day",
-            "path": "/salvation",
-            "read": "2026-03-01",
-            "basis": "stated"
-          }
-        ]
-      },
       "scriptureView": {
         "value": "inspired_authoritative",
         "badge": "published",
@@ -573,6 +542,18 @@
         "evidence": [
           {
             "quote": "In one God eternally existing in three persons; namely, the Father, Son, and Holy Ghost.",
+            "path": "https://www.churchofgod.org/beliefs/declaration-of-faith",
+            "read": "2026-10-28",
+            "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "That justification, regeneration, and the new birth are wrought by faith in the blood of Jesus Christ.",
             "path": "https://www.churchofgod.org/beliefs/declaration-of-faith",
             "read": "2026-10-28",
             "basis": "denomination_default"
@@ -630,6 +611,22 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion",
+          "foot_washing"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In water baptism by immersion, and all who repent should be baptized in the name of the Father, and of the Son, and of the Holy Ghost. \\ Divine healing is provided for all in the atonement. \\ In the Lord’s Supper and washing of the saints’ feet.",
+            "path": "https://www.churchofgod.org/beliefs/declaration-of-faith",
+            "read": "2026-10-28",
+            "basis": "denomination_default"
+          }
+        ]
       }
     },
     "leadership": {
@@ -673,12 +670,6 @@
             "path": "/",
             "read": "2026-03-01",
             "basis": "stated"
-          },
-          {
-            "quote": "Free Chapel is a contemporary Christian church",
-            "path": "/about",
-            "read": "2026-03-01",
-            "basis": "stated"
           }
         ]
       },
@@ -694,25 +685,7 @@
           },
           {
             "quote": "INSPIRING PEOPLE TO LIVE FOR JESUS",
-            "path": "/outreach",
-            "read": "2026-03-01",
-            "basis": "stated"
-          },
-          {
-            "quote": "INSPIRING PEOPLE TO LIVE FOR JESUS",
             "path": "/give",
-            "read": "2026-03-01",
-            "basis": "stated"
-          }
-        ]
-      },
-      "selfDescription": {
-        "value": "A contemporary Christian church with a passion for people and a global vision.",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "We are a church with a passion for people.\n\nFree Chapel is a contemporary Christian church",
-            "path": "/about",
             "read": "2026-03-01",
             "basis": "stated"
           }
@@ -723,10 +696,6 @@
           {
             "kind": "accreditation",
             "name": "Evangelical Council for Financial Accountability"
-          },
-          {
-            "kind": "accreditation",
-            "name": "Evangelical Council for Financial Accountability (ECFA)"
           }
         ],
         "badge": "beta",
@@ -814,6 +783,12 @@
             "basis": "stated"
           },
           {
+            "quote": "App",
+            "path": "/watch",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
             "quote": "Download the Free Chapel App for the easiest way to give",
             "path": "/give",
             "read": "2026-03-01",
@@ -828,8 +803,12 @@
             "url": "https://www.facebook.com/groups/freechapelonline"
           },
           {
+            "platform": "instagram",
+            "url": "https://instagram.com/freechapel"
+          },
+          {
             "platform": "youtube",
-            "url": "https://www.youtube.com/channel/UCodf4tnzTNC5vEMeUhSQEWA"
+            "url": "https://www.youtube.com/freechapel"
           },
           {
             "platform": "x",
@@ -845,14 +824,58 @@
             "basis": "stated"
           },
           {
+            "quote": "Instagram",
+            "path": "/app",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
             "quote": "YouTube",
-            "path": "/watchparties",
+            "path": "/app",
             "read": "2026-03-01",
             "basis": "stated"
           },
           {
             "quote": "X (Twitter",
-            "path": "/watchparties",
+            "path": "/app",
+            "read": "2026-03-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "onlineGiving": {
+        "value": {
+          "methods": [
+            "online",
+            "text",
+            "app",
+            "mail",
+            "stock"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Give Online",
+            "path": "/give",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Give By Check",
+            "path": "/give",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Text to Give",
+            "path": "/give",
+            "read": "2026-03-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "non-cash gifts including stocks",
+            "path": "/give",
             "read": "2026-03-01",
             "basis": "stated"
           }

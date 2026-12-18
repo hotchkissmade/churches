@@ -27,11 +27,156 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:20",
+            "kind": "bible_study",
+            "name": "Adult Bible Study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "divine_service",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "09:20 AM – Adult Bible Study & Kids Sunday School",
+            "path": "/",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:30 AM –  Divine Service (communion every Sunday",
+            "path": "/",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Adult Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:20",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "09:20 AM – Adult Bible Study & Kids Sunday School",
+            "path": "/",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "name": "Zion School Band",
+            "kind": "band"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Mr. Fowler has served as Zion’s band teacher for many years",
+            "path": "/staff",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Zion Lutheran Church and School",
+            "path": "/",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "we remain true and proud Lutherans to this day",
+            "path": "/what-we-believe",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Zion Lutheran church was organized in October 1909",
+            "path": "/history",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Zion Lutheran Church and School",
+            "path": "/pastor",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "evangelical",
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Lutheran Church is evangelical because we believe, teach and confess the good news",
+            "path": "/what-we-believe",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in the Trinity, the authority and truth of the Bible, and salvation through grace alone through faith in Jesus Christ. It teaches that humans have a sinful nature and that God will ultimately judge the world, leading the faithful to a New Creation.",
+          "path": "We believe, teach and confess Jesus Christ and Him crucified for the salvation of all people"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe, teach and confess Jesus Christ and Him crucified for the salvation of all people",
+            "path": "/what-we-believe",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -43,8 +188,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe that the One eternal God is Three Persons: the Father … the Son … and the Holy Spirit",
+            "path": "/what-we-believe",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -53,15 +204,30 @@
           }
         ]
       },
-      "creeds": {
-        "value": [
-          "apostles_creed",
-          "nicene_creed",
-          "athanasian_creed",
-          "book_of_concord"
-        ],
+      "salvation": {
+        "value": "grace_through_faith",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "we have salvation by God’s grace through faith in Jesus Christ alone",
+            "path": "/what-we-believe",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "apostles_creed"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Lutheran Church is part of the one, holy, Christian and apostolic Church confessed in the Apostles’ Creed",
+            "path": "/what-we-believe",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -96,9 +262,30 @@
           }
         ]
       },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "funeral"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Sacrament of Holy Baptism is a rite that incorporates one into the life of the local congregation",
+            "path": "/baptisms",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Funeral Service in the church is intended for those who depart this life in the Christian faith",
+            "path": "/funerals",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -107,20 +294,226 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Divine Service (communion every Sunday",
+            "path": "/",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
-      "womenInLeadership": {
+      "leadPastor": {
         "value": {
-          "stance": "male_only_clergy"
+          "name": "Lloyd Willweber",
+          "title": "Pastor",
+          "role": "lead_pastor"
         },
         "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Lloyd Willweber",
+            "path": "/staff",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "Concordia University",
+            "Concordia Seminary"
+          ],
+          "summary": "Pastor Willweber attended Zion Lutheran School, received a teaching degree from Concordia University, and attended Concordia Seminary in St. Louis."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "He was able to attend the Concordia Seminary in St. Louis, MO along with two of his sons",
+            "path": "/staff",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "4-6 Grade Teacher",
+            "role": "education_discipleship"
+          },
+          {
+            "title": "K-3 Teacher",
+            "role": "education_discipleship"
+          },
+          {
+            "title": "Teacher’s Assistant",
+            "role": "education_discipleship"
+          },
+          {
+            "title": "Teacher Assistant",
+            "role": "education_discipleship"
+          },
+          {
+            "title": "Custodian",
+            "role": "facilities"
+          },
+          {
+            "title": "Volunteer and Substitute",
+            "role": "volunteer_leader"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Mrs. [name]\n\n\n4-6 Grade Teacher",
+            "path": "/staff",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mrs. [name]\n\n\nK-3 Teacher",
+            "path": "/staff",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mrs. [name]\n\n\nTeacher’s Assistant",
+            "path": "/staff",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Zion welcomes Mrs. [name] as their new Teacher Assistant for their upper grades",
+            "path": "/staff",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Zion Lutheran Church and School is happy to welcome Mrs. [name] now as their new part-time custodian",
+            "path": "/staff",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Ms. [name]\n\n\nVolunteer and Substitute",
+            "path": "/staff",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "stance": "male_only_clergy",
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Zion Lutheran Church and School",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to Zion Lutheran Church and School",
+            "path": "/",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Zion Lutheran Church and School is happy to have Pastor Willweber here with us",
+            "path": "/staff",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "We are committed to the mission of proclaiming to the world the message of God’s reconciling work revealed in Jesus Christ and proceeding in the Spirit of God.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are committed to the mission of proclaiming to the world the message of God’s reconciling work revealed in Jesus Christ and proceeding in the Spirit of God",
+            "path": "/",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Zion is a church and school in Terra Bella, CA with all kinds of activities to help you and your family discover, explore, and develop a relationship with Jesus Christ.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Zion is a church and school in Terra Bella, CA with all kinds of activities to help you and your family discover, explore, and develop a relationship with Jesus Christ",
+            "path": "/",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1909,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Zion Lutheran church was organized in October 1909",
+            "path": "/history",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "LCMS"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Zion is the only California LCMS congregation located outside a general town site",
+            "path": "/history",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "paypal",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "It’s easy to make a contribution to Zion Lutheran Church using PayPal",
+            "path": "/make-a-donation",
+            "read": "2026-03-16",
+            "basis": "stated"
           }
         ]
       }

@@ -31,11 +31,80 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "offering in-person worship (Sundays at 10:30",
+            "path": "/worship",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical",
+          "contemporary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We use a selection of liturgies … and we have a \"contemporary\" service once a month",
+            "path": "/worship",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "which can be Livestreamed online. Find links below to view our worship online at Facebook",
+            "path": "/worship",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "Christians live in Christ through faith and in their neighbor through love, following the promises of God in Christ.",
+          "path": "/about-us"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "They live in Christ through faith and in the neighbor through love",
+            "path": "/about-us",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christians know God as the Holy Trinity: Father, Son and Holy Spirit.",
@@ -49,6 +118,12 @@
         "value": "grace_through_faith",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Through the death and resurrection of Christ God receives the called, sinners and saints all, by way of mercy and forgiveness and grace",
+            "path": "/the-shape-of-worship",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
           {
             "quote": "sinners are justified by grace through faith, not works.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/theology",
@@ -65,7 +140,7 @@
           "book_of_concord",
           "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Concord gathers the ecumenical creeds and Lutheran confessions, including the Augsburg Confession and Small and Large Catechisms. The ELCA affirms these teachings in its constitution",
@@ -76,18 +151,83 @@
         ]
       }
     },
+    "sacraments": {
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "the dying and rising of baptism",
+            "path": "/the-shape-of-worship",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Then worship culminates in a meal (on Sundays when communion is celebrated",
+            "path": "/the-shape-of-worship",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "leadership": {
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The first female presiding bishop of the ELCA, Eaton was reelected to a second six-year term in 2019.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/elca-lutherans",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "This is our calling, to be who God has created us to be in Christ Jesus, confident that God is using our many gifts for the sake of the world’s deepest need.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "This is our calling, to be who God has created us to be in Christ Jesus, confident that God is using our many gifts for the sake of the world’s deepest need",
+            "path": "/about-us",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "meaningful worship",
+          "compassionate hearts for service",
+          "deep faith traditions",
+          "desire to spread God’s word",
+          "an influx of young family energy",
+          "farming and ranching wisdom",
+          "beautiful outdoor environs",
+          "freedom of country life",
+          "bearing witness to God’s creative and redeeming love for the sake of the world"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We offer up the values and gifts of this community to God and to the world: meaningful worship, compassionate hearts for service, deep faith traditions",
+            "path": "/about-us",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "a community called to bear witness to God’s creative and redeeming love for the sake of the world",
+            "path": "/invitation",
+            "read": "2026-11-01",
+            "basis": "stated"
           }
         ]
       }

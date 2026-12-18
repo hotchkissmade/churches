@@ -31,11 +31,198 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:45",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "divine_service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "18:30",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Adult Bible Study: 8:45 a.m",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "Divine Service at 10:00 a.m",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "Divine Service (Sundays at 10:00 a.m",
+            "path": "/divine-service-schedule",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "Adult Bible Study: 6:30 p.m",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical",
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We use liturgies from the Lutheran Service Book (LSB) in a traditional format",
+            "path": "/divine-service-schedule",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "vbsCamps": {
+        "value": [
+          {
+            "name": "Vacation Bible School",
+            "ages": {
+              "min": "5",
+              "max": "12"
+            },
+            "meets": [
+              {
+                "days": [
+                  "monday",
+                  "tuesday",
+                  "wednesday",
+                  "thursday",
+                  "friday"
+                ],
+                "time": "08:45",
+                "frequency": "seasonal"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Savior's Lutheran Church in Pacifica is sponsoring our 40+ Years - Vacation Bible School (VBS … Ages 5 through 12 are invited",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "women": {
+        "value": [
+          {
+            "name": "Ladies Breakfast"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Ladies Breakfast for Yolanda Hempe (August 17th, 2024",
+            "path": "/past-events",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We're a confessional LCMS Lutheran church",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our Savior's Lutheran Church History",
+            "path": "/church-history",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "As members of the Lutheran Church – Missouri Synod",
+            "path": "/we-confess-the-bible-is-gods-holy-word",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "After becoming a Lutheran, Pastor Hempe began listening to Lutheran Public Radio daily",
+            "path": "/meet-our-pastor",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "In The Lutheran Church, Missouri Synod",
+            "path": "/httpsoursaviorslutheranpacificacom",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "As members of the Lutheran Church – Missouri Synod",
+            "path": "/we-confess-the-bible-is-gods-holy-word",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "A confessional LCMS Lutheran church dedicated to preaching Christ crucified for the salvation of the world.",
+          "path": "/"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We're a confessional LCMS Lutheran church in Pacifica, California, dedicated to preaching Christ crucified for the salvation of the world",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,13 +234,43 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "we worship the triune God — Father, Son, and Holy Spirit — three persons in one divine essence",
+            "path": "/the-holy-trinity",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "apart from faith in the life-giving and fully atoning blood of Christ",
+            "path": "/our-sinful-human-nature",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "we are saved by grace through the blood of Jesus Christ (sola gratia), and that we are justified through faith, not by our works (sola fide",
+            "path": "/we-confess-the-bible-is-gods-holy-word",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are saved by grace alone, through faith alone, in Christ alone, as taught by Scripture alone",
+            "path": "/we-confess-law-and-gospel",
+            "read": "2026-08-21",
+            "basis": "stated"
           }
         ]
       },
@@ -64,8 +281,32 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "Nicene and Apostles’ Creeds: The word “creed” comes from the Latin word for “to believe",
+            "path": "/httpsoursaviorslutheranpacificacom",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "we confess the three ecumenical creeds, namely the Apostles’, Nicene, and Athanasian Creeds",
+            "path": "/the-holy-trinity",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "we hold to the confessional documents found in the unaltered Book of Concord of 1580",
+            "path": "/we-confess-the-bible-is-gods-holy-word",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "In the Apostles’ Creed, we confess who God is and what He has done and continues to do for us",
+            "path": "/we-confess-the-christian-faith",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -80,6 +321,12 @@
         "value": "infants_and_believers",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Why are infants and young children baptized?\n\nThey are baptized for the same reason adults are baptized",
+            "path": "/baptism",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
           {
             "quote": "Baptism is conferred on babies, children and adults alike in the Lutheran church.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -100,10 +347,55 @@
           }
         ]
       },
-      "communionAccess": {
-        "value": "closed",
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "the Holy Spirit creates and sustains faith through Holy Baptism, the Lord’s Supper",
+            "path": "/the-holy-trinity",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "lavish upon Her the forgiveness of sins in the sacraments of Holy Baptism, Holy Absolution, and Holy Communion",
+            "path": "/we-confess-the-christian-faith",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "there are definitely two Sacraments: Holy Baptism (Matthew 28:19 and Acts 2:38-39), and the Lord’s Supper (Matthew 26:26-28",
+            "path": "/what-is-a-sacrament",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "What is the Sacrament of the Altar, also known as Communion",
+            "path": "/the-lords-supper",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "In Holy Baptism we have passed through His grace into His resurrection",
+            "path": "/baptism",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "communionAccess": {
+        "value": "closed",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We maintain the historic practice of the church of Closed Communion",
+            "path": "/divine-service-schedule",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -111,20 +403,188 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our Savior's Lutheran Church celebrates the Lord’s Supper (Holy Communion) every Sunday",
+            "path": "/divine-service-schedule",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "sunday"
+            ],
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Congregational Confession and Absolution is integrated into our worship services",
+            "path": "/divine-service-schedule",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Kevin Hempe",
+          "title": "Reverend",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Reverend Kevin Hempe",
+            "path": "/meet-our-pastor",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "summary": "Pastor Hempe served in the Marine Corps as an infantryman during Operation Desert storm and was previously a public school teacher."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Hempe joined the Marine Corps serving as an infantryman during Operation Desert storm … Following the Marine Corps, he became a public school teacher",
+            "path": "/meet-our-pastor",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Our Savior's Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to Our Savior's Lutheran Church, Pacifica",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "dedicated to preaching Christ crucified for the salvation of the world",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "dedicated to preaching Christ crucified for the salvation of the world",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "confessional LCMS Lutheran church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We're a confessional LCMS Lutheran church in Pacifica, California",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "LCMS"
+          },
+          {
+            "kind": "synod",
+            "name": "Lutheran Church, Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We're a confessional LCMS Lutheran church",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "In The Lutheran Church, Missouri Synod",
+            "path": "/httpsoursaviorslutheranpacificacom",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "As members of the Lutheran Church – Missouri Synod",
+            "path": "/we-confess-the-bible-is-gods-holy-word",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "website"
+          ],
+          "path": "/2024-sermons"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sermons (2024",
+            "path": "/2024-sermons",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "onlineGiving": {
+        "value": {
+          "platform": "paypal",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Online giving is now available via PayPal. You do not need a PayPal account as debit and credit cards are also accepted",
+            "path": "/donate",
+            "read": "2026-08-21",
+            "basis": "stated"
           }
         ]
       }
