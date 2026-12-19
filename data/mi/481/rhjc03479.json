@@ -31,8 +31,187 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "10:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Services every Sunday at 10:00A",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bible Study is open to all\n\nWednesday Mornings 10A-11A",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Evenings 6-7P",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "1841 Middlebelt Rd.",
+            "city": "Garden City",
+            "state": "MI",
+            "zip": "48135",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "1841 Middlebelt Rd.\nGarden City, MI 48135",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Garden City Presbyterian Church",
+            "address": {
+              "street": "1841 Middlebelt Rd.",
+              "city": "Garden City",
+              "state": "MI",
+              "zip": "48135",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Garden City Presbyterian Church\n1841 Middlebelt Rd.\nGarden City, MI 48135",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              },
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Bible Study is open to all\n\nWednesday Mornings 10A-11A\nWednesday Evenings 6-7P",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Food Pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Food Pantry\nis open every Tuesday\nfrom 12-3P",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "food",
+            "name": "Food Pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Food Pantry\nis open every Tuesday\nfrom 12-3P\nfor residents of Garden City, Inkster, Westland, Dearborn Heights",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Garden City Presbyterian Church",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "apostles_creed",
@@ -40,7 +219,7 @@
           "westminster_standards",
           "book_of_confessions"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Confessions contains the Nicene Creed, the Apostles’ Creed, the Scots Confession, the Heidelberg Catechism, the Second Helvetic Confession, the Westminster Confession of Faith, the Shorter Catechism, the Larger Catechism",
@@ -58,7 +237,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The water used for Baptism should be from a local source, and may be applied with the hand, by pouring, or through immersion.",
@@ -82,7 +261,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "All who come to the table are offered the bread and cup, regardless of their age or understanding.",
@@ -94,7 +273,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lord’s Supper shall be celebrated as a regular part of the Service for the Lord’s Day, preceded by the proclamation of the Word, in the gathering of the people of God.",
@@ -127,13 +306,75 @@
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Christ alone rules, calls, teaches, and uses the Church as he wills, exercising his authority by the ministry of women and men for the establishment and extension of God’s new creation.",
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Garden City Presbyterian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Garden City Presbyterian Church",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "To serve God through Word and Witness; To treat all human beings as sisters and brothers; and to foster responsible stewardship of all God’s creation.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our Mission is to serve God through Word and Witness; To treat all human beings as sisters and brothers; and to foster responsible stewardship of all God’s creation",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are a community of faith.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a community of faith",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Serving this community since 1832.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Serving this Community Since 1832",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1832,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Serving this Community Since 1832",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
           }
         ]
       }

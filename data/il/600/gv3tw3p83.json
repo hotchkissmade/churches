@@ -27,14 +27,132 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:15",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Join us for Worship at 10:15 am on Sunday mornings",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "classrooms"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "invite them downstairs to their classrooms",
+            "path": "/children",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "0",
+            "max": "2"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Child care is available every Sunday for kids under 3 years old",
+            "path": "/children",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Sunday Squad",
+            "ages": {
+              "min": "3",
+              "max": "11"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday Squad: Is specifically designed for kids in 1st-5th grade (or 3 years to 11 years",
+            "path": "/children",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Youth House"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "[name], Director of Student Ministries",
+            "path": "/youth",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Evangelical",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Evangelical Covenant Church",
+            "path": "/who-we-are",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "theologicalTradition": {
         "value": [
           "evangelical"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "Although we are like many evangelical congregations",
+            "path": "/who-we-are",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
           {
             "quote": "We are evangelical but not exclusive, biblical but not doctrinaire, traditional but not rigid, congregational but not independent.",
             "path": "https://covchurch.org/beliefs/",
@@ -45,6 +163,59 @@
       }
     },
     "leadership": {
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "Bachelor of Arts",
+            "Master of Divinity",
+            "Doctor of Ministry"
+          ],
+          "summary": "Rev. Dr. David Kersten was the Vice President for Church Relations and Dean of North Park Theological Seminary from 2012-2022."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Dr. David Kersten was the Vice President for Church Relations and Dean of North Park Theological Seminary from 2012-2022",
+            "path": "/our-staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "youth"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] … began serving as the Director of Student Ministries",
+            "path": "/our-staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] joined the team at Northwest Covenant in 2022. [name] has served at Winnetka Covenant Church",
+            "path": "/our-staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] became the Director of Administration and Communication in 2018",
+            "path": "/our-staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "congregational"
@@ -52,10 +223,102 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "We are congregational but not independent",
+            "path": "/who-we-are",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
             "quote": "We are evangelical but not exclusive, biblical but not doctrinaire, traditional but not rigid, congregational but not independent.",
             "path": "https://covchurch.org/beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sarah Winter\n\nPastor of Family Ministries",
+            "path": "/our-staff",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Our mission is to build bridges within our church community and inspire transformation through genuine relationships, sincere1 service, and enduring faith.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our mission is to build bridges within our church community and inspire transformation through genuine relationships, sincere service, and enduring faith",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We Foster Spiritual Growth, Meaningful Relationships, and Positive Change for Every Individual in Our Community",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We Foster Spiritual Growth, Meaningful Relationships, and Positive Change for Every Individual in Our Community",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The church began with a vision to serve as a cornerstone of faith and connection, growing alongside the needs of its congregation and offering services close to where members live.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We began with the vision to serve as a cornerstone of faith and connection for our neighbors. Over time, we have grown alongside the evolving needs of our congregation",
+            "path": "/who-we-are",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Evangelical Covenant Church"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Evangelical Covenant Church",
+            "path": "/who-we-are",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Spiritual Growth Together",
+          "Genuine Connections",
+          "Compassionate Support"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Spiritual Growth Together … Genuine Connections … Compassionate Support",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
           }
         ]
       }

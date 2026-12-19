@@ -27,14 +27,165 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "join us, online or in person, at 10:30 am on Sundays",
+            "path": "/visit-us",
+            "read": "2026-06-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "expect a warm welcome as you step through our doors"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "When you join us in person, you can expect a warm welcome as you step through our doors",
+            "path": "/visit-us",
+            "read": "2026-06-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "contemporary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our services are a blend of mostly contemporary music",
+            "path": "/connect/questions",
+            "read": "2026-06-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "We primarily feature contemporary music",
+            "path": "/visit-us",
+            "read": "2026-06-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns",
+          "contemporary_band"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "mostly contemporary music with hymns and older worship songs thrown in as well",
+            "path": "/connect/questions",
+            "read": "2026-06-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "We primarily feature contemporary music, with occasional touches of older praise, worship songs, and hymns",
+            "path": "/visit-us",
+            "read": "2026-06-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "casual",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Embracing a \"come as you are\" atmosphere, our dress code is simple: wear some. Ties and socks are optional, and most choose to keep it casual",
+            "path": "/visit-us",
+            "read": "2026-06-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We monitor our YouTube livestream",
+            "path": "/visit-us",
+            "read": "2026-06-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "fellowship_hall"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "we hold our worship service in our fellowship hall",
+            "path": "/connect/questions",
+            "read": "2026-06-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "your kids will join you in the sanctuary initially",
+            "path": "/visit-us",
+            "read": "2026-06-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "socialJustice": {
+        "value": [
+          "pro_life_advocacy"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We firmly advocate for the sanctity of life, acknowledging that it is not within human authority to terminate life, whether pre-birth or through assisted suicide",
+            "path": "/about-us/our-beliefs",
+            "read": "2026-06-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We are rooted in Wesleyan-Arminian theology",
+            "path": "/about-us/our-beliefs",
+            "read": "2026-06-12",
+            "basis": "stated"
+          },
           {
             "quote": "We are Wesleyan Holiness Arminian in our understanding that mankind has been endowed with free will",
             "path": "https://www.jesusisthesubject.org/mission-beliefs/",
@@ -43,10 +194,28 @@
           }
         ]
       },
+      "scriptureView": {
+        "value": "infallible",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "whose words are contained within the infallible Bible",
+            "path": "/about-us/our-beliefs",
+            "read": "2026-06-12",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "The Trinity stands as a cornerstone of our faith. God, the eternal creator, reveals Himself in the three divine manifestations of the Father, the Son, and the Holy Spirit",
+            "path": "/about-us/our-beliefs",
+            "read": "2026-06-12",
+            "basis": "stated"
+          },
           {
             "quote": "The Father, Son, and Holy Spirit are distinct Persons. Each Person is fully God. There is only one God.",
             "path": "https://www.jesusisthesubject.org/mission-beliefs/",
@@ -54,18 +223,32 @@
             "basis": "denomination_default"
           }
         ]
-      }
-    },
-    "sacraments": {
-      "baptismSubjects": {
-        "value": "believers_only",
+      },
+      "sanctityOfLife": {
+        "value": "opposes_abortion",
         "badge": "beta",
         "evidence": [
           {
-            "quote": "We do not baptize babies because we practice “believer” baptism.",
-            "path": "https://www.jesusisthesubject.org/mission-beliefs/",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "We firmly advocate for the sanctity of life, acknowledging that it is not within human authority to terminate life, whether pre-birth or through assisted suicide",
+            "path": "/about-us/our-beliefs",
+            "read": "2026-06-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "sacraments": {
+      "baptismMode": {
+        "value": [
+          "immersion"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "is practiced through immersion",
+            "path": "/about-us/our-beliefs",
+            "read": "2026-06-12",
+            "basis": "stated"
           }
         ]
       },
@@ -73,6 +256,12 @@
         "value": "ordinance_symbol",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Baptism, symbolizing the death of one's old self, burial with Christ, and rising to new life",
+            "path": "/about-us/our-beliefs",
+            "read": "2026-06-12",
+            "basis": "stated"
+          },
           {
             "quote": "The Church of God teaches that baptism is the outward expression of the inward works of salvation.",
             "path": "https://www.jesusisthesubject.org/mission-beliefs/",
@@ -90,10 +279,149 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "we follow His commandment by observing the Lord's Supper … we wash one another's feet",
+            "path": "/about-us/our-beliefs",
+            "read": "2026-06-12",
+            "basis": "stated"
+          },
+          {
             "quote": "The Church of God recognizes three ordinances: communion, baptism, and foot washing.",
             "path": "https://www.jesusisthesubject.org/mission-beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Mike Parks",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor\n\nMike Parks",
+            "path": "/about-us/our-staff",
+            "read": "2026-06-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "associate_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Associate Pastor\n\n[name]",
+            "path": "/about-us/our-staff",
+            "read": "2026-06-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "children"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "education_discipleship"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Kids Hope Director\n\n[name]",
+            "path": "/about-us/our-staff",
+            "read": "2026-06-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship Leader/Church Secretary\n\n[name]",
+            "path": "/about-us/our-staff",
+            "read": "2026-06-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Christian Education Director\n\n[name]",
+            "path": "/about-us/our-staff",
+            "read": "2026-06-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Making disciples who find and experience life in Jesus together!",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Making disciples who find and experience life in Jesus together",
+            "path": "/about-us/our-mission",
+            "read": "2026-06-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We're a small church with a big heart! We love Jesus, we love people, and we are passionate about missions.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We're a small church with a big heart! We love Jesus, we love people, and we are passionate about missions",
+            "path": "/about-us/our-staff",
+            "read": "2026-06-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "association",
+            "name": "Church of God (Anderson)"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are affiliated with the Church of God (Anderson",
+            "path": "/about-us/our-beliefs",
+            "read": "2026-06-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Love God",
+          "Love Others",
+          "Discipleship",
+          "Missions"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We have 2 MANDATES:\n\n1. Love God\n\n2. Love Others",
+            "path": "/about-us/our-mission",
+            "read": "2026-06-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Discipleship is a priority in our fellowship … We are a very missions minded congregation",
+            "path": "/connect/questions",
+            "read": "2026-06-12",
+            "basis": "stated"
           }
         ]
       }

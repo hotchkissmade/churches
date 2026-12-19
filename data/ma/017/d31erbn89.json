@@ -31,10 +31,17 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          },
           {
             "day": "sunday",
             "time": "10:00",
@@ -45,6 +52,12 @@
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "with pre-service prayer starting at 9:30",
+            "path": "/visit",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
           {
             "quote": "Join us on Sundays at 10 am",
             "path": "/",
@@ -78,7 +91,7 @@
         ]
       },
       "parking": {
-        "value": "We’ll have a parking spot for you",
+        "value": "The church provides parking spots for guests.",
         "badge": "published",
         "evidence": [
           {
@@ -91,12 +104,19 @@
       },
       "buildings": {
         "value": [
+          "sanctuary",
           "cafe"
         ],
         "badge": "published",
         "evidence": [
           {
             "quote": "Stop by our café before or after service",
+            "path": "/visit",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Welcome Desk in the lobby just outside our sanctuary",
             "path": "/visit",
             "read": "2026-05-13",
             "basis": "stated"
@@ -122,42 +142,10 @@
       "children": {
         "value": [
           {
-            "name": "CIC Kids 2",
+            "name": "CIC Kids 1 – Nursery",
             "ages": {
-              "min": "Pre K",
-              "max": "Kindergarten"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "10:00",
-                "frequency": "weekly"
-              }
-            ]
-          },
-          {
-            "name": "CIC Kids 3",
-            "ages": {
-              "min": "1st Grade",
-              "max": "2nd Grade"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "10:00",
-                "frequency": "weekly"
-              }
-            ]
-          },
-          {
-            "name": "CIC Kids 4",
-            "ages": {
-              "min": "3rd Grade",
-              "max": "5th Grade"
+              "min": "infant",
+              "max": "toddler"
             },
             "meets": [
               {
@@ -173,19 +161,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "CIC Kids 2 – Pre K/Kindergarten",
-            "path": "/get-involved/kids",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "CIC Kids 3 – 1st-2nd Grade",
-            "path": "/get-involved/kids",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "CIC Kids 4 – 3rd-5th Grade",
+            "quote": "Sundays at 10am\n\n * CIC Kids 1 – Nursery",
             "path": "/get-involved/kids",
             "read": "2026-05-13",
             "basis": "stated"
@@ -224,7 +200,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "the CIC Food Pantry has served families across the MetroWest area of Boston, providing food and practical support to neighbors facing difficult seasons",
+            "quote": "the CIC Food Pantry has served families across the MetroWest area of Boston, providing food and practical support",
             "path": "/foodpantry",
             "read": "2026-05-13",
             "basis": "stated"
@@ -241,7 +217,7 @@
     "beliefs": {
       "statementOfFaith": {
         "value": {
-          "summary": "The church follows the 16 fundamental truths and cardinal doctrines of the Assemblies of God, focusing on personal transformation through Jesus and the Holy Spirit.",
+          "summary": "The church follows the 16 fundamental truths and cardinal doctrines of the Assemblies of God, focusing on personal transformation through Christ and the ministry of the Holy Spirit.",
           "path": "/about"
         },
         "badge": "alpha",
@@ -408,6 +384,25 @@
           }
         ]
       },
+      "leadPastorBio": {
+        "value": {
+          "since": 2008,
+          "education": [
+            "Bachelor’s degree in Biblical Studies and Pastoral Ministries",
+            "Bachelor’s degree in International Business"
+          ],
+          "summary": "Born in Brazil and raised in Massachusetts, Brian graduated from Northpoint Bible College and Johnson & Wales University."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Brian has called Celebration International Church “home,” since 2008",
+            "path": "/about",
+            "read": "2026-05-13",
+            "basis": "stated"
+          }
+        ]
+      },
       "clergy": {
         "value": [
           {
@@ -417,7 +412,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "[name]\n\nAssociate and Youth Pastor",
+            "quote": "Pastor [name] is our Associate and Youth Pastor",
             "path": "/about",
             "read": "2026-05-13",
             "basis": "stated"
@@ -462,7 +457,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Celebration\nInternational Church",
+            "quote": "Wellesley Park Assembly of God was renamed Celebration International Church",
             "path": "/about",
             "read": "2026-05-13",
             "basis": "stated"
@@ -470,7 +465,7 @@
         ]
       },
       "mission": {
-        "value": "REVEAL Christ by first encountering and displaying Him through personal transformation. RAISE people to greater potential/purpose by equipping them for a life of growth and ministry. REACH families, communities and the world, by sending people/followers of Jesus.",
+        "value": "REVEAL: ... we reveal Christ by first encountering and displaying Him through personal transformation. RAISE: ... we raise people to greater potential/purpose by equipping them for a life of growth and ministry. REACH: ... we reach families, communities and the world, by sending people/followers of Jesus.",
         "badge": "alpha",
         "evidence": [
           {
@@ -482,12 +477,12 @@
         ]
       },
       "selfDescription": {
-        "value": "No matter where you are in your faith journey, there is a place here for you.",
+        "value": "A life worth celebrating for all.",
         "badge": "published",
         "evidence": [
           {
-            "quote": "No matter where you are in your faith journey, there is a place here for you",
-            "path": "/",
+            "quote": "OUR VISION\n\n\nA life worth celebrating for all",
+            "path": "/about",
             "read": "2026-05-13",
             "basis": "stated"
           }
@@ -580,25 +575,11 @@
       }
     },
     "online": {
-      "app": {
-        "value": {
-          "provider": "pushpay",
-          "name": "PushPay App"
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Pushpay App\n\nGive, manage recurring gifts and review your transactions directly on the PushPay app",
-            "path": "/give",
-            "read": "2026-05-13",
-            "basis": "stated"
-          }
-        ]
-      },
       "onlineGiving": {
         "value": {
           "platform": "pushpay",
           "methods": [
+            "text",
             "app"
           ]
         },

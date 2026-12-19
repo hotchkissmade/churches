@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -113,7 +113,7 @@
             "name": "Nursery",
             "ages": {
               "min": "infant",
-              "max": "toddler"
+              "max": "preschool"
             },
             "meets": [
               {
@@ -156,31 +156,57 @@
             "basis": "stated"
           }
         ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Youth 4 Truth"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Youth 4 Truth - [name]",
+            "path": "/ministries",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "marriageFamily": {
+        "value": [
+          {
+            "name": "Marriage Counseling Team",
+            "ages": {
+              "min": "adults",
+              "max": "adults"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Ongoing Marriage Counseling Team",
+            "path": "/ministries/bible-institute",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "ministries": {
       "adultEducation": {
         "value": [
           {
-            "name": "Specialty Classes",
-            "kind": "class"
-          },
-          {
-            "name": "The Institute",
-            "kind": "sunday_school"
+            "name": "Bible Institute",
+            "kind": "bible_study"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "provides training through (group) Specialty Classes",
-            "path": "/ministries/bible-institute",
-            "read": "2026-10-31",
-            "basis": "stated"
-          },
-          {
-            "quote": "The Institute also known as Sunday School, is not only for young children, but for all youth and adults",
-            "path": "/ministries/bible-institute",
+            "quote": "Bible Institute - Roslyn [name]",
+            "path": "/ministries",
             "read": "2026-10-31",
             "basis": "stated"
           }
@@ -191,22 +217,12 @@
           {
             "name": "Dance Ministry",
             "kind": "dance"
-          },
-          {
-            "name": "Worship & Praise",
-            "kind": "band"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
             "quote": "Dance – [name]",
-            "path": "/ministries",
-            "read": "2026-10-31",
-            "basis": "stated"
-          },
-          {
-            "quote": "Worship  – [name]",
             "path": "/ministries",
             "read": "2026-10-31",
             "basis": "stated"
@@ -282,12 +298,6 @@
             "path": "/",
             "read": "2026-10-31",
             "basis": "stated"
-          },
-          {
-            "quote": "Pastor Williams obediently fulfills his calling as the proud Pastor of the McCoy Memorial Baptist Church",
-            "path": "/our-pastor/dr-williams",
-            "read": "2026-10-31",
-            "basis": "stated"
           }
         ]
       },
@@ -308,11 +318,20 @@
       "staff": {
         "value": [
           {
+            "role": "deacon"
+          },
+          {
             "role": "administration"
           }
         ],
         "badge": "published",
         "evidence": [
+          {
+            "quote": "Deacons - [name]",
+            "path": "/ministries",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
           {
             "quote": "[name] has been the personal assistant to Dr. R.A. Williams for 7 years",
             "path": "/our-pastor/dr-williams/personal-assistants",
@@ -366,19 +385,19 @@
         ]
       },
       "selfDescription": {
-        "value": "The McCoy Church Family",
+        "value": "We strive to maintain an environment where all feel welcomed, yet also challenged to reach new heights in their relationship with God.",
         "badge": "published",
         "evidence": [
           {
-            "quote": "The McCoy Church Family",
-            "path": "/about/",
+            "quote": "We strive to maintain an environment where all feel welcomed, yet also challenged to reach new heights in their relationship with God",
+            "path": "/",
             "read": "2026-10-31",
             "basis": "stated"
           }
         ]
       },
       "history": {
-        "value": "The McCoy Memorial Baptist Church has served the Los Angeles community since its birth in 1935 and has been led by three Shepherds.",
+        "value": "The McCoy Memorial Baptist Church has served the Los Angeles community since 1935 and has been led by three shepherds: Rev. J. A. H. Eldridge, Dr. E.A. Anderson, and Dr. R.A. Williams, Jr.",
         "badge": "beta",
         "evidence": [
           {
@@ -449,7 +468,8 @@
         "value": {
           "platform": "givelify",
           "methods": [
-            "online"
+            "online",
+            "app"
           ]
         },
         "badge": "published",

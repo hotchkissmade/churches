@@ -31,13 +31,520 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "youth",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "8:00 a.m., 9:00 a.m., & 11:00 a.m",
+            "path": "/services",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "9:00 a.m. | Wonder Church",
+            "path": "/services",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "11:00 a.m",
+            "path": "/services",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "time": "09:00",
+            "frequency": "weekly",
+            "note": "Office hours are 9:00 a.m. – 3:00 p.m., Monday - Friday"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Church office hours are Monday - Friday, 9:00 a.m. to 3:00 p.m",
+            "path": "/clergy-staff",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "They can be reached during office hours (9:00 a.m. – 3:00 p.m., Monday - Friday",
+            "path": "/life-events",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "choir",
+          "handbells"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Adult Choir is the foundation of our music program",
+            "path": "/music",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Handbell Choir welcomes parishioners from eighth grade through any adult age",
+            "path": "/music",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our 10:00 a.m. and 11:00 a.m. services are live-streamed to St. Martin’s YouTube channel",
+            "path": "/services",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Families are welcome and nursery care is available beginning at 9:30 a.m",
+            "path": "/connect",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Children's Formation",
+            "ages": {
+              "min": "Pre-K",
+              "max": "5th Grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Children’s Formation occurs most Sundays from 10:00 a.m. until 10:45 a.m. and welcomes Pre-K-aged children through 5th graders",
+            "path": "/children",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "women": {
+        "value": [
+          {
+            "name": "Daughters of the King",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "time": "10:00",
+                "frequency": "monthly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The group meets on the second Saturday of the month at 9:30 a.m. for refreshments, followed by the meeting at 10:00 a.m",
+            "path": "/adults",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men’s bible study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "frequency": "biweekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "[name] hosts a one-hour lectionary Bible study for men every other Tuesday evening on Zoom",
+            "path": "/adults",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "seniors": {
+        "value": [
+          {
+            "name": "S.A.G.E.s",
+            "ages": {
+              "min": "senior",
+              "max": "senior"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday",
+                  "monday",
+                  "tuesday",
+                  "wednesday",
+                  "thursday",
+                  "friday",
+                  "saturday"
+                ],
+                "frequency": "seasonal"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The S.A.G.E.S (Socially Active, Growing, Engaged Seniors … offers opportunities for seniors to stay actively involved",
+            "path": "/adults",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "care": {
+        "value": [
+          {
+            "name": "Eucharistic Visitors",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly",
+                "note": "Visitors are sent out each Sunday from worship"
+              }
+            ]
+          },
+          {
+            "name": "Pastoral Community of Care"
+          },
+          {
+            "name": "Stephen Ministry"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "our Eucharistic visitors are sent out each Sunday from worship to bring Eucharist to those who are in hospital or homebound",
+            "path": "/pastoral-care",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "parishioners of St. Martin's are trained and supported to offer St. Martin's community pastoral care on occasion",
+            "path": "/pastoral-care",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "To seek the care of a Stephen’s Minister who would companion you through a difficult season",
+            "path": "/pastoral-care",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "name": "Adult Choir",
+            "ages": {
+              "min": "high-school youth",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly",
+                "note": "Thursday rehearsals do not occur during the summer months."
+              },
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "choir"
+          },
+          {
+            "name": "Handbell Choir",
+            "ages": {
+              "min": "eighth grade",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly",
+                "note": "Wednesday rehearsals do not occur during the summer months."
+              }
+            ],
+            "kind": "handbells"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Adult Choir is the foundation of our music program and open to adults and high-school youth",
+            "path": "/music",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Handbell Choir welcomes parishioners from eighth grade through any adult age … [name] directs the Handbell Choir",
+            "path": "/music",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "service_projects",
+            "name": "Habitat for Humanity"
+          },
+          {
+            "kind": "other",
+            "name": "Holy Comforter Friendship Center"
+          },
+          {
+            "kind": "other",
+            "name": "Interfaith Outreach Home"
+          },
+          {
+            "kind": "other",
+            "name": "The Suthers Center for Christian Outreach"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "St. Martin’s has sponsored the construction of a new Habitat home each year for more than 30 years",
+            "path": "/outreach",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. Martin's supports Holy Comforter's Friendship Center specifically from the outreach budget",
+            "path": "/outreach",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. Martin’s supports IOH from the outreach budget",
+            "path": "/outreach",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Suthers Center is the primary outreach of St. Martin's",
+            "path": "/outreach",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "missions": {
+        "value": [
+          {
+            "kind": "partner_organization",
+            "name": "Habitat for Humanity"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "Interfaith Outreach Home"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "The Suthers Center for Christian Outreach"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Habitat for Humanity seeks to put God’s love into action by bringing people together to build homes, communities and hope",
+            "path": "/outreach",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "IOH is a nonprofit organization founded in 1989 to provide a safe, secure, and nurturing environment for homeless families",
+            "path": "/outreach",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Suthers Center is the primary outreach of St. Martin's",
+            "path": "/outreach",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "The Suthers Center Emergency Assistance Program",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "time": "08:00",
+                "frequency": "weekly",
+                "note": "Assistance with utility and phone bills"
+              }
+            ],
+            "kind": "utility_rent_help"
+          },
+          {
+            "name": "The Suthers Center Food Pantry",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "time": "08:00",
+                "frequency": "weekly",
+                "note": "Drive-thru service"
+              }
+            ],
+            "kind": "food_pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Emergency Assistance does not provide rent, but does offer assistance with utility and phone bills",
+            "path": "/outreach",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Pantry operates a drive-thru on Saturday mornings from 8:00 a.m. until 10:00 a.m. at St. Martin's",
+            "path": "/outreach",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "socialJustice": {
+        "value": [
+          "poverty_hunger"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "including monetary giving and hands-on participation in the focus areas of food insecurity, housing stability, and mental health",
+            "path": "/outreach",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "creeds": {
         "value": [
           "book_of_common_prayer"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "A catechism is a set of questions and answers that teach the foundational truths of a church’s faith. The catechism of The Episcopal Church is contained in the Book of Common Prayer.",
@@ -54,7 +561,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "we believe that baptism—through immersion or the pouring of water—marks a formal entrance into the body of Christ, the church.",
@@ -93,6 +600,297 @@
             "path": "https://www.episcopalchurch.org/who-we-are/what-we-believe/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Monica Mainwaring",
+          "title": "The Rev.",
+          "role": "priest"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Rev. Monica Mainwaring (2019 – Present",
+            "path": "/history",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2019,
+          "summary": "The Rev. Monica Mainwaring has served as Rector since 2019."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Rev. Monica Mainwaring (2019 – Present",
+            "path": "/history",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "Associate Rector",
+            "role": "associate_pastor"
+          },
+          {
+            "title": "Assisting Clergy",
+            "role": "assistant_pastor"
+          },
+          {
+            "title": "Assisting Clergy",
+            "role": "assistant_pastor"
+          },
+          {
+            "title": "Deacon",
+            "role": "deacon"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Rev. [name]\n\nAssociate Rector for Children, Youth, and Families",
+            "path": "/clergy-staff",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Associate Rector\n\nThe Rev. [name]",
+            "path": "/pastoral-care",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Rev. Dr. [name]\n\nAssisting Clergy",
+            "path": "/clergy-staff",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Rev. [name]\n\nSchool Chaplain & Assisting Clergy",
+            "path": "/clergy-staff",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Rev. [name]\n\n\n\nDeacon",
+            "path": "/clergy-staff",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Business Administrator",
+            "role": "administration"
+          },
+          {
+            "title": "Parish Administrator",
+            "role": "administration"
+          },
+          {
+            "title": "Facilities Manager",
+            "role": "facilities"
+          },
+          {
+            "title": "Head of School",
+            "role": "school_principal"
+          },
+          {
+            "title": "Director of Development",
+            "role": "other"
+          },
+          {
+            "title": "Minister for Community Engagement",
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nBusiness Administrator",
+            "path": "/clergy-staff",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nParish Administrator",
+            "path": "/clergy-staff",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "please contact [name], Parish Administrator",
+            "path": "/vestry",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nFacilities Manager",
+            "path": "/clergy-staff",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nHead of School",
+            "path": "/clergy-staff",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nDirector of Development",
+            "path": "/clergy-staff",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nMinister for Community Engagement",
+            "path": "/clergy-staff",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "femaleLeadPastor": true,
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Rector\n\nThe Rev. Monica Mainwaring",
+            "path": "/pastoral-care",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. Martin’s",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Martin’s Vestry",
+            "path": "/vestry",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "we embrace Christ's teachings through compassionate outreach guided by our community’s values.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "At St. Martin’s, we embrace Christ's teachings through compassionate outreach guided by our community’s values",
+            "path": "/outreach",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "As we follow Christ, we work to share God’s love through prayer and action with each other and the community.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "As we follow Christ, we work to share God’s love through prayer and action with each other and the community",
+            "path": "/history",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1951,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Martin in the Fields Episcopal Church was organized in 1951",
+            "path": "/history",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "membershipProcess": {
+        "value": {
+          "steps": [
+            "baptism"
+          ],
+          "className": "Baptized Members"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Baptized Members are . . .\n\nBabies and children baptized at their parents’ request.\n\nAdults of any age who ask to be baptized here.\n\nAdults baptized elsewhere who join St. Martin’s by letter of transfer",
+            "path": "/membership",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "prayer",
+          "action",
+          "welcoming",
+          "inclusive",
+          "sacramental worship"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "we work to share God’s love through prayer and action with each other and the community",
+            "path": "/history",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are a welcoming and inclusive community of faith grounded in the rich Episcopal tradition of sacramental worship and ministry",
+            "path": "/welcome",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "realm",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "If you have set up your Realm account, pledge using the link below",
+            "path": "/pledge-2026",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "If you have set up your Realm account, pledge using the link below",
+            "path": "/pledge",
+            "read": "2026-08-06",
+            "basis": "stated"
           }
         ]
       }

@@ -27,14 +27,222 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:15",
+            "kind": "other",
+            "name": "Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday School\n\n9:15am",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Worship\n\n10:30am",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Mornings\n\n10:30 am",
+            "path": "/i-m-new",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "1417 Stonecreek Rd SW",
+            "city": "New Philadelphia",
+            "state": "OH",
+            "zip": "44663",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "JERUSALEM CHURCH 1417 Stonecreek Rd SW, New Philadelphia, Ohio 44663",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Jerusalem Church",
+            "address": {
+              "street": "1417 Stonecreek Rd SW",
+              "city": "New Philadelphia",
+              "state": "OH",
+              "zip": "44663",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "LOCATION: JERUSALEM CHURCH 1417 Stonecreek Rd SW, New Philadelphia, Ohio 44663",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:15",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Children's Church",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:30",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We provide Sunday School at 09:15 am on Sundays",
+            "path": "/children",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "and Children's Church during the 10:30 am Worship service",
+            "path": "/children",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:15",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School\n\n9:15am",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "volunteer": {
+        "value": [
+          "kids",
+          "music"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "How do I volunteer with kids?\n\nSee Emily Beitzel",
+            "path": "/volunteer",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "How do I volunteer with music?\n\nJust see Pastor Tom",
+            "path": "/volunteer",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "There is one eternally existing God who has three distinct persons: God the Father, God the Son, and God the Holy Spirit",
+            "path": "/what-we-believe",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "God raised him from the dead and now, by grace, offers as a free gift eternal life to all who follow Christ, by faith",
+            "path": "/what-we-believe",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "apostles_creed",
           "nicene_creed"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Along with our guiding principles and core beliefs affirmed in the Apostles' Creed and Nicene Creed",
@@ -51,7 +259,7 @@
           "immersion",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We affirm freedom in baptism, including infant baptism and believer's baptism, sprinkling, and immersion.",
@@ -63,6 +271,64 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Tom Hendershot",
+          "title": "Rev. Dr.",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Dr. Tom Hendershot and Angela were married in 1983 … They have served here since 2016",
+            "path": "/leadership",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2016,
+          "summary": "Tom and Angela have been involved in ministry since their youth. They have served here since 2016."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "They have served here since 2016",
+            "path": "/leadership",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Director of Youth Activities",
+            "role": "youth"
+          },
+          {
+            "title": "Church Secretary and Treasurer",
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\n\nDirector of Youth Activities",
+            "path": "/leadership",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n\nChurch Secretary and Treasurer",
+            "path": "/leadership",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "congregational"
@@ -74,6 +340,98 @@
             "path": "https://www.evangelicalassociation.org/about/core-beliefs-creeds/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The mission of Jerusalem Church, New Philadelphia, Ohio, is the same mission Jesus gave His followers:  \"Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit",
+            "path": "/mission-and-vision",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We unashamedly proclaim the gospel of Christ today",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We unashamedly proclaim the gospel of Christ today",
+            "path": "/our-story",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Jerusalem Church was organized in 1815 in York Township. The first building was a log cabin. Today, the congregation meets in its fourth building in its over 210-year history.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Jerusalem Church was organized in 1815 in York Township. The first building was a log cabin. Today, the congregation meets in its fourth building in its over 210-year history",
+            "path": "/our-story",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1815,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Jerusalem Church was organized in 1815 in York Township",
+            "path": "/our-story",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "association",
+            "name": "Evangelical Association of Reformed and Congregational Churches"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "connected with thousands of bible-believers as a part of the Evangelical Association of Reformed and Congregational Churches",
+            "path": "/our-story",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "preaching",
+          "teaching",
+          "reaching others",
+          "authentic encounters with Christ",
+          "discovering our gifts",
+          "using them for God's glory"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The vision of Jerusalem Church is to advance the Kingdom of God through preaching, teaching, and reaching others with the life-changing Gospel message of Jesus Christ",
+            "path": "/mission-and-vision",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "We believe in authentic encounters with Christ, discovering our gifts, and using them for God's glory",
+            "path": "/i-m-new",
+            "read": "2026-06-15",
+            "basis": "stated"
           }
         ]
       }

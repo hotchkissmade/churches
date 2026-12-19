@@ -27,11 +27,123 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "buildings": {
+        "value": [
+          "chapel"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "the parish also has a Chapel located in the former Ss. Peter & Paul Church building in Tower City",
+            "path": "/parish-history",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "women": {
+        "value": [
+          {
+            "name": "Ss. Peter & Paul Ladies’ Group of Most Blessed Trinity Parish",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            }
+          },
+          {
+            "name": "The Trinity Guild of Most Blessed Trinity Parish",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Ss. Peter & Paul Ladies’ Group of Most Blessed Trinity Parish:  This Ladies’ Group is centered at the Chapel in Tower City and is open to any lady member of the Parish",
+            "path": "/parish-auxiliaries",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Trinity Guild of Most Blessed Trinity Parish: This Ladies’ Group is centered at the Church in Tremont and is open to any lady member of the Parish",
+            "path": "/parish-auxiliaries",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "care": {
+        "value": [
+          {
+            "name": "Extraordinary Ministers of Holy Communion",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly",
+                "note": "Inferred from the context of liturgical distribution to the homebound."
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Extraordinary Ministers of Holy Communion assist the priest in the distribution of Holy Communion, both at the litury and to the home bound/ nursing homes",
+            "path": "/parish-ministers-schedule",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "food",
+            "name": "Food Pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Food Pantry: This group organizes and distributes food boxes to those registered with us to receive food assistance",
+            "path": "/parish-auxiliaries",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "Food Pantry",
+            "kind": "food_pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Food Pantry: This group organizes and distributes food boxes to those registered with us to receive food assistance",
+            "path": "/parish-auxiliaries",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +155,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +179,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +222,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -147,15 +259,17 @@
       "ritesOffered": {
         "value": [
           "baptism",
-          "communion",
-          "confirmation",
           "reconciliation",
-          "anointing_of_sick",
-          "marriage",
-          "holy_orders"
+          "marriage"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Sacrament of Baptism … Sacrament of Reconciliation … Sacrament of Marriage",
+            "path": "/sacraments",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
           {
             "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
             "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
@@ -166,7 +280,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,7 +292,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
@@ -187,9 +301,167 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "friday"
+            ],
+            "time": "17:00",
+            "frequency": "monthly"
+          },
+          {
+            "days": [
+              "saturday"
+            ],
+            "time": "15:15",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "1st Friday 5-6:00 PM",
+            "path": "/sacraments",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "Church: Saturday 3:15-3:45 PM",
+            "path": "/sacraments",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "weddings": {
+        "value": {
+          "prepRequired": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Couples should contact Fr. Johnson as soon as they are engaged, at least 6 months before the date of marriage",
+            "path": "/sacraments",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "George J. Kochuparambil",
+          "title": "Father",
+          "role": "priest"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Father George J. Kochuparambil (Father Johnson) began serving as pastor in August of 2020",
+            "path": "/parish-history",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "Philosophy",
+            "Theology"
+          ],
+          "summary": "Ordained in 1991, he served as a Seminary Professor, Assistant Pastor and Pastor in India, Italy and in the US."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "I was ordained a priest in 1991 in my native town, Panangad, India",
+            "path": "/parish-staff",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Coordinator of Religious Education (CRE)",
+            "role": "education_discipleship"
+          },
+          {
+            "title": "Parish Secretary",
+            "role": "administration"
+          },
+          {
+            "title": "Bookkeeper",
+            "role": "business_finance"
+          },
+          {
+            "title": "Chair",
+            "role": "volunteer_leader"
+          },
+          {
+            "title": "Secretary",
+            "role": "volunteer_leader"
+          },
+          {
+            "title": "Director of Liturgy",
+            "role": "other"
+          },
+          {
+            "title": "Sacristan",
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] is our Coordinator of Religious Education (CRE",
+            "path": "/parish-staff",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] - Parish Secretary",
+            "path": "/parish-staff",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] - Bookkeeper",
+            "path": "/parish-staff",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Chair",
+            "path": "/parish-auxiliaries",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Secretary",
+            "path": "/parish-auxiliaries",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] - Director of Liturgy (Tremont",
+            "path": "/parish-staff",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] - Sacristan (Tower City",
+            "path": "/parish-staff",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "hierarchical"
@@ -206,15 +478,80 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "male_only_clergy"
+          "stance": "male_only_clergy",
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          },
+          {
+            "quote": "Maria Flynn is our Coordinator of Religious Education (CRE",
+            "path": "/parish-staff",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Most Blessed Trinity Parish",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Most Blessed Trinity Parish",
+            "path": "/parish-staff",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Established on July 15, 2008, by Bishop Edward P. Cullen, Most Blessed Trinity Parish was formed by consolidating Sacred Heart of Jesus, Immaculate Conception, and Saints Peter & Paul.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Most Blessed Trinity Parish in Tremont was established on July 15, 2008, by the Most Reverend Edward P. Cullen, 3rd Bishop of Allentown",
+            "path": "/parish-history",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 2008,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Most Blessed Trinity Parish in Tremont was established on July 15, 2008",
+            "path": "/parish-history",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "other",
+          "methods": [
+            "online",
+            "text"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We now offer text giving and online giving through ParishSOFT Online Giving",
+            "path": "/giving",
+            "read": "2026-08-08",
+            "basis": "stated"
           }
         ]
       }

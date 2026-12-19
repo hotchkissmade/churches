@@ -23,7 +23,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -103,6 +103,30 @@
           }
         ]
       },
+      "locations": {
+        "value": [
+          {
+            "name": "One Church @ Harvest Point",
+            "address": {
+              "street": "2450 Garden Rd.",
+              "city": "Pearland",
+              "state": "TX",
+              "zip": "77581",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are located in the heart of Pearland Texas at 2450 Garden Rd. Pearland, Texas, 77581",
+            "path": "/new-here",
+            "read": "2026-06-09",
+            "basis": "stated"
+          }
+        ]
+      },
       "firstVisit": {
         "value": {
           "steps": [
@@ -141,14 +165,8 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "stop by our Cafe",
+            "quote": "We also hope that you will stop by our Cafe",
             "path": "/new-here",
-            "read": "2026-06-09",
-            "basis": "stated"
-          },
-          {
-            "quote": "Parents will pick up and drop off their kids from their classrooms",
-            "path": "/kids",
             "read": "2026-06-09",
             "basis": "stated"
           }
@@ -159,42 +177,24 @@
       "children": {
         "value": [
           {
-            "name": "Bridge",
+            "name": "Grade School",
             "ages": {
-              "min": "5th Grade",
-              "max": "6th Grade"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "frequency": "weekly",
-                "note": "Inferred from 'In addition to Sunday mornings' and 'Sunday Lessons'"
-              }
-            ]
-          },
-          {
-            "name": "Kids Ministry",
-            "ages": {
-              "min": "6 weeks",
-              "max": "4th Grade"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "frequency": "weekly",
-                "note": "Inferred from 'In addition to Sunday mornings' and 'Sunday Lessons'"
-              }
-            ]
+              "min": "1st grade",
+              "max": "4th grade"
+            }
           },
           {
             "name": "Kid’s Ministry"
           },
           {
-            "name": "PreK and Kinder (Small Potatoes)",
+            "name": "Nursery",
+            "ages": {
+              "min": "0",
+              "max": "2"
+            }
+          },
+          {
+            "name": "Small Potatoes",
             "ages": {
               "min": "4",
               "max": "5"
@@ -211,14 +211,8 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Bridge\n\n5th and 6th Grade",
-            "path": "/kids-bridge",
-            "read": "2026-06-09",
-            "basis": "stated"
-          },
-          {
-            "quote": "Kids Ministry\n\n6 weeks – 4th Grade",
-            "path": "/kids-bridge",
+            "quote": "Grade School – 1st – 4th grade",
+            "path": "/kids",
             "read": "2026-06-09",
             "basis": "stated"
           },
@@ -229,7 +223,13 @@
             "basis": "stated"
           },
           {
-            "quote": "PreK and Kinder – 4 & 5 years … Small Potatoes (Pre-K and Kinder",
+            "quote": "Nursery – Ages 0 to 2 years",
+            "path": "/kids",
+            "read": "2026-06-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Small Potatoes (Pre-K and Kinder",
             "path": "/kids",
             "read": "2026-06-09",
             "basis": "stated"
@@ -245,48 +245,14 @@
       "youth": {
         "value": [
           {
-            "name": "High School"
-          },
-          {
-            "name": "Junior High"
-          },
-          {
             "name": "Student Connect Groups"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "High School",
-            "path": "/students",
-            "read": "2026-06-09",
-            "basis": "stated"
-          },
-          {
-            "quote": "Junior High",
-            "path": "/students",
-            "read": "2026-06-09",
-            "basis": "stated"
-          },
-          {
             "quote": "Our Student Connect Groups are designed to help you find community, grow spiritually and encourage others",
             "path": "/students",
-            "read": "2026-06-09",
-            "basis": "stated"
-          }
-        ]
-      },
-      "marriageFamily": {
-        "value": [
-          {
-            "name": "Marriage"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Marriage",
-            "path": "/adults",
             "read": "2026-06-09",
             "basis": "stated"
           }
@@ -314,20 +280,11 @@
       "women": {
         "value": [
           {
-            "name": "Women"
-          },
-          {
             "name": "Womens"
           }
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "Women",
-            "path": "/adults",
-            "read": "2026-06-09",
-            "basis": "stated"
-          },
           {
             "quote": "Womens",
             "path": "/events",
@@ -346,29 +303,7 @@
         "evidence": [
           {
             "quote": "Men",
-            "path": "/adults",
-            "read": "2026-06-09",
-            "basis": "stated"
-          },
-          {
-            "quote": "Men",
             "path": "/events",
-            "read": "2026-06-09",
-            "basis": "stated"
-          }
-        ]
-      },
-      "youngAdults": {
-        "value": [
-          {
-            "name": "Students"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "[name]\n\nStudents & Outreach",
-            "path": "/meet-our-team",
             "read": "2026-06-09",
             "basis": "stated"
           }
@@ -377,7 +312,11 @@
       "seniors": {
         "value": [
           {
-            "name": "Senior (55+)"
+            "name": "Senior (55+)",
+            "ages": {
+              "min": "55",
+              "max": "99"
+            }
           },
           {
             "name": "Senior Ministry"
@@ -394,22 +333,6 @@
           {
             "quote": "[name]\n\nSenior Ministry",
             "path": "/meet-our-team",
-            "read": "2026-06-09",
-            "basis": "stated"
-          }
-        ]
-      },
-      "singles": {
-        "value": [
-          {
-            "name": "Singles"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Singles",
-            "path": "/adults",
             "read": "2026-06-09",
             "basis": "stated"
           }
@@ -443,7 +366,7 @@
       "care": {
         "value": [
           {
-            "name": "hospital visitation"
+            "name": "Hospital Visitation"
           },
           {
             "name": "Pastoral Care"
@@ -501,13 +424,27 @@
           }
         ]
       },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "OC Business meetings"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We hold meetings bi-weekly to accommodate busy schedules and ensure regular engagement",
+            "path": "/ocbusiness",
+            "read": "2026-06-09",
+            "basis": "stated"
+          }
+        ]
+      },
       "mediaTech": {
         "value": [
           {
             "name": "Information Technology"
-          },
-          {
-            "name": "Media"
           },
           {
             "name": "Production"
@@ -517,12 +454,6 @@
         "evidence": [
           {
             "quote": "[name]\n\nInformation Technology",
-            "path": "/meet-our-team",
-            "read": "2026-06-09",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nMedia Lead",
             "path": "/meet-our-team",
             "read": "2026-06-09",
             "basis": "stated"
@@ -568,7 +499,7 @@
       "leadPastor": {
         "value": {
           "name": "Dr. Lawrence Scott",
-          "title": "Lead Pastor",
+          "title": "Senior Pastor",
           "role": "lead_pastor"
         },
         "badge": "beta",
@@ -588,12 +519,12 @@
             "Master of Theology (ThM)",
             "Doctor of Ministry degree in Leadership"
           ],
-          "summary": "Dr. Lawrence Scott is the planting and Lead Pastor. He is also a Church Consultant and trainer and the Alumni Director for the Greater Houston area at Dallas Theological Seminary."
+          "summary": "Dr. Lawrence Scott is the planting and Lead Pastor. He has extensive ministry experience and is also a Church Consultant and trainer."
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Dr. Lawrence Scott is the planting and Lead Pastor of One Church @ Harvest Point",
+            "quote": "Dr. Lawrence Scott is the planting and Lead Pastor of One Church @ Harvest Point. He has extensive ministry experience",
             "path": "/meet-our-team",
             "read": "2026-06-09",
             "basis": "stated"
@@ -615,7 +546,7 @@
             "role": "elder"
           },
           {
-            "title": "Fiance Administrator, Elder",
+            "title": "Elder",
             "role": "elder"
           },
           {
@@ -676,24 +607,8 @@
             "role": "care_visitation"
           },
           {
-            "title": "Ministry Operations Lead",
-            "role": "administration"
-          },
-          {
-            "title": "Operations & Men",
-            "role": "administration"
-          },
-          {
             "title": "Finance & Member Support",
-            "role": "business_finance"
-          },
-          {
-            "title": "Information Technology",
-            "role": "communications"
-          },
-          {
-            "title": "Media Lead",
-            "role": "communications"
+            "role": "administration"
           },
           {
             "title": "Preschool Lead",
@@ -705,6 +620,18 @@
           },
           {
             "title": "Students & Outreach",
+            "role": "other"
+          },
+          {
+            "title": "Ministry Operations Lead",
+            "role": "other"
+          },
+          {
+            "title": "Information Technology",
+            "role": "other"
+          },
+          {
+            "title": "Operations & Men",
             "role": "other"
           },
           {
@@ -733,6 +660,10 @@
           },
           {
             "title": "Production Lead",
+            "role": "other"
+          },
+          {
+            "title": "Media Lead",
             "role": "other"
           }
         ],
@@ -763,31 +694,7 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nMinistry Operations Lead",
-            "path": "/meet-our-team",
-            "read": "2026-06-09",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nOperations & Men",
-            "path": "/meet-our-team",
-            "read": "2026-06-09",
-            "basis": "stated"
-          },
-          {
             "quote": "[name]\n\nFinance & Member Support",
-            "path": "/meet-our-team",
-            "read": "2026-06-09",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nInformation Technology",
-            "path": "/meet-our-team",
-            "read": "2026-06-09",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nMedia Lead",
             "path": "/meet-our-team",
             "read": "2026-06-09",
             "basis": "stated"
@@ -806,6 +713,24 @@
           },
           {
             "quote": "[name]\n\nStudents & Outreach",
+            "path": "/meet-our-team",
+            "read": "2026-06-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nMinistry Operations Lead",
+            "path": "/meet-our-team",
+            "read": "2026-06-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nInformation Technology",
+            "path": "/meet-our-team",
+            "read": "2026-06-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nOperations & Men",
             "path": "/meet-our-team",
             "read": "2026-06-09",
             "basis": "stated"
@@ -851,18 +776,9 @@
             "path": "/meet-our-team",
             "read": "2026-06-09",
             "basis": "stated"
-          }
-        ]
-      },
-      "womenInLeadership": {
-        "value": {
-          "femaleClergyListed": true,
-          "femaleLeadersListed": true
-        },
-        "badge": "alpha",
-        "evidence": [
+          },
           {
-            "quote": "Dr. Leonette Lewis\n\nConnect Group Lead",
+            "quote": "[name]\n\nMedia Lead",
             "path": "/meet-our-team",
             "read": "2026-06-09",
             "basis": "stated"
@@ -908,7 +824,7 @@
         ]
       },
       "history": {
-        "value": "Founded in 2014 after Lawrence and Shannon presented a vision for Harvest Point Fellowship Church. It was commissioned in January 2014 and held its first worship service on February 16, 2014.",
+        "value": "Founded in 2014 after a vision shared by Lawrence and Shannon, the church was commissioned in January 2014 and held its first worship service on February 16, 2014.",
         "badge": "beta",
         "evidence": [
           {
@@ -943,18 +859,18 @@
           }
         ]
       },
-      "affiliations": {
-        "value": [
-          {
-            "kind": "fellowship",
-            "name": "One Church Family Churches"
-          }
-        ],
-        "badge": "beta",
+      "membershipProcess": {
+        "value": {
+          "steps": [
+            "class"
+          ],
+          "className": "Connect U"
+        },
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "Today, instead of one merged church, we exist as a Family of Churches",
-            "path": "/story",
+            "quote": "Join us for our Connect U sessions to learn more about who we are and what we believe",
+            "path": "/next-steps",
             "read": "2026-06-09",
             "basis": "stated"
           }

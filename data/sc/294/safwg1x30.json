@@ -31,11 +31,131 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our service begins at 11:00 am",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "playground"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "playtime in our indoor playroom or outdoor playground",
+            "path": "/childrens-ministry",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Children’s Ministry begins at the beginning of the sermon and will last until the service has concluded",
+            "path": "/childrens-ministry",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "youngAdults": {
+        "value": [
+          {
+            "name": "Young Adult Ministry",
+            "ages": {
+              "min": "18",
+              "max": "29"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Portside Baptist’s Young Adult Ministry is our ministry dedicated to serving anyone between the ages of 18-29",
+            "path": "/anchor-center-1",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Church Lunch",
+            "when": "Sunday"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Join us after church on Sunday for a time of fellowship and eating",
+            "path": "/calendar",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Baptist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Portside’s core beliefs align with the Southern Baptist Convention’s Baptist Faith and Message",
+            "path": "/about",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "Portside Baptist Church aligns with the Southern Baptist Convention's Baptist Faith and Message, affirms historic ecumenical creeds (Apostles, Nicene, Chalcedonian), and adheres to the 1689 London Baptist Confession of Faith and the 1833 New Hampshire Confession of Faith.",
+          "path": "/about"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Portside’s core beliefs align with the Southern Baptist Convention’s Baptist Faith and Message",
+            "path": "/about",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "It has God for its author, salvation for its end, and truth, without any mixture of error, for its matter.",
@@ -47,7 +167,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The eternal triune God reveals Himself to us as Father, Son, and Holy Spirit, with distinct personal attributes, but without division of nature, essence, or being.",
@@ -66,6 +186,34 @@
             "path": "https://bfm.sbc.net/bfm2000/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "nicene_creed",
+          "london_1689",
+          "new_hampshire_1833"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We affirm the Apostles, Nicene, and Chalcedonian Creeds",
+            "path": "/about",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "affirms two distinctive Confessions of Faith: the 1689 London Baptist Confession of Faith",
+            "path": "/about",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "and the 1833 New Hampshire Confession of Faith",
+            "path": "/about",
+            "read": "2026-08-06",
+            "basis": "stated"
           }
         ]
       },
@@ -89,7 +237,7 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christian baptism is the immersion of a believer in water in the name of the Father, the Son, and the Holy Spirit.",
@@ -140,7 +288,7 @@
       },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Being a church ordinance, it is prerequisite to the privileges of church membership and to the Lord’s Supper.",
@@ -152,6 +300,71 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Hayden Jacobs",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Hayden Jacobs\n\nLead Pastor",
+            "path": "/about",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2020,
+          "education": [
+            "Charleston Southern University"
+          ],
+          "summary": "Hayden has been the lead pastor at Portside since 2020. He is from Spartanburg, SC and graduated from Charleston Southern University in 2019 with a degree in Christian Studies."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Hayden has been the lead pastor at Portside since 2020. He is from Spartanburg, SC and graduated from Charleston Southern University in 2019",
+            "path": "/about",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "elder"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nLay Elder",
+            "path": "/about",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nPastoral Assistant",
+            "path": "/about",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "congregational"
@@ -163,6 +376,44 @@
             "path": "https://bfm.sbc.net/bfm2000/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Portside Baptist Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Portside Baptist Church",
+            "path": "/about",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "We seek to make devoted disciples of Jesus in Greater Charleston and beyond.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We seek to make devoted disciples of Jesus in Greater Charleston and beyond",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We exist to see Charleston and the World Captivated by Christ.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We exist to see Charleston and the World Captivated by Christ",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
           }
         ]
       }

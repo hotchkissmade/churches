@@ -27,19 +27,206 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:45",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We gather Sundays at 9:00 and 10:45am",
+            "path": "/visit",
+            "read": "2026-07-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Morning Service - First Service",
+            "path": "/calendar",
+            "read": "2026-07-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "We gather Sundays at 9:00 and 10:45am",
+            "path": "/visit",
+            "read": "2026-07-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "Complimentary coffee and pastries are served before service times.",
+            "Come as you are."
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Complimentary coffee and pastries are served before service times. Come as you are",
+            "path": "/visit",
+            "read": "2026-07-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "casual",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Come as you are",
+            "path": "/visit",
+            "read": "2026-07-03",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "0",
+            "max": "3"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Nursery ages 0-3 is open for drop off at 8:45 and 10:30am",
+            "path": "/visit",
+            "read": "2026-07-03",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Celebration circles",
+            "kind": "life_group"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "A Celebration Circle is a small group that meets weekly in a leader’s home",
+            "path": "/connect",
+            "read": "2026-07-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men's Group",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "time": "08:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Saturday Morning Men's Group",
+            "path": "/calendar",
+            "read": "2026-07-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "Email your request to [email]"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Email your request to [email] and let us know if you’d like our staff only or the wider prayer team to pray for you",
+            "path": "/connect",
+            "read": "2026-07-03",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "evangelical"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We are evangelical but not exclusive, biblical but not doctrinaire, traditional but not rigid, congregational but not independent.",
             "path": "https://covchurch.org/beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in the Triune God (Father, Son, and Holy Spirit), the inspiration and inerrancy of the Bible, the sinfulness of humanity, and salvation through faith in Jesus Christ's sacrifice.",
+          "path": "about_god, about_jesus_christ, about_holy_spirit, about_humanity, about_salvation"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "God is the Creator and Ruler of the universe. He has eternally existed in three personalities (Triune God/Trinity … Jesus Christ is the Son of God",
+            "path": "/our-mission-values",
+            "read": "2026-07-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inerrant",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Because it is inspired by God, it is the truth without any mixture of error",
+            "path": "/our-mission-values",
+            "read": "2026-07-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Only by trusting in Jesus Christ as God’s offer of forgiveness can anyone be saved from sin’s penalty",
+            "path": "/our-mission-values",
+            "read": "2026-07-03",
+            "basis": "stated"
           }
         ]
       }
@@ -56,6 +243,24 @@
             "path": "https://covchurch.org/beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "coreValues": {
+        "value": [
+          "Reach",
+          "Teach",
+          "Unleash committed followers for Jesus"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are here to Reach, Teach, and Unleash committed followers for Jesus",
+            "path": "/visit",
+            "read": "2026-07-03",
+            "basis": "stated"
           }
         ]
       }

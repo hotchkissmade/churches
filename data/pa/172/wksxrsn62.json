@@ -31,11 +31,199 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:00",
+            "kind": "other",
+            "name": "Quiet Worship Service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "10:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Quiet Worship Service at 8:00 am.\n(no music",
+            "path": "/",
+            "read": "2026-05-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship Service at 10:00 am",
+            "path": "/",
+            "read": "2026-05-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "First, Third and Fourth Tuesday Morning each month at 10:00 am",
+            "path": "/events",
+            "read": "2026-05-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "time": "08:00",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Monday through Friday\n\n8:00 am - 1:00 pm",
+            "path": "/",
+            "read": "2026-05-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube",
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "This service is also Live Streamed on Facebook and YouTube",
+            "path": "/",
+            "read": "2026-05-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School at 9:00 am for all ages",
+            "path": "/",
+            "read": "2026-05-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Bible Study with Pastor Godfred",
+            "path": "/events",
+            "read": "2026-05-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School at 9:00 am for all ages",
+            "path": "/",
+            "read": "2026-05-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "volunteer": {
+        "value": [
+          "outreach"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Outreach Ministry",
+            "path": "/ministries",
+            "read": "2026-05-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to Memorial Lutheran Church",
+            "path": "/about",
+            "read": "2026-05-31",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christians know God as the Holy Trinity: Father, Son and Holy Spirit.",
@@ -65,7 +253,7 @@
           "book_of_concord",
           "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Concord gathers the ecumenical creeds and Lutheran confessions, including the Augsburg Confession and Small and Large Catechisms. The ELCA affirms these teachings in its constitution",
@@ -81,13 +269,82 @@
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The first female presiding bishop of the ELCA, Eaton was reelected to a second six-year term in 2019.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/elca-lutherans",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Memorial Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Memorial Lutheran Church",
+            "path": "/",
+            "read": "2026-05-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Welcoming all",
+          "Reaching out in love",
+          "Growing together in Christ",
+          "Worshipping and serving in Jesus' name"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Welcoming all",
+            "path": "/about",
+            "read": "2026-05-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Reaching out in love",
+            "path": "/about",
+            "read": "2026-05-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Growing together in Christ",
+            "path": "/about",
+            "read": "2026-05-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worshipping and serving in Jesus' name",
+            "path": "/about",
+            "read": "2026-05-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube",
+            "facebook"
+          ],
+          "path": "https://memluth.org/media"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Watch our latest Worship Services",
+            "path": "/media",
+            "read": "2026-05-31",
+            "basis": "stated"
           }
         ]
       }

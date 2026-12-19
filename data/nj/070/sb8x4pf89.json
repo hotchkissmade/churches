@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -74,15 +74,15 @@
             "seasonal": false
           },
           {
-            "day": "wednesday",
-            "time": "08:00",
+            "day": "thursday",
+            "time": "19:00",
             "kind": "mass",
             "language": "en",
             "seasonal": true
           },
           {
-            "day": "thursday",
-            "time": "08:00",
+            "day": "friday",
+            "time": "19:00",
             "kind": "mass",
             "language": "en",
             "seasonal": true
@@ -90,6 +90,13 @@
           {
             "day": "saturday",
             "time": "08:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": true
+          },
+          {
+            "day": "saturday",
+            "time": "20:00",
             "kind": "mass",
             "language": "en",
             "seasonal": true
@@ -110,6 +117,12 @@
             "basis": "stated"
           },
           {
+            "quote": "Easter Sunday: 8:00 AM",
+            "path": "/mass-times",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
             "quote": "10:00 AM EnglishEnglishEN",
             "path": "/",
             "read": "2026-08-07",
@@ -117,6 +130,12 @@
           },
           {
             "quote": "10:00 AM EnglishEnglishEN",
+            "path": "/mass-times",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:00 AM",
             "path": "/mass-times",
             "read": "2026-08-07",
             "basis": "stated"
@@ -134,20 +153,26 @@
             "basis": "stated"
           },
           {
-            "quote": "MonFri 8:00 AM EnglishEnglishEN",
-            "path": "/",
-            "read": "2026-08-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "MonFri 8:00 AM EnglishEnglishEN",
-            "path": "/",
-            "read": "2026-08-07",
-            "basis": "stated"
-          },
-          {
-            "quote": "MonFri 8:00 AM EnglishEnglishEN",
+            "quote": "11:30 AM",
             "path": "/mass-times",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "11:30 AM",
+            "path": "/mass-times",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "MonFri 8:00 AM EnglishEnglishEN",
+            "path": "/",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "MonFri 8:00 AM EnglishEnglishEN",
+            "path": "/",
             "read": "2026-08-07",
             "basis": "stated"
           },
@@ -164,20 +189,26 @@
             "basis": "stated"
           },
           {
-            "quote": "MonFri 8:00 AM EnglishEnglishEN",
+            "quote": "Holy Thursday: 7:00 PM",
             "path": "/mass-times",
             "read": "2026-08-07",
             "basis": "stated"
           },
           {
-            "quote": "MonFri 8:00 AM EnglishEnglishEN",
+            "quote": "Good Friday Commemoration of the Lord's Passion with communion service: 7:00 PM",
             "path": "/mass-times",
             "read": "2026-08-07",
             "basis": "stated"
           },
           {
             "quote": "1st Saturday: 8:00 AM EnglishEnglishEN",
-            "path": "/",
+            "path": "/mass-times",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Easter Vigil: 8:00 PM",
+            "path": "/mass-times",
             "read": "2026-08-07",
             "basis": "stated"
           }
@@ -278,28 +309,70 @@
         ]
       }
     },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "CCD",
+            "meets": [
+              {
+                "days": [
+                  "monday",
+                  "tuesday",
+                  "wednesday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "CCD will be held on Monday, Tuesday and Wednesday evenings",
+            "path": "/programs",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "ministries": {
       "adultEducation": {
         "value": [
           {
-            "name": "Adult Confirmation",
-            "kind": "class"
-          },
-          {
             "name": "R.C.I.A.",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
             "kind": "discipleship_course"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Adult Confirmation Classes will be starting shortly",
+            "quote": "RCIA (Rite of Christian Initiation) is a scripture based program designed for people who are interested in becoming Roman Catholic",
             "path": "/programs",
             "read": "2026-08-07",
             "basis": "stated"
-          },
+          }
+        ]
+      },
+      "women": {
+        "value": [
           {
-            "quote": "RCIA (Rite of Christian Initiation) is a scripture based program designed for people who are interested in becoming Roman Catholic",
+            "name": "Altar Rosary Society",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Altar Rosary Society",
             "path": "/programs",
             "read": "2026-08-07",
             "basis": "stated"
@@ -531,6 +604,22 @@
       }
     },
     "leadership": {
+      "staff": {
+        "value": [
+          {
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "please call [name] in the Office of religious Education",
+            "path": "/programs",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "hierarchical"
@@ -580,7 +669,7 @@
         ]
       },
       "history": {
-        "value": "Established in 1920, the parish was originally a mission of Saint James in Woodbridge. After years of fundraising and operating in temporary locations, the first dedicated church building was blessed in 1939.",
+        "value": "Established in 1920, the parish was originally a mission of Saint James in Woodbridge. After years of fundraising and serving in temporary locations, the first dedicated church building was blessed in 1939.",
         "badge": "beta",
         "evidence": [
           {
@@ -596,7 +685,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "recorded on 27 September 1920",
+            "quote": "established by incorporation … on 14 September and recorded on 27 September 1920",
             "path": "/history-of-st-andrew",
             "read": "2026-08-07",
             "basis": "stated"
@@ -625,13 +714,32 @@
           "steps": [
             "parish_registration"
           ],
-          "className": "St. Andrew's Roman Catholic Church"
+          "className": "Parish Registration"
         },
         "badge": "alpha",
         "evidence": [
           {
             "quote": "All parishioners over 21 should register by stopping by the parish office during office hours, 9 AM - 4 PM",
             "path": "/parish-registration",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "other",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "VISIT THE ONLINE GIVING FORM, THANK YOU",
+            "path": "/",
             "read": "2026-08-07",
             "basis": "stated"
           }

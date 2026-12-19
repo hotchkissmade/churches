@@ -31,11 +31,189 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "12:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "11:00am - In-person and online",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Join us for in person and online Sunday Worship at 11:00 a.m",
+            "path": "/about-us/worship",
+            "read": "2026-12-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesdays | 12:00pm\n\nNoon Bible Study",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesdays | 6:00pm\n\nEvening Bible Study",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "zoom"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Click here to join zoom worship",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "fellowship_hall"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Alcoholics Anonymous has held regular weekly meetings in the fellowship hall for over 40 years",
+            "path": "/about-us/gracioussaviourshistory",
+            "read": "2026-12-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Several churches in transition have also shared our sanctuary",
+            "path": "/about-us/gracioussaviourshistory",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Noon Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "12:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "Evening Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Wednesdays | 12:00pm\n\nNoon Bible Study",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesdays | 6:00pm\n\nEvening Bible Study",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "food",
+            "name": "Gracious Saviour Community Food Pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Gracious Saviour Community Food Pantry provides Gracious Saviour an opportunity to serve those in need",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Gracious Saviour Evangelical Lutheran Church History",
+            "path": "/about-us/gracioussaviourshistory",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christians know God as the Holy Trinity: Father, Son and Holy Spirit.",
@@ -65,7 +243,7 @@
           "book_of_concord",
           "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Concord gathers the ecumenical creeds and Lutheran confessions, including the Augsburg Confession and Small and Large Catechisms. The ELCA affirms these teachings in its constitution",
@@ -76,18 +254,89 @@
         ]
       }
     },
+    "sacraments": {
+      "communionFrequency": {
+        "value": "twice_monthly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We currently celebrate Holy Communion on the first and third Sundays of each month",
+            "path": "/about-us/worship",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "leadership": {
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The first female presiding bishop of the ELCA, Eaton was reelected to a second six-year term in 2019.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/elca-lutherans",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Forward together in christ. in community",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Forward together in christ. in community",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are a place to believe, belong, and become!",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a place to believe, belong, and become",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1961,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Gracious Saviour Lutheran Church formed on September 27, 1961",
+            "path": "/about-us/gracioussaviourshistory",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "paypal",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "You may also give through PayPal using your Debit Card, Credit Card, or PayPal Account",
+            "path": "/donate",
+            "read": "2026-12-18",
+            "basis": "stated"
           }
         ]
       }

@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -129,9 +129,27 @@
           }
         ]
       },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "Use the bulletins/worship folders to follow the service"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our bulletins/worship folders contain the all elements you will need to follow worship",
+            "path": "/new",
+            "read": "2026-05-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "worshipStyle": {
         "value": [
-          "blended"
+          "traditional",
+          "blended",
+          "contemporary"
         ],
         "badge": "published",
         "evidence": [
@@ -166,35 +184,79 @@
             "basis": "stated"
           }
         ]
-      }
-    },
-    "family": {
-      "preschool": {
-        "value": {
-          "name": "Our Saviour Lutheran Preschool",
-          "hours": "8:10 AM – 2:30 PM"
-        },
-        "badge": "alpha",
+      },
+      "buildings": {
+        "value": [
+          "sanctuary"
+        ],
+        "badge": "published",
         "evidence": [
           {
-            "quote": "we offer a  FREE Universal  Pre-Kindergarten (UPK) Program for four-year-old children.  This Full Day Program lasts 6 hours 20 minutes and runs from 8:10 AM – 2:30 PM",
-            "path": "/pre-school",
+            "quote": "carry the Cross in and out of the sanctuary",
+            "path": "/",
             "read": "2026-05-17",
             "basis": "stated"
           }
         ]
       }
     },
-    "ministries": {
-      "volunteer": {
+    "family": {
+      "children": {
         "value": [
-          "liturgical"
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
         ],
-        "badge": "published",
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "Right now – we are in desperate need of USHERS and LECTORS",
+            "quote": "We have Sunday School for all ages at 10 AM",
+            "path": "/new",
+            "read": "2026-05-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Assisting Ministers"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Assisting Ministers\n\nFor folks high school age and above who are Confirmed",
             "path": "/ministries/children-youth-and-young-adult-ministries/worship-assistants",
+            "read": "2026-05-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "preschool": {
+        "value": {
+          "name": "Our Saviour Lutheran Preschool"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Roslyn has also recently acquired additional teaching certification in Birth through 2nd grade.  Roslyn joined the staff of Our Saviour Lutheran Preschool",
+            "path": "/new/staff",
+            "read": "2026-05-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our Saviour Lutheran Preschool (9004 175th Street, Jamaica NY 11432",
+            "path": "/pre-school/registration-pre-school",
             "read": "2026-05-17",
             "basis": "stated"
           }
@@ -216,7 +278,7 @@
       },
       "statementOfFaith": {
         "value": {
-          "summary": "The congregation celebrates the Gospel of Jesus Christ through Word and Sacrament and roots its hope in the power of God's word.",
+          "summary": "The congregation celebrates the Gospel of Jesus Christ in Word and Sacrament and roots its hope in the power of God's word.",
           "path": "oursaviourjamaica.com"
         },
         "badge": "alpha",
@@ -270,9 +332,35 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "affirming"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Brown, Black, White, Yellow, young, old, single, married, divorced, gay, straight, republican, democrat, – whatever you are – you will be welcome here",
+            "path": "/new",
+            "read": "2026-05-17",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "sacraments": {
+      "baptismSubjects": {
+        "value": "infants_and_believers",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Baptize a child\n– Be Baptized themselves",
+            "path": "/life-transitions/baptism-classes-adults",
+            "read": "2026-05-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "ritesOffered": {
         "value": [
           "baptism",
@@ -309,7 +397,7 @@
             "basis": "stated"
           },
           {
-            "quote": "First Communion is a five-session class for young people at least 9 years old and older",
+            "quote": "At the end of the 6 classes, students who complete the course will be able to receive their first Holy Communion individually with family",
             "path": "/life-transitions/first-communion-class",
             "read": "2026-05-17",
             "basis": "stated"
@@ -333,7 +421,7 @@
             "basis": "stated"
           },
           {
-            "quote": "students who complete the course will be able to receive their first Holy Communion individually with family",
+            "quote": "At the end of the 6 classes, students who complete the course will be able to receive their first Holy Communion individually with family",
             "path": "/life-transitions/first-communion-class",
             "read": "2026-05-17",
             "basis": "stated"
@@ -392,7 +480,7 @@
             "George Washington University",
             "Lutheran School of Theology at Chicago"
           ],
-          "summary": "Previously served as Program Director for Lutheran Disaster Response Initiatives and as a parish pastor on Chicago’s Southeast Side."
+          "summary": "Previously served as Program Director for Lutheran Disaster Response Initiatives and as a parish pastor, community organizer, and environmental justice chaplain."
         },
         "badge": "beta",
         "evidence": [
@@ -443,7 +531,8 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "all_offices_open"
+          "stance": "all_offices_open",
+          "femaleLeadersListed": true
         },
         "badge": "alpha",
         "evidence": [
@@ -452,6 +541,12 @@
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/elca-lutherans",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          },
+          {
+            "quote": "Roslyn Raymundo (PreSchool Director",
+            "path": "/new/staff",
+            "read": "2026-05-17",
+            "basis": "stated"
           }
         ]
       }
@@ -523,7 +618,8 @@
           "A Life Changing Community",
           "A Supporting Church",
           "A Welcoming Church",
-          "A Worshipping Church"
+          "A Worshipping Church",
+          "All are welcome"
         ],
         "badge": "alpha",
         "evidence": [
@@ -554,6 +650,12 @@
           {
             "quote": "A Worshipping Church",
             "path": "/what-this-church-means-to-us",
+            "read": "2026-05-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "All are welcome regardless of church affiliation – or no church affiliation – faith tradition – or no faith tradition",
+            "path": "/new",
             "read": "2026-05-17",
             "basis": "stated"
           }

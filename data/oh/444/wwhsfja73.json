@@ -31,8 +31,130 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "name": "Contemporary Service",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Gather with us Sundays @ 10am",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "CONTEMPORARY SERVICE Sundays @ 10:00 a.m",
+            "path": "/worship-styles",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "contemporary",
+          "informal"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A casual and interactive service with a time of reflective prayer",
+            "path": "/worship-styles",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "praise_team"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "our talented Praise Team leading us in powerful, upbeat music",
+            "path": "/worship-styles",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube",
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sundays at 10 am @ Facebook or YouTube livestream",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "youth": {
+        "value": [
+          {
+            "name": "Boy Scouts",
+            "ages": {
+              "min": "11",
+              "max": "17"
+            }
+          },
+          {
+            "name": "Confirmation Class"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Boy Scouts are for male youth ages 11 - 17",
+            "path": "/youth",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Confirmation Class is a one-year program for students 7th grade and up",
+            "path": "/youth",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church is Open & Affirming, believing that God's unconditional love should be extended to everyone regardless of race, gender, sexual orientation, or any other identity.",
+          "path": "/"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are an Open & Affirming church. That means we believe that if God can love each of us equally then we are called to extend that same unconditional love towards each other",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "apostles_creed",
@@ -40,10 +162,30 @@
           "westminster_standards",
           "book_of_confessions"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Confessions contains the Nicene Creed, the Apostles’ Creed, the Scots Confession, the Heidelberg Catechism, the Second Helvetic Confession, the Westminster Confession of Faith, the Shorter Catechism, the Larger Catechism",
+            "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
+            "read": "2026-10-28",
+            "basis": "denomination_default"
+          }
+        ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "affirming"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are an Open & Affirming church",
+            "path": "/missionvisionbelief",
+            "read": "2026-06-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "God unites persons through baptism regardless of race, ethnicity, age, sex, gender identity, sexual orientation, disability, geography, or theological conviction. There is therefore no place in the life of the Church for discrimination against any person.",
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
@@ -58,7 +200,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The water used for Baptism should be from a local source, and may be applied with the hand, by pouring, or through immersion.",
@@ -82,7 +224,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "All who come to the table are offered the bread and cup, regardless of their age or understanding.",
@@ -94,7 +236,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lord’s Supper shall be celebrated as a regular part of the Service for the Lord’s Day, preceded by the proclamation of the Word, in the gathering of the people of God.",
@@ -127,13 +269,66 @@
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Christ alone rules, calls, teaches, and uses the Church as he wills, exercising his authority by the ministry of women and men for the establishment and extension of God’s new creation.",
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "selfDescription": {
+        "value": "An Open & Affirming church where everyone is treated with love and respect regardless of identity or background.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are an Open & Affirming church. That means we believe that if God can love each of us equally then we are called to extend that same unconditional love towards each other",
+            "path": "/",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "In 1929, three churches (United Church of Christ, Disciples of Christ, and Presbyterian) merged to form First Federated Church.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The name is “Federated” because in 1929 three churches came together to form one church while keeping their particular denominational beliefs",
+            "path": "/history",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1929,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The name is “Federated” because in 1929 three churches came together to form one church",
+            "path": "/history",
+            "read": "2026-06-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "community activism",
+          "social justice"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We have a history of community activism … advocating for social justice",
+            "path": "/history",
+            "read": "2026-06-14",
+            "basis": "stated"
           }
         ]
       }
