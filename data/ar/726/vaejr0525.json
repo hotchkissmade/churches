@@ -31,12 +31,125 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "scriptureView": {
-        "value": "inerrant",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "divine_service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:15",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "14:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Divine Service Sundays 9:30 AM",
+            "path": "/",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Divine Service begins at 9:30 a.m",
+            "path": "/worship",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bible Class Sunday 11:15AM following Divine Service",
+            "path": "/worship",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Midweek Bible Class Thursday 2:00PM",
+            "path": "/worship",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a member of the Lutheran Church Missouri Synod",
+            "path": "/",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Grace Lutheran Church is a congregation of the Lutheran Church - Missouri Synod (LCMS",
+            "path": "/we-believe",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Grace Lutheran is affiliated with the Lutheran Church - Missouri Synod",
+            "path": "/about",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "As Lutherans, we believe and teach the divine mystery that God is Three in One, that is – Triune",
+            "path": "/we-believe",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in the authority of the Scriptures as the written Word of God and the rule of faith. They confess Jesus Christ as Savior and Lord through whom sins are forgiven and eternal life is received. They believe in one holy Christian church found wherever the Gospel is preached and Sacraments administered.",
+          "path": "About — Grace Lutheran Church"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "accepts without reservation the Scriptures of the Old and New Testaments as the written Word of God … Jesus Christ is our Savior and Lord",
+            "path": "/about",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inerrant",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Bible is God’s inerrant and infallible Word",
+            "path": "/we-believe",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -47,13 +160,31 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "The three persons of the Trinity are coequal and coeternal, one God",
+            "path": "/we-believe",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "we are saved by the grace of God through faith in Jesus Christ, His Son",
+            "path": "/we-believe",
+            "read": "2026-05-05",
+            "basis": "stated"
           }
         ]
       },
@@ -64,7 +195,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -76,10 +207,32 @@
       }
     },
     "sacraments": {
+      "baptismMode": {
+        "value": [
+          "immersion",
+          "pouring",
+          "sprinkling"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Holy Baptism is the applying of water (by pouring, sprinkling, immersion, etc",
+            "path": "/we-believe",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      },
       "baptismSubjects": {
         "value": "infants_and_believers",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "We encourage Baptism for infants, all children, and adults",
+            "path": "/we-believe",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
           {
             "quote": "Baptism is conferred on babies, children and adults alike in the Lutheran church.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -100,9 +253,24 @@
           }
         ]
       },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Holy Baptism is the applying of water … The Lord’s Supper (or Holy Communion) is the means by which we receive Christ’s Body",
+            "path": "/we-believe",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -111,20 +279,172 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our congregation celebrates the Sacrament of the Altar weekly",
+            "path": "/",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Myles R. Schultz",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "He was Installed as Pastor of Grace Lutheran Church on January 9, 2023",
+            "path": "/about",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2023,
+          "education": [
+            "Concordia Theological Seminary"
+          ],
+          "summary": "Rev. Schultz graduated from the seminary in May of 1990 with the Master of Divinity degree."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "He was Installed as Pastor of Grace Lutheran Church on January 9, 2023",
+            "path": "/about",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Grace Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Grace Lutheran Church",
+            "path": "/",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Grace Lutheran Church in Holiday Island, Arkansas",
+            "path": "/about",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "reach, teach and be the people of God, as stewards of the Word of God and the gifts of God.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We at Grace Lutheran Church are called to reach, teach and be the people of God, as stewards of the Word of God and the gifts of God",
+            "path": "/",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Founded on Christ and Focused on Community.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Founded on Christ and Focused on Community",
+            "path": "/",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Grace Lutheran Church installed Rev. Myles R. Schultz as Pastor in January 2023.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "He was Installed as Pastor of Grace Lutheran Church on January 9, 2023",
+            "path": "/about",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Lutheran Church - Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are a member of the Lutheran Church Missouri Synod",
+            "path": "/",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Grace Lutheran is affiliated with the Lutheran Church - Missouri Synod",
+            "path": "/about",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Grace Lutheran Church is a congregation of the Lutheran Church - Missouri Synod (LCMS",
+            "path": "/we-believe",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Founded on Christ",
+          "Focused on Community",
+          "stewards of the Word of God & His gifts"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Founded on Christ and Focused on Community",
+            "path": "/",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are stewards\n\n\nof the Word of God & His gifts.\n\n\nWe are founded on Christ\n\n\n& focused on community",
+            "path": "/about",
+            "read": "2026-05-05",
+            "basis": "stated"
           }
         ]
       }

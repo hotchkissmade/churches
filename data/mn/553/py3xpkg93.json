@@ -31,17 +31,10 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
-          {
-            "day": "wednesday",
-            "time": "18:15",
-            "kind": "bible_study",
-            "language": "en",
-            "seasonal": false
-          },
           {
             "day": "sunday",
             "time": "09:00",
@@ -52,19 +45,20 @@
           {
             "day": "sunday",
             "time": "10:30",
-            "kind": "other",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": true
+          },
+          {
+            "day": "wednesday",
+            "time": "18:15",
+            "kind": "midweek",
             "language": "en",
             "seasonal": true
           }
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "6:15pm - Adult Bible Study",
-            "path": "/about/wednesdays",
-            "read": "2026-06-27",
-            "basis": "stated"
-          },
           {
             "quote": "9:00am Traditional Worship",
             "path": "/about/summer",
@@ -74,6 +68,12 @@
           {
             "quote": "10:30am Outdoor Worship (begins June 7, 2026",
             "path": "/about/summer",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Lent Worship with Holden Evening Prayer",
+            "path": "/about/wednesdays",
             "read": "2026-06-27",
             "basis": "stated"
           }
@@ -106,18 +106,6 @@
           {
             "quote": "Luther Way · Eden Prairie, Minnesota 55346",
             "path": "/about",
-            "read": "2026-06-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "Luther Way · Eden Prairie, Minnesota 55346",
-            "path": "/about/wednesdays",
-            "read": "2026-06-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "Luther Way · Eden Prairie, Minnesota 55346",
-            "path": "/children/summer-events",
             "read": "2026-06-27",
             "basis": "stated"
           }
@@ -199,6 +187,32 @@
           }
         ]
       },
+      "musicStyle": {
+        "value": [
+          "choir"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Ascension Choir (gr 3-5",
+            "path": "/about/wednesdays",
+            "read": "2026-06-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "parking": {
+        "value": "the parking lot will be available for camper parking.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "the parking lot will be available for camper parking",
+            "path": "/about/summer",
+            "read": "2026-06-27",
+            "basis": "stated"
+          }
+        ]
+      },
       "buildings": {
         "value": [
           "sanctuary",
@@ -238,6 +252,23 @@
       "children": {
         "value": [
           {
+            "name": "Seeds Weekend",
+            "ages": {
+              "min": "1st grade",
+              "max": "3rd grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday",
+                  "friday",
+                  "saturday"
+                ],
+                "frequency": "seasonal"
+              }
+            ]
+          },
+          {
             "name": "Epiphany Choir",
             "ages": {
               "min": "K",
@@ -272,6 +303,40 @@
             ]
           },
           {
+            "name": "Youth Camp",
+            "ages": {
+              "min": "4th grade",
+              "max": "9th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "monday",
+                  "tuesday",
+                  "wednesday",
+                  "thursday",
+                  "friday"
+                ],
+                "frequency": "seasonal"
+              }
+            ]
+          },
+          {
+            "name": "Staffed nursery care",
+            "ages": {
+              "min": "infant",
+              "max": "toddler"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
             "name": "Ascension Choir",
             "ages": {
               "min": "3rd grade",
@@ -298,10 +363,30 @@
                 "frequency": "seasonal"
               }
             ]
+          },
+          {
+            "name": "Celebration of Communion",
+            "ages": {
+              "min": "5th grade",
+              "max": "5th grade"
+            }
+          },
+          {
+            "name": "Introducing Communion",
+            "ages": {
+              "min": "first grade",
+              "max": "first grade"
+            }
           }
         ],
         "badge": "alpha",
         "evidence": [
+          {
+            "quote": "Ages: Completed grades 1 - 3",
+            "path": "/about/summer",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
           {
             "quote": "Epiphany Choir, K - 2\nSundays, 9:50 - 10:30 a.m., Room H",
             "path": "/children/childrens-choirs1",
@@ -311,6 +396,18 @@
           {
             "quote": "Children currently 3-years-old through 4th grade are invited to participate",
             "path": "/about/summer",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Ages: Completed grades 4 - 9",
+            "path": "/about/summer",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Staffed nursery care is available during dinner",
+            "path": "/about/wednesdays",
             "read": "2026-06-27",
             "basis": "stated"
           },
@@ -325,34 +422,25 @@
             "path": "/children/trunk-or-treat",
             "read": "2026-06-27",
             "basis": "stated"
+          },
+          {
+            "quote": "Celebration of Holy Communion - Fifth Grade and Parents",
+            "path": "/children/communion-for-children",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "This month we had the opportunity to attend the “Introducing Communion” first grade stepping stone classes with Megan",
+            "path": "/children/communion-for-children",
+            "read": "2026-06-27",
+            "basis": "stated"
           }
         ]
       },
       "youth": {
         "value": [
           {
-            "name": "Middle School & High School Service & Learning Trips",
-            "ages": {
-              "min": "6th grade",
-              "max": "12th grade"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday",
-                  "monday",
-                  "tuesday",
-                  "wednesday",
-                  "thursday",
-                  "friday",
-                  "saturday"
-                ],
-                "frequency": "seasonal"
-              }
-            ]
-          },
-          {
-            "name": "Holy Commotion Youth Band",
+            "name": "Holycommotion Youth Band",
             "ages": {
               "min": "6th grade",
               "max": "12th grade"
@@ -366,18 +454,34 @@
                 "frequency": "weekly"
               }
             ]
+          },
+          {
+            "name": "Cornerstone Youth Choir",
+            "ages": {
+              "min": "6th grade",
+              "max": "12th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "17:45",
+                "frequency": "weekly"
+              }
+            ]
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Open to ALL students in Grades 6-12",
-            "path": "/about/summer",
+            "quote": "5:30pm - Holy Commotion Youth Band (gr 6-12",
+            "path": "/about/wednesdays",
             "read": "2026-06-27",
             "basis": "stated"
           },
           {
-            "quote": "5:30pm - Holy Commotion Youth Band (gr 6-12",
+            "quote": "5:45 - 6:15pm - Cornerstone Youth Choir  (gr 6-12",
             "path": "/about/wednesdays",
             "read": "2026-06-27",
             "basis": "stated"
@@ -387,14 +491,49 @@
       "vbsCamps": {
         "value": [
           {
+            "name": "Seeds Weekend",
+            "ages": {
+              "min": "grade 1",
+              "max": "grade 3"
+            }
+          },
+          {
             "name": "Vacation Bible School"
+          },
+          {
+            "name": "Vacation Bible School (VBS)"
+          },
+          {
+            "name": "Youth Camp",
+            "ages": {
+              "min": "grade 4",
+              "max": "grade 9"
+            }
           }
         ],
         "badge": "beta",
         "evidence": [
           {
+            "quote": "Seeds Weekend … Ages: Completed grades 1 - 3",
+            "path": "/children/camp-wapo",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Vacation Bible School (VBS",
+            "path": "/home",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
+          {
             "quote": "Vacation Bible School (VBS",
             "path": "/",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Youth Camp … Ages: Completed grades 4 - 9",
+            "path": "/children/camp-wapo",
             "read": "2026-06-27",
             "basis": "stated"
           }
@@ -403,11 +542,70 @@
       "marriageFamily": {
         "value": [
           {
-            "name": "Children & Family Ministry"
+            "name": "Family Faith Formation",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "seasonal",
+                "note": "Stepping Stones occurs once a year"
+              }
+            ]
+          },
+          {
+            "name": "Immanuel Camp",
+            "meets": [
+              {
+                "days": [
+                  "friday",
+                  "saturday"
+                ],
+                "frequency": "seasonal"
+              }
+            ]
+          },
+          {
+            "name": "Parents Night Out",
+            "ages": {
+              "min": "0",
+              "max": "18"
+            },
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "time": "16:00",
+                "frequency": "seasonal",
+                "note": "The event is listed for April 11, which is a Saturday."
+              }
+            ]
+          },
+          {
+            "name": "Children's & Family Ministry"
           }
         ],
         "badge": "alpha",
         "evidence": [
+          {
+            "quote": "Family Faith Formation: \n\nMost of a child's faith formation happens with their family! Attend Stepping Stones with your student(s) once a year",
+            "path": "/children/family-activities",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Family Camp options for EVERYONE … Camp in Immanuel's backyard from a Friday evening to a Saturday afternoon this summer",
+            "path": "/children/family-camping",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Drop your kids off at Immanuel while you take the night off; have a date night, visit friends, or just relax",
+            "path": "/children/parents-night-out",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
           {
             "quote": "Director of Children’s & Family Ministry",
             "path": "/children/family-activities",
@@ -421,7 +619,7 @@
       "smallGroups": {
         "value": [
           {
-            "name": "Wednesday Night Adult Education",
+            "name": "Adult Bible Study",
             "ages": {
               "min": "adult",
               "max": "adult"
@@ -441,8 +639,24 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Join us for a weekly study led by Pastor Dan, Pastor Steve, and Deacon [name]",
+            "quote": "6:15pm - Adult Bible Study",
             "path": "/about/wednesdays",
+            "read": "2026-06-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "care": {
+        "value": [
+          {
+            "name": "Care Team"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Send a request to our Care Team",
+            "path": "/about/connect",
             "read": "2026-06-27",
             "basis": "stated"
           }
@@ -475,28 +689,12 @@
             "kind": "handbells"
           },
           {
-            "name": "Children's Music",
-            "ages": {
-              "min": "PreK",
-              "max": "Gr 5"
-            },
-            "kind": "choir"
-          },
-          {
             "name": "Reformation Choir",
             "kind": "choir"
           },
           {
             "name": "Servant Song Contemporary Worship Team",
             "kind": "band"
-          },
-          {
-            "name": "Youth Music",
-            "ages": {
-              "min": "Gr. 6",
-              "max": "Gr. 12"
-            },
-            "kind": "choir"
           }
         ],
         "badge": "beta",
@@ -508,32 +706,8 @@
             "basis": "stated"
           },
           {
-            "quote": "Children's Music (PreK-Gr 5",
-            "path": "/about/music-ministry",
-            "read": "2026-06-27",
-            "basis": "stated"
-          },
-          {
             "quote": "Reformation Choir",
             "path": "/about/music-ministry",
-            "read": "2026-06-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "Epiphany Choir",
-            "path": "/about/staff-directory",
-            "read": "2026-06-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "Ascension Choir",
-            "path": "/about/staff-directory",
-            "read": "2026-06-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "Cornerstone Youth Choir",
-            "path": "/about/staff-directory",
             "read": "2026-06-27",
             "basis": "stated"
           },
@@ -542,17 +716,15 @@
             "path": "/about/music-ministry",
             "read": "2026-06-27",
             "basis": "stated"
-          },
-          {
-            "quote": "Youth Music (Gr. 6-12",
-            "path": "/about/music-ministry",
-            "read": "2026-06-27",
-            "basis": "stated"
           }
         ]
       },
       "recurringEvents": {
         "value": [
+          {
+            "kind": "retreat",
+            "name": "Family Camp"
+          },
           {
             "kind": "holiday",
             "name": "Family Christmas Party"
@@ -563,15 +735,29 @@
           },
           {
             "kind": "community",
+            "name": "Summer Parties"
+          },
+          {
+            "kind": "community",
             "name": "Sunday School Social"
           },
           {
             "kind": "holiday",
             "name": "Trunk or Treat"
+          },
+          {
+            "kind": "festival",
+            "name": "Vacation Bible School"
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Family Camp",
+            "path": "/children/summer-events",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
           {
             "quote": "Family Christmas Party: December",
             "path": "/children/family-activities",
@@ -580,6 +766,12 @@
           },
           {
             "quote": "Parent's Night Out: November, February, April",
+            "path": "/children/family-activities",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Summer Parties: June, July, August",
             "path": "/children/family-activities",
             "read": "2026-06-27",
             "basis": "stated"
@@ -595,20 +787,29 @@
             "path": "/children/family-activities",
             "read": "2026-06-27",
             "basis": "stated"
+          },
+          {
+            "quote": "Vacation Bible School",
+            "path": "/children/summer-events",
+            "read": "2026-06-27",
+            "basis": "stated"
           }
         ]
-      },
-      "mediaTech": {
+      }
+    },
+    "community": {
+      "outreach": {
         "value": [
           {
-            "name": "Worship Media"
+            "kind": "service_projects",
+            "name": "Partner Ministries"
           }
         ],
-        "badge": "alpha",
+        "badge": "beta",
         "evidence": [
           {
-            "quote": "[name]\nWorship Media Specialist",
-            "path": "/about/staff-directory",
+            "quote": "Service opportunities - Get involved with one of our Partner Ministries",
+            "path": "/about/connect",
             "read": "2026-06-27",
             "basis": "stated"
           }
@@ -651,13 +852,13 @@
             "basis": "stated"
           },
           {
-            "quote": "A member of the Evangelical Lutheran Church of America",
+            "quote": "Immanuel Lutheran Church",
             "path": "/about/bingo-benefit",
             "read": "2026-06-27",
             "basis": "stated"
           },
           {
-            "quote": "Immanuel Lutheran Church",
+            "quote": "A member of the Evangelical Lutheran Church of America",
             "path": "/about/summer",
             "read": "2026-06-27",
             "basis": "stated"
@@ -697,13 +898,13 @@
           },
           {
             "quote": "A member of the Evangelical Lutheran Church of America",
-            "path": "/about/summer",
+            "path": "/about/immanuel-art",
             "read": "2026-06-27",
             "basis": "stated"
           },
           {
             "quote": "A member of the Evangelical Lutheran Church of America",
-            "path": "/about/council",
+            "path": "/about/summer",
             "read": "2026-06-27",
             "basis": "stated"
           }
@@ -711,14 +912,14 @@
       },
       "statementOfFaith": {
         "value": {
-          "summary": "The church believes in Jesus Christ's redemption through his death and resurrection. They believe salvation is a gift of grace through faith, rather than earned by works. They view the Bible as the inspired unfolding story of God's love and mercy.",
-          "path": "/about/about-us"
+          "summary": "The church believes in Jesus Christ's redemption through his death and resurrection. They are saved by God's grace through faith, and the Bible is viewed as the inspired unfolding story of God's love. They are committed to justice, inclusivity, and serving their community.",
+          "path": "/about"
         },
         "badge": "alpha",
         "evidence": [
           {
             "quote": "We believe in Jesus Christ. He has saved and redeemed us with his suffering, death, and resurrection to new life",
-            "path": "/about/about-us",
+            "path": "/about",
             "read": "2026-06-27",
             "basis": "stated"
           }
@@ -728,12 +929,6 @@
         "value": "inspired_authoritative",
         "badge": "published",
         "evidence": [
-          {
-            "quote": "God’s word, inspired by the Spirit, helps us to know God",
-            "path": "/about",
-            "read": "2026-06-27",
-            "basis": "stated"
-          },
           {
             "quote": "God’s word, inspired by the Spirit, helps us to know God",
             "path": "/about/about-us",
@@ -843,12 +1038,6 @@
             "path": "/about/weddings-funerals",
             "read": "2026-06-27",
             "basis": "stated"
-          },
-          {
-            "quote": "To arrange pastoral care and to discuss funeral arrangements please contact Sarah",
-            "path": "/about/weddings-funerals",
-            "read": "2026-06-27",
-            "basis": "stated"
           }
         ]
       }
@@ -945,28 +1134,18 @@
             "role": "children"
           },
           {
+            "role": "worship_music"
+          },
+          {
             "title": "Organist/Accompanist",
             "role": "organist_pianist"
           },
           {
-            "title": "Evening Organist",
-            "role": "organist_pianist"
+            "role": "education_discipleship"
           },
           {
             "title": "Church Administrator",
             "role": "administration"
-          },
-          {
-            "title": "Ministry Support Specialist",
-            "role": "administration"
-          },
-          {
-            "title": "Technology Manager",
-            "role": "communications"
-          },
-          {
-            "title": "Worship Media Specialist",
-            "role": "communications"
           },
           {
             "role": "facilities"
@@ -980,18 +1159,6 @@
             "role": "facilities"
           },
           {
-            "title": "Epiphany Choir",
-            "role": "volunteer_leader"
-          },
-          {
-            "title": "Ascension Choir",
-            "role": "volunteer_leader"
-          },
-          {
-            "title": "Cornerstone Youth Choir",
-            "role": "volunteer_leader"
-          },
-          {
             "role": "other"
           },
           {
@@ -1019,12 +1186,15 @@
             "role": "other"
           },
           {
+            "title": "Ministry Support Specialist",
             "role": "other"
           },
           {
+            "title": "Technology Manager",
             "role": "other"
           },
           {
+            "title": "Worship Media Specialist",
             "role": "other"
           }
         ],
@@ -1067,37 +1237,25 @@
             "basis": "stated"
           },
           {
+            "quote": "[name]\nWorship, Music & Arts",
+            "path": "/about/council",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
+          {
             "quote": "[name]\n\nOrganist/Accompanist",
             "path": "/about/staff-directory",
             "read": "2026-06-27",
             "basis": "stated"
           },
           {
-            "quote": "[name]\nEvening Organist",
-            "path": "/about/staff-directory",
+            "quote": "[name]\nAdult Faith Formation",
+            "path": "/about/council",
             "read": "2026-06-27",
             "basis": "stated"
           },
           {
             "quote": "[name]\n\nChurch Administrator",
-            "path": "/about/staff-directory",
-            "read": "2026-06-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nMinistry Support Specialist",
-            "path": "/about/staff-directory",
-            "read": "2026-06-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nTechnology Manager",
-            "path": "/about/staff-directory",
-            "read": "2026-06-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\nWorship Media Specialist",
             "path": "/about/staff-directory",
             "read": "2026-06-27",
             "basis": "stated"
@@ -1116,24 +1274,6 @@
           },
           {
             "quote": "[name]\nSunday Custodian",
-            "path": "/about/staff-directory",
-            "read": "2026-06-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name], Epiphany Choir",
-            "path": "/about/staff-directory",
-            "read": "2026-06-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name], Ascension Choir",
-            "path": "/about/staff-directory",
-            "read": "2026-06-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name], Cornerstone Youth Choir",
             "path": "/about/staff-directory",
             "read": "2026-06-27",
             "basis": "stated"
@@ -1169,12 +1309,6 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\nEvangelism",
-            "path": "/about/council",
-            "read": "2026-06-27",
-            "basis": "stated"
-          },
-          {
             "quote": "[name]\nFellowship",
             "path": "/about/council",
             "read": "2026-06-27",
@@ -1182,12 +1316,6 @@
           },
           {
             "quote": "[name]\nFellowship",
-            "path": "/about/council",
-            "read": "2026-06-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\nAdult Faith Formation",
             "path": "/about/council",
             "read": "2026-06-27",
             "basis": "stated"
@@ -1199,14 +1327,26 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\nWorship, Music & Arts",
+            "quote": "[name]\nStewardship",
             "path": "/about/council",
             "read": "2026-06-27",
             "basis": "stated"
           },
           {
-            "quote": "[name]\nStewardship",
-            "path": "/about/council",
+            "quote": "[name]\n\nMinistry Support Specialist",
+            "path": "/about/staff-directory",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nTechnology Manager",
+            "path": "/about/staff-directory",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nWorship Media Specialist",
+            "path": "/about/staff-directory",
             "read": "2026-06-27",
             "basis": "stated"
           }
@@ -1215,6 +1355,7 @@
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open",
+          "femaleClergyListed": true,
           "femaleLeadersListed": true
         },
         "badge": "alpha",
@@ -1314,11 +1455,11 @@
         ]
       },
       "history": {
-        "value": "In 1961, the people of Old Immanuel Lutheran Church in Minneapolis planted this daughter congregation in Eden Prairie after closing their doors in Minneapolis.",
+        "value": "In 1961, the people of Old Immanuel Lutheran Church in Minneapolis planted this daughter congregation in Eden Prairie using their final assets.",
         "badge": "beta",
         "evidence": [
           {
-            "quote": "In 1961 the people of Old Immanuel Lutheran Church in Minneapolis … gave their final assets to plant a daughter congregation bearing its name way out on the edge of the cities in a small farming town called Eden Prairie",
+            "quote": "In 1961 the people of Old Immanuel Lutheran Church in Minneapolis … gave their final assets to plant a daughter congregation bearing its name",
             "path": "/about/history-and-vision",
             "read": "2026-06-27",
             "basis": "stated"
@@ -1343,6 +1484,24 @@
           {
             "quote": "A member of the Evangelical Lutheran Church of America",
             "path": "/home",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "A member of the Evangelical Lutheran Church of America",
+            "path": "/about/immanuel-art",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "A member of the Evangelical Lutheran Church of America",
+            "path": "/about/bingo-benefit",
+            "read": "2026-06-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "A member of the Evangelical Lutheran Church of America",
+            "path": "/about/wednesdays",
             "read": "2026-06-27",
             "basis": "stated"
           }
@@ -1370,12 +1529,6 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Loving God and one another\n\n * Relational faith\n * Welcoming hospitality\n * Inclusive community",
-            "path": "/about",
-            "read": "2026-06-27",
-            "basis": "stated"
-          },
-          {
             "quote": "Our Values\n\nLoving God and one another\n\n * Relational faith\n * Welcoming hospitality\n * Inclusive community",
             "path": "/about/about-us",
             "read": "2026-06-27",
@@ -1383,31 +1536,13 @@
           },
           {
             "quote": "Intentional faith development and expression\n\n * Experiencing God in community\n * Engaging in vibrant, authentic worship\n * Bringing faith to life",
-            "path": "/about",
-            "read": "2026-06-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "Intentional faith development and expression\n\n * Experiencing God in community\n * Engaging in vibrant, authentic worship\n * Bringing faith to life",
             "path": "/about/about-us",
             "read": "2026-06-27",
             "basis": "stated"
           },
           {
             "quote": "Active service in the community\n\n * God-inspired action\n * Collaborative, responsive engagement\n * Fearless love",
-            "path": "/about",
-            "read": "2026-06-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "Active service in the community\n\n * God-inspired action\n * Collaborative, responsive engagement\n * Fearless love",
             "path": "/about/about-us",
-            "read": "2026-06-27",
-            "basis": "stated"
-          },
-          {
-            "quote": "Practicing transformative generosity\n\n * Intentional gratitude\n * Grateful sharing\n * Joyful and generous giving",
-            "path": "/about",
             "read": "2026-06-27",
             "basis": "stated"
           },

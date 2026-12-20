@@ -31,11 +31,121 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "16:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Holy Communion is celebrated every Sunday at 9:30 AM",
+            "path": "/visit",
+            "read": "2026-06-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "and Saturday at 4:30 PM on the 2nd and 4th Saturday of the month",
+            "path": "/visit",
+            "read": "2026-06-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "mixed",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "From casual dress to your Sunday best, we focus on the Word and Sacrament not fashion",
+            "path": "/visit",
+            "read": "2026-06-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": false
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We currently do not have a special kid's worship time",
+            "path": "/visit",
+            "read": "2026-06-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "school": {
+        "value": {
+          "name": "Seeds of Grace Child Development Center and Preschool",
+          "grades": [
+            "preschool",
+            "pre_k"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Seeds of Grace, a Christian Child Development Center and Preschool in Northbrook, IL is a not-for-profit ministry of Grace Evangelical Lutheran Church",
+            "path": "/school",
+            "read": "2026-06-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Lutheran Church—Missouri Synod",
+            "path": "/about",
+            "read": "2026-06-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church teaches that Baptism is a moment of God's grace where Jesus washes away sins, and that Holy Communion offers the body and blood of Christ for renewal.",
+          "path": "https://gracenorthbrook.org/visit"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Baptism is a tangible moment of God’s grace … Here we are offered, together with the bread and wine, the body and blood of Christ",
+            "path": "/visit",
+            "read": "2026-06-20",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,7 +157,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -59,13 +169,17 @@
       },
       "creeds": {
         "value": [
-          "apostles_creed",
-          "nicene_creed",
-          "athanasian_creed",
-          "book_of_concord"
+          "book_of_concord",
+          "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "Contained in The Book of Concord: The Confessions of the Evangelical Lutheran Church … the Augsburg Confession gives more detail",
+            "path": "/about",
+            "read": "2026-06-20",
+            "basis": "stated"
+          },
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -102,13 +216,25 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Holy Communion is celebrated every Sunday at 9:30 AM and Saturday at 4:30 PM on the 2nd and 4th Saturday of the month",
+            "path": "/visit",
+            "read": "2026-06-20",
+            "basis": "stated"
           }
         ]
       }
@@ -118,13 +244,99 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Grace Lutheran Church and School",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to Grace Lutheran Church and School",
+            "path": "/",
+            "read": "2026-06-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A cornerstone of faith and education nestled in the heart of Northbrook, Illinois, with a vibrant community built upon a foundation of love, compassion, and a commitment to nurturing the minds, hearts, and souls of our students.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "a cornerstone of faith and education nestled in the heart of Northbrook, Illinois … Our vibrant community is built upon a foundation of love, compassion, and a commitment to nurturing the minds, hearts, and souls of our students",
+            "path": "/",
+            "read": "2026-06-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Grace Lutheran Church and School has a rich history dating back to 1950, serving as a beacon of spiritual guidance and academic excellence in Northbrook, Illinois.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "With a rich history dating back to 1950, Grace Lutheran has been a beacon of spiritual guidance and academic excellence for generations",
+            "path": "/",
+            "read": "2026-06-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1950,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "With a rich history dating back to 1950",
+            "path": "/",
+            "read": "2026-06-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "with a rich history dating back to 1950",
+            "path": "/church",
+            "read": "2026-06-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "welcoming community",
+          "hospitable place of belonging",
+          "Grace alone",
+          "Faith alone",
+          "Scripture alone"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Are you looking for a welcoming community where you can worship in a friendly, non-judgmental environment",
+            "path": "/visit",
+            "read": "2026-06-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "we desire to be a hospitable place of belonging",
+            "path": "/visit",
+            "read": "2026-06-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "The teaching of Luther and the reformers can be summarized in three phrases: Grace alone, Faith alone, Scripture alone",
+            "path": "/about",
+            "read": "2026-06-20",
+            "basis": "stated"
           }
         ]
       }

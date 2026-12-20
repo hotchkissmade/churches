@@ -23,19 +23,855 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": true
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": true
+          },
+          {
+            "day": "friday",
+            "time": "12:00",
+            "kind": "other",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Gathered Worship is weekly on Sundays at 10:30am",
+            "path": "/guest-info",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Easter Services will be at 9am and 11am",
+            "path": "/guest-info",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Easter Services will be at 9am and 11am",
+            "path": "/guest-info",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "kickoff to services at noon on Good Friday",
+            "path": "/feasts",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "someone to greet you",
+            "walk you through the steps of check-in"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "When you arrive, you’ll find someone to greet you and walk you through the steps of check-in",
+            "path": "/guest-info",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our worship style can be described as folk liturgical",
+            "path": "/guest-info",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "piano"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Typical instrumentation includes acoustic guitar, piano, upright bass, fiddle, and percussion",
+            "path": "/guest-info",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "0",
+            "max": "3"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Nurseries are available for the entirety of the service for ages 0-3",
+            "path": "/guest-info",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Nursery is provided on Sunday mornings during Sunday School and worship services",
+            "path": "/nursery",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Children’s Church",
+            "ages": {
+              "min": "4 years old",
+              "max": "1st grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly",
+                "note": "Held during the sermon portion of the service."
+              }
+            ]
+          },
+          {
+            "name": "Children's Lesson",
+            "ages": {
+              "min": "4",
+              "max": "7"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "Pre-k",
+              "max": "5th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:15",
+                "frequency": "weekly",
+                "note": "Occurs during the school year."
+              }
+            ]
+          },
+          {
+            "name": "SonShine",
+            "ages": {
+              "min": "4 years old",
+              "max": "5th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly",
+                "note": "Occurs during the school year."
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Children’s Church: weekly during the sermon portion of the sunday worship service, for children 4 years old through 1st grade",
+            "path": "/children",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "During the sermon, we also provide a children’s lesson geared for ages 4-7",
+            "path": "/guest-info",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "We offer children’s Sunday School from 9:15 to 10:15 during regular Sundays",
+            "path": "/guest-info",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School:  during the school year, weekly from 9:15-10:15am, for Pre-k - 5th grade",
+            "path": "/children",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "SonShine:  during the school year, Wednesday nights, from 6:00 – 8:00pm, for children 4 years old through 5th grade",
+            "path": "/children",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "St Pat Youth",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:15",
+                "frequency": "weekly",
+                "note": "during the school year"
+              },
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "17:00",
+                "frequency": "weekly",
+                "note": "during the school year"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "St Pat Youth Ministry seeks to create places where students can be present … Sunday SMALL GROUPS: weekly during the school year, from 9:15-10:15am\n\n\nYouth Group: weekly during the school year, from 5:00-7:30pm",
+            "path": "/youth",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "women": {
+        "value": [
+          {
+            "name": "Women’s Ministry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "for more information on how to get involved in women’s ministry, contact [name], women’s ministry director",
+            "path": "/women",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "festival",
+            "name": "Back to School Backyard Bash",
+            "when": "August"
+          },
+          {
+            "kind": "dinner",
+            "name": "Epiphany Brunch",
+            "when": "January"
+          },
+          {
+            "kind": "festival",
+            "name": "Fall Festival",
+            "when": "October"
+          },
+          {
+            "kind": "festival",
+            "name": "Leaders Feast",
+            "when": "First Wednesday in May"
+          },
+          {
+            "kind": "festival",
+            "name": "Mardi Gras Feast",
+            "when": "Friday before Ash Wednesday"
+          },
+          {
+            "kind": "dinner",
+            "name": "Maundy Thursday Feast",
+            "when": "Thursday before Easter"
+          },
+          {
+            "kind": "dinner",
+            "name": "Men’s Feast"
+          },
+          {
+            "kind": "retreat",
+            "name": "Men’s Retreat"
+          },
+          {
+            "kind": "holiday",
+            "name": "Special Friends Christmas Party",
+            "when": "December"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In August … The bash is a cookout in our big backyard",
+            "path": "/feasts",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "January - Epiphany Brunch",
+            "path": "/feasts",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "October - Fall Festival",
+            "path": "/feasts",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "our staff throws a Cinco de Mayo-style fiesta on the first Wednesday in May",
+            "path": "/feasts",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "We host our Mardi Gras feast the Friday before Ash Wednesday",
+            "path": "/feasts",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "On the Thursday before Easter, we gather to commemorate the night Jesus instituted the sacrament of communion",
+            "path": "/feasts",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Men’s Feast - This is an opportunity each August to enjoy meat and fellowship",
+            "path": "/men",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Men’s Retreat - in February, we host a local overnight experience",
+            "path": "/men",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "December - Special Friends Christmas Party",
+            "path": "/feasts",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "other",
+            "name": "Neighborhood Christian Center",
+            "partner": "Neighborhood Christian Center"
+          },
+          {
+            "kind": "other",
+            "name": "The Women’s Advocacy Center",
+            "partner": "The Women’s Advocacy Center"
+          },
+          {
+            "kind": "other",
+            "name": "Young Life Capernaum",
+            "partner": "Young Life Capernaum"
+          },
+          {
+            "kind": "other",
+            "name": "YoungLife",
+            "partner": "YoungLife"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Neighborhood Christian Center is our primary partner in outreach to the under resourced families of Collierville and southeast Shelby County",
+            "path": "/missions",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Women’s Advocacy Center is committed to helping decrease domestic violence in East Shelby County, Tennessee",
+            "path": "/missions",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Young Life Capernaum gives young people with intellectual and developmental disabilities the chance to experience fun and adventure",
+            "path": "/missions",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "YoungLife works to introduce adolescents to Jesus Christ and help them grow in their faith",
+            "path": "/missions",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "missions": {
+        "value": [
+          {
+            "kind": "church_plant",
+            "name": "Chelsea Presbyterian",
+            "place": "Chelsea, AL"
+          },
+          {
+            "kind": "missionary",
+            "name": "Chris and Debbie Gibson",
+            "place": "Budapest"
+          },
+          {
+            "kind": "missionary",
+            "name": "Chris Furr with Paraclete",
+            "place": "Scotland"
+          },
+          {
+            "kind": "church_plant",
+            "name": "Church of the Cross",
+            "place": "Birmingham, AL"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "Mia’s Children",
+            "place": "Romania"
+          },
+          {
+            "kind": "missionary",
+            "name": "Nicole and Matthew Creacy",
+            "place": "Kingston, U.K."
+          },
+          {
+            "kind": "partner_organization",
+            "name": "Peru Mission",
+            "place": "Peru"
+          },
+          {
+            "kind": "church_plant",
+            "name": "Resurrection",
+            "place": "Chattanooga, TN"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "Take Heart",
+            "place": "Middle East"
+          },
+          {
+            "kind": "church_plant",
+            "name": "Trinity Community Church",
+            "place": "Austin, TX"
+          },
+          {
+            "kind": "church_plant",
+            "name": "Trinity Forest",
+            "place": "Charlotte, NC"
+          },
+          {
+            "kind": "church_plant",
+            "name": "Vineyard Church",
+            "place": "Auburn, AL"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Chelsea Presbyterian in Chelsea, AL",
+            "path": "/missions",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Chris and Debbie Gibson, Budapest",
+            "path": "/missions",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Chris Furr with Paraclete in Scotland",
+            "path": "/missions",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Church of the Cross in Birmingham, AL",
+            "path": "/missions",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mia’s Children, Romania",
+            "path": "/missions",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Nicole and Matthew Creacy, Kingston, U.K",
+            "path": "/missions",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Peru Mission",
+            "path": "/missions",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Resurrection in Chattanooga, TN",
+            "path": "/missions",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Take Heart, Middle East",
+            "path": "/missions",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Trinity Community Church in Austin, TX",
+            "path": "/missions",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Trinity Forest in Charlotte, NC",
+            "path": "/missions",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Vineyard Church in Auburn, AL",
+            "path": "/missions",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Patrick Presbyterian Church",
+            "path": "/our-leadership",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "westminster_standards"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "receive and adopt the Westminster Confession of Faith and Catechisms as containing the system of doctrine taught in the Scriptures.",
             "path": "https://epc.org/beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "sacraments": {
+      "communionAccess": {
+        "value": "baptized_christians",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Lord’s Table is open to all baptized believers in good standing with a local church",
+            "path": "/guest-info",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We serve communion each week as a way of obeying Christ’s command",
+            "path": "/guest-info",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Jim Holland",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "REV. JIM HOLLAND\n\nSenior Pastor",
+            "path": "/our-leadership",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 1997,
+          "summary": "Jim and his wife Teri and five children moved to Collierville in 1997 to plant what would become St. Patrick Presbyterian Church."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Jim is Founding and Senior Minister at St. Patrick. He and his wife Teri and five children moved to Collierville in 1997 to plant what would become St. Patrick Presbyterian Church",
+            "path": "/our-leadership",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "associate_pastor"
+          },
+          {
+            "role": "assistant_pastor"
+          },
+          {
+            "role": "assistant_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "REV. [name]\n\nAssociate Pastor",
+            "path": "/our-leadership",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "REv. [name]\n\nAssistant Pastor for Worship",
+            "path": "/our-leadership",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Rev. [name]\n\nAssistant Pastor for Youth",
+            "path": "/our-leadership",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "children"
+          },
+          {
+            "role": "children"
+          },
+          {
+            "role": "children"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nChildren’s Ministry Assistant",
+            "path": "/our-leadership",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] - Toddler Nursery",
+            "path": "/our-leadership",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] - Baby Nursery",
+            "path": "/our-leadership",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nChurch Administrator",
+            "path": "/our-leadership",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] HEnSon\n\nFamily Ministry Director",
+            "path": "/our-leadership",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nNeighborhood Christian Center Site Director",
+            "path": "/our-leadership",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nHospitality and Membership",
+            "path": "/our-leadership",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] - EVENTS ASSISTANT",
+            "path": "/our-leadership",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] - Pianist",
+            "path": "/our-leadership",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "selfDescription": {
+        "value": "A church built on a long history of faith and in the small-town tradition that makes Collierville special, offering new ideas and new ways to make a difference.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "It is a Church built on a long history of faith and in the small-town tradition that makes Collierville special. But it is also a church offering new ideas",
+            "path": "/our-story",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "In 1998, a handful of families were sent to Collierville with a mission to reconnect people with their families, neighbors, Church, and God.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "in 1998, a handful of families were sent to Collierville with a mission much like St. Patrick’s own",
+            "path": "/our-story",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Love God",
+          "Love People",
+          "Love Life"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "find the next Newcomer’s Feast and lots of other ways to Love God, Love People, and Love Life with us",
+            "path": "/guest-info",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "church_center",
+          "methods": [
+            "online",
+            "text"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Patrick uses Planning Center Online for secure online giving",
+            "path": "/giving",
+            "read": "2026-08-18",
+            "basis": "stated"
           }
         ]
       }

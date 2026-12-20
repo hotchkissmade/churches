@@ -27,11 +27,158 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday 9:00 AM: Morning Prayer",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday 9:30 AM: Holy Mass",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "15020 10th Ave SW",
+            "city": "Seattle",
+            "state": "WA",
+            "zip": "98166",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "15020 10th Ave SW, Seattle WA 98166",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "time": "08:00",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Monday - Saturday, 8am to 8pm",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "youth": {
+        "value": [
+          {
+            "name": "Youth and Young Adults Association",
+            "ages": {
+              "min": "14",
+              "max": "35"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "composed of youths and young adults between the ages of 14 and 35 years",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "men": {
+        "value": [
+          {
+            "name": "St Paul's Men's League"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "St Paul's Men's League is the spiritual organization consisting of all adult male members of our church",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "holiday",
+            "name": "Carol Services"
+          },
+          {
+            "kind": "festival",
+            "name": "Church picnic"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Church picnic and Carol Services are conducted under their leadership",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Church picnic and Carol Services are conducted under their leadership",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +190,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +214,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +257,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -144,29 +291,9 @@
           }
         ]
       },
-      "ritesOffered": {
-        "value": [
-          "baptism",
-          "communion",
-          "confirmation",
-          "reconciliation",
-          "anointing_of_sick",
-          "marriage",
-          "holy_orders"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
-            "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,7 +305,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
@@ -190,6 +317,22 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Sherry Issac",
+          "title": "Rev Fr.",
+          "role": "priest"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "our Vicar Rev Fr. Sherry Issac",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "hierarchical"
@@ -208,13 +351,68 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "We envision that, by God’s grace, St. George Seattle church will respond, without discrimination, to those who are suffering and in need, to enable them to continue to improve their own lives and communities and to have means to live with dignity, respect and hope. In addition, our goal is turning the hearts of youth and families to God and each other. Developing our God-given potential  in order to win in every area of our lives.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We envision that, by God’s grace, St. George Seattle church will respond, without discrimination, to those who are suffering and in need",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "St. George Syrian Orthodox Church was founded on December 27, 2009. After growing at the University of Washington, the church was consecrated in Seattle on September 27, 2015.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "St.George Syrian Orthodox Church was founded on December 27, 2009 … on September 27 2015 Arch- Bishop His eminence Titus Mor Yeldho consecrated our own Church in Seattle",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 2009,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St.George Syrian Orthodox Church was founded on December 27, 2009",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "diocese",
+            "name": "Malankara Archdiocese of the Syrian Orthodox Church in North America and Canada"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Under the Malankara Archdiocese of the Syrian Orthodox Church in North America and Canada",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
           }
         ]
       }

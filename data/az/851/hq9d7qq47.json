@@ -31,14 +31,124 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Covenant Church worships at 10:00am",
+            "path": "/",
+            "read": "2026-07-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "women": {
+        "value": [
+          {
+            "name": "Ladies Bible Study"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Ladies Bible Study\n(10:30 AM to 11:30 AM",
+            "path": "/calendar",
+            "read": "2026-07-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men's Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "11:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Men's Bible Study\n11:00 AM",
+            "path": "/",
+            "read": "2026-07-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "Men's Bible Study\n(11:00 AM",
+            "path": "/calendar",
+            "read": "2026-07-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "socialJustice": {
+        "value": [
+          "poverty_hunger",
+          "creation_care"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We also care for the natural world, claim all areas of culture in the name of Jesus, serve the poor, feed the hungry, visit the prisoner, and defend the helpless",
+            "path": "/our_beliefs",
+            "read": "2026-07-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Covenant Church subscribes to the Essential Tenets of ECO: A Covenant Order of Evangelical Presbyterians",
+            "path": "/our_beliefs",
+            "read": "2026-07-08",
+            "basis": "stated"
+          }
+        ]
+      },
       "theologicalTradition": {
         "value": [
           "reformed"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "III. Essentials of the Reformed Tradition",
+            "path": "/our_beliefs",
+            "read": "2026-07-08",
+            "basis": "stated"
+          },
           {
             "quote": "The strength of our faith is how we live out our Reformed beliefs in a relentlessly contextual way.",
             "path": "https://eco-pres.org/about-eco/",
@@ -46,20 +156,201 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "scriptureView": {
+        "value": "infallible",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "we affirm the secondary authority of the following ECO Confessional Standards as faithful expositions of the Word of God … in the infallible Scriptures of the Old and New Testaments",
+            "path": "/our_beliefs",
+            "read": "2026-07-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "apostles_creed",
+          "nicene_creed",
+          "westminster_standards"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "affirm the secondary authority of the following ECO Confessional Standards … Nicene Creed, Apostles’ Creed, Heidelberg Catechism, Westminster Confession, Westminster Shorter Catechism, Westminster Larger Catechism",
+            "path": "/our_beliefs",
+            "read": "2026-07-08",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Jun Harada",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor\n\n\nJun Harada",
+            "path": "/staff",
+            "read": "2026-07-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "Gordon-Conwell Theological Seminary (M.Div.)",
+            "University of Colorado (MBA)",
+            "Institute of Worship Studies (Doctor of Worship Studies)"
+          ],
+          "summary": "Jun Harada has been in full-time ministry for over 30 years, serving in various roles including pastor, worship pastor, and youth pastor across several US states and Japan."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "He has been in full-time ministry serving churches as a pastor … for over 30 years … He is a graduate of Gordon-Conwell Theological Seminary with an M.Div., holds an MBA from the University of Colorado, and holds a Doctor of Worship Studies from Institute of Worship Studies",
+            "path": "/staff",
+            "read": "2026-07-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "Elder",
+            "role": "elder"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Elder [name]",
+            "path": "/sermons",
+            "read": "2026-07-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Pastor",
+            "role": "lead_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Pastor: [name]",
+            "path": "/site_map",
+            "read": "2026-07-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "polity": {
+        "value": {
+          "polity": "presbyterian"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Covenant Church subscribes to the Essential Tenets of ECO: A Covenant Order of Evangelical Presbyterians",
+            "path": "/our_beliefs",
+            "read": "2026-07-08",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "We affirm that men and women alike are called to all the ministries of the Church, and that every member is called to share in all of Christ’s offices within the world beyond the church.",
             "path": "https://eco-pres.org/egalitarian/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Covenant Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Covenant Church worships at 10:00am",
+            "path": "/",
+            "read": "2026-07-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "loving God, loving people, making disciples.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "loving God,\n\n loving people,\n\n   making disciples",
+            "path": "/",
+            "read": "2026-07-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A Christ centered covenant community",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A Christ centered covenant community",
+            "path": "/",
+            "read": "2026-07-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "network",
+            "name": "ECO: A Covenant Order of Evangelical Presbyterians"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Covenant Church subscribes to the Essential Tenets of ECO: A Covenant Order of Evangelical Presbyterians",
+            "path": "/our_beliefs",
+            "read": "2026-07-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "loving God",
+          "loving people",
+          "making disciples"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "loving God,\n\n loving people,\n\n   making disciples",
+            "path": "/",
+            "read": "2026-07-08",
+            "basis": "stated"
           }
         ]
       }

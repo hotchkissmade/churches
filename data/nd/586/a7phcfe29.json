@@ -27,11 +27,233 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "online_only",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:30",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "18:30",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday Morning Worship at 10:00am",
+            "path": "/",
+            "read": "2026-05-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "10am Sunday Morning Service, Sanctuary",
+            "path": "/i-m-new",
+            "read": "2026-05-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Morning Online Service at 10:30am",
+            "path": "/",
+            "read": "2026-05-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Night (Adults, Youth, Children) at 6:30pm",
+            "path": "/",
+            "read": "2026-05-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "6:30 pm  LH Kids.  LH Students.  LH Families, Wednesday, Sanctuary",
+            "path": "/i-m-new",
+            "read": "2026-05-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "Thursday Night Adult Bible Study at 6:30pm",
+            "path": "/",
+            "read": "2026-05-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "6:30pm  Adult Bible Study,  Thursday evenings,  Fellowship Hall",
+            "path": "/i-m-new",
+            "read": "2026-05-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 90,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A typical service will last about 90 minutes",
+            "path": "/i-m-new",
+            "read": "2026-05-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "fellowship_hall"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "worship  starts in the sanctuary … Damascus Road Bible study in the Fellowship Hall",
+            "path": "/",
+            "read": "2026-05-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "9:15am Adult Sunday School, Fellowship Hall … 10am Sunday Morning Service, Sanctuary",
+            "path": "/i-m-new",
+            "read": "2026-05-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "Lighthouse Kids meet in the Fellowship Hall after offering",
+            "path": "/children",
+            "read": "2026-05-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "LH Kids",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "6:30 pm  LH Kids.  LH Students.  LH Families, Wednesday, Sanctuary",
+            "path": "/i-m-new",
+            "read": "2026-05-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Lighthouse Students",
+            "ages": {
+              "min": "6th",
+              "max": "12th"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:15",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "If you have a child in grades 6th-12th, please join us every Wednesday night at 6:15pm for\nLighthouse Students",
+            "path": "/students",
+            "read": "2026-05-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "community_group"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Join a small group today! We have groups for all ages",
+            "path": "/small-groups",
+            "read": "2026-05-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Damascus Road Bible study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "On Thursday evenings from 6:30-8pm, we have our Damascus Road Bible study",
+            "path": "/",
+            "read": "2026-05-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Church of God believes the whole Bible to be completely and equally inspired and that it is the written Word of God.",
@@ -43,8 +265,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "There is one eternally existing God who has three distinct persons: God the Father, God the Son, and God the Holy Spirit",
+            "path": "/what-we-believe",
+            "read": "2026-05-08",
+            "basis": "stated"
+          },
           {
             "quote": "In one God eternally existing in three persons; namely, the Father, Son, and Holy Ghost.",
             "path": "https://www.churchofgod.org/beliefs/declaration-of-faith",
@@ -57,6 +285,12 @@
         "value": "grace_through_faith",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "God raised him from the dead and now, by grace, offers as a free gift eternal life to all who follow Christ, by faith",
+            "path": "/what-we-believe",
+            "read": "2026-05-08",
+            "basis": "stated"
+          },
           {
             "quote": "That justification, regeneration, and the new birth are wrought by faith in the blood of Jesus Christ.",
             "path": "https://www.churchofgod.org/beliefs/declaration-of-faith",
@@ -79,7 +313,7 @@
       },
       "eschatology": {
         "value": "premillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "In the premillennial second coming of Jesus.",
@@ -95,7 +329,7 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "In water baptism by immersion, and all who repent should be baptized in the name of the Father, and of the Son, and of the Holy Ghost.",
@@ -130,6 +364,105 @@
             "path": "https://www.churchofgod.org/beliefs/declaration-of-faith",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Lighthouse Church of God",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Lighthouse Church of God is a place where everyone is welcome",
+            "path": "/",
+            "read": "2026-05-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Lighthouse Church of God is a place where everyone is welcome, people can meet Jesus where they are at, and they can engage in life-giving community.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Lighthouse Church of God is a place where everyone is welcome,  people can meet Jesus where they are at, and they can engage in life-giving community",
+            "path": "/",
+            "read": "2026-05-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a place where everyone is welcome, people can meet Jesus where they are at, and they can engage in life-giving community.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Lighthouse Church of God is a place where everyone is welcome,  people can meet Jesus where they are at, and they can engage in life-giving community",
+            "path": "/",
+            "read": "2026-05-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Lighthouse began on April 18, 1982, at Federal Savings and Loan with twelve people. It moved to the Holiday Inn, then to the Park Square Mall, and was established as a Church of God (Cleveland, TN) congregation in 1983. The current facility was occupied starting November 16, 1986.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Lighthouse began  on Sunday,  April 18, 1982 … We were established as a Church of God (Cleveland, TN) congregation on April 17, 1983 … On November 16, 1986 we held our first service in our new facility",
+            "path": "/our-story",
+            "read": "2026-05-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1982,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Lighthouse began  on Sunday,  April 18, 1982",
+            "path": "/our-story",
+            "read": "2026-05-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Church of God (Cleveland, TN)"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We were established as a Church of God (Cleveland, TN) congregation",
+            "path": "/our-story",
+            "read": "2026-05-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "church_center",
+          "methods": [
+            "online"
+          ],
+          "path": "https://dickinson-lighthouse.churchcenter.com/giving"
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "To give securely, you may also follow the link below:\nhttps://dickinson-lighthouse.churchcenter.com/giving",
+            "path": "/give",
+            "read": "2026-05-08",
+            "basis": "stated"
           }
         ]
       }

@@ -27,13 +27,189 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "other",
+            "name": "Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "07:00",
+            "kind": "bible_study",
+            "name": "Oswald Chambers Bible Study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:00",
+            "kind": "bible_study",
+            "name": "Women's Bible Study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "08:00",
+            "kind": "prayer",
+            "name": "Men's Prayer Meeting and Bible Study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Sunday school class meets at 9:00am",
+            "path": "/services",
+            "read": "2026-10-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Worship Service\n\nJoin us as we worship the Lord, Sunday mornings 10:30am",
+            "path": "/services",
+            "read": "2026-10-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "Oswald Chambers Bible Study: Tuesday 7:00am at Mr. Ed's Restaurant",
+            "path": "/services",
+            "read": "2026-10-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "Women's Bible Study: Wednesday 6:00pm",
+            "path": "/services",
+            "read": "2026-10-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "Men's Prayer Meeting and Bible Study: Thursday 8:00am",
+            "path": "/services",
+            "read": "2026-10-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "830 Bridge Street",
+            "city": "Canon City",
+            "state": "CO",
+            "zip": "81212",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "830 Bridge Street, Canon City, Colorado 81212, United States",
+            "path": "/contact-us",
+            "read": "2026-10-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "address": {
+              "street": "830 Bridge Street",
+              "city": "Canon City",
+              "state": "CO",
+              "zip": "81212",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "830 Bridge Street, Canon City, Colorado 81212, United States",
+            "path": "/contact-us",
+            "read": "2026-10-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "thursday",
+              "friday"
+            ],
+            "time": "09:00",
+            "frequency": "weekly",
+            "note": "The page lists 9am - 2pm for these days."
+          },
+          {
+            "days": [
+              "wednesday"
+            ],
+            "time": "13:00",
+            "frequency": "weekly",
+            "note": "The page lists 1pm - 4pm for Wednesday."
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Monday, Tuesday, Thursday, Friday: 9am - 2pm",
+            "path": "/contact-us",
+            "read": "2026-10-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday: 1pm - 4pm",
+            "path": "/contact-us",
+            "read": "2026-10-22",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The Bible, particularly the New Testament, is the guide for Christian thought and action. The church practices baptism by immersion and observes the Lord's Supper. They believe in a personal relationship with God through Jesus Christ and value prayer, Bible-centered teaching, and serving others.",
+          "path": "/"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe that the Bible is our guide, particularly the New Testament, which focuses on the life and teachings of Jesus and His apostles",
+            "path": "/",
+            "read": "2026-10-22",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "sacraments": {
       "baptismMode": {
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Those who founded the Disciples movement taught baptism by immersion as the accepted form.",
@@ -57,7 +233,7 @@
       },
       "communionAccess": {
         "value": "believers",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lord’s Supper or Communion is celebrated in weekly worship. It is open to all who are followers of Jesus Christ.",
@@ -69,13 +245,57 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We observe the Sacrament of the Lord’s Supper or Holy Communion every Sunday",
+            "path": "/",
+            "read": "2026-10-22",
+            "basis": "stated"
+          },
           {
             "quote": "Most congregations do this by celebrating communion every Sunday.",
             "path": "https://disciples.org/our-identity/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "First Christian Church Canon City",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to First Christian Church Canon City",
+            "path": "/",
+            "read": "2026-10-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Let's make our community a better place, as we build God's Kingdom!",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Let's make our community a better place, as we build God's Kingdom",
+            "path": "/",
+            "read": "2026-10-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are dedicated to improving the lives of those in our community by leading them to Jesus Christ.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are dedicated to improving the lives of those in our community by leading them to Jesus Christ",
+            "path": "/",
+            "read": "2026-10-22",
+            "basis": "stated"
           }
         ]
       }

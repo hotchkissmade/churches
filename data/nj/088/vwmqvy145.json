@@ -31,22 +31,87 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
+          {
+            "day": "sunday",
+            "time": "08:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "16:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
           {
             "day": "wednesday",
             "time": "22:00",
             "kind": "prayer",
             "language": "en",
             "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": true
+          },
+          {
+            "day": "saturday",
+            "time": "19:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": true
           }
         ],
         "badge": "beta",
         "evidence": [
           {
+            "quote": "8:30am IN PERSON ONLY, NO MUSIC",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:30am IN PERSON AND REMOTE, WITH MUSIC",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "26 - Thanksgiving Day Service – Mass 4:00PM",
+            "path": "/newsletters",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
             "quote": "Compline - Wednesdays at 10pm Virtual",
+            "path": "/newsletters",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "25 - Christmas Day - 11:00 am",
+            "path": "/newsletters",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "24 - Christmas Eve - 7:30 pm",
             "path": "/newsletters",
             "read": "2026-11-01",
             "basis": "stated"
@@ -60,7 +125,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Here at St. Barnabas we are a very inclusive and informal church community",
+            "quote": "we are a very inclusive and informal church community",
             "path": "/",
             "read": "2026-11-01",
             "basis": "stated"
@@ -104,20 +169,11 @@
       "care": {
         "value": [
           {
-            "name": "Pastoral Care"
-          },
-          {
             "name": "Prayer Chain"
           }
         ],
         "badge": "alpha",
         "evidence": [
-          {
-            "quote": "We provide\n\n * Meals for the sick\n\n * Visits to the sick\n\n * Cards to let them know we are thinking of them",
-            "path": "/pastoral-care",
-            "read": "2026-11-01",
-            "basis": "stated"
-          },
           {
             "quote": "Our prayer ministry is available to all who need prayers at any time",
             "path": "/pastoral-care",
@@ -128,12 +184,17 @@
       },
       "prayer": {
         "value": {
-          "requestPath": "https://stbarnabasnj.org/prayer-requests"
+          "requestPath": "https://stbarnabasnj.org/prayer-requests",
+          "groups": [
+            {
+              "name": "St. Barnabas prayer chain"
+            }
+          ]
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "To request confidential prayers, contact the Priest in charge",
+            "quote": "To request prayers from the St. Barnabas prayer chain (currently about 20 parishioners), you can fill out the form by clicking here",
             "path": "/prayer-requests",
             "read": "2026-11-01",
             "basis": "stated"
@@ -327,18 +388,6 @@
         "evidence": [
           {
             "quote": "maintaining the warmth and friendliness that has always characterized our church",
-            "path": "/history",
-            "read": "2026-11-01",
-            "basis": "stated"
-          }
-        ]
-      },
-      "history": {
-        "value": "St. Barnabas has a history dating back to 1872, surviving various closures and leadership changes. It transitioned from a mission to an independent Parish of the Diocese and moved to a new building in 2001.",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "On June 11, 1872, the cornerstone of the original St. Barnabas Episcopal Church, “Sand Hills” (as the neighborhood was then known) was laid",
             "path": "/history",
             "read": "2026-11-01",
             "basis": "stated"

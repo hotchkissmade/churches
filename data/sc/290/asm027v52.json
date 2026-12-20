@@ -31,14 +31,30 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
           {
             "day": "sunday",
+            "time": "07:30",
+            "kind": "other",
+            "name": "Adult Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
             "time": "08:30",
             "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:45",
+            "kind": "other",
+            "name": "Adult Sunday School",
             "language": "en",
             "seasonal": false
           },
@@ -53,14 +69,38 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Service Times: 8:30 AM and 11:00 AM",
-            "path": "/",
+            "quote": "We offer Sunday School classes for adults at 7:30 and 9:45am",
+            "path": "/about/plan-a-visit",
             "read": "2026-07-17",
             "basis": "stated"
           },
           {
             "quote": "Service Times: 8:30 AM and 11:00 AM",
             "path": "/",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "We offer two identical services in the Worship Center at 8:30 and 11am",
+            "path": "/about/plan-a-visit",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "We offer Sunday School classes for adults at 7:30 and 9:45am",
+            "path": "/about/plan-a-visit",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Service Times: 8:30 AM and 11:00 AM",
+            "path": "/",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "We offer two identical services in the Worship Center at 8:30 and 11am",
+            "path": "/about/plan-a-visit",
             "read": "2026-07-17",
             "basis": "stated"
           }
@@ -114,7 +154,28 @@
       "children": {
         "value": [
           {
-            "name": "Preschool Sunday school",
+            "name": "Upward",
+            "ages": {
+              "min": "elementary",
+              "max": "elementary"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday",
+                  "monday",
+                  "tuesday",
+                  "wednesday",
+                  "thursday",
+                  "friday",
+                  "saturday"
+                ],
+                "frequency": "seasonal"
+              }
+            ]
+          },
+          {
+            "name": "Preschool Sunday School",
             "ages": {
               "min": "birth",
               "max": "4k"
@@ -144,7 +205,7 @@
             ]
           },
           {
-            "name": "Elementary Sunday school",
+            "name": "Elementary Sunday School",
             "ages": {
               "min": "5K",
               "max": "5th"
@@ -163,6 +224,12 @@
         "badge": "alpha",
         "evidence": [
           {
+            "quote": "We host an Upward Basketball and Cheer League for elementary students from November – January",
+            "path": "/ministries/recreation",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
             "quote": "Sunday school available for ages birth through 4k at 8:30am, 9:45am, and 11am",
             "path": "/ministries/lex-kids",
             "read": "2026-07-17",
@@ -179,15 +246,21 @@
       "youth": {
         "value": [
           {
-            "name": "LexStudents Summer Nights",
+            "name": "LexStudents",
             "meets": [
               {
                 "days": [
-                  "monday"
+                  "sunday"
                 ],
-                "time": "19:00",
-                "frequency": "weekly",
-                "note": "Monday evenings this summer"
+                "time": "09:45",
+                "frequency": "weekly"
+              },
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "seasonal"
               }
             ]
           }
@@ -195,7 +268,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Students, join us for an off-campus Bible study Monday evenings this summer",
+            "quote": "We meet every Sunday at 9:45am for worship, Bible study, and community … MDWK is a one-hour service each Wednesday during the fall & spring semesters",
             "path": "/ministries/students",
             "read": "2026-07-17",
             "basis": "stated"
@@ -213,23 +286,6 @@
           {
             "quote": "Click here for dates and details for summer 2026 in LexKids",
             "path": "/ministries/lex-kids",
-            "read": "2026-07-17",
-            "basis": "stated"
-          }
-        ]
-      },
-      "school": {
-        "value": {
-          "name": "Lexington Baptist Church Academy",
-          "grades": [
-            "preschool"
-          ]
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Lexington Baptist Church Academy strives to provide a happy and loving Christian environment for children through our preschool weekday program",
-            "path": "/academy",
             "read": "2026-07-17",
             "basis": "stated"
           }
@@ -333,7 +389,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Join women of all ages for a Tuesday morning Bible study beginning August 18",
+            "quote": "Join women of all ages for a Tuesday morning Bible study",
             "path": "/resources/events",
             "read": "2026-07-17",
             "basis": "stated"
@@ -366,23 +422,6 @@
       },
       "men": {
         "value": [
-          {
-            "name": "Weekly Men's Text",
-            "meets": [
-              {
-                "days": [
-                  "sunday",
-                  "monday",
-                  "tuesday",
-                  "wednesday",
-                  "thursday",
-                  "friday",
-                  "saturday"
-                ],
-                "frequency": "weekly"
-              }
-            ]
-          },
           {
             "name": "Wednesday Evening Bible Study",
             "meets": [
@@ -425,12 +464,6 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Sign up for our weekly text of encouragement",
-            "path": "/men",
-            "read": "2026-07-17",
-            "basis": "stated"
-          },
-          {
             "quote": "Wednesday Evening Bible Study\n\nCome be a part of this multi-generational community where men can build relationships",
             "path": "/men",
             "read": "2026-07-17",
@@ -439,6 +472,12 @@
           {
             "quote": "We gather the 2nd Friday of every month at 6:30am for breakfast and Bible study",
             "path": "/men",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our next Man Morning will be Friday, August 14 at 6:30am",
+            "path": "/resources/events",
             "read": "2026-07-17",
             "basis": "stated"
           },
@@ -480,12 +519,57 @@
         "value": [
           {
             "name": "Congregational Care"
+          },
+          {
+            "name": "VIP"
+          },
+          {
+            "name": "Visitation"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
             "quote": "[name]\n\nAssociate Pastor for Senior Adults & Congregational Care",
+            "path": "/about/staff",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our \"VIP\" ministry serves homebound individuals, whether they are at home or in senior care facilities with visitation, phone calls, and cards",
+            "path": "/ministries/care",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our team of pastors and deacons visits hospitals on a rotating basis each week",
+            "path": "/ministries/care",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "name": "Creative Arts Team",
+            "kind": "visual_arts"
+          },
+          {
+            "name": "Worship Team",
+            "kind": "band"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Creative Arts Team",
+            "path": "/about/staff",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship Team",
             "path": "/about/staff",
             "read": "2026-07-17",
             "basis": "stated"
@@ -499,7 +583,21 @@
             "ages": {
               "min": "elementary",
               "max": "elementary"
-            }
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday",
+                  "monday",
+                  "tuesday",
+                  "wednesday",
+                  "thursday",
+                  "friday",
+                  "saturday"
+                ],
+                "frequency": "seasonal"
+              }
+            ]
           }
         ],
         "badge": "published",
@@ -515,12 +613,23 @@
       "recurringEvents": {
         "value": [
           {
+            "kind": "fundraiser",
+            "name": "Prison Packet Collection",
+            "when": "Each year"
+          },
+          {
             "kind": "holiday",
-            "name": "Prison Packet Collection"
+            "name": "prison packets"
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Each year, we prepare prison packets with approved essential supplies",
+            "path": "/resources/events",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
           {
             "quote": "Each year, we prepare prison packets with approved essential supplies to give to local inmates for Christmas",
             "path": "/ministries/senior-adults",
@@ -572,11 +681,13 @@
           },
           {
             "kind": "missionary",
-            "name": "Global Missions"
+            "name": "Global Missions",
+            "place": "global"
           },
           {
             "kind": "missionary",
-            "name": "International Missions"
+            "name": "International Missions",
+            "place": "international"
           },
           {
             "kind": "missionary",
@@ -584,11 +695,8 @@
           },
           {
             "kind": "missionary",
-            "name": "Local Mission Ministries"
-          },
-          {
-            "kind": "partner_organization",
-            "name": "local, national, and international church partnerships"
+            "name": "Local Mission Ministries",
+            "place": "local"
           }
         ],
         "badge": "beta",
@@ -622,29 +730,11 @@
             "path": "/about/staff",
             "read": "2026-07-17",
             "basis": "stated"
-          },
-          {
-            "quote": "We work to accomplish that through local, national, and international church partnerships and church plants",
-            "path": "/ministries/missions",
-            "read": "2026-07-17",
-            "basis": "stated"
           }
         ]
       }
     },
     "beliefs": {
-      "tradition": {
-        "value": "Baptist",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Founded in 1893 as a Baptist Church",
-            "path": "/about",
-            "read": "2026-07-17",
-            "basis": "stated"
-          }
-        ]
-      },
       "statementOfFaith": {
         "value": {
           "summary": "The church's beliefs reflect the Baptist Faith and Message.",
@@ -782,7 +872,6 @@
       "leadPastor": {
         "value": {
           "name": "Mark Owens",
-          "title": "Senior Pastor",
           "role": "lead_pastor"
         },
         "badge": "beta",
@@ -798,19 +887,15 @@
       "clergy": {
         "value": [
           {
-            "title": "Associate Pastor for Worship",
             "role": "associate_pastor"
           },
           {
-            "title": "Associate Pastor for Discipleship",
             "role": "associate_pastor"
           },
           {
-            "title": "Associate Pastor for Senior Adults & Congregational Care",
             "role": "associate_pastor"
           },
           {
-            "title": "Executive Pastor",
             "role": "executive_pastor"
           }
         ],
@@ -845,114 +930,80 @@
       "staff": {
         "value": [
           {
-            "title": "Ministry Assistant for Finance & HR",
             "role": "business_finance"
           },
           {
-            "title": "Finance Director",
-            "role": "business_finance"
-          },
-          {
-            "title": "Director of Facilities & Head Chef",
             "role": "facilities"
           },
           {
-            "title": "Academy Director",
-            "role": "school_principal"
-          },
-          {
-            "title": "Director for Families & Outreach",
             "role": "other"
           },
           {
-            "title": "Ministry Assistant to Senior & Executive Pastors",
             "role": "other"
           },
           {
-            "title": "Ministry Assistant for Senior Adults & Congregational Care",
             "role": "other"
           },
           {
-            "title": "LexKids Director",
             "role": "other"
           },
           {
-            "title": "LexKids Coordinator",
             "role": "other"
           },
           {
-            "title": "High School Ministry Director",
             "role": "other"
           },
           {
-            "title": "Children's Ministry Resident",
             "role": "other"
           },
           {
-            "title": "Director of Communications",
             "role": "other"
           },
           {
-            "title": "Creative Arts Director",
             "role": "other"
           },
           {
-            "title": "Communications Associate",
             "role": "other"
           },
           {
-            "title": "Media Support",
             "role": "other"
           },
           {
-            "title": "Director of Global Missions",
             "role": "other"
           },
           {
-            "title": "Missions Associate of International Missions",
             "role": "other"
           },
           {
-            "title": "Director of Local Mission Ministries",
             "role": "other"
           },
           {
-            "title": "Operations Manager",
             "role": "other"
           },
           {
-            "title": "Church Receptionist",
             "role": "other"
           },
           {
-            "title": "Recreation Manager",
             "role": "other"
           },
           {
-            "title": "Academy Assistant Director",
             "role": "other"
           },
           {
-            "title": "Academy Administrative Assistant",
             "role": "other"
           },
           {
-            "title": "Academy Receptionist",
             "role": "other"
           },
           {
-            "title": "Worship Associate",
+            "role": "other"
+          },
+          {
             "role": "other"
           }
         ],
         "badge": "published",
         "evidence": [
-          {
-            "quote": "[name]\n\nMinistry Assistant for Finance & HR",
-            "path": "/about/staff",
-            "read": "2026-07-17",
-            "basis": "stated"
-          },
           {
             "quote": "[name]\n\nFinance Director",
             "path": "/about/staff",
@@ -961,12 +1012,6 @@
           },
           {
             "quote": "[name]\n\nDirector of Facilities & Head Chef",
-            "path": "/about/staff",
-            "read": "2026-07-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nAcademy Director",
             "path": "/about/staff",
             "read": "2026-07-17",
             "basis": "stated"
@@ -1051,6 +1096,12 @@
           },
           {
             "quote": "[name]\n\nDirector of Local Mission Ministries",
+            "path": "/about/staff",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nMinistry Assistant for Finance & HR",
             "path": "/about/staff",
             "read": "2026-07-17",
             "basis": "stated"

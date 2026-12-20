@@ -31,13 +31,226 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:30",
+            "kind": "other",
+            "name": "Said Holy Eucharist",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "name": "Holy Eucharist with Music",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "name": "One Service with Music",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "8:30 am – Said Holy Eucharist",
+            "path": "/sunday-services",
+            "read": "2026-12-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:00 am – Holy Eucharist with Music",
+            "path": "/sunday-services",
+            "read": "2026-12-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "9:00 am – One Service with Music",
+            "path": "/sunday-services",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "12400 Manor Road",
+            "city": "Glen Arm",
+            "state": "MD",
+            "zip": "21057",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "12400 Manor Road\nGlen Arm, Maryland 21057",
+            "path": "/contact-us",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Trinity Episcopal Church",
+            "address": {
+              "street": "12400 Manor Road",
+              "city": "Glen Arm",
+              "state": "MD",
+              "zip": "21057",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Trinity Episcopal Church\n12400 Manor Road\nGlen Arm, Maryland 21057",
+            "path": "/contact-us",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Children's participation in worship",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly",
+                "note": "Children participate as acolytes and readers during Sunday morning worship."
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Children are invited to participate during worship on Sunday mornings as acolytes, readers and more",
+            "path": "/childrens-worship",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Songs of Christmas",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "seasonal"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Join us each Sunday of Advent to learn Songs of Christmas –\n\n\nAll ages youth welcome",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "holiday",
+            "name": "Songs of Christmas",
+            "when": "Sundays of Advent"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Join us each Sunday of Advent to learn Songs of Christmas",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "other"
+          },
+          {
+            "kind": "service_projects",
+            "partner": "Paul’s Place"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Other outreach efforts include … the Episcopal Relief and Development Fund",
+            "path": "/outreach",
+            "read": "2026-12-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "we have partnered with Paul’s Place, in Baltimore City, a community outreach center serving the poor and homeless",
+            "path": "/outreach",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "missions": {
+        "value": [
+          {
+            "kind": "partner_organization",
+            "name": "Paul’s Place",
+            "place": "Baltimore City"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "we have partnered with Paul’s Place, in Baltimore City, a community outreach center serving the poor and homeless",
+            "path": "/outreach",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "creeds": {
         "value": [
           "book_of_common_prayer"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "A catechism is a set of questions and answers that teach the foundational truths of a church’s faith. The catechism of The Episcopal Church is contained in the Book of Common Prayer.",
@@ -54,7 +267,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "we believe that baptism—through immersion or the pouring of water—marks a formal entrance into the body of Christ, the church.",
@@ -93,6 +306,107 @@
             "path": "https://www.episcopalchurch.org/who-we-are/what-we-believe/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Growing in faith together – all are welcome!",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Growing in Faith Together – All Are Welcome",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Growing in Faith Together – All Are Welcome!",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Growing in Faith Together – All Are Welcome",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Established as a chapel of ease, the church was formally consecrated in 1820. It gained full autonomy in 1862 and has undergone various renovations, including the addition of a tower and stained glass, to reach its current form.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Work on the building began in 1819, and was completed the following year when the church was formally consecrated",
+            "path": "/history",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1820,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "completed the following year when the church was formally consecrated by Bishop James Kemp of the Diocese of Maryland, on October 12, 1820",
+            "path": "/history",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "diocese",
+            "name": "Diocese of Maryland"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "consecrated by Bishop James Kemp of the Diocese of Maryland",
+            "path": "/history",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "education",
+          "building faithful relationships with one another and God"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Trinity is a loving and welcoming community of friends that value education and building faithful relationships with one another and God",
+            "path": "/history",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "paypal",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Give Online – Paypal and Credit Card Available",
+            "path": "/giving",
+            "read": "2026-12-18",
+            "basis": "stated"
           }
         ]
       }
