@@ -31,13 +31,118 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "10:30",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday Service- 10:00 AM",
+            "path": "/",
+            "read": "2026-12-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Every Sunday morning at All Saints, we offer one service with music at 10:00 AM",
+            "path": "/the-parish",
+            "read": "2026-12-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bible Study- 10:30 Wednesdays",
+            "path": "/",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "organ"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Lynn Tzitzouris\n\nORGANIST",
+            "path": "/the-parish",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "zoom"
+          ],
+          "url": "https://us02web.zoom.us/j/[phone]?pwd=R09JRHEwZ3ltbkt4UmJVSHgvaWJzdz09",
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "please join our virtual service streamed from our church via Zoom",
+            "path": "/",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "10:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Bible Study- 10:30 Wednesdays",
+            "path": "/",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "creeds": {
         "value": [
           "book_of_common_prayer"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "A catechism is a set of questions and answers that teach the foundational truths of a church’s faith. The catechism of The Episcopal Church is contained in the Book of Common Prayer.",
@@ -54,7 +159,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "we believe that baptism—through immersion or the pouring of water—marks a formal entrance into the body of Christ, the church.",
@@ -83,16 +188,197 @@
           "confirmation",
           "reconciliation",
           "anointing_of_sick",
-          "marriage",
-          "holy_orders"
+          "marriage"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "The full range of sacraments are part of life in the parish including Baptism, Holy Communion, Confirmation, Reconciliation of a Penitent (Confession), Matrimony, and Unction of the Sick",
+            "path": "/the-parish",
+            "read": "2026-12-19",
+            "basis": "stated"
+          },
           {
             "quote": "We recognize baptism and Eucharist as the two sacraments Christ gave the church. Our journey of faith and worship also commonly includes these sacramental markers: confirmation, confession, marriage, ordination, and anointing with oil those who are sick or dying.",
             "path": "https://www.episcopalchurch.org/who-we-are/what-we-believe/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "communionAccess": {
+        "value": "baptized_christians",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "all baptized Christians are invited to receive the blessed Sacrament of Holy Communion at every Mass",
+            "path": "/the-parish",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Peter Tierney",
+          "title": "Reverend",
+          "role": "priest"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We welcome The Reverend Peter Tierney as our priest-in-charge at All Saints Church in Pontiac",
+            "path": "/the-parish",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "B.A. from Hobart College",
+            "seminary at Yale Divinity School"
+          ],
+          "summary": "A native of the Finger Lakes region, he received his B.A. from Hobart College and attended seminary at Yale Divinity School. He currently serves on the Diocesan Council for the Diocese of RI."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "He received his B.A. from Hobart College in Geneva, NY, and attended seminary at Yale Divinity School in New Haven, CT",
+            "path": "/the-parish",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "Rev Father",
+            "role": "priest"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Rev Father [name]\n\nSupport Priest",
+            "path": "/the-parish",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Organist",
+            "role": "organist_pianist"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nORGANIST",
+            "path": "/the-parish",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "polity": {
+        "value": {
+          "polity": "episcopal",
+          "bodies": [
+            "vestry"
+          ]
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "At an annual meeting, members of the congregation elect leaders including four officers … together with others to serve on a council known as a Vestry",
+            "path": "/the-parish",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "All Saints Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "All Saints Church",
+            "path": "/",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "All are welcome to join our family and eat at our table. A community of people who will be glad to greet you, no matter who you are.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "You will find a community of people who will be glad to greet you, no matter who you are or why you have come",
+            "path": "/",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Founded in 1887, the church building was completed in 1888 and the parish has been part of the Episcopal Diocese of Rhode Island for 130 years.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Founded in 1887, the church building was completed in 1888 and the parish has been part of the Episcopal Diocese of Rhode Island for 130 years",
+            "path": "/",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1887,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Founded in 1887",
+            "path": "/",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Episcopal Church"
+          },
+          {
+            "kind": "diocese",
+            "name": "Episcopal Diocese of Rhode Island"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The chief act of worship in the Episcopal Church is the Holy Eucharist",
+            "path": "/the-parish",
+            "read": "2026-12-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "the parish has been part of the Episcopal Diocese of Rhode Island for 130 years",
+            "path": "/",
+            "read": "2026-12-19",
+            "basis": "stated"
           }
         ]
       }

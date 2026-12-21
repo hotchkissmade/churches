@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -98,7 +98,7 @@
           {
             "day": "wednesday",
             "time": "11:40",
-            "kind": "prayer",
+            "kind": "mass",
             "language": "en",
             "campus": "Our Saviour",
             "seasonal": false
@@ -128,8 +128,24 @@
             "seasonal": false
           },
           {
+            "day": "thursday",
+            "time": "17:00",
+            "kind": "mass",
+            "language": "en",
+            "campus": "Sacred Hearts",
+            "seasonal": false
+          },
+          {
             "day": "friday",
             "time": "07:45",
+            "kind": "mass",
+            "language": "en",
+            "campus": "Our Saviour",
+            "seasonal": false
+          },
+          {
+            "day": "friday",
+            "time": "08:15",
             "kind": "mass",
             "language": "en",
             "campus": "Our Saviour",
@@ -229,12 +245,6 @@
             "basis": "stated"
           },
           {
-            "quote": "12:00 PM EnglishEnglishEN (Our Saviour",
-            "path": "/mass-times",
-            "read": "2026-08-02",
-            "basis": "stated"
-          },
-          {
             "quote": "Tue Thu 7:20 AM to 7:40 AM (Our Saviour",
             "path": "/",
             "read": "2026-08-02",
@@ -243,12 +253,6 @@
           {
             "quote": "MonFri 7:45 AM EnglishEnglishEN (Our Saviour",
             "path": "/",
-            "read": "2026-08-02",
-            "basis": "stated"
-          },
-          {
-            "quote": "MonFri 7:45 AM EnglishEnglishEN (Our Saviour",
-            "path": "/mass-times",
             "read": "2026-08-02",
             "basis": "stated"
           },
@@ -265,12 +269,6 @@
             "basis": "stated"
           },
           {
-            "quote": "12:00 PM EnglishEnglishEN (Our Saviour",
-            "path": "/mass-times",
-            "read": "2026-08-02",
-            "basis": "stated"
-          },
-          {
             "quote": "Tue Thu 7:20 AM to 7:40 AM (Our Saviour",
             "path": "/",
             "read": "2026-08-02",
@@ -283,7 +281,19 @@
             "basis": "stated"
           },
           {
+            "quote": "Thursday: 5:00 PM to 5:25 PM (Sacred Hearts",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
             "quote": "MonFri 7:45 AM EnglishEnglishEN (Our Saviour",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Friday: 8:15 AM to 11:50 AM (following the 7:45 AM Mass at Our Saviour",
             "path": "/",
             "read": "2026-08-02",
             "basis": "stated"
@@ -352,6 +362,12 @@
             "basis": "stated"
           },
           {
+            "quote": "59 Park Ave. (at 38th St.)\nNew York, NY  10016",
+            "path": "/summerstreetsconcertfestival",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
             "quote": "325 East 33rd St.\n(bet. 1st and 2nd Aves.)\nNew York, NY  10016",
             "path": "/",
             "read": "2026-08-02",
@@ -405,6 +421,12 @@
             "basis": "stated"
           },
           {
+            "quote": "Church of Our Saviour\n\n\n59 Park Ave. (at 38th St.)\nNew York, NY  10016",
+            "path": "/summerstreetsconcertfestival",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
             "quote": "Chapel of the Sacred Hearts of Jesus and Mary\n\n325 East 33rd St.\n(bet. 1st and 2nd Aves.)\nNew York, NY  10016",
             "path": "/",
             "read": "2026-08-02",
@@ -419,6 +441,12 @@
           {
             "quote": "Chapel of the Sacred Hearts of Jesus and Mary\n      325 East 33rd St. (bet. 1st and 2nd Aves.)\n      New York, NY  10016",
             "path": "/contact-us",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Chapel of the Sacred Hearts of Jesus and Mary\n\n325 East 33rd St.\n(bet. 1st and 2nd Aves.)\nNew York, NY  10016",
+            "path": "/summerstreetsconcertfestival",
             "read": "2026-08-02",
             "basis": "stated"
           }
@@ -450,13 +478,13 @@
             ],
             "time": "09:00",
             "frequency": "weekly",
-            "note": "The office is open from 9:00am to 5:00pm."
+            "note": "The page lists 9:00am — 5:00pm, but the schema requires a single time string; assuming start time."
           }
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "Parish Office Hours:\n      Monday–Friday: 9:00am — 5:00pm",
+            "quote": "Monday–Friday: 9:00am — 5:00pm",
             "path": "/contact-us",
             "read": "2026-08-02",
             "basis": "stated"
@@ -514,6 +542,12 @@
         "evidence": [
           {
             "quote": "Chapel of the Sacred Hearts of Jesus and Mary",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Chapel of the Sacred Hearts of Jesus and Mary",
             "path": "/about-us",
             "read": "2026-08-02",
             "basis": "stated"
@@ -522,25 +556,6 @@
       }
     },
     "ministries": {
-      "prayer": {
-        "value": {
-          "requestPath": "",
-          "groups": [
-            {
-              "name": "Evening Prayer"
-            }
-          ]
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "EVENING PRAYER\n      \n       \n      \n      FRIDAYS\n      6:30 PM (Our Saviour",
-            "path": "/lent-programs",
-            "read": "2026-08-02",
-            "basis": "stated"
-          }
-        ]
-      },
       "musicArts": {
         "value": [
           {
@@ -548,7 +563,7 @@
             "kind": "choir"
           },
           {
-            "name": "The Choir of the Church of Our Saviour",
+            "name": "The Choir",
             "kind": "choir"
           }
         ],
@@ -561,7 +576,7 @@
             "basis": "stated"
           },
           {
-            "quote": "the Choir of Our Saviour & Sacred Hearts is among the leading professional ensembles of its kind in New York City",
+            "quote": "Conducted by [name], the Choir of Our Saviour & Sacred Hearts is among the leading professional ensembles of its kind in New York City",
             "path": "/the-choir-of-our-saviour-sacred-hearts-1",
             "read": "2026-08-02",
             "basis": "stated"
@@ -696,7 +711,6 @@
           "baptism",
           "communion",
           "confirmation",
-          "reconciliation",
           "marriage"
         ],
         "badge": "beta",
@@ -737,21 +751,66 @@
         "value": [
           {
             "days": [
+              "monday",
+              "wednesday",
+              "friday"
+            ],
+            "time": "11:40",
+            "frequency": "weekly",
+            "note": "Ends at 11:55 AM"
+          },
+          {
+            "days": [
+              "tuesday",
+              "thursday"
+            ],
+            "time": "07:20",
+            "frequency": "weekly",
+            "note": "Tue Thu 7:20 AM to 7:40 AM (Our Saviour)"
+          },
+          {
+            "days": [
               "thursday"
             ],
             "time": "17:00",
-            "frequency": "weekly"
+            "frequency": "weekly",
+            "note": "Thursday: 5:00 PM to 5:25 PM (Sacred Hearts)"
           },
           {
             "days": [
               "saturday"
             ],
             "time": "16:30",
-            "frequency": "weekly"
+            "frequency": "weekly",
+            "note": "Saturday: 4:30 PM to 4:50 PM (Our Saviour)"
           }
         ],
         "badge": "alpha",
         "evidence": [
+          {
+            "quote": "M W F 11:40 AM to 11:55 AM (Our Saviour",
+            "path": "/adoration-and-confession",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Tue Thu 7:20 AM to 7:40 AM (Our Saviour",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Tue Thu 7:20 AM to 7:40 AM (Our Saviour",
+            "path": "/adoration-and-confession",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Thursday: 5:00 PM to 5:25 PM (Sacred Hearts",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
           {
             "quote": "Thursday: 5:00 PM to 5:25 PM (Sacred Hearts",
             "path": "/adoration-and-confession",
@@ -760,7 +819,40 @@
           },
           {
             "quote": "Saturday: 4:30 PM to 4:50 PM (Our Saviour",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday: 4:30 PM to 4:50 PM (Our Saviour",
             "path": "/adoration-and-confession",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "weddings": {
+        "value": {
+          "forNonMembers": true,
+          "prepRequired": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our Saviour is open to requests from non-parishioners to be married at Our Saviour",
+            "path": "/weddings-and-baptism",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Non-Parishioners                $4,000",
+            "path": "/catholic-marriage-information",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Preparation for Marriage (a.k.a. Pre-Cana … we ask that you wait until you meet with the priest to sign up and begin",
+            "path": "/catholic-marriage-information",
             "read": "2026-08-02",
             "basis": "stated"
           }
@@ -818,8 +910,7 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "male_only_clergy",
-          "femaleLeadersListed": true
+          "stance": "male_only_clergy"
         },
         "badge": "alpha",
         "evidence": [
@@ -828,18 +919,6 @@
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
-          },
-          {
-            "quote": "Virginia Hill\n         Pastoral Associate",
-            "path": "/staff",
-            "read": "2026-08-02",
-            "basis": "stated"
-          },
-          {
-            "quote": "Maria Rivera\n         Office Manager",
-            "path": "/staff",
-            "read": "2026-08-02",
-            "basis": "stated"
           }
         ]
       }
@@ -864,6 +943,18 @@
           {
             "quote": "serves the Catholic community in the Murray Hill and Kips Bay neighborhoods in New York City",
             "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The Parish of Our Saviour was founded in 1955 and the church was dedicated in 1959. On August 1, 2015, the Parish of Our Saviour merged with the Parish of Our Lady of the Scapular–Saint Stephen. Saint Stephen's Parish was founded in 1848. The Parish of Our Lady of the Scapular was founded in 1889 and merged with Saint Stephen's in the 1980s. The Parish of the Sacred Hearts of Jesus and Mary was founded in 1914 and merged with Our Lady of the Scapular–Saint Stephen in 2007.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Parish of Our Saviour was founded in 1955 … On August 1, 2015, the Parish of Our Saviour merged with the Parish of Our Lady of the Scapular–Saint Stephen",
+            "path": "/about-us",
             "read": "2026-08-02",
             "basis": "stated"
           }

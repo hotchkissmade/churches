@@ -13,12 +13,16 @@
     "latitude": 32.44146156311035,
     "longitude": -93.8564567565918
   },
-  "website": null,
+  "website": "https://oakmontcog.org",
   "listingUrl": null,
   "identifiers": [
     {
       "namespace": "gov.irs.ein",
       "value": "721010860"
+    },
+    {
+      "namespace": "church.constellation.site",
+      "value": "oakmontcog.org"
     },
     {
       "namespace": "com.facebook.page",
@@ -27,13 +31,79 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:30",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Worship Service — 10:30 AM CST",
+            "path": "/",
+            "read": "2026-12-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bible Study — 6:30 PM",
+            "path": "/",
+            "read": "2026-12-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Wednesday Nights\n\n\n\n\nBible Study — 6:30 PM",
+            "path": "/",
+            "read": "2026-12-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We are Wesleyan Holiness Arminian in our understanding that mankind has been endowed with free will",
@@ -43,10 +113,28 @@
           }
         ]
       },
+      "scriptureView": {
+        "value": "inspired_authoritative",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe the Bible to be the inspired Word of God and the authority for the Christian life",
+            "path": "/about-us",
+            "read": "2026-12-20",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe there is one true God eternally existent in three persons: Father, Son, and Holy Spirit",
+            "path": "/about-us",
+            "read": "2026-12-20",
+            "basis": "stated"
+          },
           {
             "quote": "The Father, Son, and Holy Spirit are distinct Persons. Each Person is fully God. There is only one God.",
             "path": "https://www.jesusisthesubject.org/mission-beliefs/",
@@ -54,9 +142,35 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We believe in salvation only by grace through personal faith in the person and work of Jesus",
+            "path": "/about-us",
+            "read": "2026-12-20",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "sacraments": {
+      "baptismMode": {
+        "value": [
+          "immersion"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe in water Baptism by submersion",
+            "path": "/about-us",
+            "read": "2026-12-20",
+            "basis": "stated"
+          }
+        ]
+      },
       "baptismSubjects": {
         "value": "believers_only",
         "badge": "beta",
@@ -84,16 +198,157 @@
       "ritesOffered": {
         "value": [
           "baptism",
-          "communion",
-          "foot_washing"
+          "communion"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "We believe in water Baptism by submersion.\n\nWe partake of communion as taught by Jesus Himself",
+            "path": "/about-us",
+            "read": "2026-12-20",
+            "basis": "stated"
+          },
           {
             "quote": "The Church of God recognizes three ordinances: communion, baptism, and foot washing.",
             "path": "https://www.jesusisthesubject.org/mission-beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Clay Defriend",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Clay is a lifelong resident of Shreveport and has served in ministry for 42 years",
+            "path": "/about-us",
+            "read": "2026-12-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Worship Leader\n\n\n[name]",
+            "path": "/about-us",
+            "read": "2026-12-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Today, as Assistant Office Administrator, she continues her journey of service",
+            "path": "/about-us",
+            "read": "2026-12-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Office Administrator\n\n\n[name]",
+            "path": "/about-us",
+            "read": "2026-12-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Oakmont Church of God",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Oakmont Church of God is a church family in Shreveport",
+            "path": "/",
+            "read": "2026-12-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Welcome Home to Oakmont Church of God",
+            "path": "/about-us",
+            "read": "2026-12-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Oakmont Church of God is a church family in Shreveport committed to loving people, helping our neighbors, strengthening families, and sharing the hope of Jesus Christ.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Oakmont Church of God is a church family in Shreveport committed to loving people, helping our neighbors, strengthening families, and sharing the hope of Jesus Christ",
+            "path": "/",
+            "read": "2026-12-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A Place to Worship, Belong & Serve",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A Place to Worship, Belong & Serve",
+            "path": "/",
+            "read": "2026-12-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Loving God",
+          "Loving People",
+          "Serving Our Community"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our commitment\n\n\nLoving God. Loving People. Serving Our Community",
+            "path": "/",
+            "read": "2026-12-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Loving God. Loving People. Serving Our Community",
+            "path": "/about-us",
+            "read": "2026-12-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "vanco",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Online GivingGive securely online through our Vanco account",
+            "path": "/giving",
+            "read": "2026-12-20",
+            "basis": "stated"
           }
         ]
       }

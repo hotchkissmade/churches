@@ -31,12 +31,211 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "scriptureView": {
-        "value": "inerrant",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "other",
+            "name": "Children's Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Children's Sunday School is from 9:30a.m. to 10:20a.m",
+            "path": "/services",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Adult's Sunday School is from 9:30a.m. to 10:20a.m",
+            "path": "/services",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship Service- 10:30a.m",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a confessional, liturgical congregation",
+            "path": "/about-us",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship at St John Ev. Lutheran Church, is formal, reverent, and distinctively Lutheran",
+            "path": "/historic-liturgy",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship at St John Ev. Lutheran Church, is formal, reverent, and distinctively Lutheran",
+            "path": "/services",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "You can watch our worship service on YouTube by entering @st.johnlutheranchurchmeade",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Adult Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          },
+          {
+            "name": "Today's Light Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "monday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Adult Sunday School- 9:30a.m",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Join us on Monday evenings at 7:00p.m. for Today's Light Bible Study",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a confessional, liturgical congregation of the Lutheran Church—Missouri Synod",
+            "path": "/about-us",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "St John Evangelical Lutheran Church is a congregation of the Kansas District of The Lutheran Church - Missouri Synod",
+            "path": "/beliefs",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a confessional, liturgical congregation of the Lutheran Church—Missouri Synod",
+            "path": "/about-us",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "St John Evangelical Lutheran Church is a congregation of the Kansas District of The Lutheran Church - Missouri Synod",
+            "path": "/beliefs",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "A confessional, liturgical congregation of the Lutheran Church—Missouri Synod united in the saving Blood of Jesus Christ.",
+          "path": "/about-us"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a confessional, liturgical congregation of the Lutheran Church—Missouri Synod … we are all united together in the saving Blood of Jesus Christ",
+            "path": "/about-us",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inerrant",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe that the Bible is the inerrant and inspired Word of God",
+            "path": "/beliefs",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -47,7 +246,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -59,13 +258,23 @@
       },
       "creeds": {
         "value": [
-          "apostles_creed",
-          "nicene_creed",
-          "athanasian_creed",
+          "book_of_confessions",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "Our congregation believes the 1580 Book of Concord is a clear explanation of the Scriptures' essential teachings",
+            "path": "/beliefs",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "we are fully committed to the Holy Scriptures, the Book of Concord, the study of the historic liturgy",
+            "path": "/historic-liturgy",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -100,9 +309,24 @@
           }
         ]
       },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We believe that Holy Baptism is a gift from God … in the Lord's Supper Christians receive Christ's body and blood",
+            "path": "/beliefs",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -118,13 +342,90 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. John Evangelical Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to St. John Evangelical Lutheran Church, Meade KS",
+            "path": "/about-us",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A confessional, liturgical congregation of the Lutheran Church—Missouri Synod that observes the Historic Liturgy, notable for its dignity and reverence.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a confessional, liturgical congregation of the Lutheran Church—Missouri Synod. In our worship we observe the Historic Liturgy, notable for its dignity and reverence",
+            "path": "/about-us",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Lutheran Church—Missouri Synod"
+          },
+          {
+            "kind": "district",
+            "name": "Kansas District of The Lutheran Church - Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are a confessional, liturgical congregation of the Lutheran Church—Missouri Synod",
+            "path": "/about-us",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "St John Evangelical Lutheran Church is a congregation of the Kansas District of The Lutheran Church - Missouri Synod",
+            "path": "/beliefs",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "St John Evangelical Lutheran Church is a congregation of the Kansas District of The Lutheran Church - Missouri Synod",
+            "path": "/beliefs",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "You can watch our worship service on YouTube by entering @st.johnlutheranchurchmeade",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
           }
         ]
       }

@@ -27,13 +27,112 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "other",
+            "name": "Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:45",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "SUNDAY SCHOOL SERVICES\n\n9:30am",
+            "path": "/services",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Service starts at 10:45am",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "SUNDAY CHURCH AND WORSHIP SERVICE \n\n10:45am",
+            "path": "/services",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "WEDNESDAY NIGHT BIBLE STUDY\n\nEvery Wednesday at 7:00pm",
+            "path": "/services",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Watch our Facebook LIVE Stream and view all previous sermons by clicking the button below",
+            "path": "/services",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School starts at 9:30am",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We are Wesleyan Holiness Arminian in our understanding that mankind has been endowed with free will",
@@ -43,9 +142,36 @@
           }
         ]
       },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes the Bible is the infallible Word of God and focuses on making disciples and spreading the Good News of salvation through faith in Jesus Christ.",
+          "path": "/about-us"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a church that believes the Bible is the infallible Word of God, and is not to be compromised",
+            "path": "/about-us",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "infallible",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "believes the Bible is the infallible Word of God",
+            "path": "/about-us",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Father, Son, and Holy Spirit are distinct Persons. Each Person is fully God. There is only one God.",
@@ -94,6 +220,102 @@
             "path": "https://www.jesusisthesubject.org/mission-beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Rocky Fork First Church of God",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Rocky Fork First Church of God",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "A Loving church with the mission of spreading Christ's love to the community one person at a time.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "A Loving church with the mission of spreading Christ's love to the community one person at a time",
+            "path": "/about-us",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "an inclusive community for all who believe in the love and spirit of the church; a family united by Jesus Christ",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "AN INCLUSIVE COMMUNITY FOR ALL WHO\n\n\nBELIEVE IN THE LOVE AND SPIRIT OF THE CHURCH",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Rocky Fork First Church of God was established in 1909.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rocky Fork First Church of God was established in 1909",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1909,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "established in 1909",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "love God",
+          "love people"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Rocky Fork First Church of God exists to love God and love people",
+            "path": "/about-us",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "paypal",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "ONLINE GIVING\n\nAccepted through PayPal",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
           }
         ]
       }

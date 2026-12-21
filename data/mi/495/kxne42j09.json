@@ -31,11 +31,104 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Worship Service: 10:00AM",
+            "path": "/",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "328 S Jefferson St",
+            "city": "Hastings",
+            "state": "MI",
+            "zip": "49058",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Christ the King PCA 328 S Jefferson St, Hastings, MI 49058",
+            "path": "/locations/directions",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Christ the King PCA",
+            "address": {
+              "street": "328 S Jefferson St",
+              "city": "Hastings",
+              "state": "MI",
+              "zip": "49058",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Christ the King PCA 328 S Jefferson St, Hastings, MI 49058",
+            "path": "/locations/directions",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "First Things class",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "class"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Starting Sunday October 11 we will begin a new First Things class",
+            "path": "/",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "subordinate to the Scriptures of the Old and New Testaments, the inerrant Word Of God",
@@ -49,7 +142,7 @@
         "value": [
           "westminster_standards"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "consists of its doctrinal standards set forth in the Westminster Confession of Faith, together with the Larger and Shorter Catechisms, and the Book of Church Order",
@@ -66,7 +159,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "he is to baptize the child with water, by pouring or sprinkling it on the head of the child, without adding any other ceremony",
@@ -90,7 +183,7 @@
       },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "may either invite all those who profess the true religion, and are communicants in good standing in any evangelical church, to participate in the ordinance",
@@ -102,6 +195,67 @@
       }
     },
     "leadership": {
+      "leadPastorBio": {
+        "value": {
+          "since": 1985,
+          "education": [
+            "Mid-America Reformed Seminary"
+          ],
+          "summary": "Peter grew up in Western Nebraska on the farm with 10 siblings. He has been in the pastorate since 1985. He started his Christian work as a Bible smuggler in the old Iron Curtain Countries from 1979 – 1981. From 1989 – 1995 he was a church planting pastor in Austria. After graduating from Mid-America Reformed Seminary in 1995 he has pastored two Reformed church plants in Michigan."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "He has been in the pastorate since 1985 … After graduating from Mid-America Reformed Seminary in 1995 he has pastored two Reformed church plants in Michigan",
+            "path": "/people/peter-adams/",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "elder"
+          },
+          {
+            "role": "elder"
+          },
+          {
+            "role": "elder"
+          },
+          {
+            "role": "elder"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Elder\n[name]",
+            "path": "/people/peter-adams/",
+            "read": "2026-12-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Elder\n[name] is a retired logistics specialist",
+            "path": "/group/elders",
+            "read": "2026-12-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Elder\n[name] is a retired history teacher",
+            "path": "/group/elders",
+            "read": "2026-12-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Elder\n[name] has been an elder at Christ the King PCA since its founding",
+            "path": "/group/elders",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "presbyterian",
@@ -123,13 +277,39 @@
         "value": {
           "stance": "male_clergy_and_elders"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "In accord with Scripture, these offices are open to men only.",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Christ the King",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to Christ the King",
+            "path": "/",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 2007,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "since its founding in 2007",
+            "path": "/group/elders",
+            "read": "2026-12-19",
+            "basis": "stated"
           }
         ]
       }

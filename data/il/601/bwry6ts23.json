@@ -24,11 +24,96 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "name": "Traditional Service",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Traditional Service \n\nEvery Sunday at 9:00am",
+            "path": "/",
+            "read": "2026-10-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "PO Box 85",
+            "city": "Burlington",
+            "state": "IL",
+            "zip": "60109",
+            "kind": "mailing"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Mail it to PO Box 85 Burlington, IL 60109",
+            "path": "/",
+            "read": "2026-10-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional",
+          "blended"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Traditional Service \n\nEvery Sunday at 9:00am\n\nBlended Service\n\nEvery 4th Sunday",
+            "path": "/",
+            "read": "2026-10-29",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. John Lutheran Church",
+            "path": "/",
+            "read": "2026-10-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in the power of God's grace, the Gospel, and salvation by grace through faith in Jesus Christ. They hold to the Bible, historic Christian faith, and Lutheran confessions, centering worship on the Word of God and the sacraments of Baptism and the Lord's Supper.",
+          "path": "/about"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe in the power of God's grace, the\nhope found in the Gospel … We hold to the teachings of the Bible, the historic Christian faith, and the confessions of\nthe Lutheran Church",
+            "path": "/about",
+            "read": "2026-10-29",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -40,7 +125,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -57,7 +142,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -93,9 +178,24 @@
           }
         ]
       },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We center our worship on the Word of God, as well as the\nsacraments of Baptism and the Lord’s Supper",
+            "path": "/about",
+            "read": "2026-10-29",
+            "basis": "stated"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -107,17 +207,119 @@
       }
     },
     "leadership": {
-      "womenInLeadership": {
+      "leadPastor": {
         "value": {
-          "stance": "male_only_clergy"
+          "name": "Patrick Pinion",
+          "role": "lead_pastor"
         },
         "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Patrick Pinion\n\nPastor",
+            "path": "/staff",
+            "read": "2026-10-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "organist_pianist"
+          },
+          {
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Church Organist\n\n\n[name]",
+            "path": "/staff",
+            "read": "2026-10-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "Office Manager\n\n\n[name]",
+            "path": "/staff",
+            "read": "2026-10-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "stance": "male_only_clergy",
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          },
+          {
+            "quote": "Brooke Sullivan",
+            "path": "/staff",
+            "read": "2026-10-29",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. John Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. John Lutheran Church",
+            "path": "/",
+            "read": "2026-10-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "to proclaim Christ crucified for the forgiveness of sins, to strengthen one another in faith, and to serve our community with the love of Jesus.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our\nmission is simple: to proclaim Christ crucified for the forgiveness of sins, to strengthen\none another in faith, and to serve our community with the love of Jesus",
+            "path": "/about",
+            "read": "2026-10-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a community of believers rooted in the timeless truths of God’s Word and committed to sharing the love of Christ with others.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We\nare a community of believers rooted in the timeless truths of God’s Word and committed\nto sharing the love of Christ with others",
+            "path": "/about",
+            "read": "2026-10-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Lutheran Church - Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "a member of the Lutheran Church - Missouri Synod (LCMS",
+            "path": "/about",
+            "read": "2026-10-29",
+            "basis": "stated"
           }
         ]
       }

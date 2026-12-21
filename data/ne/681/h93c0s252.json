@@ -31,11 +31,127 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "17:00",
+            "kind": "other",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "SUNDAYS 10 AM | SANCTUARY",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "SATURDAYS 5 PM | ROTH CHAPEL",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Livestreamed on our YouTube Channel",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "chapel"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "SATURDAYS 5 PM | ROTH CHAPEL\n\nSUNDAYS 10 AM | SANCTUARY",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "volunteer": {
+        "value": [
+          "music"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We invite those interested in joining the Joy Bell Choir and singers’ choir to contact Rev. Brabec",
+            "path": "/get-involved",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Methodist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "merger of three existing Methodist churches",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saint Paul Benson was founded in 1930 as a merger of three existing Methodist churches",
+            "path": "/about",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church focuses on God's love as a foundation, affirming all sexual orientations and gender identities, and seeking justice for all.",
+          "path": "/about"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "With God’s love as our foundation, we celebrate friendship with all of God’s\npeople, affirming all sexual orientations and gender identities",
+            "path": "/about",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -47,7 +163,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
@@ -66,6 +182,20 @@
             "path": "https://www.umc.org/en/content/articles-of-religion",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "affirming"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "affirming all sexual orientations and gender identities",
+            "path": "/about",
+            "read": "2026-07-06",
+            "basis": "stated"
           }
         ]
       }
@@ -112,7 +242,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
@@ -124,17 +254,180 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Faith Kubai",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "REV. FAITH KUBAI\n\nLead Pastor",
+            "path": "/about",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "Rev.",
+            "role": "associate_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "REV. [name]\n\nAssociate Pastor",
+            "path": "/about",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Bookkeeper",
+            "role": "business_finance"
+          },
+          {
+            "title": "Communications & Administrative Assistant",
+            "role": "communications"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\n\n\nBookkeeper",
+            "path": "/about",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nCommunications & Administrative Assistant",
+            "path": "/about",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Saint Paul Benson",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Saint Paul Benson began as a merger of three existing Methodist churches",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saint Paul Benson was founded in 1930",
+            "path": "/about",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "We are God’s people working together to accomplish something bigger than ourselves, effecting change in our community, nation and around the world, all in the name of Jesus Christ.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are God’s people working together to accomplish something\n\n\nbigger than ourselves, effecting change in our community, nation and\n\n\naround the world, all in the name of Jesus Christ",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Saint Paul has been known for active support of the Benson neighborhood, a diversity of small group ministries and outreach to new neighbors.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Since then, Saint Paul has been known for active support of the Benson neighborhood, a diversity of small group ministries and outreach to new neighbors",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Founded in 1930, Saint Paul Benson began as a merger of three existing Methodist churches in the surrounding area.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Founded in 1930, Saint Paul Benson began as a merger of three existing Methodist churches in the surrounding area",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1930,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Founded in 1930",
+            "path": "/",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saint Paul Benson was founded in 1930",
+            "path": "/about",
+            "read": "2026-07-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "God's love",
+          "friendship with all of God’s people",
+          "affirming all sexual orientations and gender identities",
+          "seek justice for all",
+          "do good in our community, nation and around the world"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "With God’s love as our foundation",
+            "path": "/about",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "we celebrate friendship with all of God’s\npeople, affirming all sexual orientations and gender identities",
+            "path": "/about",
+            "read": "2026-07-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Together, we will seek justice for all and do good in our community, nation and\naround the world in the name of Jesus Christ",
+            "path": "/about",
+            "read": "2026-07-06",
+            "basis": "stated"
           }
         ]
       }

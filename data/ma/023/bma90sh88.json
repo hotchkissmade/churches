@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -88,9 +88,23 @@
             "seasonal": false
           },
           {
+            "day": "thursday",
+            "time": "18:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
             "day": "friday",
             "time": "08:15",
             "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "friday",
+            "time": "15:00",
+            "kind": "prayer",
             "language": "en",
             "seasonal": false
           },
@@ -153,14 +167,38 @@
             "basis": "stated"
           },
           {
-            "quote": "Daily 8:15am",
-            "path": "/mass-times",
+            "quote": "Mass Times: 8:15am, 6:00pm",
+            "path": "/",
             "read": "2026-05-13",
             "basis": "stated"
           },
           {
             "quote": "Daily 8:15am",
             "path": "/mass-times",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mass Times: 8:15am, 6:00pm",
+            "path": "/",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Daily 8:15am",
+            "path": "/mass-times",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Join us in the Chapel for the Chaplet of Divine Mercy, prayed each Friday during Adoration of the Blessed Sacrament",
+            "path": "/",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Join us in the Chapel for the Chaplet of Divine Mercy, prayed each Friday",
+            "path": "/event",
             "read": "2026-05-13",
             "basis": "stated"
           },
@@ -193,12 +231,6 @@
           {
             "quote": "601 Tremont Street, Duxbury MA 02332",
             "path": "/welcome",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "601 Tremont Street, Duxbury MA 02332",
-            "path": "/event",
             "read": "2026-05-13",
             "basis": "stated"
           },
@@ -274,7 +306,8 @@
               "thursday"
             ],
             "time": "09:00",
-            "frequency": "weekly"
+            "frequency": "weekly",
+            "note": "Standard office hours"
           },
           {
             "days": [
@@ -285,14 +318,14 @@
             ],
             "time": "09:00",
             "frequency": "seasonal",
-            "note": "Summer hours (July-August)"
+            "note": "Summer office hours (July-August)"
           },
           {
             "days": [
               "friday"
             ],
             "frequency": "seasonal",
-            "note": "Closed in July-August"
+            "note": "Summer office hours (July-August)"
           },
           {
             "days": [
@@ -300,7 +333,7 @@
             ],
             "time": "09:00",
             "frequency": "weekly",
-            "note": "Closes at 12:00 Noon"
+            "note": "Standard office hours"
           }
         ],
         "badge": "published",
@@ -331,7 +364,7 @@
           },
           {
             "quote": "Friday: closed",
-            "path": "/directions",
+            "path": "/staff",
             "read": "2026-05-13",
             "basis": "stated"
           },
@@ -455,9 +488,6 @@
             "name": "High School Lectors"
           },
           {
-            "name": "Lectors"
-          },
-          {
             "name": "Youth Musicians"
           }
         ],
@@ -488,12 +518,6 @@
             "basis": "stated"
           },
           {
-            "quote": "Lectors are men and women of our parish (beginning with high school students who have been Confirmed",
-            "path": "/ministries-liturgical",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
             "quote": "We have Youth that sing in small choirs at special Masses",
             "path": "/ministries-liturgical",
             "read": "2026-05-13",
@@ -505,18 +529,6 @@
     "ministries": {
       "smallGroups": {
         "value": [
-          {
-            "meets": [
-              {
-                "days": [
-                  "thursday"
-                ],
-                "time": "10:00",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "bible_study"
-          },
           {
             "name": "Men in Discussion",
             "ages": {
@@ -534,19 +546,22 @@
               }
             ],
             "kind": "mens"
+          },
+          {
+            "kind": "bible_study"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Daytime Bible Study … We every Thursday in the Herrick Room",
-            "path": "/event",
+            "quote": "Men's prayer and discussion group which meets on Saturday mornings from 6:50-8:10am in the parish center",
+            "path": "/ministries-formation",
             "read": "2026-05-13",
             "basis": "stated"
           },
           {
-            "quote": "Men's prayer and discussion group which meets on Saturday mornings from 6:50-8:10am in the parish center",
-            "path": "/ministries-formation",
+            "quote": "Daytime Bible Study\n\nAdd Thu, May 14 @ 10:00 AM - 11:30 AM (weekly",
+            "path": "/event",
             "read": "2026-05-13",
             "basis": "stated"
           }
@@ -554,6 +569,18 @@
       },
       "adultEducation": {
         "value": [
+          {
+            "name": "Daytime Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
           {
             "name": "Bible Study - Daytime",
             "ages": {
@@ -573,33 +600,12 @@
             "kind": "bible_study"
           },
           {
-            "name": "Daytime Bible Study",
-            "meets": [
-              {
-                "days": [
-                  "thursday"
-                ],
-                "time": "10:00",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "bible_study"
-          },
-          {
-            "name": "Baptism Preparation",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
-            "kind": "class"
-          },
-          {
             "name": "OCIA",
-            "kind": "catechesis"
+            "kind": "discipleship_course"
           },
           {
             "name": "Order of Christian Initiation of Adults",
-            "kind": "discipleship_course"
+            "kind": "catechesis"
           },
           {
             "name": "RCIA",
@@ -613,19 +619,13 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "This group meets September through June on Thursday at 9:30-11:30am.  Contact [name]",
-            "path": "/ministries-formation",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
             "quote": "Daytime Bible Study\n   \n   Thu, May 14 @ 10:00 AM - 11:30 AM (weekly",
             "path": "/",
             "read": "2026-05-13",
             "basis": "stated"
           },
           {
-            "quote": "Instruction provided to couples who request to have their first child baptized",
+            "quote": "This group meets September through June on Thursday at 9:30-11:30am.  Contact [name]",
             "path": "/ministries-formation",
             "read": "2026-05-13",
             "basis": "stated"
@@ -689,9 +689,14 @@
                   "sunday"
                 ],
                 "time": "10:30",
-                "frequency": "weekly"
+                "frequency": "weekly",
+                "note": "The choir sings at the 10:30am Mass."
               }
             ],
+            "kind": "choir"
+          },
+          {
+            "name": "choir",
             "kind": "choir"
           },
           {
@@ -756,14 +761,6 @@
             "name": "Eucharist Nursing Home Visits"
           },
           {
-            "kind": "community_events",
-            "name": "Fr. Bill's Volunteer Opportunity"
-          },
-          {
-            "kind": "other",
-            "name": "My Brother's Keeper (MBK)"
-          },
-          {
             "kind": "other",
             "name": "Prayer Line"
           },
@@ -807,18 +804,6 @@
             "basis": "stated"
           },
           {
-            "quote": "Once a month, Holy Family provides meals and servers at their location in Quincy",
-            "path": "/ministries-outreach",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "Looking for donations of new or used furniture in excellent condition to provide to the needy",
-            "path": "/ministries-outreach",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
             "quote": "A Prayer Ministry Phone Line is available here at Holy Family",
             "path": "/ministries-outreach",
             "read": "2026-05-13",
@@ -847,23 +832,12 @@
       "missions": {
         "value": [
           {
-            "kind": "short_term_trip",
-            "name": "ASP (Appalachia Service Project)",
-            "place": "Appalachia"
-          },
-          {
             "kind": "denominational_offering",
             "name": "Catholic Appeal"
           }
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "Adults and teens serve poor residents of Appalachia for one week in the summer by repairing their homes",
-            "path": "/ministries-outreach",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
           {
             "quote": "The major yearly fundraising campaign that supports the ministries, offices and services of the Archdiocese of Boston",
             "path": "/ministries-leadership",
@@ -899,28 +873,6 @@
           },
           {
             "quote": "Confidential help, be it food baskets, paying rent or utility bills, can be arranged",
-            "path": "/ministries-outreach",
-            "read": "2026-05-13",
-            "basis": "stated"
-          }
-        ]
-      },
-      "socialJustice": {
-        "value": [
-          "poverty_hunger",
-          "criminal_justice",
-          "pro_life_advocacy"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "The mission of this group is to raise awareness of the sacredness of all human life",
-            "path": "/ministries-outreach",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "help the imprisoned change their lives through a better understanding of their Catholic religion",
             "path": "/ministries-outreach",
             "read": "2026-05-13",
             "basis": "stated"
@@ -1010,21 +962,6 @@
           {
             "quote": "A Roman Catholic Parish of the Archdiocese of Boston",
             "path": "/finance-council",
-            "read": "2026-05-13",
-            "basis": "stated"
-          }
-        ]
-      },
-      "statementOfFaith": {
-        "value": {
-          "summary": "Holy Family is an active faith community that seeks to help people encounter God and grow in their relationship with Jesus, striving to be a joyful, welcoming community of faith that encounters Jesus and thinks with His mind and loves with His heart.",
-          "path": "https://holyfamilyduxbury.org/"
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Holy Family strives to be a joyful, welcoming community of faith that encounters Jesus and thinks with His mind and loves with His heart",
-            "path": "/welcome",
             "read": "2026-05-13",
             "basis": "stated"
           }
@@ -1157,13 +1094,19 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "known as the Order of Christian Initiation of Adults (OCIA",
-            "path": "/becoming-catholic",
+            "quote": "Confirmation will be held on Friday, May 1 at 5:30pm and 7:00pm",
+            "path": "/confirmation-prep",
             "read": "2026-05-13",
             "basis": "stated"
           },
           {
-            "quote": "the normal way adults prepare for baptism",
+            "quote": "prepare Confirmation Candidates for the reception of the Sacrament",
+            "path": "/confirmation-prep",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "known as the Order of Christian Initiation of Adults (OCIA",
             "path": "/becoming-catholic",
             "read": "2026-05-13",
             "basis": "stated"
@@ -1177,24 +1120,6 @@
           {
             "quote": "First Reconciliation/First Communion preparation has traditionally been done in grade 2",
             "path": "/first-reconciliation-communion",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "preparing children for Reconciliation and Eucharist",
-            "path": "/first-reconciliation-communion",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "preparing children for Reconciliation and Eucharist",
-            "path": "/first-reconciliation-communion",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "Confirmation will be held on Friday, May 1 at 5:30pm and 7:00pm",
-            "path": "/confirmation-prep",
             "read": "2026-05-13",
             "basis": "stated"
           },
@@ -1289,8 +1214,7 @@
       },
       "leadPastorBio": {
         "value": {
-          "since": 2010,
-          "summary": "Assigned as pastor in June 2010."
+          "since": 2010
         },
         "badge": "beta",
         "evidence": [
@@ -1356,6 +1280,7 @@
             "role": "worship_music"
           },
           {
+            "title": "",
             "role": "education_discipleship"
           },
           {
@@ -1363,6 +1288,11 @@
             "role": "administration"
           },
           {
+            "title": "",
+            "role": "administration"
+          },
+          {
+            "title": "Chairperson",
             "role": "administration"
           },
           {
@@ -1374,7 +1304,15 @@
             "role": "other"
           },
           {
-            "title": "Parish Finance Council Chairperson",
+            "title": "Vice-Chairperson",
+            "role": "other"
+          },
+          {
+            "title": "youth",
+            "role": "other"
+          },
+          {
+            "title": "youth",
             "role": "other"
           }
         ],
@@ -1405,6 +1343,18 @@
             "basis": "stated"
           },
           {
+            "quote": "Parish Finance Council Chairperson, [name]",
+            "path": "/ministries-leadership",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Chairperson",
+            "path": "/finance-council",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
             "quote": "Mrs. [name]\n\nBusiness Manager",
             "path": "/staff",
             "read": "2026-05-13",
@@ -1417,8 +1367,20 @@
             "basis": "stated"
           },
           {
-            "quote": "Parish Finance Council Chairperson, [name]",
-            "path": "/ministries-leadership",
+            "quote": "[name], Vice-Chairperson",
+            "path": "/parish-council",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] (youth",
+            "path": "/parish-council",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] (youth",
+            "path": "/parish-council",
             "read": "2026-05-13",
             "basis": "stated"
           }
@@ -1452,8 +1414,8 @@
             "basis": "denomination_default"
           },
           {
-            "quote": "Ms. Jeanne Cregan\n\nPastoral Associate",
-            "path": "/staff",
+            "quote": "Annabelle Alphonso (youth",
+            "path": "/parish-council",
             "read": "2026-05-13",
             "basis": "stated"
           },
@@ -1473,7 +1435,7 @@
         "evidence": [
           {
             "quote": "Holy Family Church",
-            "path": "/staff",
+            "path": "/directions",
             "read": "2026-05-13",
             "basis": "stated"
           },
@@ -1561,7 +1523,7 @@
             "basis": "stated"
           },
           {
-            "quote": "a suburban Roman Catholic parish of the Archdiocese of Boston",
+            "quote": "A Roman Catholic Parish of the Archdiocese of Boston",
             "path": "/history",
             "read": "2026-05-13",
             "basis": "stated"

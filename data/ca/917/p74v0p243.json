@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -96,8 +96,8 @@
           },
           {
             "day": "friday",
-            "time": "19:00",
-            "kind": "prayer",
+            "time": "08:30",
+            "kind": "mass",
             "language": "en",
             "seasonal": false
           },
@@ -378,19 +378,7 @@
           },
           {
             "quote": "M W F 6:30 AM English English EN",
-            "path": "/liturgical-life",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "M W F 6:30 AM English English EN",
             "path": "/legion-of-mary",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "M W F 6:30 AM English English EN",
-            "path": "/scouts",
             "read": "2026-08-06",
             "basis": "stated"
           },
@@ -421,6 +409,12 @@
           {
             "quote": "MonSat 8:30 AM English English EN",
             "path": "/mass-times",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "MonSat 8:30 AM English English EN",
+            "path": "/liturgical-life",
             "read": "2026-08-06",
             "basis": "stated"
           },
@@ -516,12 +510,6 @@
           },
           {
             "quote": "M W F 6:30 AM English English EN",
-            "path": "/mary-mother-of-fairest-love",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "M W F 6:30 AM English English EN",
             "path": "/mass-times",
             "read": "2026-08-06",
             "basis": "stated"
@@ -545,8 +533,8 @@
             "basis": "stated"
           },
           {
-            "quote": "Friday 7:00 PM Weekly Holy Hour",
-            "path": "/bulletins-1",
+            "quote": "MonSat 8:30 AM English English EN",
+            "path": "/mary-mother-of-fairest-love",
             "read": "2026-08-06",
             "basis": "stated"
           },
@@ -809,12 +797,6 @@
             "path": "/legion-of-mary",
             "read": "2026-08-06",
             "basis": "stated"
-          },
-          {
-            "quote": "English English EN",
-            "path": "/scouts",
-            "read": "2026-08-06",
-            "basis": "stated"
           }
         ]
       }
@@ -873,6 +855,34 @@
       "smallGroups": {
         "value": [
           {
+            "name": "Guadalupanas",
+            "ages": {
+              "min": "18",
+              "max": "99"
+            },
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "affinity"
+          },
+          {
+            "name": "Rosary Making Group",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "frequency": "biweekly"
+              }
+            ],
+            "kind": "affinity"
+          },
+          {
             "name": "Catholic Men's Fellowship",
             "kind": "mens"
           },
@@ -883,6 +893,18 @@
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "The Guadalupanas meet once a month on the 3rd Tuesday of every month",
+            "path": "/ministries",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Rosary Making Group meets on the second and fourth Thursdays of every month at 9 AM",
+            "path": "/ministries",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
           {
             "quote": "Catholic Men's Fellowship",
             "path": "/",
@@ -900,10 +922,6 @@
       "adultEducation": {
         "value": [
           {
-            "name": "OCIA",
-            "kind": "discipleship_course"
-          },
-          {
             "name": "Young Adult & Adult Formation",
             "ages": {
               "min": "adult",
@@ -914,12 +932,6 @@
         ],
         "badge": "alpha",
         "evidence": [
-          {
-            "quote": "OCIA is the Order of Christian Initiation for Adults … This is for individuals who are looking to become Catholic or even individuals who simply want to learn more about the faith",
-            "path": "/rcia",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
           {
             "quote": "Young Adult &\n      Adult Formation",
             "path": "/faith-formation",
@@ -937,17 +949,10 @@
                 "days": [
                   "tuesday"
                 ],
-                "frequency": "monthly",
-                "note": "Meets on the 3rd Tuesday of every month."
+                "time": "09:30",
+                "frequency": "monthly"
               }
             ]
-          },
-          {
-            "name": "Guadalupanas",
-            "ages": {
-              "min": "18",
-              "max": "99"
-            }
           },
           {
             "name": "Young Adult Women of Faith Ministry",
@@ -960,19 +965,13 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The Guadalupanas meet once a month on the 3rd Tuesday",
+            "quote": "The Guadalupanas meet once a month on the 3rd Tuesday of every month … Women 18 years of age and older are welcome",
             "path": "/guadalupanas",
             "read": "2026-08-06",
             "basis": "stated"
           },
           {
-            "quote": "Women 18 years of age and older are welcome",
-            "path": "/ministries",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "We welcome all young women to join our new Saint Louise de Marillac Women of Faith Young Adult Ministry",
+            "quote": "We welcome all young women to join our new Saint Louise de Marillac Women of Faith Young Adult Ministry … Must be between the ages of 18-30",
             "path": "/ministries",
             "read": "2026-08-06",
             "basis": "stated"
@@ -1084,23 +1083,63 @@
           }
         ]
       },
+      "prayer": {
+        "value": {
+          "requestPath": "",
+          "groups": [
+            {
+              "name": "Weekly Holy Hour",
+              "ages": {
+                "min": "adult",
+                "max": "adult"
+              },
+              "meets": [
+                {
+                  "days": [
+                    "friday"
+                  ],
+                  "time": "19:00",
+                  "frequency": "weekly"
+                }
+              ]
+            }
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Friday 7:00 PM Weekly Holy Hour",
+            "path": "/filipino-ministry",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "sportsRecreation": {
+        "value": [
+          {
+            "name": "Scouts"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Scouts",
+            "path": "/ministries",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
       "recurringEvents": {
         "value": [
           {
             "kind": "fundraiser",
-            "name": "Breakfast"
-          },
-          {
-            "kind": "fundraiser",
-            "name": "Casino Day"
-          },
-          {
-            "kind": "fundraiser",
-            "name": "Dinner/Dance"
+            "name": "Casino Day, Breakfast, and Dinner/Dance fundraisers"
           },
           {
             "kind": "festival",
-            "name": "Virgin de Guadalupe celebration"
+            "name": "celebration for our Virgin de Guadalupe"
           },
           {
             "kind": "community",
@@ -1110,19 +1149,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "through their Casino Day, Breakfast, and Dinner/Dance fundraisers throughout the year",
-            "path": "/guadalupanas",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "through their Casino Day, Breakfast, and Dinner/Dance fundraisers throughout the year",
-            "path": "/guadalupanas",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "through their Casino Day, Breakfast, and Dinner/Dance fundraisers throughout the year",
+            "quote": "The Guadalupanas provide funding for the above activities through their Casino Day, Breakfast, and Dinner/Dance fundraisers throughout the year",
             "path": "/guadalupanas",
             "read": "2026-08-06",
             "basis": "stated"
@@ -1146,15 +1173,35 @@
       "outreach": {
         "value": [
           {
+            "kind": "service_projects",
+            "name": "Guadalupanas"
+          },
+          {
             "kind": "other",
             "name": "Respect Life Ministry"
+          },
+          {
+            "kind": "service_projects",
+            "name": "Rosary Making Group"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
+            "quote": "provide works of charity, service, and prayer to our entire parish family",
+            "path": "/ministries",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
             "quote": "Respect Life Ministry",
             "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our group’s goal is to make and provide as many rosaries as possible to the less fortunate of the world",
+            "path": "/ministries",
             "read": "2026-08-06",
             "basis": "stated"
           }
@@ -1205,7 +1252,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "St. Louise de Marillac is a Roman Catholic community",
+            "quote": "St. Louise de Marillac is a Roman Catholic community called together as family to worship, to minister, and to evangelize",
             "path": "/about-us",
             "read": "2026-08-06",
             "basis": "stated"
@@ -1219,6 +1266,21 @@
           {
             "quote": "all Catholic parish communities in the Archdiocese of Los Angeles",
             "path": "/advisory-councils",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "A community founded on the traditions and teachings of the Roman Catholic faith, committed to living in the fullness of faith and embracing those seeking a relationship with Jesus Christ.",
+          "path": "/about-us"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "St. Louise de Marillac is a community of people founded on the traditions and teachings of the Roman Catholic faith.  We are committed to living in the fullness of our faith and embracing those seeking a relationship with Jesus Christ",
+            "path": "/about-us",
             "read": "2026-08-06",
             "basis": "stated"
           }
@@ -1359,7 +1421,19 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Parts of a Funeral Rite",
+            "quote": "Confessions will be moved to 5 pm to 6:30 pm",
+            "path": "/rcia",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "OCIA is the Order of Christian Initiation for Adults",
+            "path": "/rcia",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Parts of a Funeral Rite:\n      \n      There are three parts of a Funeral Rite",
             "path": "/funeral-services",
             "read": "2026-08-06",
             "basis": "stated"
@@ -1367,12 +1441,6 @@
           {
             "quote": "prepare for the sacraments of Reconciliation, Eucharist, or Confirmation",
             "path": "/faith-formation",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "OCIA is the Order of Christian Initiation for Adults",
-            "path": "/rcia",
             "read": "2026-08-06",
             "basis": "stated"
           },
@@ -1403,23 +1471,14 @@
               "wednesday"
             ],
             "time": "16:00",
-            "frequency": "weekly",
-            "note": "Ends at 17:15"
+            "frequency": "weekly"
           },
           {
             "days": [
               "friday"
             ],
             "time": "17:30",
-            "frequency": "monthly"
-          },
-          {
-            "days": [
-              "friday"
-            ],
-            "time": "17:30",
-            "frequency": "weekly",
-            "note": "on 1st Friday"
+            "frequency": "weekly"
           },
           {
             "days": [
@@ -1494,36 +1553,6 @@
           },
           {
             "quote": "1st Friday 5:30 PM to 6:30 PM",
-            "path": "/",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "1st Friday 5:30 PM to 6:30 PM",
-            "path": "/bulletins-1",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "1st Friday 5:30 PM to 6:30 PM",
-            "path": "/mass-times",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "1st Friday 5:30 PM to 6:30 PM",
-            "path": "/legion-of-mary",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "1st Friday 5:30 PM to 6:30 PM",
-            "path": "/scouts",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "1st Friday 5:30 PM to 6:30 PM",
             "path": "/about-us",
             "read": "2026-08-06",
             "basis": "stated"
@@ -1542,7 +1571,7 @@
           },
           {
             "quote": "1st Friday 5:30 PM to 6:30 PM",
-            "path": "/sacramental-records-certificate-request",
+            "path": "/scouts",
             "read": "2026-08-06",
             "basis": "stated"
           },
@@ -1662,6 +1691,12 @@
           },
           {
             "quote": "Saturday 3:15 PM to 4:15 PM",
+            "path": "/funeral-services",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday 3:15 PM to 4:15 PM",
             "path": "/legion-of-mary",
             "read": "2026-08-06",
             "basis": "stated"
@@ -1678,8 +1713,8 @@
     "leadership": {
       "leadPastor": {
         "value": {
-          "name": "Richard Sunwoo",
-          "role": "priest"
+          "name": "Fr. Richard Sunwoo",
+          "role": "lead_pastor"
         },
         "badge": "beta",
         "evidence": [
@@ -1749,7 +1784,13 @@
             "role": "youth"
           },
           {
+            "role": "worship_music"
+          },
+          {
             "role": "education_discipleship"
+          },
+          {
+            "role": "administration"
           },
           {
             "role": "administration"
@@ -1775,16 +1816,28 @@
             "role": "volunteer_leader"
           },
           {
-            "role": "other"
+            "role": "volunteer_leader"
           },
           {
-            "role": "other"
+            "role": "volunteer_leader"
           }
         ],
         "badge": "published",
         "evidence": [
           {
             "quote": "[name]\n         Youth Ministry & Confirmation Coordinator",
+            "path": "/staff-directory",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "contact [name] [phone], extension 405",
+            "path": "/ministries",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n         Director of Music",
             "path": "/staff-directory",
             "read": "2026-08-06",
             "basis": "stated"
@@ -1797,6 +1850,12 @@
           },
           {
             "quote": "[name]\n         Office Manager",
+            "path": "/staff-directory",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n         School Secretary",
             "path": "/staff-directory",
             "read": "2026-08-06",
             "basis": "stated"
@@ -1832,7 +1891,7 @@
             "basis": "stated"
           },
           {
-            "quote": "please contact \n      [name] Liturgy Coordinator at [phone], extension 212",
+            "quote": "contact \n      [name] Liturgy Coordinator at [phone], extension 212",
             "path": "/ministries",
             "read": "2026-08-06",
             "basis": "stated"
@@ -1844,14 +1903,14 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n         Director of Music",
-            "path": "/staff-directory",
+            "quote": "[name] at [phone]",
+            "path": "/ministries",
             "read": "2026-08-06",
             "basis": "stated"
           },
           {
-            "quote": "[name]\n         School Secretary",
-            "path": "/staff-directory",
+            "quote": "Leading this Ministry is Ms. [name]",
+            "path": "/ministries",
             "read": "2026-08-06",
             "basis": "stated"
           }
@@ -1937,11 +1996,11 @@
         ]
       },
       "selfDescription": {
-        "value": "a community of people founded on the traditions and teachings of the Roman Catholic faith.",
+        "value": "a community of people founded on the traditions and teachings of the Roman Catholic faith. We are committed to living in the fullness of our faith and embracing those seeking a relationship with Jesus Christ.",
         "badge": "published",
         "evidence": [
           {
-            "quote": "A parish in the Archdiocese of Los Angeles, St. Louise de Marillac is a community of people founded on the traditions and teachings of the Roman Catholic faith",
+            "quote": "a community of people founded on the traditions and teachings of the Roman Catholic faith.  We are committed to living in the fullness of our faith",
             "path": "/about-us",
             "read": "2026-08-06",
             "basis": "stated"
@@ -1992,6 +2051,12 @@
           {
             "quote": "A parish in the Archdiocese of Los Angeles",
             "path": "/about-us",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Archdiocese of Los Angeles",
+            "path": "/parish-history",
             "read": "2026-08-06",
             "basis": "stated"
           }

@@ -31,11 +31,127 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:30",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": true
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Join us for our Adult Sunday School, every Sundat at 8:30am",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "9:30am - July through December",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "11:00am - January through June",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Gabbin' About God",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "08:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Join us for our Adult Sunday School, every Sundat at 8:30am",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "care": {
+        "value": [
+          {
+            "name": "Visitation and Prayer"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "I love visiting the shut ins and praying for the sick",
+            "path": "/pastor.html",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "service_projects",
+            "name": "Rise Against Hunger",
+            "partner": "Stop Hunger Now"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "If you would like to contribute to this project, you may do so by writing a check to Stop Hunger Now",
+            "path": "/rise-against-hunger.html",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -47,7 +163,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
@@ -112,7 +228,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
@@ -124,17 +240,139 @@
       }
     },
     "leadership": {
-      "womenInLeadership": {
+      "leadPastor": {
         "value": {
-          "stance": "all_offices_open"
+          "name": "Julie S. Kolacz",
+          "title": "Pastor",
+          "role": "lead_pastor"
         },
         "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Julie Kolacz\n\nRev. Julie S. Kolacz",
+            "path": "/our-pastor.html",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "Grove City College",
+            "Georgia State University",
+            "Ashland Theological Seminary"
+          ],
+          "summary": "Pastor Julie graduated from Grove City College where she majored in psychology and religion. She holds a M.S. in community counseling from Georgia State University and a M.Div. in pastoral councesling from Ashland Theological Seminary."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Julie graduated from Grove City College where she majored in psychology and religion. She holds a M.S. in community counseling from Georgia State University and a M.Div. in pastoral councesling from Ashland Theological Seminary",
+            "path": "/our-pastor.html",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "stance": "all_offices_open",
+          "femaleLeadPastor": true,
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          },
+          {
+            "quote": "Pastor Julie Kolacz",
+            "path": "/our-pastor.html",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "First United Methodist Church Vandergrift",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "First United Methodist Church Vandergrift",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Open Hearts. Open Minds. Open Doors.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Open Hearts. Open Minds. Open Doors",
+            "path": "/",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Organized in 1896 in Vandergrift, the church's building was erected in 1897-98. It has a history of mission work, local outreach, and hosted the annual conference for Pittsburgh area Methodists in 1908.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Congregation was organized in 1896 in the new steel mill town of Vandergrift",
+            "path": "/history.html",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1896,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our Congregation was organized in 1896",
+            "path": "/history.html",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "sizeBand": {
+        "value": "100_249",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Membership as of January 2018: 159",
+            "path": "/history.html",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Open Hearts",
+          "Open Minds",
+          "Open Doors"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Open Hearts. Open Minds. Open Doors",
+            "path": "/history.html",
+            "read": "2026-06-04",
+            "basis": "stated"
           }
         ]
       }
