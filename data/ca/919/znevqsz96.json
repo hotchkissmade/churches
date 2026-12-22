@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -48,6 +48,14 @@
             "time": "09:30",
             "kind": "main_worship",
             "name": "Traditional Service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "youth",
+            "name": "Teen ministry",
             "language": "en",
             "seasonal": false
           },
@@ -76,6 +84,12 @@
           },
           {
             "quote": "9:30 a.m. in the Main Church",
+            "path": "/worship",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our Teen ministry meets from 10:30 am to 12:00 pm on most Sundays",
             "path": "/worship",
             "read": "2026-03-16",
             "basis": "stated"
@@ -178,10 +192,6 @@
                 "frequency": "weekly"
               }
             ]
-          },
-          {
-            "name": "Music Ministry",
-            "meets": []
           }
         ],
         "badge": "alpha",
@@ -191,10 +201,24 @@
             "path": "/children",
             "read": "2026-03-16",
             "basis": "stated"
-          },
+          }
+        ]
+      },
+      "youth": {
+        "value": [
           {
-            "quote": "3 different age-appropriate groups are available",
-            "path": "/children",
+            "name": "Teen Ministry",
+            "ages": {
+              "min": "7th grade",
+              "max": "12th grade"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Attention 7th to 12th graders! Join our Teen Ministry",
+            "path": "/",
             "read": "2026-03-16",
             "basis": "stated"
           }
@@ -258,7 +282,7 @@
             "kind": "life_group"
           },
           {
-            "name": "[name] Parcel & [name] [name]",
+            "name": "Izzy Parcel & [name]",
             "ages": {
               "min": "college-age",
               "max": "college-age"
@@ -275,25 +299,6 @@
             "kind": "young_adults"
           },
           {
-            "name": "Pam Hay",
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "time": "18:00",
-                "frequency": "weekly"
-              },
-              {
-                "days": [
-                  "saturday"
-                ],
-                "frequency": "monthly"
-              }
-            ],
-            "kind": "womens"
-          },
-          {
             "name": "[name] Hall & Manny Delossantos",
             "meets": [
               {
@@ -305,6 +310,22 @@
               }
             ],
             "kind": "mens"
+          },
+          {
+            "name": "Life Groups",
+            "ages": {
+              "min": "teen",
+              "max": "adult"
+            },
+            "kind": "life_group"
+          },
+          {
+            "name": "Sarah Krueger",
+            "ages": {
+              "min": "20",
+              "max": "35"
+            },
+            "kind": "young_adults"
           }
         ],
         "badge": "beta",
@@ -322,18 +343,6 @@
             "basis": "stated"
           },
           {
-            "quote": "This includes our Life Groups, Choirs, Youth Groups, Children’s Ministries, and other such groups",
-            "path": "/events",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "A group open to all to study and fellowship together",
-            "path": "/life-groups",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
             "quote": "Meets 11am on Sundays in the Library",
             "path": "/life-groups",
             "read": "2026-03-16",
@@ -346,13 +355,25 @@
             "basis": "stated"
           },
           {
-            "quote": "Our group connects weekly on Wednesdays at 6:00 PM via Zoom for study and reflection, and meets in person on the third Saturday of each month",
+            "quote": "Men of all ages are invited to gather for Bible study on Wednesdays from 6:30–7:30 PM",
             "path": "/life-groups",
             "read": "2026-03-16",
             "basis": "stated"
           },
           {
-            "quote": "Men of all ages are invited to gather for Bible study on Wednesdays from 6:30–7:30 PM",
+            "quote": "Whether you're a teen, adult, or looking for friends with similar interests, these small groups connect people like you",
+            "path": "/",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "This includes our Life Groups, Choirs, Youth Groups, Children’s Ministries, and other such groups",
+            "path": "/events",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "For Young adults ages 20-35",
             "path": "/life-groups",
             "read": "2026-03-16",
             "basis": "stated"
@@ -374,23 +395,23 @@
             "kind": "bible_study"
           },
           {
+            "name": "Course 5 - Practice Spiritual Disciplines, Biblical Practices for Faithful Living",
+            "kind": "class"
+          },
+          {
             "name": "Course 6 - Saving Grace, A Guide to Financial Well-Being",
-            "kind": "discipleship_course"
+            "kind": "class"
           },
           {
             "name": "Discipleship Classes",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
+            "kind": "discipleship_course"
+          },
+          {
+            "name": "Discipleship Pathway",
             "kind": "discipleship_course"
           },
           {
             "name": "Orientation 101",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
             "kind": "class"
           }
         ],
@@ -403,7 +424,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Men of all ages are invited to gather for Bible study on Wednesdays",
+            "quote": "Men of all ages are invited to gather for Bible study on Wednesdays from 6:30–7:30 PM",
             "path": "/life-groups",
             "read": "2026-03-16",
             "basis": "stated"
@@ -421,6 +442,12 @@
             "basis": "stated"
           },
           {
+            "quote": "Course 5 - Practice Spiritual Disciplines, Biblical Practices for Faithful Living\n   \n   This class will be held as an in-person one-day retreat",
+            "path": "/discipleship",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
             "quote": "Course 6 - Saving Grace, A Guide to Financial Well-Being\n   \n   This is a six-week course to help people of faith create healthy relationships with money",
             "path": "/discipleship",
             "read": "2026-03-16",
@@ -429,6 +456,12 @@
           {
             "quote": "Join our 6-week Discipleship Classes to learn more about God and life",
             "path": "/",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "A Discipleship Pathway is a specific set of courses and experiences designed to build a foundation for the Christian Faith",
+            "path": "/discipleship",
             "read": "2026-03-16",
             "basis": "stated"
           },
@@ -473,62 +506,6 @@
           {
             "quote": "Homebound or institutionalized",
             "path": "/stephen-ministry",
-            "read": "2026-03-16",
-            "basis": "stated"
-          }
-        ]
-      },
-      "prayer": {
-        "value": {
-          "requestPath": "[email]",
-          "groups": [
-            {
-              "name": "Prayer Circle",
-              "meets": [
-                {
-                  "days": [
-                    "sunday"
-                  ],
-                  "frequency": "weekly"
-                }
-              ]
-            },
-            {
-              "name": "E-mail Prayer Chain",
-              "meets": [
-                {
-                  "days": [
-                    "sunday",
-                    "monday",
-                    "tuesday",
-                    "wednesday",
-                    "thursday",
-                    "friday",
-                    "saturday"
-                  ],
-                  "frequency": "weekly"
-                }
-              ]
-            },
-            {
-              "name": "Prayer Ministry Meeting",
-              "meets": [
-                {
-                  "days": [
-                    "tuesday"
-                  ],
-                  "time": "17:30",
-                  "frequency": "monthly"
-                }
-              ]
-            }
-          ]
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "To join or submit any requests to the Prayer Chain, please send an email to Marlyn Henry ([email]",
-            "path": "/prayer",
             "read": "2026-03-16",
             "basis": "stated"
           }
@@ -631,19 +608,19 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "rehearse on Sundays from 9:00 to 11:00 a.m. in the Fellowship Hall",
+            "quote": "The Crossing Band leads worship … and rehearse on Sundays from 9:00 to 11:00 a.m",
             "path": "/music",
             "read": "2026-03-16",
             "basis": "stated"
           },
           {
-            "quote": "Rehearsals: Mondays, 7:00-9:00 pm",
+            "quote": "Sisters In Song, our audition-based women’s ensemble … Rehearsals: Mondays, 7:00-9:00 pm",
             "path": "/music",
             "read": "2026-03-16",
             "basis": "stated"
           },
           {
-            "quote": "join us on Tuesdays from 5:00 to 6:00 pm in the Choir Room",
+            "quote": "Our Celebration Handbells … join us on Tuesdays from 5:00 to 6:00 pm",
             "path": "/music",
             "read": "2026-03-16",
             "basis": "stated"
@@ -667,7 +644,7 @@
             "basis": "stated"
           },
           {
-            "quote": "We rehearse on Sunday mornings from 8:30 to 9:30 am in the Chapel and on Thursday Nights from 7 pm to 8 pm",
+            "quote": "The Sanctuary Choir … We rehearse on Sunday mornings from 8:30 to 9:30 am in the Chapel and on Thursday Nights from 7 pm to 8 pm",
             "path": "/music",
             "read": "2026-03-16",
             "basis": "stated"
@@ -683,15 +660,25 @@
       "recurringEvents": {
         "value": [
           {
-            "kind": "festival",
-            "name": "Fall and Easter festivals"
+            "kind": "community",
+            "name": "Discipleship classes"
+          },
+          {
+            "kind": "community",
+            "name": "LIFE Groups"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "From Sunday School to fun events like Fall and Easter festivals",
-            "path": "/",
+            "quote": "Dive into a transformative journey with our free multi-week discipleship classes",
+            "path": "/adult-ministry",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Dive into the heart of our community with LIFE Groups",
+            "path": "/adult-ministry",
             "read": "2026-03-16",
             "basis": "stated"
           }
@@ -706,9 +693,13 @@
             "name": "All Love Branch"
           },
           {
+            "kind": "service_projects",
+            "name": "building houses",
+            "partner": "Yugo Ministries"
+          },
+          {
             "kind": "community_events",
-            "name": "Chula Vista Pride",
-            "partner": "Chula Vista Pride"
+            "name": "Chula Vista Pride"
           },
           {
             "kind": "housing_homeless",
@@ -717,8 +708,7 @@
           },
           {
             "kind": "housing_homeless",
-            "name": "Interfaith Shelter Network",
-            "partner": "Interfaith Shelter Network"
+            "name": "Interfaith Shelter Network"
           },
           {
             "kind": "other",
@@ -730,7 +720,7 @@
             "partner": "Yugo Ministries"
           },
           {
-            "kind": "service_projects",
+            "kind": "other",
             "name": "Outreach Ministry"
           },
           {
@@ -757,6 +747,12 @@
             "basis": "stated"
           },
           {
+            "quote": "Remember that this is construction work and we plan to build two houses this year",
+            "path": "/mexicomission",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
             "quote": "We proudly hold a booth at Chula Vista Pride to share God's love and support within our local community",
             "path": "/missions",
             "read": "2026-03-16",
@@ -769,7 +765,7 @@
             "basis": "stated"
           },
           {
-            "quote": "The Interfaith Shelter Network is a powerful collaboration of local congregations, human services agencies, and government organizations dedicated to providing shelter, services, and resources to our homeless neighbors",
+            "quote": "Our church is proud to open its doors to host this needed shelter",
             "path": "/interfaith-shelter",
             "read": "2026-03-16",
             "basis": "stated"
@@ -782,12 +778,6 @@
           },
           {
             "quote": "our volunteers annually travel down to Ensenada, Mexico, to improve conditions and infrastructure for the local families",
-            "path": "/mexicomission",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "we plan to build two houses this year",
             "path": "/mexicomission",
             "read": "2026-03-16",
             "basis": "stated"
@@ -827,6 +817,15 @@
       "missions": {
         "value": [
           {
+            "kind": "partner_organization",
+            "name": "Benevolent Missions International",
+            "place": "Fiji"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "Interfaith Shelter Network"
+          },
+          {
             "kind": "short_term_trip",
             "name": "Mexico Mission Trip",
             "place": "Ensenada, Mexico"
@@ -843,12 +842,29 @@
           },
           {
             "kind": "partner_organization",
+            "name": "UMC Churches of the Lusaka District",
+            "place": "Zambia"
+          },
+          {
+            "kind": "partner_organization",
             "name": "Yugo Ministries",
             "place": "Ensenada, Mexico"
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Benevolent Missions International (BMI) was founded by Dr. C. Downey Price and B.T. Williamson with a mission to provide free eye care and cataract surgeries to those who need it most",
+            "path": "/international-missions",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Interfaith Shelter Network is a powerful collaboration of local congregations, human services agencies, and government organizations",
+            "path": "/interfaith-shelter",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
           {
             "quote": "our volunteers annually travel down to Ensenada, Mexico, to improve conditions and infrastructure for the local families",
             "path": "/mexicomission",
@@ -862,7 +878,7 @@
             "basis": "stated"
           },
           {
-            "quote": "The Mongolia Mission Initiative focuses on helping the people of Mongolia",
+            "quote": "The Mongolia Mission Initiative focuses on helping the people of Mongolia by sharing the Christian faith, planting new churches, and providing support for health, education, and basic needs",
             "path": "/international-missions",
             "read": "2026-03-16",
             "basis": "stated"
@@ -874,13 +890,19 @@
             "basis": "stated"
           },
           {
+            "quote": "The United Methodist Church in Lusaka, Zambia has been active since the mid-20th century",
+            "path": "/international-missions",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
             "quote": "Partnering with the Yugo Ministries, we aim to promote opportunities to proclaim the Gospel",
             "path": "/mexicomission",
             "read": "2026-03-16",
             "basis": "stated"
           },
           {
-            "quote": "partner with Yugo Ministries and improve living conditions for local families by building them homes",
+            "quote": "Every year, our volunteers travel to Ensenada, Mexico, to partner with Yugo Ministries",
             "path": "/missions",
             "read": "2026-03-16",
             "basis": "stated"
@@ -890,22 +912,18 @@
       "foodAssistance": {
         "value": [
           {
+            "name": "Nestor Good Neighbor Center",
+            "kind": "food_pantry"
+          },
+          {
             "name": "Storefront Youth Shelter",
-            "meets": [
-              {
-                "days": [
-                  "friday"
-                ],
-                "frequency": "monthly"
-              }
-            ],
             "kind": "community_meal"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Meals are served on the third Friday of each month",
+            "quote": "We support the Nestor Good Neighbor Center, our local UMC food pantry, by receiving, packing, and distributing food to needy people",
             "path": "/missions",
             "read": "2026-03-16",
             "basis": "stated"
@@ -955,7 +973,7 @@
       "statementOfFaith": {
         "value": {
           "summary": "The church believes in a God understood as Creator, Redeemer, and Sustainer, who is sovereign and loving. They affirm that humans are created in God's image with free will. They hold the Bible as the primary authority and emphasize living out faith through love, kindness, and community service.",
-          "path": "https://fumccv.org/about"
+          "path": "https://fumccv.org/"
         },
         "badge": "alpha",
         "evidence": [
@@ -1062,21 +1080,6 @@
           }
         ]
       },
-      "leadPastorBio": {
-        "value": {
-          "since": 2009,
-          "summary": "Rev. Dr. Brian T. Parcel has been the pastor of First UMC Chula Vista for over fifteen years. He regularly leads discipleship classes, participates in outreach events with the church at San Diego Pride, is passionate about border/immigrant ministries, and enjoys spending time with his family."
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Rev. Dr. Brian T. Parcel has been the pastor of First UMC Chula Vista for over fifteen years",
-            "path": "/our-team",
-            "read": "2026-03-16",
-            "basis": "stated"
-          }
-        ]
-      },
       "staff": {
         "value": [
           {
@@ -1100,11 +1103,11 @@
             "role": "children"
           },
           {
-            "title": "Director of Music Ministry",
-            "role": "worship_music"
+            "title": "Director of Children's Choirs",
+            "role": "children"
           },
           {
-            "title": "Director of Children's Choirs",
+            "title": "Director of Music Ministry",
             "role": "worship_music"
           },
           {
@@ -1162,6 +1165,30 @@
           {
             "title": "Preschool Chaplain",
             "role": "other"
+          },
+          {
+            "title": "Lead Sound Technician",
+            "role": "other"
+          },
+          {
+            "title": "Sound Technician",
+            "role": "other"
+          },
+          {
+            "title": "Sound Technician",
+            "role": "other"
+          },
+          {
+            "title": "Sound Technician",
+            "role": "other"
+          },
+          {
+            "title": "Sound Technician",
+            "role": "other"
+          },
+          {
+            "title": "Sound Technician",
+            "role": "other"
           }
         ],
         "badge": "published",
@@ -1197,13 +1224,13 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n   \n   Director of Music Ministry",
+            "quote": "[name]\n   \n   Director of Children's Choirs",
             "path": "/our-team",
             "read": "2026-03-16",
             "basis": "stated"
           },
           {
-            "quote": "[name]\n   \n   Director of Children's Choirs",
+            "quote": "[name]\n   \n   Director of Music Ministry",
             "path": "/our-team",
             "read": "2026-03-16",
             "basis": "stated"
@@ -1291,6 +1318,42 @@
             "path": "/our-team",
             "read": "2026-03-16",
             "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Lead Sound Technician",
+            "path": "/our-team",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Sound Technician",
+            "path": "/our-team",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Sound Technician",
+            "path": "/our-team",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Sound Technician",
+            "path": "/our-team",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Sound Technician",
+            "path": "/our-team",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Sound Technician",
+            "path": "/our-team",
+            "read": "2026-03-16",
+            "basis": "stated"
           }
         ]
       },
@@ -1345,7 +1408,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "We are a welcoming community that values love, diversity, and inclusion. Here, your unique journey is celebrated",
+            "quote": "We are a welcoming community that values love, diversity, and inclusion. Here, your unique journey is celebrated. Our church is a safe and supportive place",
             "path": "/",
             "read": "2026-03-16",
             "basis": "stated"
@@ -1379,7 +1442,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Welcome to Orientation 101, where your faith journey takes flight … Whether you're joining us On Campus … or exploring our Online Course",
+            "quote": "Welcome to Orientation 101, where your faith journey takes flight",
             "path": "/orientation",
             "read": "2026-03-16",
             "basis": "stated"

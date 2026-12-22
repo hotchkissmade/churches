@@ -27,11 +27,215 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:00",
+            "kind": "divine_service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:45",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "8:00 am\n\nDivine Service",
+            "path": "/",
+            "read": "2026-07-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "Divine Service every Sunday morning at 8:00 am",
+            "path": "/for-visitors",
+            "read": "2026-07-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "7:45 pm\n\nBible Study\n\nWednesdays\n\nSeptember through May",
+            "path": "/",
+            "read": "2026-07-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "320 8th ST SW",
+            "city": "Rugby",
+            "state": "ND",
+            "zip": "58368",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "320 8th ST SW\n\nRugby, ND 58368",
+            "path": "/",
+            "read": "2026-07-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "St. Paul Lutheran Church",
+            "address": {
+              "street": "320 8th ST SW",
+              "city": "Rugby",
+              "state": "ND",
+              "zip": "58368",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "320 8th ST SW\n\nRugby, ND 58368",
+            "path": "/",
+            "read": "2026-07-03",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "vbsCamps": {
+        "value": [
+          {
+            "name": "Vacation Bible School",
+            "ages": {
+              "min": "preschool",
+              "max": "5th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "monday",
+                  "tuesday",
+                  "wednesday",
+                  "thursday",
+                  "friday"
+                ],
+                "frequency": "seasonal"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "St. Paul also holds an annual Vacation Bible School in summer for all children who wish to attend, ages preschool through those entering the sixth grade",
+            "path": "/about-st-paul/sunday-school-vbs",
+            "read": "2026-07-03",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "19:45",
+                "frequency": "seasonal"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "7:45 pm\n\nBible Study\n\nWednesdays\n\nSeptember through May",
+            "path": "/",
+            "read": "2026-07-03",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Paul is a member congregation of The Lutheran Church-Missouri Synod",
+            "path": "/",
+            "read": "2026-07-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "What Do We Believe in the Lutheran Church - Missouri Synod",
+            "path": "/what-we-believe",
+            "read": "2026-07-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "What About Being a Lutheran",
+            "path": "/what-we-confess",
+            "read": "2026-07-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "of the Lutheran Church-Missouri Synod",
+            "path": "/for-visitors",
+            "read": "2026-07-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "St. Paul Lutheran Church connects people with God through the Word and Sacrament ministry, following the teachings of the Lutheran Church-Missouri Synod.",
+          "path": "/"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "through the Word and Sacrament ministry of St.Paul Lutheran Church, connecting people with His Church, His Word, and His Son",
+            "path": "/",
+            "read": "2026-07-03",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -43,8 +247,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "GOD is Triune, One God in three Persons: Father, Son, and Holy Spirit",
+            "path": "/what-we-believe",
+            "read": "2026-07-03",
+            "basis": "stated"
+          },
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -53,15 +263,40 @@
           }
         ]
       },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "full forgiveness is offered to all people as a free gift of God’s grace",
+            "path": "/what-we-believe",
+            "read": "2026-07-03",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "apostles_creed",
           "nicene_creed",
           "athanasian_creed",
-          "book_of_concord"
+          "book_of_concord",
+          "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We subscribe to historic statements of faith, such as the Augsburg Confession",
+            "path": "/what-we-believe",
+            "read": "2026-07-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Ecumenical Creeds - Lutherans confess the Apostles', Nicene, and Athanasian Creeds … The Augsburg Confession (AC or CA",
+            "path": "/what-we-teach",
+            "read": "2026-07-03",
+            "basis": "stated"
+          },
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -96,15 +331,55 @@
           }
         ]
       },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion",
+          "confirmation"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "gathers us together around the Word and Sacraments, Holy Baptism and the Lord’s Supper",
+            "path": "/what-we-believe",
+            "read": "2026-07-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "students at St. Paul are given the privilege to attend confirmation classes",
+            "path": "/about-st-paul/confirmation",
+            "read": "2026-07-03",
+            "basis": "stated"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "communionFrequency": {
+        "value": "twice_monthly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Lord's Supper is Celebrated on the\n\nSecond & Fourth Sundays",
+            "path": "/",
+            "read": "2026-07-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "At St. Paul Lutheran Church we celebrate the Lord's Supper on the second and fourth Sundays of the month",
+            "path": "/for-visitors",
+            "read": "2026-07-03",
+            "basis": "stated"
           }
         ]
       }
@@ -114,13 +389,72 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. Paul Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to St. Paul Lutheran Church",
+            "path": "/",
+            "read": "2026-07-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "For more than seventy years God has been serving His people in and around Rugby, North Dakota through the Word and Sacrament ministry of St.Paul Lutheran Church.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "For more than seventy years God has been serving His people in and around Rugby, North Dakota through the Word and Sacrament ministry of St.Paul Lutheran Church",
+            "path": "/",
+            "read": "2026-07-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "The Lutheran Church-Missouri Synod"
+          },
+          {
+            "kind": "district",
+            "name": "North Dakota District of the LC-MS"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "St. Paul is a member congregation of The Lutheran Church-Missouri Synod",
+            "path": "/",
+            "read": "2026-07-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "What Do We Believe in the Lutheran Church - Missouri Synod",
+            "path": "/what-we-believe",
+            "read": "2026-07-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "a member of the North Dakota District of the LC-MS",
+            "path": "/",
+            "read": "2026-07-03",
+            "basis": "stated"
           }
         ]
       }

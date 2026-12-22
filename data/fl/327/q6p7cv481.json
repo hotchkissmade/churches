@@ -31,13 +31,211 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:00",
+            "kind": "main_worship",
+            "name": "Rite I",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "name": "Rite II",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "13:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "8:00 am Rite I",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "8:00 am - Rite I",
+            "path": "/services",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Adult Bible Study\n\nEvery Sunday at 9:30 AM",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:30 am Rite II",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:30 am - Rite II",
+            "path": "/services",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Tuesdays at 1:00 PM -\n\nAt Church",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A more traditional and historic service",
+            "path": "/services",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "The content of the service is traditional",
+            "path": "/services",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "This service is also Livestreamed on St. Jude's Facebook",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "prayer_garden"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Jude's maintains a lovely Memorial Garden",
+            "path": "/about-us",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Adult Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              },
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "13:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Adult Bible Study\n\nEvery Sunday at 9:30 AM\n\n\n\nTuesdays at 1:00 PM",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "St. Jude's Food Pantry and Pet Pantry",
+            "when": "Second and Fourth Tuesday of the month"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "St. Jude's Food Pantry and Pet Pantry is open every Second and Fourth Tuesday of the month at 8:30 am - 10:00 am",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "food",
+            "name": "St. Jude's Food Pantry and Pet Pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "St. Jude's Food Pantry and Pet Pantry is open every Second and Fourth Tuesday of the month",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "creeds": {
         "value": [
           "book_of_common_prayer"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "A catechism is a set of questions and answers that teach the foundational truths of a church’s faith. The catechism of The Episcopal Church is contained in the Book of Common Prayer.",
@@ -54,7 +252,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "we believe that baptism—through immersion or the pouring of water—marks a formal entrance into the body of Christ, the church.",
@@ -93,6 +291,67 @@
             "path": "https://www.episcopalchurch.org/who-we-are/what-we-believe/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "A friendly congregation bringing people to Jesus Christ by sharing the Good News of God's Love through our worship, fellowship, discipleship, outreach, and service.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "A friendly congregation bringing people to Jesus Christ by sharing the Good News of God's Love through our worship, fellowship, discipleship, outreach, and service",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are a warm, welcoming church family",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a warm, welcoming church family",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "diocese",
+            "name": "Central Florida Diocese of The Episcopal Church USA"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "located in the Central Florida Diocese of The Episcopal Church USA",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "worship",
+          "fellowship",
+          "discipleship",
+          "out reach",
+          "service"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "sharing the Good News of God's Love through our worship, fellowship, discipleship, out reach, and service",
+            "path": "/about-us",
+            "read": "2026-07-23",
+            "basis": "stated"
           }
         ]
       }

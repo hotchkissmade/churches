@@ -31,11 +31,186 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "campus": "Christ Lutheran Church",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We hope you will consider joining us for worship at 11:00am on Sundays",
+            "path": "/",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "We meet at Christ Lutheran on the 2nd and 4th Sundays of each month",
+            "path": "/site/chrislutheranchurch/worship",
+            "read": "2026-07-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "451 Winston Road",
+            "city": "Jonesville",
+            "state": "NC",
+            "zip": "28642",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "451 Winston Road\n\nJonesville, NC 28642",
+            "path": "/",
+            "read": "2026-07-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Christ Lutheran Church is committed to honoring God through worship in ways that are consistent with the liturgical tradition of the church",
+            "path": "/site/chrislutheranchurch/worship",
+            "read": "2026-07-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "fellowship_hall",
+          "kitchen",
+          "classrooms"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "included a fellowship hall, kitchen, narthex, a pastor's study, and classrooms",
+            "path": "/site/chrislutheranchurch/about-us/history",
+            "read": "2026-07-22",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Faith Formation",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          },
+          {
+            "name": "Sunday Faith Formation classes",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "class"
+          },
+          {
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Faith Formation is offered at 10:00 a.m. on Sundays preceding the service",
+            "path": "/",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Faith Formation classes are offered at 10:00am",
+            "path": "/site/chrislutheranchurch/faith-formation",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "seek to grow in the faith through small group bible study",
+            "path": "/site/chrislutheranchurch/faith-formation",
+            "read": "2026-07-22",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Christ Lutheran Church is a member congregation of the North Carolina Synod of the Evangelical Lutheran Church in America",
+            "path": "/",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "establishing a Lutheran congregation",
+            "path": "/site/chrislutheranchurch/about-us/history",
+            "read": "2026-07-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "God loves and saves every human being, and the congregation exhibits this through a strong familial nature.",
+          "path": "https://clcjonesville.org/"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe that God loves and saves every human being, and we exhibit that through the strong familial nature of our congregation",
+            "path": "/",
+            "read": "2026-07-22",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christians know God as the Holy Trinity: Father, Son and Holy Spirit.",
@@ -65,7 +240,7 @@
           "book_of_concord",
           "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Concord gathers the ecumenical creeds and Lutheran confessions, including the Augsburg Confession and Small and Large Catechisms. The ELCA affirms these teachings in its constitution",
@@ -77,17 +252,65 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Jonathan Pucik",
+          "title": "Rev.",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Reverend Jonathan Pucik has served as pastor for Christ Lutheran Church since March of 2023",
+            "path": "/site/chrislutheranchurch/about-us/pastor",
+            "read": "2026-07-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2023,
+          "education": [
+            "Master in Divinity at Virginia Theological Seminary"
+          ],
+          "summary": "Jonathan is passionate about nurturing scriptural imaginations, care for creation, Christian spirituality, social justice, and reconciliation."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Reverend Jonathan Pucik has served as pastor for Christ Lutheran Church since March of 2023",
+            "path": "/site/chrislutheranchurch/about-us/pastor",
+            "read": "2026-07-22",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The first female presiding bishop of the ELCA, Eaton was reelected to a second six-year term in 2019.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/elca-lutherans",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "history": {
+        "value": "The congregation began in 1959, meeting in various locations before purchasing land in 1962 and holding the first service in their new building in 1970. An addition including a fellowship hall and classrooms was completed in 1991.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The group met for their first worship service on August 30,  1959 … The first service was held in the new building in 1970",
+            "path": "/site/chrislutheranchurch/about-us/history",
+            "read": "2026-07-22",
+            "basis": "stated"
           }
         ]
       }

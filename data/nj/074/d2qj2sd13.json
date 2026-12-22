@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -146,6 +146,13 @@
           {
             "day": "friday",
             "time": "09:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "friday",
+            "time": "19:00",
             "kind": "mass",
             "language": "en",
             "seasonal": false
@@ -372,6 +379,12 @@
             "basis": "stated"
           },
           {
+            "quote": "First Friday: 7pm",
+            "path": "/",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
             "quote": "Monday - Saturday:\n7am & 9am",
             "path": "/",
             "read": "2026-07-09",
@@ -386,12 +399,6 @@
           {
             "quote": "Monday - Saturday:\n7am & 9am",
             "path": "/",
-            "read": "2026-07-09",
-            "basis": "stated"
-          },
-          {
-            "quote": "Low Masses: Monday - Saturday 7am & 9am",
-            "path": "/mass-schedule",
             "read": "2026-07-09",
             "basis": "stated"
           }
@@ -441,21 +448,6 @@
           }
         ]
       },
-      "worshipStyle": {
-        "value": [
-          "liturgical",
-          "traditional"
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Our Masses\nand Sacraments are offered in Latin according to the use established for the FSSP\nby Pope St. John Paul II in 1988",
-            "path": "/welcome",
-            "read": "2026-07-09",
-            "basis": "stated"
-          }
-        ]
-      },
       "musicStyle": {
         "value": [
           "choir",
@@ -474,13 +466,12 @@
       "languages": {
         "value": [
           "en",
-          "lat",
           "la"
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "offered\nin Latin",
+            "quote": "The Masses and Sacraments at OLF are offered\nin Latin",
             "path": "/",
             "read": "2026-07-09",
             "basis": "stated"
@@ -511,20 +502,16 @@
         ]
       }
     },
-    "ministries": {
-      "recurringEvents": {
+    "beliefs": {
+      "theologicalTradition": {
         "value": [
-          {
-            "kind": "community",
-            "name": "Traditional Third Order Discalced Carmelites",
-            "when": "First Saturday of each month"
-          }
+          "catholic"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
-            "quote": "meets on the\nFirst Saturday of each month from 10:45AM to 2:15PM",
-            "path": "/groups-events",
+            "quote": "an apostolate of the Priestly Fraternity\nof Saint Peter (FSSP) within the diocese of Paterson",
+            "path": "/welcome",
             "read": "2026-07-09",
             "basis": "stated"
           }
@@ -561,17 +548,34 @@
           },
           {
             "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "frequency": "weekly",
+            "note": "15 minutes before each Mass"
+          },
+          {
+            "days": [
               "saturday"
             ],
             "time": "12:30",
-            "frequency": "weekly",
-            "note": "12:30-1:30pm"
+            "frequency": "weekly"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "SUNDAYS\n\n\n\n\nConfessions heard\n30 minutes before\neach Mass",
+            "quote": "Confessions heard\n30 minutes before\neach Mass",
+            "path": "/",
+            "read": "2026-07-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Confessions heard\n15 minutes before\neach Mass",
             "path": "/",
             "read": "2026-07-09",
             "basis": "stated"
@@ -602,7 +606,7 @@
         "value": [
           {
             "kind": "diocese",
-            "name": "Diocese of Paterson, NJ"
+            "name": "Diocese of Paterson"
           },
           {
             "kind": "religious_order",

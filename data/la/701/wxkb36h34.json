@@ -31,11 +31,167 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "19:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We meet at 433 Dauphine Street for Sunday services at 10:30 am",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday services at 10:30 am and at 7:00 pm",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "We also hold a mid-week service on Wednesdays at 7:00 pm",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "433 Dauphine Street",
+            "city": "New Orleans",
+            "state": "LA",
+            "zip": "70112",
+            "kind": "mailing"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Mailing address and church location:\n\n433 Dauphine Street, New Orleans, Louisiana,  70112",
+            "path": "/contact",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mailing address and church location:\n\n433 Dauphine Street, New Orleans, Louisiana,  70112",
+            "path": "/contact",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Vieux Carre Assembly of God",
+            "address": {
+              "street": "433 Dauphine Street",
+              "city": "New Orleans",
+              "state": "LA",
+              "zip": "70112",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Mailing address and church location:\n\n433 Dauphine Street, New Orleans, Louisiana,  70112",
+            "path": "/contact",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "prayer": {
+        "value": {
+          "requestPath": "Call the prayer line at [phone] or come to the church to talk in person."
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We have a prayer line you can call — [phone] — and you can just come to our church and talk to  us in person",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Bourbon Street Evangelism"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We evangelize Bourbon Street Tuesdays and Fridays",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "We evangelize Bourbon Street Tuesdays and Fridays",
+            "path": "/2016/07/07/first-blog-post",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "community_events",
+            "name": "Evangelism on Bourbon Street"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We evangelize Bourbon Street Tuesdays and Fridays",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "infallible",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Scriptures, both the Old and New Testaments, are verbally inspired of God and are the revelation of God to man, the infallible, authoritative rule of faith and conduct.",
@@ -47,7 +203,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We therefore may speak with propriety of the Lord our God who is One Lord, as a trinity or as one Being of three persons, and still be absolutely scriptural.",
@@ -73,7 +229,7 @@
         "value": [
           "ag_fundamental_truths"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "This Statement of Fundamental Truths is intended simply as a basis of fellowship among us",
@@ -97,7 +253,7 @@
       },
       "eschatology": {
         "value": "premillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The second coming of Christ includes the rapture of the saints, which is our blessed hope, followed by the visible return of Christ with His saints to reign on earth for one thousand years.",
@@ -127,7 +283,7 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The ordinance of baptism by immersion is commanded by the Scriptures. All who repent and believe on Christ as Saviour and Lord are to be baptized.",
@@ -161,6 +317,119 @@
             "path": "https://ag.org/Beliefs/Statement-of-Fundamental-Truths",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Paul Gros",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Paul Gros welcomes you just as you are to church",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Pastor Paul Gros leads a multicultural community of believers",
+            "path": "/about",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Vieux Carre Assembly of God",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Vieux Carre Assembly of God",
+            "path": "/contact",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "to reach the brokenhearted who come to this city",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "with a mission to reach the brokenhearted who come to this city",
+            "path": "/about",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A church in the heart of the French Quarter that welcomes you just as you are.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Pastor Paul Gros welcomes you just as you are to church … We are here in the heart of the French Quarter to welcome you",
+            "path": "/",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "culturalIdentity": {
+        "value": [
+          "multiethnic"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Pastor Paul Gros leads a multicultural community of believers",
+            "path": "/about",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Assembly of God"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are a small Assembly of God church",
+            "path": "/about",
+            "read": "2026-08-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "reach the brokenhearted",
+          "God loves you"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "with a mission to reach the brokenhearted who come to this city",
+            "path": "/about",
+            "read": "2026-08-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "We believe that God loves you, even if you have made mistakes",
+            "path": "/about",
+            "read": "2026-08-01",
+            "basis": "stated"
           }
         ]
       }

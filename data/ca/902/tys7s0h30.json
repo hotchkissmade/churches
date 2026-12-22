@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -39,6 +39,15 @@
             "day": "sunday",
             "time": "09:00",
             "kind": "main_worship",
+            "name": "Contemporary Service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "name": "Traditional Service",
             "language": "en",
             "seasonal": false
           }
@@ -46,8 +55,38 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "9 AM Contemporary Service",
+            "path": "/",
+            "read": "2026-03-17",
+            "basis": "stated"
+          },
+          {
             "quote": "Sunday Service 9 AM June 8, 2025",
             "path": "/sermons",
+            "read": "2026-03-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "11 AM Traditional Service",
+            "path": "/",
+            "read": "2026-03-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "Expect a warm welcome",
+            "Enjoy a hot cup of coffee",
+            "Meet people who value growing closer to God"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "You can expect a warm welcome and a hot cup of coffee",
+            "path": "/services",
             "read": "2026-03-17",
             "basis": "stated"
           }
@@ -212,7 +251,27 @@
         "evidence": [
           {
             "quote": "There are many ways to serve our community’s life of worship, through instrumental music, through singing, through media",
+            "path": "/staff",
+            "read": "2026-03-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "There are many ways to serve our community’s life of worship, through instrumental music, through singing, through media",
             "path": "/worship-band",
+            "read": "2026-03-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "volunteer": {
+        "value": [
+          "kids"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our dedicated church volunteers teach interactive bible lessons",
+            "path": "/children-s-ministry",
             "read": "2026-03-17",
             "basis": "stated"
           }
@@ -227,7 +286,7 @@
             "name": "Missions and Benevolence"
           },
           {
-            "kind": "service_projects",
+            "kind": "community_events",
             "name": "Outreach"
           }
         ],
@@ -251,6 +310,10 @@
         "value": [
           {
             "kind": "partner_organization",
+            "name": "El Salvador"
+          },
+          {
+            "kind": "partner_organization",
             "name": "Family Promise"
           },
           {
@@ -269,25 +332,31 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "mission and benevolence programs of the church, including … Family Promise",
+            "quote": "mission and benevolence programs of the church, including El Salvador, Love Inc., First Lutheran Inglewood, Family Promise and Habitat for Humanity",
             "path": "/ministries",
             "read": "2026-03-17",
             "basis": "stated"
           },
           {
-            "quote": "mission and benevolence programs of the church, including … First Lutheran Inglewood",
+            "quote": "mission and benevolence programs of the church, including El Salvador, Love Inc., First Lutheran Inglewood, Family Promise and Habitat for Humanity",
             "path": "/ministries",
             "read": "2026-03-17",
             "basis": "stated"
           },
           {
-            "quote": "mission and benevolence programs of the church, including … Habitat for Humanity",
+            "quote": "mission and benevolence programs of the church, including El Salvador, Love Inc., First Lutheran Inglewood, Family Promise and Habitat for Humanity",
             "path": "/ministries",
             "read": "2026-03-17",
             "basis": "stated"
           },
           {
-            "quote": "mission and benevolence programs of the church, including … Love Inc",
+            "quote": "mission and benevolence programs of the church, including El Salvador, Love Inc., First Lutheran Inglewood, Family Promise and Habitat for Humanity",
+            "path": "/ministries",
+            "read": "2026-03-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "mission and benevolence programs of the church, including El Salvador, Love Inc., First Lutheran Inglewood, Family Promise and Habitat for Humanity",
             "path": "/ministries",
             "read": "2026-03-17",
             "basis": "stated"
@@ -303,6 +372,12 @@
           {
             "quote": "Resurrection Lutheran Church is part of the Southwest California Synod of the Evangelical Lutheran Church or America",
             "path": "/church-history",
+            "read": "2026-03-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Resurrection Lutheran Church",
+            "path": "/staff",
             "read": "2026-03-17",
             "basis": "stated"
           }
@@ -389,26 +464,13 @@
             "basis": "stated"
           }
         ]
-      },
-      "weddings": {
-        "value": {
-          "prepRequired": true
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Pastor's Marriage Counseling Sessions",
-            "path": "/wedding-reception-venue",
-            "read": "2026-03-17",
-            "basis": "stated"
-          }
-        ]
       }
     },
     "leadership": {
       "leadPastor": {
         "value": {
           "name": "Pernilla Olsson",
+          "title": "Pastor",
           "role": "lead_pastor"
         },
         "badge": "beta",
@@ -424,7 +486,7 @@
       "leadPastorBio": {
         "value": {
           "since": 1999,
-          "summary": "Interim pastor who has worked as a senior pastor for the past 15 years."
+          "summary": "Interim pastor who was ordained in 1999 and has worked as a senior pastor for the past 15 years."
         },
         "badge": "beta",
         "evidence": [
@@ -439,24 +501,35 @@
       "staff": {
         "value": [
           {
+            "title": "Children's Ministries",
             "role": "children"
           },
           {
+            "title": "Nursery Care Provider",
+            "role": "children"
+          },
+          {
+            "title": "Worship Leader",
             "role": "worship_music"
           },
           {
+            "title": "Organist",
             "role": "organist_pianist"
           },
           {
-            "role": "administration"
+            "title": "Office/Property Manager & Communications Director",
+            "role": "communications"
           },
           {
+            "title": "Custodian",
             "role": "facilities"
           },
           {
+            "title": "Principal",
             "role": "school_principal"
           },
           {
+            "title": "Interim Preschool Director",
             "role": "preschool_director"
           },
           {
@@ -467,18 +540,18 @@
           },
           {
             "role": "volunteer_leader"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
           }
         ],
         "badge": "published",
         "evidence": [
           {
             "quote": "[name]\n\n\nChildren's Ministries",
+            "path": "/staff",
+            "read": "2026-03-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n\nNursery Care Provider",
             "path": "/staff",
             "read": "2026-03-17",
             "basis": "stated"
@@ -536,18 +609,6 @@
             "path": "/about-5",
             "read": "2026-03-17",
             "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\n\nSound Engineer",
-            "path": "/staff",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\n\nNursery Care Provider",
-            "path": "/staff",
-            "read": "2026-03-17",
-            "basis": "stated"
           }
         ]
       },
@@ -594,13 +655,25 @@
           }
         ]
       },
-      "mission": {
-        "value": "A SPIRIT-LED COMMUNITY IN REDONDO BEACH, CA",
-        "badge": "alpha",
+      "selfDescription": {
+        "value": "A spirit-led community where you can expect a warm welcome and a hot cup of coffee, meeting people who value growing closer to God.",
+        "badge": "published",
         "evidence": [
           {
-            "quote": "A SPIRIT-LED COMMUNITY\nIN REDONDO BEACH, CA",
+            "quote": "You can expect a warm welcome and a hot cup of coffee.  You will hear the good news of our Savior Jesus Christ",
             "path": "/",
+            "read": "2026-03-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Organized in 1951, the church grew through the 1950s and 60s, with a new sanctuary dedicated in 1964. It also established a school and preschool that have served the community for over 50 years.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "dedication for the current sanctuary took place on March 9, 1964",
+            "path": "/church-history",
             "read": "2026-03-17",
             "basis": "stated"
           }
@@ -656,14 +729,15 @@
       "sermonArchive": {
         "value": {
           "platforms": [
-            "facebook"
-          ]
+            "youtube"
+          ],
+          "path": "https://www.youtube.com/@rlcredondo606/streams"
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "We live stream all services \n\non Facebook",
-            "path": "/",
+            "quote": "Use this link to view any of the Sunday Streams\n\nhttps://www.youtube.com/@rlcredondo606/streams",
+            "path": "/sermons",
             "read": "2026-03-17",
             "basis": "stated"
           }
@@ -679,23 +753,6 @@
           {
             "quote": "Give Plus is now called Vanco Mobile which offers a mobile app and text giving",
             "path": "/give",
-            "read": "2026-03-17",
-            "basis": "stated"
-          }
-        ]
-      },
-      "socialMedia": {
-        "value": [
-          {
-            "platform": "youtube",
-            "url": "https://www.youtube.com/@rlcredondo606/streams"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Use this link to view any of the Sunday Streams\n\nhttps://www.youtube.com/@rlcredondo606/streams",
-            "path": "/sermons",
             "read": "2026-03-17",
             "basis": "stated"
           }

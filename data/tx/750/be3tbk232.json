@@ -31,11 +31,641 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:15",
+            "kind": "other",
+            "name": "Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:15",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "9:00a | 11:15a",
+            "path": "/worship-services",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School @ 10:15a",
+            "path": "/worship-services",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "9:00a | 11:15a",
+            "path": "/worship-services",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "306 E Rusk St",
+            "city": "Rockwall",
+            "state": "TX",
+            "zip": "75087",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "306 E Rusk St\nRockwall, TX 75087",
+            "path": "/",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Redeemer Rockwall",
+            "address": {
+              "street": "306 E Rusk St",
+              "city": "Rockwall",
+              "state": "TX",
+              "zip": "75087",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Happily located in downtown Rockwall",
+            "path": "/",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "parking": {
+        "value": "Parking in downtown Rockwall is free as well as the streets surrounding the church building.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Parking in downtown Rockwall is free as well as the streets surrounding the church building",
+            "path": "/worship-services",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "0",
+            "max": "3"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "INFANT – 3 YEARS OLD … Sunday Childcare",
+            "path": "/littles",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "1st & 2nd Grade",
+            "ages": {
+              "min": "1st Grade",
+              "max": "2nd Grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "3 Year Olds",
+            "ages": {
+              "min": "3",
+              "max": "3"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "3rd & 4th Grade",
+            "ages": {
+              "min": "3rd Grade",
+              "max": "4th Grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "4 & 5 Year Olds",
+            "ages": {
+              "min": "4",
+              "max": "5"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "5th & 6th Grade",
+            "ages": {
+              "min": "5th Grade",
+              "max": "6th Grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "1st & 2nd Grade",
+            "path": "/kids",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "3 Year Olds",
+            "path": "/kids",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "3rd & 4th Grade",
+            "path": "/kids",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "4 & 5 Year Olds",
+            "path": "/kids",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "5th & 6th Grade",
+            "path": "/kids",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Redeemer Youth",
+            "ages": {
+              "min": "7th grade",
+              "max": "12th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "11:00",
+                "frequency": "weekly",
+                "note": "Worship with families"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We encourage our Youth to worship with their families in the second service at 11am",
+            "path": "/youth",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "safeguarding": {
+        "value": {
+          "program": "other",
+          "backgroundChecks": true,
+          "secureCheckIn": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Every nursery worker you encounter on Sunday morning has gone through our child protection training, safety policy procedures, and background checks",
+            "path": "/littles",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "community_group"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Community Groups are formed around our shared faith and walking through life together, prayer, and bearing one another’s burdens",
+            "path": "/community-groups",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "women": {
+        "value": [
+          {
+            "name": "Women's Ministry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Women's Ministry seeks to build relationships among the women in our church",
+            "path": "/women",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "The R.O.M.E.O’s",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "ManTime"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Every Wednesday the men of 60 Plus gather for lunch at a local diner",
+            "path": "/60-plus",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "OUR MEN’S MINISTRY … ManTime is about creating space for men to build friendships, deepen their faith, and become like Jesus",
+            "path": "/men",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "seniors": {
+        "value": [
+          {
+            "name": "60 Plus"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our 60 Plus ministry is about embracing a unique season of life",
+            "path": "/60-plus",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Crawfish Boil"
+          },
+          {
+            "kind": "dinner",
+            "name": "dinner"
+          },
+          {
+            "kind": "retreat",
+            "name": "Father/Child Camping Trip"
+          },
+          {
+            "kind": "holiday",
+            "name": "holiday parties"
+          },
+          {
+            "kind": "community",
+            "name": "ice cream socials"
+          },
+          {
+            "kind": "holiday",
+            "name": "Super Bowl Party"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Crawfish Boil",
+            "path": "/men",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "It is a great time to get to know others if you are new to Redeemer over dinner, ice cream socials, or holiday parties",
+            "path": "/60-plus",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Father/Child Camping Trip",
+            "path": "/men",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "It is a great time to get to know others if you are new to Redeemer over dinner, ice cream socials, or holiday parties",
+            "path": "/60-plus",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "It is a great time to get to know others if you are new to Redeemer over dinner, ice cream socials, or holiday parties",
+            "path": "/60-plus",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "We have an annual Super Bowl Party",
+            "path": "/men",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "housing_homeless",
+            "name": "building homes",
+            "partner": "local church in Nsanganiza, Malawi"
+          },
+          {
+            "kind": "tutoring_school",
+            "name": "children's education",
+            "partner": "church planting movement in Rajahmundry, India"
+          },
+          {
+            "kind": "other",
+            "name": "digging wells",
+            "partner": "local church in Nsanganiza, Malawi"
+          },
+          {
+            "kind": "tutoring_school",
+            "name": "education",
+            "partner": "local church in Nsanganiza, Malawi"
+          },
+          {
+            "kind": "food",
+            "name": "food",
+            "partner": "church planting movement in Rajahmundry, India"
+          },
+          {
+            "kind": "health_clinic",
+            "partner": "Helping Hands"
+          },
+          {
+            "kind": "immigrant_refugee",
+            "partner": "Hidden Acres"
+          },
+          {
+            "kind": "other",
+            "name": "water wells",
+            "partner": "church planting movement in Rajahmundry, India"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our partnership supports the local church in the mountain village of Nsanganiza, to build homes",
+            "path": "/global-missions",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our partnership seeks to support the church planting movement … through … children’s education",
+            "path": "/global-missions",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our partnership supports the local church in the mountain village of Nsanganiza, to … dig wells",
+            "path": "/global-missions",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our partnership supports the local church in the mountain village of Nsanganiza, to … provide education",
+            "path": "/global-missions",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our partnership seeks to support the church planting movement … through … food",
+            "path": "/global-missions",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Helping Hands exists to alleviate financial crisis and provide medical care for the underserved",
+            "path": "/local-missions",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Redeemer Youth take a missions trip … to Hidden Acres each summer to serve immigrant youth",
+            "path": "/local-missions",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our partnership seeks to support the church planting movement … through water wells",
+            "path": "/global-missions",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "missions": {
+        "value": [
+          {
+            "kind": "partner_organization",
+            "name": "Helping Hands"
+          },
+          {
+            "kind": "short_term_trip",
+            "name": "Hidden Acres"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "local church in Nsanganiza",
+            "place": "Malawi"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We seek to partner with them as they serve the Rockwall area",
+            "path": "/local-missions",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Redeemer Youth take a missions trip an hour from Rockwall to Hidden Acres each summer",
+            "path": "/local-missions",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our partnership supports the local church in the mountain village of Nsanganiza",
+            "path": "/global-missions",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "Helping Hands",
+            "kind": "financial_assistance"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Helping Hands exists to alleviate financial crisis",
+            "path": "/local-missions",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Redeemer is also a member of the Presbyterian Church in America (PCA",
+            "path": "/beliefs",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Redeemer Rockwall is a member of the Presbyterian Church in America (PCA",
+            "path": "/presbyterianism",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "reformed"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are Reformed",
+            "path": "/beliefs",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes that Jesus gives purpose and a place to people, and they are committed to living for the glory of Christ and the life of the world.",
+          "path": "https://redeemerrockwall.org"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are committed to living for the glory of Christ and the life of the world",
+            "path": "/",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "subordinate to the Scriptures of the Old and New Testaments, the inerrant Word Of God",
@@ -45,11 +675,35 @@
           }
         ]
       },
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "God exists eternally as three-in-one and one-in-three, as three distinct persons: Father, Son, and Holy Spirit, equal in power and glory",
+            "path": "/beliefs",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Salvation is by grace through faith in Christ alone",
+            "path": "/beliefs",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "westminster_standards"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "consists of its doctrinal standards set forth in the Westminster Confession of Faith, together with the Larger and Shorter Catechisms, and the Book of Church Order",
@@ -66,7 +720,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "he is to baptize the child with water, by pouring or sprinkling it on the head of the child, without adding any other ceremony",
@@ -81,6 +735,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "We baptize infants",
+            "path": "/baptism",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
             "quote": "That the promise is made to believers and their children; and that the children of believers have an interest in the covenant, and right to the seal of it",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
             "read": "2026-10-28",
@@ -88,10 +748,30 @@
           }
         ]
       },
-      "communionAccess": {
-        "value": "baptized_christians",
+      "ritesOffered": {
+        "value": [
+          "baptism"
+        ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "BAPTISM",
+            "path": "/baptism",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "communionAccess": {
+        "value": "baptized_christians",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We invite all baptized, professing believers to come and take the Lord’s Supper with us",
+            "path": "/worship-services",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
           {
             "quote": "may either invite all those who profess the true religion, and are communicants in good standing in any evangelical church, to participate in the ordinance",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
@@ -99,9 +779,95 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We take communion every week as a constant reminder of Christ’s sacrifice for us",
+            "path": "/worship-services",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Zach Pummill",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Zach Pummill\n\nSENIOR PASTOR",
+            "path": "/leadership",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "associate_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nPASTOR OF COMMUNITY & CARE",
+            "path": "/leadership",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "youth"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nYOUTH GIRLS DISCIPLESHIP",
+            "path": "/leadership",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nWORSHIP DIRECTOR",
+            "path": "/leadership",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nDIRECTOR OF OPERATIONS",
+            "path": "/leadership",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nDIRECTOR OF INTEGRATION",
+            "path": "/leadership",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "presbyterian",
@@ -121,15 +887,85 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "male_clergy_and_elders"
+          "stance": "male_clergy_and_elders",
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "In accord with Scripture, these offices are open to men only.",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Redeemer Rockwall",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to Redeemer Rockwall",
+            "path": "/",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "We are committed to living for the glory of Christ and the life of the world.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are committed to living for the glory of Christ and the life of the world",
+            "path": "/",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A church that values accessible and approachable leadership.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a church that values accessible and approachable leadership",
+            "path": "/intro-class",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "presbytery",
+            "name": "North Texas Presbytery"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our entire denomination is broken up into smaller geographical groups called presbyteries, of which we are members of the North Texas Presbytery",
+            "path": "/presbyterianism",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "accessible and approachable leadership"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a church that values accessible and approachable leadership",
+            "path": "/intro-class",
+            "read": "2026-08-17",
+            "basis": "stated"
           }
         ]
       }

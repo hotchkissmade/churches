@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -53,6 +53,7 @@
             "day": "wednesday",
             "time": "17:30",
             "kind": "youth",
+            "name": "K-WOW",
             "language": "en",
             "seasonal": false
           },
@@ -60,6 +61,7 @@
             "day": "wednesday",
             "time": "17:45",
             "kind": "bible_study",
+            "name": "Pastor's Bible Study",
             "language": "en",
             "seasonal": false
           },
@@ -67,6 +69,14 @@
             "day": "wednesday",
             "time": "18:00",
             "kind": "youth",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "other",
+            "name": "Sanctuary Choir Rehearsal",
             "language": "en",
             "seasonal": false
           }
@@ -110,7 +120,13 @@
             "basis": "stated"
           },
           {
-            "quote": "Youth Ministry Midweek Bible Study\n6th-12th Grade\n6:00-8:00",
+            "quote": "Youth Ministry Midweek Bible Study\n6th-12th Grade\n6:00-8:00 in the Commons Youth Room",
+            "path": "/wednesday-nights",
+            "read": "2026-08-11",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sanctuary Choir Rehearsal\n7:00 in the Choir Room",
             "path": "/wednesday-nights",
             "read": "2026-08-11",
             "basis": "stated"
@@ -120,7 +136,7 @@
       "firstVisit": {
         "value": {
           "steps": [
-            "Our greeters can direct young families to the church Nursery and Toddler room."
+            "Greeters can direct young families to the church Nursery and Toddler room."
           ]
         },
         "badge": "published",
@@ -155,7 +171,9 @@
       },
       "musicStyle": {
         "value": [
-          "hymns"
+          "hymns",
+          "choir",
+          "orchestra"
         ],
         "badge": "beta",
         "evidence": [
@@ -200,7 +218,7 @@
           {
             "name": "Children's Church",
             "ages": {
-              "min": "4 years old",
+              "min": "4 years",
               "max": "3rd grade"
             },
             "meets": [
@@ -214,35 +232,14 @@
             ]
           },
           {
-            "name": "KWOW Remix",
+            "name": "Children's Programs",
             "ages": {
-              "min": "PreK",
-              "max": "5th Grade"
-            },
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "frequency": "monthly"
-              }
-            ]
+              "min": "baby",
+              "max": "4th grade"
+            }
           },
           {
-            "name": "KWOW",
-            "ages": {
-              "min": "PreK",
-              "max": "5th Grade"
-            },
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "time": "17:30",
-                "frequency": "weekly"
-              }
-            ]
+            "name": "Sunday School"
           }
         ],
         "badge": "alpha",
@@ -254,13 +251,19 @@
             "basis": "stated"
           },
           {
-            "quote": "Then we break for the holidays and return with KWOW Remix on January 27th. Remix is once a month through the Spring",
+            "quote": "interactive and fun-filled Bible lessons in our Children's Church",
             "path": "/kids",
             "read": "2026-08-11",
             "basis": "stated"
           },
           {
-            "quote": "PreK-5th Grade kids are invited to join us on Wednesday nights … We provide pizza for dinner beginning at 5:30 each night",
+            "quote": "Childcare is offered for babies through 4th grade during Worship",
+            "path": "/im-new",
+            "read": "2026-08-11",
+            "basis": "stated"
+          },
+          {
+            "quote": "interactive and fun-filled Bible lessons in our Children's Church and Sunday School classes",
             "path": "/kids",
             "read": "2026-08-11",
             "basis": "stated"
@@ -317,28 +320,6 @@
       }
     },
     "ministries": {
-      "adultEducation": {
-        "value": [
-          {
-            "kind": "bible_study"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Bible Study 9:30 AM",
-            "path": "/",
-            "read": "2026-08-11",
-            "basis": "stated"
-          },
-          {
-            "quote": "Wednesday Nights Pastor's Bible Study",
-            "path": "/",
-            "read": "2026-08-11",
-            "basis": "stated"
-          }
-        ]
-      },
       "women": {
         "value": [
           {
@@ -357,7 +338,23 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "International Neighbors\n\nTuesdays, 10:30 AM – 12:30 PM … The class, facilitated by [name], is FREE and open to the community",
+            "quote": "International Neighbors … Tuesdays, 10:30 AM – 12:30 PM … build your conversational English skills with ladies from many countries",
+            "path": "/adults",
+            "read": "2026-08-11",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men's"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Men's\n\nMen aged 60",
             "path": "/adults",
             "read": "2026-08-11",
             "basis": "stated"
@@ -383,24 +380,25 @@
       "seniors": {
         "value": [
           {
-            "name": "Bridges",
-            "ages": {
-              "min": "65",
-              "max": "99"
-            }
+            "name": "Bridges"
           },
           {
-            "name": "Seekers",
-            "ages": {
-              "min": "60",
-              "max": "99"
-            }
+            "name": "Pathfinders"
+          },
+          {
+            "name": "Seekers"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
             "quote": "Bridges\n\nAdults aged 65",
+            "path": "/adults",
+            "read": "2026-08-11",
+            "basis": "stated"
+          },
+          {
+            "quote": "Pathfinders\n\nAdults aged 45",
             "path": "/adults",
             "read": "2026-08-11",
             "basis": "stated"
@@ -413,34 +411,30 @@
           }
         ]
       },
-      "musicArts": {
+      "singles": {
         "value": [
           {
-            "name": "ROBC Sanctuary Choir",
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "time": "19:00",
-                "frequency": "weekly"
-              },
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "10:25",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "choir"
+            "name": "Journey"
+          },
+          {
+            "name": "Young Adults",
+            "ages": {
+              "min": "20",
+              "max": "39"
+            }
           }
         ],
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "The ROBC Sanctuary Choir has rehearsals in the Choir Room on Wednesday evenings at 7:00 PM",
-            "path": "/music-ministry",
+            "quote": "Journey\n\nAdults aged 35",
+            "path": "/adults",
+            "read": "2026-08-11",
+            "basis": "stated"
+          },
+          {
+            "quote": "Young Adults\n\nAdults aged 20s-30s",
+            "path": "/adults",
             "read": "2026-08-11",
             "basis": "stated"
           }
@@ -478,6 +472,23 @@
       }
     },
     "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "community_events",
+            "name": "Back to School Block Party"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Back to School Block Party 8/23",
+            "path": "/",
+            "read": "2026-08-11",
+            "basis": "stated"
+          }
+        ]
+      },
       "missions": {
         "value": [
           {
@@ -496,19 +507,19 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "ROBC's Mission Partners\n\nCCSC Amazing Place Star of Hope",
+            "quote": "CCSC Amazing Place Star of Hope",
             "path": "/missions",
             "read": "2026-08-11",
             "basis": "stated"
           },
           {
-            "quote": "ROBC's Mission Partners … Texas Baptists",
+            "quote": "Texas Baptists",
             "path": "/missions",
             "read": "2026-08-11",
             "basis": "stated"
           },
           {
-            "quote": "ROBC's Mission Partners … Union Baptist Association",
+            "quote": "Union Baptist Association",
             "path": "/missions",
             "read": "2026-08-11",
             "basis": "stated"
@@ -747,6 +758,12 @@
           },
           {
             "quote": "River Oaks Baptist Church",
+            "path": "/staff",
+            "read": "2026-08-11",
+            "basis": "stated"
+          },
+          {
+            "quote": "River Oaks Baptist Church",
             "path": "/contact",
             "read": "2026-08-11",
             "basis": "stated"
@@ -778,7 +795,7 @@
         ]
       },
       "history": {
-        "value": "The church began in May 1950 when a group met to discuss the need for a Baptist church in the River Oaks area. The first worship service was held on June 6, 1950, and the congregation moved to its current location on December 13, 1953.",
+        "value": "The church began in May 1950 when a group met to discuss the need for a Baptist church in the River Oaks area. The first worship service was held in June 1950, and the congregation moved to its current location on December 13, 1953.",
         "badge": "beta",
         "evidence": [
           {
@@ -801,6 +818,33 @@
           }
         ]
       },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "state_convention",
+            "name": "Texas Baptists"
+          },
+          {
+            "kind": "association",
+            "name": "Union Baptist Association"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Texas Baptists",
+            "path": "/missions",
+            "read": "2026-08-11",
+            "basis": "stated"
+          },
+          {
+            "quote": "Union Baptist Association",
+            "path": "/missions",
+            "read": "2026-08-11",
+            "basis": "stated"
+          }
+        ]
+      },
       "membershipProcess": {
         "value": {
           "steps": [
@@ -812,7 +856,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "You may join our church family by your profession of faith in Christ and believer’s baptism.  Or if you have already been baptized at another church",
+            "quote": "You may join our church family by your profession of faith in Christ and believer’s baptism",
             "path": "/im-new",
             "read": "2026-08-11",
             "basis": "stated"

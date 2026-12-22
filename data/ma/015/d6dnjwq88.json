@@ -24,12 +24,128 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our worship services are held every Sunday at 9:30 AM",
+            "path": "/services",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "Corner of Church & School St",
+            "city": "Blackstone",
+            "state": "MA",
+            "zip": "01504",
+            "kind": "physical"
+          },
+          {
+            "street": "PO box 487",
+            "city": "Blackstone",
+            "state": "MA",
+            "zip": "01504",
+            "kind": "mailing"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Church building- Corner of Church & School St, Blackstone MA 01504",
+            "path": "/contact",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "USPS Mail: PO box 487, Blackstone, MA 01504",
+            "path": "/contact",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Church building",
+            "address": {
+              "street": "Corner of Church & School St",
+              "city": "Blackstone",
+              "state": "MA",
+              "zip": "01504",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Church building- Corner of Church & School St, Blackstone MA 01504",
+            "path": "/contact",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our doors are open to all who wish to worship and participate in a traditional Christian Worship service",
+            "path": "/services",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "zoom"
+          ],
+          "live": false
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "No, we have suspended livestream as of August 1, 2026\n\n\n\nOn Snow days, we broadcast via ZOOM",
+            "path": "/services",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe that all the books of the Old and New Testaments, as originally written, were inspired by God and hence, free from error",
+            "path": "/about",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
           {
             "quote": "We believe the Bible consisting of the Old and New Testament, to be the only inspired, inerrant, infallible, authoritative Word of God written.",
             "path": "https://www.ccccusa.com/statement-of-faith",
@@ -40,13 +156,129 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe God exists eternally in three equal persons:  the Father, the Son, and the Holy Spirit",
+            "path": "/about",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
           {
             "quote": "We believe that there is one God, eternally existent in three persons: Father, Son and Holy Spirit.",
             "path": "https://www.ccccusa.com/statement-of-faith",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "sacraments": {
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "These are Baptism and Communion",
+            "path": "/about",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "clergy": {
+        "value": [
+          {
+            "title": "Associate Pastor",
+            "role": "associate_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Associate Pastor [name]",
+            "path": "/pastors",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Christ Community Church of Blackstone MA",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Christ Community Church of Blackstone MA",
+            "path": "/about",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Christ Community Church of Blackstone MA",
+            "path": "/pastors",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Proclaiming Hope through the Good News of Jesus Christ",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Proclaiming Hope through the Good News of Jesus Christ",
+            "path": "/about",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "To be a community where the stranger is always welcome; where the one searching for truth can come and hear truth spoken and see truth lived",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "To be a community where the stranger is always welcome; where the one searching for truth can come and hear truth spoken and see truth lived",
+            "path": "/about",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1822,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "culminated in the formation of “The Mendon Freewill Baptist Church of Christ” on October 30, 1822",
+            "path": "/history",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "click to visit our YouTube channel in order to view sermon archives",
+            "path": "/media",
+            "read": "2026-08-23",
+            "basis": "stated"
           }
         ]
       }

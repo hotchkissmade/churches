@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -50,7 +50,14 @@
             "time": "10:00",
             "kind": "main_worship",
             "language": "en",
-            "campus": "King's Park Raleigh",
+            "campus": "Raleigh",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:15",
+            "kind": "prayer",
+            "language": "en",
             "seasonal": false
           },
           {
@@ -156,6 +163,12 @@
           {
             "quote": "Time: Sunday 10 AM",
             "path": "/about",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Prayer Tent:                          10:15AM",
+            "path": "/events",
             "read": "2026-07-18",
             "basis": "stated"
           },
@@ -383,42 +396,13 @@
             "basis": "stated"
           }
         ]
-      },
-      "buildings": {
-        "value": [
-          "sanctuary",
-          "fellowship_hall"
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "lunch in the fellowship hall",
-            "path": "/next-steps",
-            "read": "2026-07-18",
-            "basis": "stated"
-          }
-        ]
       }
     },
     "family": {
-      "nursery": {
-        "value": {
-          "duringService": true
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "We keep our nursery rooms ready for your little ones with age-appropriate toys that are thoroughly cleaned between services",
-            "path": "/kids",
-            "read": "2026-07-18",
-            "basis": "stated"
-          }
-        ]
-      },
       "children": {
         "value": [
           {
-            "name": "children's area",
+            "name": "children’s area",
             "ages": {
               "min": "infant",
               "max": "5th grade"
@@ -436,6 +420,13 @@
             "ages": {
               "min": "6 months",
               "max": "5th grade"
+            }
+          },
+          {
+            "name": "King's Park Kids class",
+            "ages": {
+              "min": "Kindergarten",
+              "max": "5th Grade"
             }
           },
           {
@@ -467,6 +458,12 @@
             "basis": "stated"
           },
           {
+            "quote": "Every weekend, your children Kindergarten through fifth grade come to a King's Park Kids class",
+            "path": "/kids",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
             "quote": "2 Years – 4 Years, PreK",
             "path": "/kids",
             "read": "2026-07-18",
@@ -478,6 +475,10 @@
         "value": [
           {
             "name": "King's Park Youth",
+            "ages": {
+              "min": "middle school",
+              "max": "high school"
+            },
             "meets": [
               {
                 "days": [
@@ -516,7 +517,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "All King's Park Kids volunteers pass a background check and we have our own safety team to ensure your child’s safety. We use a security tag system for child check-in",
+            "quote": "All King's Park Kids volunteers pass a background check … We use a security tag system for child check-in and pick-up",
             "path": "/kids",
             "read": "2026-07-18",
             "basis": "stated"
@@ -585,6 +586,26 @@
           }
         ]
       },
+      "youngAdults": {
+        "value": [
+          {
+            "name": "young adult ministry",
+            "ages": {
+              "min": "college",
+              "max": "adult"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "As the Mobilization Director, [name] oversees campus ministry, young adult ministry and missions at King’s Park",
+            "path": "/staff",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "care": {
         "value": [
           {
@@ -603,7 +624,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Pastor [name]\nPastoral Care Director",
+            "quote": "Pastor Cindy Simpson\nPastoral Care Director",
             "path": "/staff",
             "read": "2026-07-18",
             "basis": "stated"
@@ -631,14 +652,24 @@
       "outreach": {
         "value": [
           {
-            "kind": "tutoring_school",
-            "name": "The Life Center of Durham"
+            "kind": "clothing",
+            "name": "House of Mercy Clothing Closet"
+          },
+          {
+            "kind": "food",
+            "name": "House of Mercy Food Pantry"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The Life Center benefits the lives of children and families living in the Cornwallis Public Housing Community through daily after-school academic programs",
+            "quote": "House of Mercy Food Pantry and Clothing Closet",
+            "path": "/outreach",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "House of Mercy Food Pantry and Clothing Closet",
             "path": "/outreach",
             "read": "2026-07-18",
             "basis": "stated"
@@ -650,7 +681,7 @@
           {
             "kind": "missionary",
             "name": "Jordan Lewis Missions",
-            "place": "India"
+            "place": "China"
           }
         ],
         "badge": "beta",
@@ -662,19 +693,43 @@
             "basis": "stated"
           },
           {
-            "quote": "They span the globe and include China, Tanzania, South Asia, Korea, India, Muslim communities and the Bukharin Jewish community in Queens",
+            "quote": "They span the globe and include China",
             "path": "/outreach",
             "read": "2026-07-18",
             "basis": "stated"
           },
           {
-            "quote": "They span the globe and include China, Tanzania, South Asia, Korea, India, Muslim communities and the Bukharin Jewish community in Queens",
+            "quote": "Jordan was part of the “Man Team,” a small team of young men who lived among a previously unreached tribe in Tanzania",
             "path": "/outreach",
             "read": "2026-07-18",
             "basis": "stated"
           },
           {
-            "quote": "They span the globe and include China, Tanzania, South Asia, Korea, India, Muslim communities and the Bukharin Jewish community in Queens",
+            "quote": "They span the globe and include … South Asia",
+            "path": "/outreach",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "They span the globe and include … Korea",
+            "path": "/outreach",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "They span the globe and include … India",
+            "path": "/outreach",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "They span the globe and include … Muslim communities",
+            "path": "/outreach",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "and the Bukharin Jewish community in Queens",
             "path": "/outreach",
             "read": "2026-07-18",
             "basis": "stated"
@@ -691,17 +746,35 @@
                   "wednesday"
                 ],
                 "time": "17:00",
-                "frequency": "weekly",
-                "note": "Service is from 5pm-6pm"
+                "frequency": "weekly"
               }
             ],
             "kind": "food_pantry"
+          },
+          {
+            "name": "Kings Park Clothing Closet",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "17:30",
+                "frequency": "biweekly"
+              }
+            ],
+            "kind": "clothing"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
             "quote": "We serve our community every Wednesday from 5pm-6pm at King’s Park International Church",
+            "path": "/outreach",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Kings Park Clothing Closet will be open on the second and fourth Thursdays from 5:30-7:00",
             "path": "/outreach",
             "read": "2026-07-18",
             "basis": "stated"
@@ -715,7 +788,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Together we can help break the cycle of poverty and change their families for generations",
+            "quote": "Together we can help break the cycle of poverty",
             "path": "/outreach",
             "read": "2026-07-18",
             "basis": "stated"
@@ -741,7 +814,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "We believe in one God eternally existing as three persons, namely, Father, Son and Holy Spirit",
+            "quote": "We believe in one God eternally existing as three persons, namely, Father, Son and Holy Spirit and each person is fully God",
             "path": "/beliefs",
             "read": "2026-07-18",
             "basis": "stated"
@@ -753,7 +826,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Salvation is wholly dependent upon the work of God’s free grace and is manifested through repentance from sin and faith inChrist",
+            "quote": "Salvation is wholly dependent upon the work of God’s free grace and is manifested through repentance from sin and faith inChrist and His finished work on the cross",
             "path": "/beliefs",
             "read": "2026-07-18",
             "basis": "stated"
@@ -818,14 +891,15 @@
       "leadPastorBio": {
         "value": {
           "education": [
-            "University of North Carolina (UNC) at Chapel Hill"
+            "University of North Carolina (UNC) at Chapel Hill",
+            "Fuller Theological Seminary"
           ],
-          "summary": "Reggie studied Psychology and Political Science at UNC and trained for ministry in a joint program with Fuller Theological Seminary."
+          "summary": "Reggie graduated with majors in Psychology and Political Science from UNC-CH and trained for vocational ministry in a joint program with Fuller Theological Seminary."
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Reggie became a follower of Christ at the age of 15 … he also received his call to full-time vocational ministry",
+            "quote": "Reggie became a follower of Christ at the age of 15 … graduated with majors in Psychology and Political Science … trained for vocational ministry in a joint program with Fuller Theological Seminary",
             "path": "/staff",
             "read": "2026-07-18",
             "basis": "stated"
@@ -842,12 +916,6 @@
           },
           {
             "role": "executive_pastor"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
           }
         ],
         "badge": "published",
@@ -859,7 +927,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Pastor [name]\nAssociate Pastor",
+            "quote": "Pastor [name] … She currently serves as an Associate Pastor",
             "path": "/staff",
             "read": "2026-07-18",
             "basis": "stated"
@@ -869,49 +937,49 @@
             "path": "/staff",
             "read": "2026-07-18",
             "basis": "stated"
-          },
-          {
-            "quote": "Pastor [name]\nChurch Planting Resident",
-            "path": "/staff",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "Pastor [name]\nPastoral Care Director",
-            "path": "/staff",
-            "read": "2026-07-18",
-            "basis": "stated"
           }
         ]
       },
       "staff": {
         "value": [
           {
-            "role": "facilities"
+            "role": "youth"
+          },
+          {
+            "role": "children"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "education_discipleship"
+          },
+          {
+            "role": "education_discipleship"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "business_finance"
+          },
+          {
+            "role": "business_finance"
+          },
+          {
+            "role": "communications"
           },
           {
             "role": "facilities"
           },
           {
-            "role": "other"
+            "role": "facilities"
           },
           {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
+            "role": "preschool_director"
           },
           {
             "role": "other"
@@ -943,6 +1011,66 @@
         ],
         "badge": "published",
         "evidence": [
+          {
+            "quote": "[name]\nYouth Director",
+            "path": "/staff",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nKids Director",
+            "path": "/staff",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nWorship Director",
+            "path": "/staff",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nTeaching Ministry",
+            "path": "/staff",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nTeaching Coordinator",
+            "path": "/staff",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nAdministrative Assistant to Executive Pastor",
+            "path": "/staff",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nExecutive Assistant to Lead Pastor",
+            "path": "/staff",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nBookkeeping",
+            "path": "/staff",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] Bookkeeping",
+            "path": "/staff",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nMedia & Production Director",
+            "path": "/staff",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
           {
             "quote": "[name]\nFacilities Manager",
             "path": "/staff",
@@ -956,13 +1084,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Reggie is married to Pastor [name], who is our Women's Director",
-            "path": "/staff",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\nWorship Director",
+            "quote": "[name]\nKing's Park Preschool Director",
             "path": "/staff",
             "read": "2026-07-18",
             "basis": "stated"
@@ -974,7 +1096,7 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\nYouth Director",
+            "quote": "Reggie is married to Pastor [name], who is our Women's Director",
             "path": "/staff",
             "read": "2026-07-18",
             "basis": "stated"
@@ -992,12 +1114,6 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\nAdministrative Assistant to Executive Pastor",
-            "path": "/staff",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
             "quote": "[name]\nHouse of Mercy Administrator",
             "path": "/staff",
             "read": "2026-07-18",
@@ -1010,58 +1126,19 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\nKing's Park Preschool Director",
-            "path": "/staff",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\nBookkeeping",
-            "path": "/staff",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\nExecutive Assistant to Lead Pastor",
-            "path": "/staff",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
             "quote": "[name]\nCare Team Coordinator",
             "path": "/staff",
             "read": "2026-07-18",
             "basis": "stated"
           },
           {
-            "quote": "[name]\nKids Director",
+            "quote": "[name]\nChurch Planting Resident",
             "path": "/staff",
             "read": "2026-07-18",
             "basis": "stated"
           },
           {
-            "quote": "[name]\nMedia & Production Director",
-            "path": "/staff",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\nTeaching Coordinator",
-            "path": "/staff",
-            "read": "2026-07-18",
-            "basis": "stated"
-          }
-        ]
-      },
-      "womenInLeadership": {
-        "value": {
-          "femaleClergyListed": true,
-          "femaleLeadersListed": true
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Reggie is married to Pastor Bomi Roberson, who is our Women's Director",
+            "quote": "[name]\nMobilization Missionary",
             "path": "/staff",
             "read": "2026-07-18",
             "basis": "stated"
@@ -1071,24 +1148,30 @@
     },
     "about": {
       "name": {
-        "value": "King’s Park International Church",
+        "value": "King's Park International Church",
         "badge": "published",
         "evidence": [
           {
-            "quote": "King’s Park International Church is a multi-ethnic, multi-generational church",
-            "path": "/about",
+            "quote": "King’s Park International Church",
+            "path": "/staff",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "King's Park International Church",
+            "path": "/campus",
             "read": "2026-07-18",
             "basis": "stated"
           }
         ]
       },
       "mission": {
-        "value": "Know God, Grow Together, Discover Purpose and Make a Difference.",
+        "value": "Hope | Encouragement | Purpose | Connection",
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Our mission is to Know God, Grow Together, Discover Purpose and Make a Difference",
-            "path": "/about",
+            "quote": "Hope | Encouragement | Purpose | Connection",
+            "path": "/",
             "read": "2026-07-18",
             "basis": "stated"
           }
@@ -1228,49 +1311,13 @@
       }
     },
     "online": {
-      "socialMedia": {
-        "value": [
-          {
-            "platform": "instagram",
-            "url": "https://www.instagram.com/enc.unc"
-          },
-          {
-            "platform": "instagram",
-            "url": "https://www.instagram.com/enc.duke"
-          },
-          {
-            "platform": "instagram",
-            "url": "https://www.instagram.com/enc.nccu"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Follow us on Instagram @enc.unc",
-            "path": "/campus",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "Follow us on Instagram @enc.duke",
-            "path": "/campus",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "Follow us on Instagram @enc.nccu",
-            "path": "/campus",
-            "read": "2026-07-18",
-            "basis": "stated"
-          }
-        ]
-      },
       "onlineGiving": {
         "value": {
           "platform": "pushpay",
           "methods": [
             "online"
-          ]
+          ],
+          "path": "https://kingspark.org/giving"
         },
         "badge": "published",
         "evidence": [

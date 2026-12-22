@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -42,6 +42,13 @@
             "day": "tuesday",
             "time": "18:15",
             "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "19:00",
+            "kind": "bible_study",
             "language": "en",
             "seasonal": false
           }
@@ -62,6 +69,12 @@
           },
           {
             "quote": "Prayer Service – Tuesdays at 6:15pm",
+            "path": "/",
+            "read": "2026-03-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "English Bible Study on Thursdays at 7:00 pm",
             "path": "/",
             "read": "2026-03-17",
             "basis": "stated"
@@ -138,34 +151,18 @@
       "children": {
         "value": [
           {
-            "name": "Children Worship & Wonder",
+            "name": "Children's Worship & Wonder",
             "ages": {
-              "min": "4",
-              "max": "8"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "frequency": "weekly"
-              }
-            ]
+              "min": "4 years",
+              "max": "8 years"
+            }
           },
           {
             "name": "Nursery",
             "ages": {
               "min": "3 months",
               "max": "3 years"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "frequency": "weekly"
-              }
-            ]
+            }
           }
         ],
         "badge": "alpha",
@@ -183,13 +180,32 @@
             "basis": "stated"
           }
         ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "L&L (Lions and Lambs)",
+            "ages": {
+              "min": "9 years",
+              "max": "15 years"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Youth ages 9-15 meet upstairs for the L&L (Lions and Lambs) youth group",
+            "path": "/",
+            "read": "2026-03-17",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "ministries": {
       "smallGroups": {
         "value": [
           {
-            "name": "Sea Change",
             "meets": [
               {
                 "days": [
@@ -228,22 +244,6 @@
           }
         ]
       },
-      "men": {
-        "value": [
-          {
-            "name": "Men’s and Women’s Fellowship Breakfast & Group"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Men’s and Women’s Fellowship Breakfast & Group",
-            "path": "/calendar",
-            "read": "2026-03-17",
-            "basis": "stated"
-          }
-        ]
-      },
       "prayer": {
         "value": {
           "requestPath": "Submit a prayer request via the website form to be added to a list that gets emailed weekly to the prayer team and the congregation."
@@ -262,7 +262,8 @@
         "value": [
           {
             "kind": "community",
-            "name": "After-Church Lunch"
+            "name": "After-Church Lunch",
+            "when": "immediately after the main worship service"
           }
         ],
         "badge": "beta",
@@ -325,27 +326,6 @@
             "path": "/",
             "read": "2026-03-17",
             "basis": "stated"
-          },
-          {
-            "quote": "As members of the Christian Church, we confess that Jesus is the Christ",
-            "path": "/faith",
-            "read": "2026-03-17",
-            "basis": "stated"
-          }
-        ]
-      },
-      "statementOfFaith": {
-        "value": {
-          "summary": "The church's mission is to cultivate a life of faith, love, and service in the name of Jesus Christ, founded upon the Bible as the Living Word of God and guided by the Holy Spirit.",
-          "path": "Our Mission Statement"
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "To sow and cultivate a life of faith, love and service in the name of our Lord and Savior, Jesus Christ, founded upon the Bible, the Living Word of God, with the love and guidance of the Holy Spirit",
-            "path": "/",
-            "read": "2026-03-17",
-            "basis": "stated"
           }
         ]
       }
@@ -391,7 +371,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The Lord’s Supper, or Communion, is celebrated in weekly worship",
+            "quote": "Through baptism into Christ we enter into newness of life … At the Table of the Lord we celebrate with thanksgiving",
             "path": "/faith",
             "read": "2026-03-17",
             "basis": "stated"
@@ -403,7 +383,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "It is open to all who believe in Jesus Christ",
+            "quote": "The Lord’s Supper, or Communion, is celebrated in weekly worship. It is open to all who believe in Jesus Christ",
             "path": "/faith",
             "read": "2026-03-17",
             "basis": "stated"
@@ -479,6 +459,18 @@
         "evidence": [
           {
             "quote": "If you are looking to connect to a church community that doesn’t expect you to have everything figured out, but will accept you, encourage you, and walk with you as you mature in your faith, then we invite you to join us",
+            "path": "/",
+            "read": "2026-03-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "South Pasadena Christian Church has been in South Pasadena since 1906.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "South Pasadena Christian Church, a congregation of the Christian Church (Disciples of Christ), is a vibrant church that has been in South Pasadena since 1906",
             "path": "/",
             "read": "2026-03-17",
             "basis": "stated"

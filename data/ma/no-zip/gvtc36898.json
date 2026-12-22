@@ -31,11 +31,157 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our worship service begins at 10:30",
+            "path": "/",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "during the school year, Sunday Bible classes start at 9:30",
+            "path": "/",
+            "read": "2026-05-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Bible Class",
+            "path": "/calendar",
+            "read": "2026-05-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "during the school year, Sunday Bible classes start at 9:30",
+            "path": "/",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "join us on Wednesday nights as well when we hold our mid-week Bible class",
+            "path": "/",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Three Bible Study Courses Available",
+            "path": "/bible-study-resources",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "1. The Gospel of Your Salvation … If you like to learn on your own, and at your pace, then this site is for you",
+            "path": "/bible-study-resources",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "2. This is Your Bible … Here, we offer a free Bible study course either online or via the mail",
+            "path": "/bible-study-resources",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "3. The Gospel of Peace … This Bible Study course is designed to enable you to discover the truth of the Bible message",
+            "path": "/bible-study-resources",
+            "read": "2026-05-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Christadelphian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Christadelphians are a world-wide religious body",
+            "path": "/about-us",
+            "read": "2026-05-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "A community of Bible students focused on rediscovering Bible truth and living it, emphasizing personal Bible study and following the faith taught by Jesus and his apostles.",
+          "path": "/about-us"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We’re a community which is focused on rediscovering Bible truth – and on trying to live that truth by putting it into action",
+            "path": "/about-us",
+            "read": "2026-05-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inspired_authoritative",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Bible is our only authority and should be read prayerfully with care",
+            "path": "/our-belief",
+            "read": "2026-05-14",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "unitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We believe the trinity ideology is actually an insult to both God and Jesus.",
@@ -44,24 +190,63 @@
             "basis": "denomination_default"
           }
         ]
-      }
-    },
-    "sacraments": {
-      "baptismSubjects": {
-        "value": "believers_only",
+      },
+      "salvation": {
+        "value": "faith_and_baptism",
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The Christadelphians believe that baptism is the outward sign of a repentant and contrite heart, of a person convicted of their sinfulness, and desiring redemption.",
-            "path": "https://christadelphia.org/belief.php",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "This involves belief in the Bible and obedience to its requirements that men and women confess their sins, repent, be baptized and follow Jesus faithfully",
+            "path": "/our-belief",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "so that others will repent, believe in the Kingdom of God, be baptized in to Christ, and so becomes heirs of the promises of God",
+            "path": "/our-purpose",
+            "read": "2026-05-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "sacraments": {
+      "baptismMeaning": {
+        "value": "required_for_salvation",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The way to enter the Kingdom of God is by faith. This involves belief in the Bible and obedience to its requirements that men and women confess their sins, repent, be baptized",
+            "path": "/our-belief",
+            "read": "2026-05-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "This involves belief in the Bible and obedience to its requirements that men and women confess their sins, repent, be baptized",
+            "path": "/our-belief",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "remember the death and resurrection of Jesus by sharing communion",
+            "path": "/about-us",
+            "read": "2026-05-14",
+            "basis": "stated"
           }
         ]
       },
       "communionAccess": {
         "value": "members_only",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "This \"breaking of bread\" or \"communion\" is shared among our members who have declared their faith and have been baptised.",
@@ -73,13 +258,113 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the sharing of bread and wine each time we meet together in worship, as Jesus commanded.",
             "path": "https://christadelphia.org/belief.php",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "We’re a community which is focused on rediscovering Bible truth – and on trying to live that truth by putting it into action",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We’re a community which is focused on rediscovering Bible truth – and on trying to live that truth by putting it into action",
+            "path": "/about-us",
+            "read": "2026-05-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Biblical, relevant, and even a bit different with a nice family atmosphere.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "find our church to be Biblical, relevant, and even a bit different … We’ve got a nice family atmosphere here",
+            "path": "/",
+            "read": "2026-05-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "fellowship",
+            "name": "Christadelphians"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Christadelphians are a world-wide religious body",
+            "path": "/about-us",
+            "read": "2026-05-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "rediscovering Bible truth",
+          "trying to live that truth by putting it into action",
+          "appreciation for God’s love"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We’re a community which is focused on rediscovering Bible truth – and on trying to live that truth by putting it into action",
+            "path": "/about-us",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "We try to live lives of appreciation for God’s love toward us",
+            "path": "/about-us",
+            "read": "2026-05-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "website"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Audio and Video Bible Talks",
+            "path": "/file-cabinet",
+            "read": "2026-05-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "podcast": {
+        "value": {
+          "name": "A Little Faith Podcast",
+          "platforms": [
+            "website"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "A Little Faith Podcast",
+            "path": "/file-cabinet",
+            "read": "2026-05-14",
+            "basis": "stated"
           }
         ]
       }

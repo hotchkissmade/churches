@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -42,6 +42,13 @@
             "day": "monday",
             "time": "12:00",
             "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "11:45",
+            "kind": "prayer",
             "language": "en",
             "seasonal": false
           },
@@ -194,6 +201,12 @@
             "basis": "stated"
           },
           {
+            "quote": "Tuesday \n   11:45 Lauds",
+            "path": "/mass-schedule",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
             "quote": "Noon Mass",
             "path": "/mass-schedule",
             "read": "2026-05-13",
@@ -298,7 +311,7 @@
             "basis": "stated"
           },
           {
-            "quote": "St. Robert Bellarmine Parish\n198 Haggetts Pond Rd | Andover, MA 01810",
+            "quote": "198 Haggetts Pond Rd | Andover, MA 01810",
             "path": "/about",
             "read": "2026-05-13",
             "basis": "stated"
@@ -391,24 +404,18 @@
           },
           {
             "quote": "Saturday: 4:00 PM English English EN",
-            "path": "/contact-us",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "Sunday: 10:00 AM English English EN",
-            "path": "/contact-us",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "Saturday: 4:00 PM English English EN",
             "path": "/directions",
             "read": "2026-05-13",
             "basis": "stated"
           },
           {
             "quote": "Sunday: 10:00 AM English English EN",
+            "path": "/directions",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Monday: 12:00 PM English English EN",
             "path": "/directions",
             "read": "2026-05-13",
             "basis": "stated"
@@ -516,22 +523,6 @@
           {
             "quote": "The inquiry process is actually the first step in a process of initiation called the Rites of Christian Initiation of Adults",
             "path": "/becoming-catholic-rcia",
-            "read": "2026-05-13",
-            "basis": "stated"
-          }
-        ]
-      },
-      "care": {
-        "value": [
-          {
-            "name": "Extraordinary Ministers of Communion for the Sick & Homebound"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "These ministers bring Holy Communion to the sick and homebound",
-            "path": "/liturgical-ministries",
             "read": "2026-05-13",
             "basis": "stated"
           }
@@ -705,25 +696,18 @@
           "communion",
           "confirmation",
           "first_communion",
-          "reconciliation",
-          "funeral"
+          "reconciliation"
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "preparation for the Sacraments of Reconciliation and Eucharist",
+            "quote": "preparation for the Sacraments of Reconciliation and Eucharist in second grade and continue their formation before receiving the Sacrament of Confirmation in eighth grade",
             "path": "/sacramental-preparation",
             "read": "2026-05-13",
             "basis": "stated"
           },
           {
-            "quote": "First Reconciliation & Eucharist Preparation",
-            "path": "/firstcommunion",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "preparation for the Sacraments of Reconciliation and Eucharist in second grade and continue their formation before receiving the Sacrament of Confirmation in eighth grade",
+            "quote": "preparation for the Sacraments of Reconciliation and Eucharist",
             "path": "/sacramental-preparation",
             "read": "2026-05-13",
             "basis": "stated"
@@ -760,17 +744,15 @@
           }
         ]
       },
-      "weddings": {
-        "value": {
-          "prepRequired": true
-        },
-        "badge": "alpha",
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
         "evidence": [
           {
-            "quote": "Participation in both a parish and a diocesan preparation is required of all couples",
-            "path": "/sacraments",
-            "read": "2026-05-13",
-            "basis": "stated"
+            "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
+            "path": "https://www.vatican.va/archive/ENG0015/__P7O.HTM",
+            "read": "2026-10-28",
+            "basis": "denomination_default"
           }
         ]
       }
@@ -778,7 +760,8 @@
     "leadership": {
       "leadPastor": {
         "value": {
-          "name": "Rev. Richard T. Conway",
+          "name": "Richard T. Conway",
+          "title": "Rev.",
           "role": "lead_pastor"
         },
         "badge": "beta",
@@ -794,15 +777,15 @@
       "staff": {
         "value": [
           {
+            "title": "Liturgical Music Coordinator",
             "role": "worship_music"
           },
           {
+            "title": "Faith Formation Coordinator",
             "role": "education_discipleship"
           },
           {
-            "role": "education_discipleship"
-          },
-          {
+            "title": "Finance/Communications",
             "role": "communications"
           },
           {
@@ -831,18 +814,22 @@
           },
           {
             "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "title": "RCIA Coordinator",
+            "role": "other"
           }
         ],
         "badge": "published",
         "evidence": [
           {
             "quote": "[name]\n      Liturgical Music Coordinator",
-            "path": "/parish-staff",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n      RCIA Coordinator",
             "path": "/parish-staff",
             "read": "2026-05-13",
             "basis": "stated"
@@ -856,6 +843,18 @@
           {
             "quote": "[name]\n      Finance/Communications",
             "path": "/parish-staff",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n      Parish Finance Council Member",
+            "path": "/parish-finance-council",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n      Parish Finance Council Member",
+            "path": "/parish-finance-council",
             "read": "2026-05-13",
             "basis": "stated"
           },
@@ -912,6 +911,12 @@
             "path": "/parish-pastoral-council",
             "read": "2026-05-13",
             "basis": "stated"
+          },
+          {
+            "quote": "[name]\n      RCIA Coordinator",
+            "path": "/parish-staff",
+            "read": "2026-05-13",
+            "basis": "stated"
           }
         ]
       },
@@ -941,18 +946,6 @@
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
-          },
-          {
-            "quote": "Yvonne Gobis\n      Liturgical Music Coordinator",
-            "path": "/parish-staff",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "Ruthie Gordon\n      Parish Finance Council Member",
-            "path": "/parish-finance-council",
-            "read": "2026-05-13",
-            "basis": "stated"
           }
         ]
       }
@@ -1043,7 +1036,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "12:30 PM Other | Kenyan Community",
+            "quote": "Sunday: 10:00 AM English English EN 12:30 PM Other | Kenyan Community",
             "path": "/about",
             "read": "2026-05-13",
             "basis": "stated"
@@ -1081,26 +1074,43 @@
       },
       "coreValues": {
         "value": [
-          "Building a Catholic community of commitment, passion and love",
-          "Celebrating our faith through dynamic liturgy and a rich sacramental life",
-          "Welcoming all into the warmth of our parish family",
-          "Sharing the gifts God entrusted to us",
-          "Striving to learn, live and share our faith",
           "commitment",
           "passion",
-          "love"
+          "love",
+          "celebrating faith through dynamic liturgy and a rich sacramental life",
+          "welcoming all into the warmth of our parish family",
+          "sharing the gifts God entrusted to us",
+          "striving to learn, live and share our faith"
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Building a Catholic community of commitment, passion and love\n   Celebrating our faith through dynamic liturgy and a rich sacramental life\n   Welcoming all into the warmth of our parish family\n   Sharing the gifts God entrusted to us\n   Striving to learn, live and share our faith",
+            "quote": "Building a Catholic community of commitment, passion and love",
             "path": "/about",
             "read": "2026-05-13",
             "basis": "stated"
           },
           {
-            "quote": "Building\n   a Catholic community of commitment, passion and love",
-            "path": "/parish-vision",
+            "quote": "Celebrating our faith through dynamic liturgy and a rich sacramental life",
+            "path": "/about",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Welcoming all into the warmth of our parish family",
+            "path": "/about",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sharing the gifts God entrusted to us",
+            "path": "/about",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Striving to learn, live and share our faith",
+            "path": "/about",
             "read": "2026-05-13",
             "basis": "stated"
           }

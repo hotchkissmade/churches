@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -74,13 +74,37 @@
           }
         ]
       },
+      "locations": {
+        "value": [
+          {
+            "name": "First Congregational Church of Norwood",
+            "address": {
+              "street": "100 Winter Street",
+              "city": "Norwood",
+              "state": "MA",
+              "zip": "02062",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The First Congregational Church of Norwood is located at 100 Winter Street",
+            "path": "/directions",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      },
       "firstVisit": {
         "value": {
           "steps": [
-            "Enter through the main entrance under the 'Gathered 1736' white doors in the circular driveway",
+            "Enter through the white doors in the circular driveway",
             "Be greeted by greeters",
-            "Optional: make a name tag at the table to your left",
-            "Sign the guest book further down the hall",
+            "Optional: make a name tag at the table",
+            "Sign the guest book",
             "Receive a worship bulletin from an usher"
           ]
         },
@@ -102,7 +126,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Expressive, participatory liturgy, thoughtful preaching, and a blend of new and traditional music",
+            "quote": "Expressive, participatory liturgy … Come as you are—wear whatever you wish",
             "path": "/visiting-us",
             "read": "2026-05-12",
             "basis": "stated"
@@ -123,13 +147,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Our volunteer choir, sings often in worship, lending tradition to our worship",
-            "path": "/music-2",
-            "read": "2026-05-12",
-            "basis": "stated"
-          },
-          {
-            "quote": "We are also fortunate that the Bell Choir rings on special occasions",
+            "quote": "Our volunteer choir, sings often in worship … the Bell Choir rings on special occasions",
             "path": "/music-2",
             "read": "2026-05-12",
             "basis": "stated"
@@ -148,14 +166,27 @@
           }
         ]
       },
+      "parking": {
+        "value": "Circular driveway",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "our main entrance under our “Gathered 1736” white doors in the circular driveway",
+            "path": "/visiting-us",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      },
       "accessibility": {
         "value": [
+          "wheelchair_access",
           "large_print"
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "Large-print service bulletins and assistive listening devices for those with hearing impairments are available here",
+            "quote": "We are wheelchair accessible from the newly renovated ramp in the back of the church … Large-print service bulletins … are available here",
             "path": "/visiting-us",
             "read": "2026-05-12",
             "basis": "stated"
@@ -178,24 +209,6 @@
       }
     },
     "family": {
-      "nursery": {
-        "value": {
-          "duringService": true,
-          "ages": {
-            "min": "infant",
-            "max": "toddler"
-          }
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Infants are welcome in the Nursery at the start of worship or parents may choose to drop their infant off in the nursery",
-            "path": "/visiting-us",
-            "read": "2026-05-12",
-            "basis": "stated"
-          }
-        ]
-      },
       "children": {
         "value": [
           {
@@ -205,7 +218,6 @@
                 "days": [
                   "sunday"
                 ],
-                "time": "10:00",
                 "frequency": "weekly"
               }
             ]
@@ -213,12 +225,6 @@
         ],
         "badge": "alpha",
         "evidence": [
-          {
-            "quote": "Sunday School will resume on “Welcoming Sunday” at 10:00 am in the sanctuary on September 13th",
-            "path": "/",
-            "read": "2026-05-12",
-            "basis": "stated"
-          },
           {
             "quote": "[name] has been our dedicated Sunday School Superintendent since 2006",
             "path": "/about-us",
@@ -258,12 +264,6 @@
             "path": "/about-us",
             "read": "2026-05-12",
             "basis": "stated"
-          },
-          {
-            "quote": "We nurture the faith of our high school and middle schoolers through a youth group that we host at the church on Sundays",
-            "path": "/youth-familes",
-            "read": "2026-05-12",
-            "basis": "stated"
           }
         ]
       }
@@ -272,14 +272,29 @@
       "care": {
         "value": [
           {
-            "name": "Stephen Ministry"
+            "name": "Stephen Ministry",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "biweekly",
+                "note": "Stephen Leaders provide twice-monthly continuing education and supervision support sessions."
+              }
+            ]
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Stephen Ministers are laypeople—Christian men and women—trained to provide one-to-one care to people experiencing a difficult time in life",
+            "quote": "Stephen Ministers have cared for over one-and-a-half million people in one-to-one caring relationships",
             "path": "/stephen-ministry",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Stephen Ministers offer care and support for people experiencing life difficulties such as the death of a loved one, job crisis, aging, separation or divorce",
+            "path": "/blog/congratulations-to-fcc-norwoods-newest-stephen-leader",
             "read": "2026-05-12",
             "basis": "stated"
           },
@@ -337,12 +352,12 @@
       "outreach": {
         "value": [
           {
-            "kind": "community_events",
+            "kind": "other",
             "name": "Divorce Recovery Group",
             "partner": "FCC Norwood"
           },
           {
-            "kind": "service_projects",
+            "kind": "other",
             "name": "Girl Scouts of America",
             "partner": "Girl Scouts of America"
           },
@@ -353,21 +368,16 @@
           },
           {
             "kind": "service_projects",
-            "name": "Norwood Christian Preschool",
-            "partner": "Norwood Christian Preschool"
-          },
-          {
-            "kind": "service_projects",
             "name": "Old Parish Cemetery preservation",
             "partner": "Old Parish Preservation Volunteers"
           },
           {
-            "kind": "service_projects",
+            "kind": "other",
             "name": "Scouting America",
             "partner": "Scouting America"
           },
           {
-            "kind": "service_projects",
+            "kind": "other",
             "name": "Stephen Ministry",
             "partner": "Stephen Ministry"
           }
@@ -393,12 +403,6 @@
             "basis": "stated"
           },
           {
-            "quote": "Norwood Christian Preschool is a faith-based preschool for children ages 2.9 to 5, located here at the church",
-            "path": "/outreach",
-            "read": "2026-05-12",
-            "basis": "stated"
-          },
-          {
             "quote": "Many members of our church are involved in preserving and repairing the first cemetery here in Norwood",
             "path": "/outreach",
             "read": "2026-05-12",
@@ -411,7 +415,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Stephen Ministry is the one-to-one lay caring ministry that takes place in congregations",
+            "quote": "Stephen Ministry is the one-to-one lay caring ministry that takes place in congregations that use the Stephen Series System",
             "path": "/outreach",
             "read": "2026-05-12",
             "basis": "stated"
@@ -421,14 +425,44 @@
       "missions": {
         "value": [
           {
-            "kind": "short_term_trip",
-            "name": "Trip to the border in Arizona"
+            "kind": "partner_organization",
+            "name": "Cradles to Crayons"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "Dignity Matters"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "New Life Furniture Bank"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "Norwood Ecumenical Food Pantry"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Trip to the boarder in Arizona",
+            "quote": "By donating to support Everyday Essentials, you can help us provide clothing, shoes, coats, diapers, hygiene items, school supplies, and more",
+            "path": "/outreach",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Dignity Matters is a non-profit organization that collects, purchases and supplies menstrual products",
+            "path": "/outreach",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "New Life Furniture Bank is a Medfield, MA not-for-profit organization",
+            "path": "/outreach",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Norwood Ecumenical Food Pantry located at The Grace Episcopal Church",
             "path": "/outreach",
             "read": "2026-05-12",
             "basis": "stated"
@@ -439,7 +473,7 @@
         "value": [
           {
             "name": "Generic Ministry",
-            "kind": "food_pantry"
+            "kind": "clothing"
           }
         ],
         "badge": "beta",
@@ -464,12 +498,6 @@
             "path": "/outreach",
             "read": "2026-05-12",
             "basis": "stated"
-          },
-          {
-            "quote": "We also serve monthly thousands of immigrants, refugees and members of LGBT community",
-            "path": "/outreach",
-            "read": "2026-05-12",
-            "basis": "stated"
           }
         ]
       }
@@ -484,13 +512,19 @@
             "path": "/",
             "read": "2026-05-12",
             "basis": "stated"
+          },
+          {
+            "quote": "the parishioners of the Congregational Church",
+            "path": "/history",
+            "read": "2026-05-12",
+            "basis": "stated"
           }
         ]
       },
       "statementOfFaith": {
         "value": {
           "summary": "The church believes that God loves all people equally regardless of mental health status and affirms the guidance of the Holy Spirit.",
-          "path": "god_loves_all_equally"
+          "path": "God's love and the Holy Spirit"
         },
         "badge": "alpha",
         "evidence": [
@@ -549,14 +583,14 @@
         ]
       },
       "communionAccess": {
-        "value": "believers",
+        "value": "open_to_all",
         "badge": "published",
         "evidence": [
           {
-            "quote": "We believe that all people of faith are invited to join Christ at Christ’s table for the sacrament of Communion.",
-            "path": "https://www.ucc.org/what-we-believe/",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "All are welcome to partake of Communion",
+            "path": "/worship-1",
+            "read": "2026-05-12",
+            "basis": "stated"
           }
         ]
       },
@@ -576,15 +610,14 @@
     "leadership": {
       "leadPastor": {
         "value": {
-          "name": "Michele",
-          "title": "Pastor",
+          "name": "Michele Bagby Allan",
           "role": "lead_pastor"
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Pastor Michele",
-            "path": "/",
+            "quote": "Rev. Michele Bagby Allan,\nPastor",
+            "path": "/about-us",
             "read": "2026-05-12",
             "basis": "stated"
           }
@@ -601,7 +634,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Rev. Michele Bagby Allan joined the First Congregational Church Norwood community in 2016 … first as a seminary student at Harvard Divinity School",
+            "quote": "Rev. Michele Bagby Allan joined the First Congregational Church Norwood community in 2016.  She is a native Californian … first as a seminary student at Harvard Divinity School",
             "path": "/about-us",
             "read": "2026-05-12",
             "basis": "stated"
@@ -611,23 +644,18 @@
       "staff": {
         "value": [
           {
-            "title": "Dr.",
             "role": "organist_pianist"
           },
           {
-            "title": "",
             "role": "education_discipleship"
           },
           {
-            "title": "",
             "role": "administration"
           },
           {
-            "title": "",
             "role": "communications"
           },
           {
-            "title": "",
             "role": "facilities"
           },
           {
@@ -637,7 +665,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Dr. [name],\nDirector of Music/Accompanist",
+            "quote": "[name],\nDirector of Music/Accompanist",
             "path": "/about-us",
             "read": "2026-05-12",
             "basis": "stated"
@@ -695,13 +723,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Welcome to the First Congregational Church in Norwood website",
-            "path": "/",
-            "read": "2026-05-12",
-            "basis": "stated"
-          },
-          {
-            "quote": "First Congregational Church in Norwood is a friendly, safe, inviting place",
+            "quote": "First Congregational Church in Norwood is a friendly, safe, inviting place to come and explore your faith",
             "path": "/about-us-1",
             "read": "2026-05-12",
             "basis": "stated"
@@ -715,36 +737,36 @@
         ]
       },
       "mission": {
-        "value": "to be a vital church in Norwood for at least another 280 years",
+        "value": "To be a growing Christian community of faith, fellowship, and spirituality, leading through service and working for justice in our communities.",
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "hope to be a vital church in Norwood for at least another 280 years",
-            "path": "/",
+            "quote": "Our purpose is to be a growing Christian community of faith, fellowship, and spirituality, leading through service and working for justice in our communities",
+            "path": "/about-us-1",
             "read": "2026-05-12",
             "basis": "stated"
           }
         ]
       },
       "selfDescription": {
-        "value": "an intergenerational, progressive Christian Community",
+        "value": "A friendly, safe, inviting place to come and explore your faith; seekers and searchers, travelers together on our faith journeys.",
         "badge": "published",
         "evidence": [
           {
-            "quote": "We are grateful that we are an intergenerational, progressive Christian Community",
-            "path": "/",
+            "quote": "First Congregational Church in Norwood is a friendly, safe, inviting place to come and explore your faith … We are seekers and searchers, travelers together on our faith journeys",
+            "path": "/about-us-1",
             "read": "2026-05-12",
             "basis": "stated"
           }
         ]
       },
       "history": {
-        "value": "The church first gathered in 1736 in what was then South Dedham and has since worshipped, prayed, worked for justice, and contributed to the community.",
+        "value": "Founded in 1736, the church grew from the South Dedham parish. It officially became First Congregational Church in 1895 and moved to its present complex in 1961.",
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The First Congregational Church in Norwood first gathered in 1736 in what was then South Dedham",
-            "path": "/",
+            "quote": "the church was founded in 1736 … In 1895, the name changed officially to First Congregational Church … The present First Congregational Church complex … was dedicated in 1961",
+            "path": "/history",
             "read": "2026-05-12",
             "basis": "stated"
           }
@@ -754,12 +776,6 @@
         "value": 1736,
         "badge": "published",
         "evidence": [
-          {
-            "quote": "The First Congregational Church in Norwood first gathered in 1736",
-            "path": "/",
-            "read": "2026-05-12",
-            "basis": "stated"
-          },
           {
             "quote": "the church was founded in 1736",
             "path": "/history",
@@ -771,37 +787,50 @@
       "affiliations": {
         "value": [
           {
-            "kind": "convention",
-            "name": "The United Church of Christ"
-          },
-          {
-            "kind": "conference",
-            "name": "Massachusetts Conference of the United Church of Christ"
+            "kind": "affirming_network",
+            "name": "United Church of Christ"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "We are an Open and Affirming congregation affiliated with The United Church of Christ",
-            "path": "/",
-            "read": "2026-05-12",
-            "basis": "stated"
-          },
-          {
-            "quote": "as outlined by The United Church of Christ",
-            "path": "/open-affirming",
-            "read": "2026-05-12",
-            "basis": "stated"
-          },
-          {
-            "quote": "voted to adopt the guidelines, as outlined by The United Church of Christ, to become an Open & Affirming congregation",
+            "quote": "this congregation voted to adopt the guidelines, as outlined by The United Church of Christ, to become an Open & Affirming congregation",
             "path": "/history",
             "read": "2026-05-12",
             "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "faith",
+          "fellowship",
+          "spirituality",
+          "service",
+          "justice",
+          "welcoming",
+          "inclusive",
+          "supportive",
+          "engaged in the mental health of our community",
+          "Engaged"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our purpose is to be a growing Christian community of faith, fellowship, and spirituality, leading through service and working for justice in our communities",
+            "path": "/about-us-1",
+            "read": "2026-05-12",
+            "basis": "stated"
           },
           {
-            "quote": "with the Massachusetts Conference of the United Church of Christ",
-            "path": "/open-affirming",
+            "quote": "We are a W.I.S.E. Congregation:\n\n(welcoming, inclusive, supportive & engaged\nin the mental health of our community and the wider world",
+            "path": "/about-us-1",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Welcoming, Inclusive, Supportive, and Engaged",
+            "path": "/wise-program",
             "read": "2026-05-12",
             "basis": "stated"
           }

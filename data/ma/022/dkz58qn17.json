@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -37,14 +37,6 @@
             "kind": "main_worship",
             "language": "en",
             "campus": "Symphony Church Office",
-            "seasonal": false
-          },
-          {
-            "day": "sunday",
-            "time": "10:00",
-            "kind": "main_worship",
-            "language": "en",
-            "campus": "Washburn Hall on Lesley University's Brattle Campus",
             "seasonal": false
           },
           {
@@ -69,32 +61,13 @@
             "kind": "prayer",
             "language": "en",
             "seasonal": false
-          },
-          {
-            "day": "friday",
-            "time": "19:30",
-            "kind": "youth",
-            "language": "en",
-            "seasonal": false
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "9AM Service\nat the Symphony Church Office",
-            "path": "/",
-            "read": "2026-06-08",
-            "basis": "stated"
-          },
-          {
             "quote": "9AM Family Service … We gather at the Symphony Church Office",
             "path": "/pages/welcome",
-            "read": "2026-06-08",
-            "basis": "stated"
-          },
-          {
-            "quote": "10AM Cambridge Service\nat Washburn Hall on Lesley University's\nBrattle Campus in Harvard Square",
-            "path": "/",
             "read": "2026-06-08",
             "basis": "stated"
           },
@@ -105,25 +78,13 @@
             "basis": "stated"
           },
           {
-            "quote": "11AM Service\nat the Paradise Rock Club on\nCommonwealth Avenue",
-            "path": "/",
-            "read": "2026-06-08",
-            "basis": "stated"
-          },
-          {
             "quote": "11AM General Congregation Service … We gather each Sunday at 11:00AM at the Paradise Rock Club",
             "path": "/pages/welcome",
             "read": "2026-06-08",
             "basis": "stated"
           },
           {
-            "quote": "Monday Night Prayer\n\n8:00PM\nSymphony Church Office",
-            "path": "/events",
-            "read": "2026-06-08",
-            "basis": "stated"
-          },
-          {
-            "quote": "New Song is our Young Adult Friday worship gathering",
+            "quote": "Monday Night Prayer\n\n8:00PM",
             "path": "/events",
             "read": "2026-06-08",
             "basis": "stated"
@@ -224,6 +185,30 @@
           }
         ]
       },
+      "children": {
+        "value": [
+          {
+            "name": "Children's Ministry",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our 9AM Service is geared towards families and includes children's ministry",
+            "path": "/pages/welcome",
+            "read": "2026-06-08",
+            "basis": "stated"
+          }
+        ]
+      },
       "youth": {
         "value": [
           {
@@ -253,7 +238,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "We begin in musical worship with 9AM Family Service … 6th-12th grade … Friday night gatherings are a time to unwind",
+            "quote": "We begin in musical worship with 9AM Family Service … Friday night gatherings are a time to unwind … 6th-12th grade",
             "path": "/pages/youth",
             "read": "2026-06-08",
             "basis": "stated"
@@ -276,16 +261,14 @@
                   "sunday"
                 ],
                 "time": "09:00",
-                "frequency": "weekly"
+                "frequency": "weekly",
+                "note": "Takes place at the same time as the 9AM Service."
               }
             ]
           },
           {
             "name": "Children’s Ministry",
-            "ages": {
-              "min": "child",
-              "max": "child"
-            }
+            "meets": []
           }
         ],
         "badge": "alpha",
@@ -297,7 +280,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Our ministry also exists to provide support to our growing families in our church community",
+            "quote": "The mission of Children’s Ministry is to provide a safe space where children can have fun and grow in their relationship with Jesus",
             "path": "/pages/ministry-teams",
             "read": "2026-06-08",
             "basis": "stated"
@@ -332,35 +315,34 @@
           }
         ]
       },
-      "adultEducation": {
-        "value": [
-          {
-            "name": "Experiencing God",
-            "kind": "discipleship_course"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Experiencing God is a 10-week journey where we seek to hear the voice of God, know the will of God, and live it out",
-            "path": "/pages/friday-discipleship",
-            "read": "2026-06-08",
-            "basis": "stated"
-          }
-        ]
-      },
       "youngAdults": {
         "value": [
           {
             "name": "Cambridge Bible Study",
             "ages": {
               "min": "college years",
-              "max": "college years"
+              "max": ""
             },
             "meets": [
               {
                 "days": [
                   "tuesday"
+                ],
+                "time": "19:30",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Encore",
+            "ages": {
+              "min": "college years",
+              "max": ""
+            },
+            "meets": [
+              {
+                "days": [
+                  "friday"
                 ],
                 "time": "19:30",
                 "frequency": "weekly"
@@ -389,13 +371,19 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Cambridge Bible Study … Tuesdays at 7:30PM … Reach out to [name] for more info",
+            "quote": "Cambridge Bible Study\nFor our newly launched Cambridge service, we have a Bible study group … Tuesdays at 7:30PM … Reach out to [name] for more info",
             "path": "/college",
             "read": "2026-06-08",
             "basis": "stated"
           },
           {
-            "quote": "New Song\nis our Friday large group gathering where we worship and fellowship together with all young adults.\n\nJoin us at 7:30pm",
+            "quote": "Encore\nCollege-wide large group gatherings that bring our entire college family together for worship and fellowship.\n \nFridays @ 7:30PM",
+            "path": "/college",
+            "read": "2026-06-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "New Song\nis our Friday large group gathering … Join us at 7:30pm",
             "path": "/young-adults",
             "read": "2026-06-08",
             "basis": "stated"
@@ -441,18 +429,11 @@
       "musicArts": {
         "value": [
           {
-            "name": "Worship",
             "kind": "band"
           }
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "[name]\nWorship Director",
-            "path": "/leadership",
-            "read": "2026-06-08",
-            "basis": "stated"
-          },
           {
             "quote": "We're looking for all musicians ranging from guitar, drums, piano, strings, and vocalists",
             "path": "/pages/ministry-teams",
@@ -469,37 +450,31 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "The core of our inner city outreach ministry entails building meaningful, Christ-centered relationships",
-            "path": "/pages/serve-the-city",
-            "read": "2026-06-08",
-            "basis": "stated"
-          },
-          {
-            "quote": "Serve breakfast at the Congregación León de Judá",
-            "path": "/pages/serve-the-city",
-            "read": "2026-06-08",
-            "basis": "stated"
-          },
-          {
-            "quote": "Go out on the streets near Boston Medical Center to pray for and share the gospel",
-            "path": "/pages/serve-the-city",
-            "read": "2026-06-08",
-            "basis": "stated"
-          },
-          {
-            "quote": "haircutting at a men’s rehab center and hosting journaling groups at a women’s homeless shelter",
-            "path": "/pages/serve-the-city",
-            "read": "2026-06-08",
-            "basis": "stated"
-          },
-          {
             "quote": "Do you have a heart for mentoring, tutoring, or loving God's children",
             "path": "/pages/serve-the-city",
             "read": "2026-06-08",
             "basis": "stated"
           },
           {
-            "quote": "Afterschool Childcare for ESOL (English for Speakers of Other Languages classes",
+            "quote": "Symphony Church partners with Boston Public Schools in Brighton through our Education Initiative Ministry",
+            "path": "/pages/serve-the-city",
+            "read": "2026-06-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "This Spring, our ministry team is looking for those who can provide either:\n1. Classroom assistance and/or tutoring\n2. Afterschool Childcare",
+            "path": "/pages/serve-the-city",
+            "read": "2026-06-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "On Saturday mornings, we partner with churches through Miracle Mile Ministries to:\n1. Serve breakfast … 2. Go out on the streets",
+            "path": "/pages/serve-the-city",
+            "read": "2026-06-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are involved in other activities in the city such as haircutting at a men’s rehab center and hosting journaling groups",
             "path": "/pages/serve-the-city",
             "read": "2026-06-08",
             "basis": "stated"
@@ -563,7 +538,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "As a member of Acts Ministries International (AMI™), Symphony Church is committed to supporting and sending out missionaries around the world",
+            "quote": "As a member of Acts Ministries International (AMI™",
             "path": "/pages/missions",
             "read": "2026-06-08",
             "basis": "stated"
@@ -628,6 +603,20 @@
           {
             "quote": "Pastor Barry Kang\nLead Pastor",
             "path": "/podcasts/media",
+            "read": "2026-06-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "summary": "Formerly a bond trader in Los Angeles, he served as a college pastor at Church of Southland before planting Symphony Church in Boston."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In 2003, God gave Barry Kang, then a 27-year-old bond trader in Los Angeles, a heart and calling toward college students",
+            "path": "/who-we-are",
             "read": "2026-06-08",
             "basis": "stated"
           }
@@ -751,24 +740,6 @@
       }
     },
     "about": {
-      "name": {
-        "value": "Symphony Church",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Symphony Church",
-            "path": "/",
-            "read": "2026-06-08",
-            "basis": "stated"
-          },
-          {
-            "quote": "Symphony Church",
-            "path": "/who-we-are",
-            "read": "2026-06-08",
-            "basis": "stated"
-          }
-        ]
-      },
       "mission": {
         "value": "Raising up Kingdom workers transformed by Christ to serve the world.",
         "badge": "alpha",
@@ -776,6 +747,18 @@
           {
             "quote": "Raising up Kingdom workers transformed by Christ to serve the world",
             "path": "/",
+            "read": "2026-06-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Founded in 2010 after Pastor Barry Kang's calling in 2003, the church grew from a plant in Boston to a multi-site community that also sent a team to plant in Taipei.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The official launch of Symphony Church was September 5th, 2010 … We planted a second site in the Fenway area in 2015. We sent a team to plant a church in Taipei, Taiwan, in 2018",
+            "path": "/who-we-are",
             "read": "2026-06-08",
             "basis": "stated"
           }
@@ -798,10 +781,6 @@
           {
             "kind": "network",
             "name": "Acts Ministries International"
-          },
-          {
-            "kind": "network",
-            "name": "Acts Ministries International (AMI™)"
           }
         ],
         "badge": "beta",
@@ -813,7 +792,7 @@
             "basis": "stated"
           },
           {
-            "quote": "As a member of Acts Ministries International (AMI™), Symphony Church is committed to supporting and sending out missionaries around the world",
+            "quote": "As a member of Acts Ministries International (AMI™",
             "path": "/pages/missions",
             "read": "2026-06-08",
             "basis": "stated"

@@ -31,11 +31,200 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "monday",
+            "time": "09:30",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday Worship - 9:00 am",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "you’re always invited to join us on Sunday mornings at 9 am for in person worship",
+            "path": "/worship",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bible Study - Mondays at 9:30 am",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "102 E Baldwin",
+            "city": "Apple River",
+            "state": "IL",
+            "zip": "61001",
+            "kind": "physical"
+          },
+          {
+            "street": "PO Box 188",
+            "city": "Apple River",
+            "state": "IL",
+            "zip": "61001",
+            "kind": "mailing"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Address\n\n102 E Baldwin, PO Box 188 Apple River, IL 61001",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "PO Box 188 Apple River, IL 61001",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "vimeo"
+          ],
+          "url": "https://vimeo.com/arumcsmumc",
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "All of our online services can be found at https://vimeo.com/arumcsmumc",
+            "path": "/worship",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "come for Bible Study at 9 am each Monday",
+            "path": "/events",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "monday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Bible Study - Mondays at 9:30 am",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "food",
+            "name": "Bread of Life Food Pantry",
+            "partner": "First Presbyterian Church and St. Joseph’s Catholic Church"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Bread of Life Food Pantry is a cooperative effort among Apple River United Methodist Church, First Presbyterian Church and St. Joseph’s Catholic Church",
+            "path": "/foodpantry",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "Food Pantry",
+            "kind": "food_pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Compassionately reach out to your neighbors at the Food Pantry",
+            "path": "/ministry",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Methodist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Apple River United Methodist Church",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -47,7 +236,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
@@ -112,7 +301,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
@@ -124,17 +313,94 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Libby Rutherford",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our pastor is Libby Rutherford",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Apple River United Methodist Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Apple River United Methodist Church",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Loving God, loving our community and loving one another since 1858.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Loving God, loving our community and loving one another since 1858",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are a small church with a big heart!",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a small church with a big heart",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The church started in 1858, a few years after the railroad came to town. The first sermon was preached by Peter Cartwright.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We started in 1858, a few years after the railroad came to town … The famous evangelist and circuit rider Peter Cartwright preached the first sermon at church",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1858,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We started in 1858",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
           }
         ]
       }
