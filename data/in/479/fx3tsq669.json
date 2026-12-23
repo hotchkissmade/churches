@@ -27,14 +27,153 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Join us on Sunday Mornings at 10:30am",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Join us every Sunday at 10:30",
+            "path": "/visit",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "Connection Team will be hanging out in the lobby"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our Connection Team will be hanging out in the lobby, and they are excited to meet you",
+            "path": "/visit",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Adult",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "life_group"
+          },
+          {
+            "name": "Young Adult (18-30)",
+            "ages": {
+              "min": "18",
+              "max": "30"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "young_adults"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Adult - Wednesdays 6pm (Family Center",
+            "path": "/growth-groups",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Adult - Thursdays (Family Center",
+            "path": "/growth-groups",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Young Adult (18-30) - Wednesdays 6pm (Church Classroom",
+            "path": "/growth-groups",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youngAdults": {
+        "value": [
+          {
+            "name": "Student Ministry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "[name] and Jess Thomas\n\nStudent Ministry Pastor",
+            "path": "/the-branch-team",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mediaTech": {
+        "value": [
+          {
+            "name": "Technology Team"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "[name]\n\nTechnology Team Leader",
+            "path": "/the-branch-team",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "As a Wesleyan congregation, we value both personal spiritual growth and compassionate social witness",
+            "path": "/our-beliefs",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
           {
             "quote": "This prepares for the crisis of entire sanctification which is wrought instantaneously when believers present themselves as living sacrifices",
             "path": "https://www.wesleyan.org/about/articles-of-religion",
@@ -43,9 +182,24 @@
           }
         ]
       },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church is centered on helping people know Jesus, believing that he changes lives, families, and communities through worship, teaching, ministries, and outreach.",
+          "path": "/about-us"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Everything we do—our worship, our teaching, our ministries, and our outreach—is centered on helping people know him",
+            "path": "/about-us",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "They are the inspired and infallibly written Word of God, fully inerrant in their original manuscripts and superior to all human authority",
@@ -57,13 +211,52 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe in one God,\nthe Father, the Almighty … We believe in one Lord, Jesus Christ",
+            "path": "/our-beliefs",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "We believe in the Holy Spirit",
+            "path": "/our-beliefs",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
           {
             "quote": "Within this unity there are three persons of one essential nature, power and eternity — the Father, the Son and the Holy Spirit.",
             "path": "https://www.wesleyan.org/about/articles-of-religion",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "the transforming grace of God through Jesus Christ",
+            "path": "/our-beliefs",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "apostles_creed",
+          "nicene_creed"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "These beliefs are most simply summarized in the Apostles’ Creed and the Nicene Creed",
+            "path": "/our-beliefs",
+            "read": "2026-06-15",
+            "basis": "stated"
           }
         ]
       },
@@ -97,16 +290,145 @@
       },
       "ritesOffered": {
         "value": [
-          "baptism",
-          "communion"
+          "baptism"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "We acknowledge one baptism for the forgiveness of sins",
+            "path": "/our-beliefs",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
           {
             "quote": "We believe that water baptism and the Lord’s Supper are the sacraments of the church commanded by Christ and ordained as a means of grace when received through faith.",
             "path": "https://www.wesleyan.org/about/articles-of-religion",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Ben Thomas",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Ben and Tiffany Thomas\n\nLead Pastor",
+            "path": "/the-branch-team",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "children"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nKids Ministry Team Leader",
+            "path": "/the-branch-team",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nInterim Worship Team Leader",
+            "path": "/the-branch-team",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nAdministration Team Leader",
+            "path": "/the-branch-team",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "The Branch Wesleyan Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Branch Wesleyan Church",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "We are a church dedicated to following Jesus and where he leads.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a church dedicated to following Jesus and where he leads",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are a church dedicated to following Jesus and where he leads. He is the vine, we are the branches.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a church dedicated to following Jesus and where he leads. He is the vine, we are the branches",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The Branch has existed for over 100 years.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Branch has existed for over 100 years",
+            "path": "/about-us",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Love God",
+          "Love Others",
+          "Follow Jesus",
+          "welcoming, Christ-centered community rooted deeply in Scripture"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Love God. Love Others. Follow Jesus",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "our purpose remains the same—to be a welcoming, Christ-centered community rooted deeply in Scripture",
+            "path": "/about-us",
+            "read": "2026-06-15",
+            "basis": "stated"
           }
         ]
       }

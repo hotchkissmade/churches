@@ -27,11 +27,187 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "18:00",
+            "kind": "youth",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Sunday service begins at 10:00 AM",
+            "path": "/",
+            "read": "2026-08-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "We gather every Sunday at 10:00 AM",
+            "path": "/about",
+            "read": "2026-08-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "Youth Group meets every Sunday evening from 6–8 PM",
+            "path": "/",
+            "read": "2026-08-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "youth group … meets every Sunday evening from 6–8 PM",
+            "path": "/about",
+            "read": "2026-08-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "stop by the welcome area",
+            "say hello",
+            "ask any questions"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "If you’re new, you can stop by the welcome area, say hello, and ask any questions",
+            "path": "/about",
+            "read": "2026-08-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 75,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "for about an hour and 15 minutes",
+            "path": "/about",
+            "read": "2026-08-03",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "youth": {
+        "value": [
+          {
+            "name": "youth group",
+            "ages": {
+              "min": "6th grade",
+              "max": "12th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our youth group, led by [name], is for students in 6th–12th grade [name] meets every Sunday evening from 6–8 PM",
+            "path": "/about",
+            "read": "2026-08-03",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Stronger Branches",
+            "kind": "discipleship_course"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Stronger Branches is Branches Vineyard Church’s primary hands-on approach to building disciples like Jesus commanded",
+            "path": "/strongerbranches",
+            "read": "2026-08-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Communion",
+            "when": "first Sunday of every month"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We share Communion together on the first Sunday of every month",
+            "path": "/",
+            "read": "2026-08-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mediaTech": {
+        "value": [
+          {
+            "name": "Communications"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "He oversees Worship, Communications, Discipleship [name] Leader Development",
+            "path": "/staff",
+            "read": "2026-08-03",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "A Spirit-centered community focused on Jesus, seeking to follow Him and experience the Holy Spirit.",
+          "path": "/about"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "building a loving, Spirit-centered community—centered on Jesus, shaped by the Spirit, and open to everyone",
+            "path": "/about",
+            "read": "2026-08-03",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We believe that the Holy Spirit inspired the human authors of Holy Scripture so that the Bible is without error in the original manuscripts.",
@@ -43,7 +219,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "From all eternity He exists as the One Living and True God in three persons of one substance, the Father, the Son, and the Holy Spirit, equal in power and glory.",
@@ -81,13 +257,220 @@
     "sacraments": {
       "communionAccess": {
         "value": "believers",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "two ordinances to the Church: water baptism and the Lord’s Supper. Both are available to all believers.",
             "path": "https://vineyardusa.org/Vineyard-Core-Values-Beliefs.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "communionFrequency": {
+        "value": "monthly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We share Communion together on the first Sunday of every month",
+            "path": "/",
+            "read": "2026-08-03",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Amanda Clark",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Amanda Clark — Lead Pastor",
+            "path": "/staff",
+            "read": "2026-08-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "Master’s in New Testament Theology from Northern Seminary"
+          ],
+          "summary": "Amanda loves Jesus and hands-on, culturally relevant ministry. She’s passionate about radical hospitality and building community through meaningful relationships."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Amanda earned her Master’s in New Testament Theology from Northern Seminary",
+            "path": "/staff",
+            "read": "2026-08-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "youth"
+          },
+          {
+            "role": "youth"
+          },
+          {
+            "role": "education_discipleship"
+          },
+          {
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our youth group, led by [name]",
+            "path": "/about",
+            "read": "2026-08-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] — Youth Ministry Overseer",
+            "path": "/staff",
+            "read": "2026-08-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "led by [name]",
+            "path": "/about",
+            "read": "2026-08-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] — Discipleship Overseer",
+            "path": "/staff",
+            "read": "2026-08-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] — Office Assistant & Bookkeeper",
+            "path": "/staff",
+            "read": "2026-08-03",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Branches Vineyard",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Branches Vineyard is a welcoming, diverse community",
+            "path": "/",
+            "read": "2026-08-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "LOVING GOD, LOVING OTHERS, AND MAKING DISCIPLES",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "we're a Vineyard church LOVING GOD, LOVING OTHERS, AND MAKING DISCIPLES in Warsaw Indiana",
+            "path": "/",
+            "read": "2026-08-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Branches Vineyard is a welcoming, diverse community—made up of people from many ethnic backgrounds, political perspectives, church traditions, and ages.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Branches Vineyard is a welcoming, diverse community—made up of people from many ethnic backgrounds, political perspectives, church traditions, and ages",
+            "path": "/",
+            "read": "2026-08-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Branches is a Vineyard church planted in 2015.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Branches is a Vineyard church planted in 2015",
+            "path": "/about",
+            "read": "2026-08-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 2015,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "planted in 2015",
+            "path": "/about",
+            "read": "2026-08-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "network",
+            "name": "Vineyard"
+          },
+          {
+            "kind": "network",
+            "name": "Vineyard USA"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "we're a Vineyard church",
+            "path": "/",
+            "read": "2026-08-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "Branches Vineyard is part of Vineyard USA",
+            "path": "/about",
+            "read": "2026-08-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "LOVING GOD",
+          "LOVING OTHERS",
+          "MAKING DISCIPLES",
+          "Building a loving, Spirit-centered community"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "LOVING GOD, LOVING OTHERS, AND MAKING DISCIPLES",
+            "path": "/",
+            "read": "2026-08-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "CORE VALUES AND BELIEFS\n\n\n\nBuilding a Loving, Spirit-Centered Community",
+            "path": "/about",
+            "read": "2026-08-03",
+            "basis": "stated"
           }
         ]
       }

@@ -27,24 +27,16 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
           {
             "day": "sunday",
             "time": "10:15",
-            "kind": "divine_service",
-            "name": "Divine Service",
+            "kind": "main_worship",
             "language": "en",
             "seasonal": false
-          },
-          {
-            "day": "wednesday",
-            "time": "19:00",
-            "kind": "midweek",
-            "language": "en",
-            "seasonal": true
           }
         ],
         "badge": "beta",
@@ -57,12 +49,6 @@
           },
           {
             "quote": "Divine Service                   Sunday 10:15",
-            "path": "/worship",
-            "read": "2026-05-20",
-            "basis": "stated"
-          },
-          {
-            "quote": "During Advent and Lent, mid-week services are held on Wednesday evenings at 7:00pm",
             "path": "/worship",
             "read": "2026-05-20",
             "basis": "stated"
@@ -93,13 +79,32 @@
         "value": [
           {
             "name": "Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
             "kind": "bible_study"
+          },
+          {
+            "name": "Book Club",
+            "kind": "affinity"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Adults meet for Sunday Bible Fellowship with our Pastor in the Sanctuary for a time of Bible reading, prayer and discussion",
+            "quote": "Bible Study\n\n9:00am Sunday\n\nAdults meet for Sunday Bible Fellowship with our Pastor",
+            "path": "/learn",
+            "read": "2026-05-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Trinity's book club is an exciting time to come together with others and read relevant books",
             "path": "/learn",
             "read": "2026-05-20",
             "basis": "stated"
@@ -108,6 +113,23 @@
       },
       "adultEducation": {
         "value": [
+          {
+            "name": "Adult Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
           {
             "name": "Bible Study",
             "meets": [
@@ -120,12 +142,60 @@
               }
             ],
             "kind": "bible_study"
+          },
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          },
+          {
+            "name": "Confirmation",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "17:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "catechesis"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
+            "quote": "Adult Bible Study",
+            "path": "/",
+            "read": "2026-05-20",
+            "basis": "stated"
+          },
+          {
             "quote": "Bible Study\n\n9:00am Sunday\n\nAdults meet for Sunday Bible Fellowship",
+            "path": "/learn",
+            "read": "2026-05-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School",
+            "path": "/",
+            "read": "2026-05-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Confirmation class teaches baptized Christians Martin Luther's theology on the Ten Commandments, the Apostles' Creed, the Lord's Prayer, Baptism, Confession, and the Eucharist",
             "path": "/learn",
             "read": "2026-05-20",
             "basis": "stated"
@@ -257,6 +327,21 @@
       }
     },
     "online": {
+      "app": {
+        "value": {
+          "provider": "other",
+          "name": "Tithe.ly"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "You can also download the Tithe.ly app for your smartphone if you would prefer to give in that way",
+            "path": "/give",
+            "read": "2026-05-20",
+            "basis": "stated"
+          }
+        ]
+      },
       "onlineGiving": {
         "value": {
           "platform": "tithely",
@@ -268,7 +353,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "You can now give to Trinity ONLINE … You can also download the Tithe.ly app for your smartphone",
+            "quote": "We are happy to announce that we now have a new way to give to Trinity using Tithe.ly",
             "path": "/give",
             "read": "2026-05-20",
             "basis": "stated"

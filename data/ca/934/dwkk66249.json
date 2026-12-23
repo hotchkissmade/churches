@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -75,6 +75,23 @@
           }
         ]
       },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "A cheerful face will be waiting for YOU on Sunday, will show you around, grab you a coffee, and introduce you to Will and Lori.",
+            "They will even save you a seat."
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A cheerful face will be waiting for YOU on Sunday, will show you around, grab you a coffee, and introduce you to Will and Lori. They will even save you a seat",
+            "path": "/new-here",
+            "read": "2026-03-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "livestream": {
         "value": {
           "platforms": [
@@ -91,54 +108,25 @@
             "basis": "stated"
           }
         ]
-      },
-      "buildings": {
-        "value": [
-          "sanctuary",
-          "playground"
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Kids sign in is in our main sanctuary … You will pick up your kids outside on the playground",
-            "path": "/new-here",
-            "read": "2026-03-18",
-            "basis": "stated"
-          }
-        ]
       }
     },
-    "family": {
-      "youth": {
+    "ministries": {
+      "smallGroups": {
         "value": [
           {
-            "name": "Transformed Discipleship",
-            "ages": {
-              "min": "13",
-              "max": "18"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "frequency": "biweekly"
-              }
-            ]
+            "kind": "life_group"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Teens have a Sunday morning class, “Transformed Discipleship”, on the first [name] third Sunday of the month",
+            "quote": "Find a small group [name] get plugged in today",
             "path": "/",
             "read": "2026-03-18",
             "basis": "stated"
           }
         ]
-      }
-    },
-    "ministries": {
+      },
       "women": {
         "value": [
           {
@@ -193,6 +181,20 @@
           {
             "quote": "Man Plan",
             "path": "/events",
+            "read": "2026-03-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "Join us Sunday mornings to pray for service"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Join us Sunday mornings to pray for service\n\n\n• 9:30 - 9:50",
+            "path": "/",
             "read": "2026-03-18",
             "basis": "stated"
           }
@@ -293,7 +295,8 @@
             "kind": "community_events"
           },
           {
-            "kind": "food"
+            "kind": "food",
+            "name": "Echo homeless shelter"
           },
           {
             "kind": "tutoring_school",
@@ -305,6 +308,12 @@
           {
             "quote": "We have several garden beds for church produce that go on our church farm stand",
             "path": "/community-garden",
+            "read": "2026-03-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "we adopt a local family in need … filling their wish lists … clothing, toys, practical needs",
+            "path": "/missions",
             "read": "2026-03-18",
             "basis": "stated"
           },
@@ -344,37 +353,13 @@
     "beliefs": {
       "statementOfFaith": {
         "value": {
-          "summary": "The church affirms the Bible as the inspired and authoritative Word of God. They believe in the Triune God (Father, Son, and Holy Spirit) and the current working of the Holy Spirit through spiritual gifts, healings, and miracles. They are called to love God and others, following the example of Jesus.",
+          "summary": "The church affirms the Bible as the inspired and authoritative Word of God. They believe in the Triune God (Father, Son, and Holy Spirit) and emphasize the current working of the Holy Spirit through spiritual gifts, healings, and miracles. They are called to love God and others, following the example of Jesus.",
           "path": "/about"
         },
         "badge": "alpha",
         "evidence": [
           {
             "quote": "We affirm the Bible as the inspired and authoritative Word of God; it is the foundation for our decisions and direction for how we live our lives",
-            "path": "/about",
-            "read": "2026-03-18",
-            "basis": "stated"
-          }
-        ]
-      },
-      "scriptureView": {
-        "value": "inspired_authoritative",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "We affirm the Bible as the inspired and authoritative Word of God",
-            "path": "/about",
-            "read": "2026-03-18",
-            "basis": "stated"
-          }
-        ]
-      },
-      "trinity": {
-        "value": "trinitarian",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "We believe in the Triune God: God the Father, Jesus the Son, and Holy Spirit",
             "path": "/about",
             "read": "2026-03-18",
             "basis": "stated"
@@ -388,6 +373,18 @@
           {
             "quote": "A free gift of grace that gives us freedom to have relationship with God",
             "path": "/jesus",
+            "read": "2026-03-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "spiritualGifts": {
+        "value": "continuationist",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We believe in the current working of the Holy Spirit, in the spiritual gifts given to us his people, and the outward expression of those gifts through healings and miracles",
+            "path": "/about",
             "read": "2026-03-18",
             "basis": "stated"
           }
@@ -427,10 +424,16 @@
       "staff": {
         "value": [
           {
+            "title": "CHILDRENS DIRECTOR",
             "role": "children"
           },
           {
+            "title": "WOMEN’S MINISTRY & ADMIN",
             "role": "administration"
+          },
+          {
+            "title": "HELMSMEN & HOSPITALITY",
+            "role": "volunteer_leader"
           }
         ],
         "badge": "published",
@@ -443,6 +446,12 @@
           },
           {
             "quote": "[name]\n   \n   WOMEN’S MINISTRY & ADMIN",
+            "path": "/leadership",
+            "read": "2026-03-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   HELMSMEN & HOSPITALITY",
             "path": "/leadership",
             "read": "2026-03-18",
             "basis": "stated"
@@ -465,6 +474,18 @@
       }
     },
     "about": {
+      "name": {
+        "value": "Father’s House",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Father’s House",
+            "path": "/",
+            "read": "2026-03-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "mission": {
         "value": "We nurture authentic relationships centered on Christ. We disciple believers of all ages through teaching and doing life together. We empower people to identify and live out their individual and corporate calling. We equip people to serve Atascadero with generous love, encouraging them to invite others to begin a relationship with Jesus.",
         "badge": "alpha",
@@ -478,11 +499,28 @@
         ]
       },
       "selfDescription": {
-        "value": "Spirit-led believers who want others to know we have been with Jesus. We desire to invite and draw others to Him.",
+        "value": "We believe that we’re better together and God has great things he wants to use you for!",
         "badge": "published",
         "evidence": [
           {
-            "quote": "We are Spirit-led believers who want others to know we have been with Jesus",
+            "quote": "We believe that we’re better together and God has great things he wants to use you for",
+            "path": "/",
+            "read": "2026-03-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Foursquare"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Father’s House church is part of the Foursquare denomination",
             "path": "/about",
             "read": "2026-03-18",
             "basis": "stated"

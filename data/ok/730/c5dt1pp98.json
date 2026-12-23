@@ -24,11 +24,141 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "friday",
+            "time": "06:30",
+            "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Join us for worship on Sundays at 10:00 am",
+            "path": "/",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "When: Fridays, 6:30 - 7:00 am",
+            "path": "/",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Childcare",
+            "ages": {
+              "min": "[name]",
+              "max": "5"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Childcare is available during the worship hour for walkers to 5 years of age",
+            "path": "/",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "seasonal"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School begins at 9:00 am",
+            "path": "/",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We also belong to the Presbyterian Church in America (PCA",
+            "path": "/about",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "reformed"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The PCA is a denomination in the Reformed tradition",
+            "path": "/about",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "King's Cross Church is rooted in historic, orthodox Christianity based on the teachings of Holy Scripture. They adhere to the Apostles' and Nicene Creeds and the Westminster Standards.",
+          "path": "Our Roots"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "King’s Cross Church is rooted in historic, orthodox Christianity based upon the teachings of Holy Scripture",
+            "path": "/about",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "subordinate to the Scriptures of the Old and New Testaments, the inerrant Word Of God",
@@ -40,10 +170,18 @@
       },
       "creeds": {
         "value": [
+          "apostles_creed",
+          "nicene_creed",
           "westminster_standards"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "Our faith is succinctly stated in the Apostles’ and Nicene Creeds … summarized in the Westminster Standards",
+            "path": "/about",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
           {
             "quote": "consists of its doctrinal standards set forth in the Westminster Confession of Faith, together with the Larger and Shorter Catechisms, and the Book of Church Order",
             "path": "https://pcanet.org/beliefs/",
@@ -59,7 +197,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "he is to baptize the child with water, by pouring or sprinkling it on the head of the child, without adding any other ceremony",
@@ -81,9 +219,24 @@
           }
         ]
       },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We administer the sacraments: baptism and the Lord’s Supper",
+            "path": "/about",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "may either invite all those who profess the true religion, and are communicants in good standing in any evangelical church, to participate in the ordinance",
@@ -95,6 +248,202 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Casey Shutt",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Casey Shutt\n   \n   Pastor",
+            "path": "/staff-leadership",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "summary": "Casey is perennially dumbfounded by God’s patience, love, and gentleness toward him in Christ. He married his wife, Sarah, in 2002 and they have three children."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Casey is perennially dumbfounded by God’s patience, love, and gentleness toward him in Christ",
+            "path": "/about",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "deacon"
+          },
+          {
+            "role": "deacon"
+          },
+          {
+            "role": "deacon"
+          },
+          {
+            "role": "deacon"
+          },
+          {
+            "role": "deacon"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n   \n   Deacon",
+            "path": "/staff-leadership",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Deacon",
+            "path": "/staff-leadership",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Deacon",
+            "path": "/staff-leadership",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Deacon",
+            "path": "/staff-leadership",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Deacon",
+            "path": "/staff-leadership",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "elder"
+          },
+          {
+            "role": "elder"
+          },
+          {
+            "role": "elder"
+          },
+          {
+            "role": "elder"
+          },
+          {
+            "role": "elder"
+          },
+          {
+            "role": "elder"
+          },
+          {
+            "role": "youth"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "preschool_director"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n   \n   Elder",
+            "path": "/staff-leadership",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Elder",
+            "path": "/staff-leadership",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Elder",
+            "path": "/staff-leadership",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Elder",
+            "path": "/staff-leadership",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Elder",
+            "path": "/staff-leadership",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Elder",
+            "path": "/staff-leadership",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Student Director",
+            "path": "/staff-leadership",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Worship Director",
+            "path": "/staff-leadership",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Admin Assistant",
+            "path": "/staff-leadership",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Nursery Director",
+            "path": "/staff-leadership",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Deaconess",
+            "path": "/staff-leadership",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Deaconess",
+            "path": "/staff-leadership",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "presbyterian",
@@ -114,15 +463,54 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "male_clergy_and_elders"
+          "stance": "male_clergy_and_elders",
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "In accord with Scripture, these offices are open to men only.",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "King's Cross Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "King’s Cross Church is rooted in historic, orthodox Christianity",
+            "path": "/about",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "We worship God together and give witness to His love for us in Jesus.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We worship God together and give witness to His love for us in Jesus",
+            "path": "/about",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A community of broken people finding restoration, rebellious sinners finding forgiveness, spent souls finding refreshment, and scattered minds finding focus in God’s love for us.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a community of … broken people finding restoration,\n\n * rebellious sinners finding forgiveness,\n\n * spent souls finding refreshment, and\n\n * scattered minds finding focus",
+            "path": "/about",
+            "read": "2026-08-14",
+            "basis": "stated"
           }
         ]
       }

@@ -31,13 +31,154 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:10",
+            "kind": "divine_service",
+            "name": "Resurrection Matins",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "divine_liturgy",
+            "name": "Divine Liturgy",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "18:00",
+            "kind": "vespers",
+            "name": "Great Vespers",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "monday",
+            "time": "08:30",
+            "kind": "divine_liturgy",
+            "name": "Divine Liturgy",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Every Sunday we have:\n\n     Resurrection Matins at 8:10 am",
+            "path": "/services",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Divine Liturgy at 9:30 am",
+            "path": "/services",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Service Time: Sunday mornings at 9:30 am",
+            "path": "/first-time-visitor",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Every Saturday we have:\n\n     Great Vespers at 6:00 pm",
+            "path": "/services",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Divine Liturgy on the day of the feast at 8:30 am",
+            "path": "/services",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "our little church",
+            "address": {
+              "street": "3560 Shawnee Road",
+              "city": "Lima",
+              "state": "OH",
+              "zip": "45805",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "our little church is only a few yards up on your left. The address is 3560 Shawnee Road",
+            "path": "/directions",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "business_casual",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Dress Code: No strict dress code, business casual is common",
+            "path": "/first-time-visitor",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Orthodox",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Stephen’s is a small, well-established Mission of the Orthodox Church",
+            "path": "/about-us",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "orthodox"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Stephen’s is a small, well-established Mission of the Orthodox Church",
+            "path": "/about-us",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Attending our Sunday morning service is the perfect way to experience Orthodoxy firsthand",
+            "path": "/first-time-visitor",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "sacraments": {
       "baptismMode": {
         "value": [
           "trine_immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the person is immersed three times in the water in the name of the Father, the Son and the Holy Spirit.",
@@ -74,9 +215,45 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "saturday"
+            ],
+            "time": "19:00",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Opportunity for Confession at 7:00 pm",
+            "path": "/services",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Joshua Coolman",
+          "title": "Fr.",
+          "role": "priest"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In June of 2021, Fr. Joshua Coolman moved from Indianapolis to Lima to serve as priest-in-charge at the Mission",
+            "path": "/about-us",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "episcopal"
@@ -88,6 +265,84 @@
             "path": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/holy-orders",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. Stephen's",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Fr. Mark Hodges stepped down from full-time ministry at St. Stephens",
+            "path": "/about-us",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "manifesting the ancient Christian faith through worship, prayer, and service in Lima, Ohio.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "St. Stephen’s is a small, well-established Mission of the Orthodox Church manifesting the ancient Christian faith through worship, prayer, and service in Lima, Ohio",
+            "path": "/about-us",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A small, well-established Mission of the Orthodox Church manifesting the ancient Christian faith through worship, prayer, and service in Lima, Ohio.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Stephen’s is a small, well-established Mission of the Orthodox Church manifesting the ancient Christian faith through worship, prayer, and service in Lima, Ohio",
+            "path": "/about-us",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The community began gathering in 1995, with Fr. Mark Hodges arriving in 1996. It received Mission status in 1999 and moved to its current building in 2005. Fr. Joshua Coolman has served as priest-in-charge since June 2021.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our community held its first gathering in Lima during the Advent season of 1995 … In June of 2021, Fr. Joshua Coolman moved from Indianapolis to Lima to serve as priest-in-charge at the Mission",
+            "path": "/about-us",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1995,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our community held its first gathering in Lima during the Advent season of 1995",
+            "path": "/about-us",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "worship",
+          "prayer",
+          "service"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "manifesting the ancient Christian faith through worship, prayer, and service in Lima, Ohio",
+            "path": "/about-us",
+            "read": "2026-06-15",
+            "basis": "stated"
           }
         ]
       }

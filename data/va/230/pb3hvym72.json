@@ -27,12 +27,171 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "scriptureView": {
-        "value": "inspired_authoritative",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Sunday Worship Service: 10:00 AM",
+            "path": "/",
+            "read": "2026-07-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bible Study: Wednesdays @ 7:00 PM",
+            "path": "/",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "8131 Roxbury Road",
+            "city": "Charles City",
+            "state": "VA",
+            "zip": "23030",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "8131 Roxbury Road, Charles City, VA 23030",
+            "path": "/",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "St. John Baptist Church",
+            "address": {
+              "street": "8131 Roxbury Road",
+              "city": "Charles City",
+              "state": "VA",
+              "zip": "23030",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "8131 Roxbury Road, Charles City, VA 23030",
+            "path": "/",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          },
+          {
+            "name": "Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School: 9:00 AM",
+            "path": "/",
+            "read": "2026-07-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bible Study: Wednesdays @ 7:00 PM",
+            "path": "/",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Baptist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Baptists are redeemed people",
+            "path": "/about",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes Jesus Christ is Savior and Lord, and that the Bible is God's inspired, authoritative, and all-sufficient Word. They observe believer's baptism by immersion and the Lord's Supper.",
+          "path": "/about"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Jesus Christ is Savior and Lord … The Bible is God’s Inspired Word … Two Ordinances. Baptists observe two ordinances: believer’s baptism and the Lord’s Supper",
+            "path": "/about",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inspired_authoritative",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "the Bible is the divinely inspired record of God’s actions in history, and believe it is a trustworthy, authoritative, and all-sufficient rule of faith and practice",
+            "path": "/about",
+            "read": "2026-07-16",
+            "basis": "stated"
+          },
           {
             "quote": "As the divinely-inspired word of God, the Bible for us reveals our faith and its mandated practice.",
             "path": "https://www.abc-usa.org/what-we-believe-the-bible",
@@ -43,7 +202,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the most authoritative guide to knowing and serving the triune God: Father, Son and Holy Spirit",
@@ -55,6 +214,20 @@
       }
     },
     "sacraments": {
+      "baptismMode": {
+        "value": [
+          "immersion"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We regard baptism by immersion as a symbol of death to the old life",
+            "path": "/about",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      },
       "baptismSubjects": {
         "value": "believers_only",
         "badge": "beta",
@@ -66,9 +239,40 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Baptists observe two ordinances: believer’s baptism and the Lord’s Supper",
+            "path": "/about",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Ellsworth Tait",
+          "title": "Rev.",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor: Rev. Ellsworth Tait",
+            "path": "/",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "congregational"
@@ -80,6 +284,43 @@
             "path": "https://www.abc-usa.org/what-we-believe-local-churches",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "We bring people to Jesus Christ through the St. John Baptist Church family, disciple them toward spiritual maturity; equip them for ministry, both in the church and the world...",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We bring people to Jesus Christ through the St. John Baptist Church family, disciple them toward spiritual maturity; equip them for ministry",
+            "path": "/",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "sharing the gospel of Christ",
+          "bringing people to Jesus Christ",
+          "discipling toward spiritual maturity",
+          "equipping for ministry"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe it is our mission to share the gospel of Christ",
+            "path": "/about",
+            "read": "2026-07-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "We bring people to Jesus Christ through the St. John Baptist Church family, disciple them toward spiritual maturity; equip them for ministry",
+            "path": "/about",
+            "read": "2026-07-16",
+            "basis": "stated"
           }
         ]
       }

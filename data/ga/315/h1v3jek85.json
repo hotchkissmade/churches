@@ -31,8 +31,836 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:30",
+            "kind": "main_worship",
+            "name": "Early Worship Service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "name": "Late Worship Service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "18:00",
+            "kind": "youth",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "10:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "10:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "8:30 AM\n\nEarly Worship Service",
+            "path": "/",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Early Worship: 8:30 AM",
+            "path": "/worship",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "9:30 AM\n\nSunday School",
+            "path": "/",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:30 AM\n\nLate Worship Service & Livestream",
+            "path": "/",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Late Worship & Livestream: 10:30 AM",
+            "path": "/worship",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Youth Gathering\n\nFrequency: Weekly\nDay: Sundays\nTime: 6:00 - 7:30 PM",
+            "path": "/events",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Men's Bible Study\n\nFrequency: Weekly\nDay: Wednesdays\nTime: 10:00 AM",
+            "path": "/events",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Women's Bible Study\n\nFrequency: Weekly\nDay: Thursdays\nTime: 10:00 AM",
+            "path": "/events",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical",
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Choirs, Instrumental Ensembles, and liturgical displays that enrich our worship",
+            "path": "/",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Traditional Service & Livestream: 10:30 AM",
+            "path": "/worship",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We sing old hymns and contemporary choruses",
+            "path": "/worship",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Watch on YouTube",
+            "path": "/worship",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "fellowship_hall",
+          "kitchen",
+          "classrooms"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "In 1984 it dedicated a new fellowship hall with a kitchen, choir rehearsal room, additional classrooms, a large multi-purpose recreation room and an enlarged sanctuary",
+            "path": "/our-story",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Children’s Sunday School",
+            "ages": {
+              "min": "K",
+              "max": "5th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "KidZ Crew",
+            "ages": {
+              "min": "Preschool",
+              "max": "5th"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "16:00",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Preschool/PreK",
+            "ages": {
+              "min": "Preschool",
+              "max": "PreK"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Children’s Sunday School meets every Sunday at 9:30 AM in the Children’s Hall and is open to children in Kindergarten through 5th grade",
+            "path": "/sunday-school",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Days: Every Wednesdays During the School Year … 4-6PM … Who: Grades Preschool - 5th",
+            "path": "/childrens-ministry",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Preschool/PreK … Focus that Preschool energy and curiosity on God and His Word",
+            "path": "/childrens-ministry",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "vbsCamps": {
+        "value": [
+          {
+            "name": "Vacation Bible School",
+            "ages": {
+              "min": "PreK",
+              "max": "5th"
+            },
+            "meets": [
+              {
+                "days": [
+                  "monday",
+                  "tuesday",
+                  "wednesday",
+                  "thursday",
+                  "friday"
+                ],
+                "frequency": "seasonal"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Takes Place Each June :: Grades PreK-5",
+            "path": "/childrens-ministry",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "preschool": {
+        "value": {
+          "name": "Saint Simons Presbyterian Preschool",
+          "ages": {
+            "min": "8 months",
+            "max": "Pre-K"
+          }
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Saint Simons\nPresbyterian Preschool … Ages: 8 months thru Pre-K",
+            "path": "/preschool",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Men's Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "mens"
+          },
+          {
+            "name": "Women's Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "womens"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Men's Bible Study\n\nFrequency: Weekly\nDay: Wednesdays\nTime: 10:00 AM",
+            "path": "/events",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Women's Bible Study\n\nFrequency: Weekly\nDay: Thursdays\nTime: 10:00 AM",
+            "path": "/events",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "kind": "bible_study"
+          },
+          {
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Discover upcoming gatherings, Bible studies, and opportunities to connect",
+            "path": "/",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "9:30 AM\n\nSunday School",
+            "path": "/",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "women": {
+        "value": [
+          {
+            "name": "Women's Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "10:00",
+                "frequency": "seasonal"
+              }
+            ]
+          },
+          {
+            "name": "Presbyterian Women Gatherings"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Women's Bible Study\n\nThursdays at 10AM",
+            "path": "/adult-ministry",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Presbyterian Women Gatherings\n\nFrequency: 2nd Tuesday Monthly",
+            "path": "/events",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men's Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "10:00",
+                "frequency": "seasonal"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Men's Bible Study\n\nWednesday at 10AM",
+            "path": "/adult-ministry",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Men's Bible Study\n\nFrequency: Weekly\nDay: Wednesdays\nTime: 10:00 AM",
+            "path": "/events",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "seniors": {
+        "value": [
+          {
+            "name": "Try Something New"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The purpose of Try Something New is to help fill the spiritual, physical, intellectual, emotional and social needs of God's older children at Saint Simons Presbyterian Church",
+            "path": "/adult-ministry",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "He has a particular focus in leading the \"Try Something New\" ministry for older adults",
+            "path": "/staff",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "singles": {
+        "value": [
+          {
+            "name": "singles activities"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Emotional Needs: Home visits, support groups, caregiver relief, singles activities, birthday recognition, and a greeting card ministry",
+            "path": "/adult-ministry",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "care": {
+        "value": [
+          {
+            "name": "Flower Ministry"
+          },
+          {
+            "name": "Grief Support Group"
+          },
+          {
+            "name": "Homebound Communion"
+          },
+          {
+            "name": "Meal Ministry"
+          },
+          {
+            "name": "Medical Supply Closet"
+          },
+          {
+            "name": "ministries of care"
+          },
+          {
+            "name": "Muffin Ministry"
+          },
+          {
+            "name": "Pastoral Care",
+            "meets": []
+          },
+          {
+            "name": "Prayer Ministry"
+          },
+          {
+            "name": "Sonshine for the Soul"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Flower Ministry volunteers … will breakdown the flowers into smaller arrangements to deliver to church members and nursing homes to brighten their day",
+            "path": "/congregational-care",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "An intimate group journeying through loss, explorations of Scripture, and gaining strength from fellowship",
+            "path": "/ministry/pastoral-care",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our pastors, elders and deacons serve communion to members unable to attend worship",
+            "path": "/ministry/pastoral-care",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "One way to offer our Christian love and care is by providing a warm meal to our family and friends in Christ during their time of need",
+            "path": "/congregational-care",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Medical equipment such as wheelchairs, walkers, shower chairs, canes, crutches, and other medical equipment are available for loan at no cost",
+            "path": "/ministry/pastoral-care",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] seeks to foster ministries of care, fellowship, and fun across all ages of the church",
+            "path": "/staff",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "In lieu of a meal, we'd like to offer an unexpected, not pre-arranged sweet treat from the church, such as muffins or cookies",
+            "path": "/congregational-care",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "our pastors are here for you",
+            "path": "/ministry/pastoral-care",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our congregation's staff, members, and friends pray regularly for members of the congregation and their families",
+            "path": "/ministry/pastoral-care",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sonshine for the Soul is a ministry at St. Simons Presbyterian Church that focuses on residents in skilled care/long-term nursing and hospice care",
+            "path": "/congregational-care",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "I Need Prayer"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "I Need Prayer",
+            "path": "/",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "volunteer": {
+        "value": [
+          "kids",
+          "youth"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Volunteer with KidZ Church\n\nVolunteer in the Nursery\n\nVolunteer with Youth\n\nVolunteer for VBS",
+            "path": "/childrens-ministry",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "holiday",
+            "name": "Ladies Christmas Luncheon"
+          },
+          {
+            "kind": "dinner",
+            "name": "Wednesday Night Supper"
+          },
+          {
+            "kind": "dinner",
+            "name": "Wednesday Night Suppers"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Each year, the Presbyterian Women host a Christmas Luncheon with a special guest speaker",
+            "path": "/adult-ministry",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Night Suppers are weekly dinners in the church gym/social hall",
+            "path": "/supper",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Night Suppers\n\nFrequency: Weekly\nDay: Wednesdays\nTime: 6:00 PM",
+            "path": "/events",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "service_projects",
+            "name": "Birthday Ministry"
+          },
+          {
+            "kind": "service_projects",
+            "name": "BRIDGE Mission Program"
+          },
+          {
+            "kind": "service_projects",
+            "name": "Day of Service"
+          },
+          {
+            "kind": "community_events",
+            "name": "Pancake Breakfast"
+          },
+          {
+            "kind": "service_projects"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Birthday Ministry provides personalized cakes and homemade cards to residents of Safe Harbor",
+            "path": "/local",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Join us for an adventure in environmental stewardship and faith building as part of the BRIDGE Mission Program at St. Simons Presbyterian Church",
+            "path": "/bridge",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Day of Service is an intergenerational event that brings together people of all ages and abilities to go out in teams and volunteer at local organizations",
+            "path": "/local",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Annual Thanksgiving Pancake Breakfast … this wonderful tradition is led by men of the church",
+            "path": "/local",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mission & Outreach\n\nHands-on opportunities to serve our neighbors",
+            "path": "/",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "missions": {
+        "value": [
+          {
+            "kind": "short_term_trip",
+            "name": "BRIDGE Summer Mission Program"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "MAP International"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "non-profit agencies in Glynn County"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Madelynne Risi helped to launch and grow the BRIDGE Summer Mission Program at St. Simons Presbyterian Church beginning in 2016",
+            "path": "/staff",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "help pack boxes of basic medical supplies for MAP international to distribute around the globe",
+            "path": "/local",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "BRIDGE has partnered with many non-profit agencies in Glynn County",
+            "path": "/bridge",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "Hunger Action Team",
+            "meets": [
+              {
+                "days": [
+                  "monday",
+                  "tuesday",
+                  "wednesday",
+                  "thursday",
+                  "friday"
+                ],
+                "frequency": "seasonal",
+                "note": "Provides food boxes during Thanksgiving and spring school breaks"
+              }
+            ],
+            "kind": "food_pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The ministry provides healthy snacks, emergency food support, and 120 family food boxes during Thanksgiving and spring school breaks",
+            "path": "/local",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "socialJustice": {
+        "value": [
+          "poverty_hunger",
+          "creation_care"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Hunger Action Team seeks to respond directly to hunger facing school-age children and their families",
+            "path": "/local",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "teaching students about the current environmental challenges and offering simple and effective ways to take care of God's creation",
+            "path": "/bridge",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "SAINT\nSIMONS\n\nPRESBYTERIAN CHURCH",
+            "path": "/",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are part of the Presbyterian Church (U.S.A",
+            "path": "/our-story",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. Simons Presbyterian Church",
+            "path": "/staff",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "SSPC is one of approximately 40 Presbyterian churches in the Savannah Presbytery",
+            "path": "/leadership",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in receiving God's undeserved grace and responding by sharing God's love through tangible acts of service.",
+          "path": "grace"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "As people who receive God's undeserved grace in every aspect of life, we seek to live lives that say \"thank you\" by sharing God's love",
+            "path": "/mission",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "As people who receive God's undeserved grace in every aspect of life",
+            "path": "/mission",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "apostles_creed",
@@ -40,7 +868,7 @@
           "westminster_standards",
           "book_of_confessions"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Confessions contains the Nicene Creed, the Apostles’ Creed, the Scots Confession, the Heidelberg Catechism, the Second Helvetic Confession, the Westminster Confession of Faith, the Shorter Catechism, the Larger Catechism",
@@ -58,7 +886,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The water used for Baptism should be from a local source, and may be applied with the hand, by pouring, or through immersion.",
@@ -82,7 +910,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "All who come to the table are offered the bread and cup, regardless of their age or understanding.",
@@ -93,19 +921,242 @@
         ]
       },
       "communionFrequency": {
-        "value": "weekly",
-        "badge": "beta",
+        "value": "monthly",
+        "badge": "published",
         "evidence": [
           {
-            "quote": "The Lord’s Supper shall be celebrated as a regular part of the Service for the Lord’s Day, preceded by the proclamation of the Word, in the gathering of the people of God.",
-            "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "Communion is celebrated on the first Sunday of each month",
+            "path": "/worship",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "weddings": {
+        "value": {
+          "forNonMembers": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "For Non-Members\n\n$5000: This fee includes the use of the Sanctuary, Bride’s Room, Ashantilly Room, Parlor, and Library, the Wedding Coordinator/Hostess, Pastor, Organist, utilities, and Parking Monitors",
+            "path": "/weddings",
+            "read": "2026-12-04",
+            "basis": "stated"
           }
         ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Rev. Rachel Rhodes",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Rachel Rhodes (2024 - Present",
+            "path": "/our-story",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2024,
+          "education": [
+            "Doctor of Ministry (D.Min.) from Duke Divinity School",
+            "Master of Divinity (M.Div.) from Princeton Theological Seminary",
+            "undergraduate studies at Hope College"
+          ],
+          "summary": "Rachel has served as Senior Pastor and Head of Staff at St. Simons Presbyterian Church since September 2024."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rachel Achtemeier Rhodes has served as Senior Pastor and Head of Staff at St. Simons Presbyterian Church since September 2024",
+            "path": "/staff",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "Rev.",
+            "role": "associate_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Rev. [name] serves as the Associate Pastor at Saint Simon's Presbyterian Church",
+            "path": "/staff",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Director of Children and Youth Ministries",
+            "role": "children"
+          },
+          {
+            "title": "assistant director of children & youth",
+            "role": "children"
+          },
+          {
+            "title": "Director of Music Ministry",
+            "role": "worship_music"
+          },
+          {
+            "title": "Organist",
+            "role": "organist_pianist"
+          },
+          {
+            "title": "mission coordinator & bridge director",
+            "role": "outreach_missions"
+          },
+          {
+            "title": "Administrative Assistant",
+            "role": "administration"
+          },
+          {
+            "title": "Clerk of Session",
+            "role": "administration"
+          },
+          {
+            "title": "Director of Finance & Administration",
+            "role": "business_finance"
+          },
+          {
+            "title": "bookkeeper",
+            "role": "business_finance"
+          },
+          {
+            "title": "Director of Communications",
+            "role": "communications"
+          },
+          {
+            "title": "director of facilities",
+            "role": "facilities"
+          },
+          {
+            "title": "Director of Preschool",
+            "role": "preschool_director"
+          },
+          {
+            "title": "Co-Chair",
+            "role": "volunteer_leader"
+          },
+          {
+            "title": "Co-Chair",
+            "role": "volunteer_leader"
+          },
+          {
+            "title": "Director of Congregational Life & adult faith formation",
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nDirector of Children and Youth Ministries",
+            "path": "/staff",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nassistant director of children & youth",
+            "path": "/staff",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nDirector of Music Ministry",
+            "path": "/staff",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nOrganist",
+            "path": "/staff",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nmission coordinator & bridge director",
+            "path": "/staff",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nAdministrative Assistant",
+            "path": "/staff",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Clerk of Session:\n\n[name]",
+            "path": "/leadership",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nDirector of Finance & Administration",
+            "path": "/staff",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] serves as our church’s bookkeeper",
+            "path": "/staff",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nDirector of Communications",
+            "path": "/staff",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\ndirector of facilities",
+            "path": "/staff",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nDirector of Preschool",
+            "path": "/staff",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Co-Chair:\n\n[name]",
+            "path": "/leadership",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Co-Chair:\n\n[name]",
+            "path": "/leadership",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nDirector of Congregational Life & adult faith formation",
+            "path": "/staff",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "presbyterian",
@@ -125,15 +1176,172 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "all_offices_open"
+          "stance": "all_offices_open",
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Christ alone rules, calls, teaches, and uses the Church as he wills, exercising his authority by the ministry of women and men for the establishment and extension of God’s new creation.",
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. Simons Presbyterian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "At St. Simons Presbyterian Church",
+            "path": "/ministry/pastoral-care",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. Simons Presbyterian Church",
+            "path": "/staff",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "To love others as God loves us.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "To love others as God loves us",
+            "path": "/",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "St. Simons Presbyterian Church is made up of everyday people who have knit their lives together in Jesus Christ through worship, mission, service, and growth.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Simons Presbyterian Church is made up of everyday people who have knit their lives together in Jesus Christ through worship, mission, service, and growth",
+            "path": "/",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. Simons Presbyterian Church is made up of everyday people who have knit their lives together in Jesus Christ through worship, mission, service, and growth",
+            "path": "/our-story",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Founded in 1946, the church continues to bear witness to the love of God in the Golden Isles and beyond.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Founded in 1946, our church continues to bear witness to the love of God in the Golden Isles and beyond",
+            "path": "/",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1946,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Founded in 1946",
+            "path": "/",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our church was founded in 1946",
+            "path": "/our-story",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "sizeBand": {
+        "value": "500_999",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Given our church's size (600+ members",
+            "path": "/ministry/pastoral-care",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Presbyterian Church (U.S.A.)"
+          },
+          {
+            "kind": "presbytery",
+            "name": "Savannah Presbytery"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are part of the Presbyterian Church (U.S.A",
+            "path": "/our-story",
+            "read": "2026-12-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are one of the churches that makes up Savannah Presbytery",
+            "path": "/our-story",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "membershipProcess": {
+        "value": {
+          "steps": [
+            "profession_of_faith",
+            "baptism"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Profession of Faith - Join this way if you were baptized in another church of any denomination but never professed your faith as an adult",
+            "path": "/membership",
+            "read": "2026-12-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "realm",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "SSPC uses OnRealm for its online giving platform",
+            "path": "/giving",
+            "read": "2026-12-04",
+            "basis": "stated"
           }
         ]
       }

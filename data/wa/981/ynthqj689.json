@@ -31,11 +31,153 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays at 10 a.m. in person or on Zoom",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Worship\n\nSunday, August 9, 2026\n10:00AM - 11:00AM",
+            "path": "/events",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "zoom"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sundays at 10 a.m. in person or on Zoom",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Sanctuary and Zoom",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "community_group"
+          },
+          {
+            "name": "United Women in Faith",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "kind": "womens"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "After 8 to 5 Group",
+            "path": "/events",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "United Women in Faith: UWF includes all interested women",
+            "path": "/ministries",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "women": {
+        "value": [
+          {
+            "name": "United Women in Faith",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "United Women in Faith: UWF includes all interested women",
+            "path": "/ministries",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "volunteer": {
+        "value": [
+          "outreach"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Service Team at Haller Lake UMC is the team that directs all our outreach",
+            "path": "/ministries",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Summer Worship Series: NW Summer Reads"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Summer Worship Series: NW Summer Reads",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -47,7 +189,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
@@ -112,7 +254,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
@@ -124,17 +266,76 @@
       }
     },
     "leadership": {
+      "staff": {
+        "value": [
+          {
+            "title": "Minister of Music",
+            "role": "worship_music"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Dr. [name], Minister of Music",
+            "path": "/ministries",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "We are building an inclusive community that glorifies God and helps people follow Jesus’ loving guidance by worshiping vibrantly, growing spiritually, and serving the needs of our community and world.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are building an inclusive community that glorifies God and helps people follow Jesus’ loving guidance by worshiping vibrantly, growing spiritually, and serving the needs of our community and world",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are building an inclusive community that glorifies God and helps people follow Jesus’ loving guidance by worshiping vibrantly, growing spiritually, and serving the needs of our community and world.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are building an inclusive community that glorifies God and helps people follow Jesus’ loving guidance by worshiping vibrantly, growing spiritually, and serving the needs of our community and world",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "worshiping vibrantly",
+          "growing spiritually",
+          "serving the needs of our community and world"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "worshiping vibrantly, growing spiritually, and serving the needs of our community and world",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
           }
         ]
       }

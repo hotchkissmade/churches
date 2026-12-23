@@ -31,11 +31,324 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In-person services are currently being held at 10AM on Sunday",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "We currently stream our services every Sunday at 10:00 a.m",
+            "path": "/new-visitors",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "We worship weekly at 10 a.m",
+            "path": "/welcomebio",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "choir",
+          "contemporary_band",
+          "praise_team",
+          "orchestra",
+          "handbells"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Brian leads our Adult and Children’s Choirs and our Praise Band.  In addition we have a bell choir … accompanied by a professional orchestra",
+            "path": "/welcomebio",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube",
+            "facebook"
+          ],
+          "url": "https://www.youtube.com/channel/UCYAd0pbkuHTO0IUTaaO2mFg/featured",
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Services are also available on Facebook and YouTube every Sunday",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "fellowship_hall",
+          "classrooms",
+          "prayer_garden"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Services held in the current fellowship hall soon became so crowded that a new sanctuary was built in 1981. A new education wing added in more classrooms in 1988",
+            "path": "/history-of-gsumc",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Visit Our Prayer Garden",
+            "path": "/new-visitors",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "infant",
+            "max": "toddler"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "A staffed nursery is available for toddlers and babies during the service",
+            "path": "/childrens-ministry",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "pre-k",
+              "max": "elementary"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Vacation Bible School",
+            "ages": {
+              "min": "child",
+              "max": "child"
+            },
+            "meets": [
+              {
+                "days": [
+                  "monday"
+                ],
+                "frequency": "seasonal"
+              }
+            ]
+          },
+          {
+            "name": "Good Shepherd Education Center",
+            "ages": {
+              "min": "2",
+              "max": "pre-k"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School classes for elementary and pre-k students meet during the service",
+            "path": "/childrens-ministry",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "We offer Sunday School classes during the service for Pre-K and Elementary-aged children",
+            "path": "/sunday-school",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "including Trunk or Treat, The Living Nativity, Easter Egg Hunt and Vacation Bible School",
+            "path": "/welcomebio",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are home to Good Shepherd Education Center, a center of caring and excellence for children ages 2 through Pre-K",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Youth Classes",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Youth Group",
+            "ages": {
+              "min": "6th grade",
+              "max": "12th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "17:30",
+                "frequency": "weekly",
+                "note": "Sunday evenings from 5:30-7p"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Classes for youth are offered before the service at 9AM",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Good Shepherd has a rich tradition in our youth group (6-12th grade) which meets on Sunday evenings from 5:30-7p",
+            "path": "/youth-ministry",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Adult Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "11:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "A Sunday School class for adults meets at 11:30AM",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "name": "bell choir",
+            "kind": "handbells"
+          },
+          {
+            "name": "chancel choir",
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "about our bell choir, chancel choir, and praise team",
+            "path": "/music-ministry",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "about our bell choir, chancel choir, and praise team",
+            "path": "/music-ministry",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Methodist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Good Shepherd United Methodist Church",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "forming the United Methodist Church",
+            "path": "/about-us",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "the EUB church merged with the Methodist Church, forming the United Methodist Church",
+            "path": "/history-of-gsumc",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -47,7 +360,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
@@ -112,7 +425,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
@@ -124,17 +437,181 @@
       }
     },
     "leadership": {
-      "womenInLeadership": {
+      "leadPastor": {
         "value": {
-          "stance": "all_offices_open"
+          "name": "Laurie Gates-Ward",
+          "role": "lead_pastor"
         },
         "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Pastor: Laurie Gates-Ward",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Music Director",
+            "role": "worship_music"
+          },
+          {
+            "title": "Organist/Pianist",
+            "role": "organist_pianist"
+          },
+          {
+            "title": "Church Administrator",
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Music Director: [name]",
+            "path": "/about-us",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Organist/Pianist: [name]",
+            "path": "/about-us",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Church Administrator: [name]",
+            "path": "/about-us",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "stance": "all_offices_open",
+          "femaleLeadPastor": true,
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Good Shepherd United Methodist Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to the internet home of Good Shepherd United Methodist Church",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Through God's love we will engage and empower everyone to be living disciples.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Through God's love we will engage and empower everyone to be living disciples",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Through God's love we will engage and empower everyone to be living disciples",
+            "path": "/about-us",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A place of learning and engagement where members empower each other to live as Jesus asks of us.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Good Shepherd UMC is a place of learning and engagement where members empower each other to live as Jesus asks of us",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The church has been serving the community of St. Charles, Waldorf, and the surrounding communities for over 50 years.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We have been serving the community of St. Charles, Waldorf, and the surrounding communities for over 50 years",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1968,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Good Shepherd UMC began as one of the last mission churches of the Evangelical United Brethren Church (EUB) in the “new city” of St. Charles in March of 1968",
+            "path": "/about-us",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Good Shepherd UMC began as one of the last mission churches of the Evangelical United Brethren Church (EUB) in the “new city” of St. Charles in March of 1968",
+            "path": "/history-of-gsumc",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "engage and empower everyone to be living disciples",
+          "Through God’s love, engage and empower everyone to be living disciples",
+          "Christ-centered",
+          "making a difference in the community and world around us"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Through God's love we will engage and empower everyone to be living disciples",
+            "path": "/about-us",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "The church has adopted its new vision statement during its 50th anniversary: “Through God’s love, engage and empower everyone to be living disciples",
+            "path": "/history-of-gsumc",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our church was started as a Christ-centered place to serve the surrounding community",
+            "path": "/new-visitors",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Good Shepherd is a church that is committed to making a difference in the community and world around us",
+            "path": "/welcomebio",
+            "read": "2026-07-14",
+            "basis": "stated"
           }
         ]
       }

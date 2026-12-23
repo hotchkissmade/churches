@@ -27,11 +27,483 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "name": "Traditional Service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:45",
+            "kind": "main_worship",
+            "name": "Contemporary Service",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Traditional Service\n\nSunday\n\n9:00 AM",
+            "path": "/",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Contemporary Service\n\nSunday\n\n10:45 AM",
+            "path": "/",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional",
+          "contemporary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Traditional Worship service includes a choir as well as an orchestra and other instruments … Our Contemporary Worship service consists of vocalists and instrumentalists",
+            "path": "/",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "birth",
+            "max": "2"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Nursery\n\n9:00 & 10:45 AM\nBirth – 2 year old (3 if not potty trained",
+            "path": "/children",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Preschool",
+            "ages": {
+              "min": "3",
+              "max": "5"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              },
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:45",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Preschool\n\n9:00 & 10:45 AM\nPotty trained 3 year old – Kindergarten",
+            "path": "/children",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "DFY",
+            "ages": {
+              "min": "6th grade",
+              "max": "12th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              },
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:45",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "All students grades 6 – 12 are welcome to attend Deer Flat Youth’s Summer Discussion Groups. Students meet for a delicious cereal breakfast and fellowship followed by worship, teaching, and small groups",
+            "path": "/youth",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "supportRecovery": {
+        "value": [
+          {
+            "kind": "divorcecare"
+          },
+          {
+            "kind": "griefshare"
+          },
+          {
+            "kind": "other"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Divorce",
+            "path": "/counseling",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Grief",
+            "path": "/counseling",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Recovery",
+            "path": "/counseling",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mentalHealth": {
+        "value": [
+          {
+            "name": "Biblical Counseling Ministry",
+            "meets": [
+              {
+                "days": [
+                  "monday"
+                ],
+                "time": "09:00",
+                "frequency": "by_appointment"
+              },
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "09:00",
+                "frequency": "by_appointment"
+              },
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "09:00",
+                "frequency": "by_appointment"
+              },
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "09:00",
+                "frequency": "by_appointment"
+              }
+            ]
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to the Biblical Counseling Ministry of Deer Flat Church",
+            "path": "/restoration",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Counseling Hours\n\nMonday\n\n9 am - 4 pm\n\nTuesday\n\n9 am - 4 pm\n\nWednesday\n\n9 am - 8 pm\n\nThursday\n\n9 am - 12 pm",
+            "path": "/counseling",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "Do you have a question, comment, prayer request? Let us know!"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Do you have a question, comment, prayer request? Let us know",
+            "path": "/",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "08:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "orchestra"
+          },
+          {
+            "meets": [
+              {
+                "days": [
+                  "monday"
+                ],
+                "time": "18:45",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "choir"
+          },
+          {
+            "kind": "band"
+          },
+          {
+            "kind": "dance"
+          },
+          {
+            "kind": "drama"
+          },
+          {
+            "kind": "media_tech"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Orchestra plays Sunday mornings for our 9:00 am service … Rehearsals are Sunday mornings at 8:30 am",
+            "path": "/worship-arts",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "The choir leads the congregation in our 9:00 am service … Rehearsals are Monday nights at 6:45 pm",
+            "path": "/worship-arts",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our Contemporary Worship service consists of vocalists and instrumentalists who rotate on a week by week basis",
+            "path": "/worship-arts",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "dancers",
+            "path": "/worship-arts",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "This ministry is open to anyone with a desire to move",
+            "path": "/worship-arts",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Every Christmas our choir, actors, and orchestra join together to tell a story of hope and love",
+            "path": "/worship-arts",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Media Techs operate our graphics presentation in every service and assist in rehearsals",
+            "path": "/worship-arts",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "volunteer": {
+        "value": [
+          "hospitality",
+          "kids",
+          "youth",
+          "music",
+          "tech",
+          "facilities",
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "If you are interested in serving in any capacity (nursery, sunday school teacher, KidZone helper, helping at events, check-in, etc",
+            "path": "/children",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Children\n\nAt Deer Flat we strive to provide an environment where kids feel safe, loved and important",
+            "path": "/serve",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Youth\n\nYouth Ministry is a place where honest relationships with God and each other are valued",
+            "path": "/serve",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "This would include, choir, vocal, instrumental, drama, dancing, etc",
+            "path": "/serve",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "GUEST SERVICES - FIRST IMPRESSIONS\n\nGuest Services is a critical part of our “First Impression” to a visitor",
+            "path": "/serve",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "We have ongoing opportunities to serve in our facility and grounds",
+            "path": "/serve",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "MEDIA, AUDIO, VIDEO, LIGHTING",
+            "path": "/serve",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mediaTech": {
+        "value": [
+          {
+            "name": "Media Ministry"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We have opportunities in our main worship, children’s ministry, youth ministry, Celebrate Recovery, etc. in the Media Ministry",
+            "path": "/serve",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "community_events",
+            "partner": "Valley Women and Children’s Shelter"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Every week Deer Flat ladies provide a meal as well as a time of worship and the Word to the Valley Women and Children’s Shelter",
+            "path": "/missions",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "The first event was the Children’s Christmas Party, which is now an annual event",
+            "path": "/missions",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "Valley Women and Children’s Shelter",
+            "kind": "community_meal"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Every week Deer Flat ladies provide a meal",
+            "path": "/missions",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Methodist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "2026 Deer Flat Free Methodist Church",
+            "path": "/",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "A community of believers in Jesus Christ that exists to glorify God through the teaching and application of God's Word and through personal and corporate worship.",
+          "path": "/"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a community of believers in Jesus Christ that exists to glorify God through the teaching and application of God's Word and through personal and corporate worship",
+            "path": "/",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in the unity of this Godhead there are three persons: the Father, the Son and the Holy Spirit.",
@@ -79,6 +551,96 @@
             "path": "https://fmcusa.org/webelieve",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Ryan Stoops",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Ryan Stoops",
+            "path": "/",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Deer Flat Free Methodist Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "2026 Deer Flat Free Methodist Church",
+            "path": "/",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "We are a community of believers in Jesus Christ that exists to glorify God through the teaching and application of God's Word and through personal and corporate worship, with an emphasis on equipping believers for service within the church to strengthen the body of Christ, and for service outside the church to minister the gospel of Christ.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a community of believers in Jesus Christ that exists to glorify God through the teaching and application of God's Word and through personal and corporate worship",
+            "path": "/",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are a community of believers in Jesus Christ that exists to glorify God through the teaching and application of God's Word and through personal and corporate worship...",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a community of believers in Jesus Christ that exists to glorify God through the teaching and application of God's Word",
+            "path": "/",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "membershipProcess": {
+        "value": {
+          "steps": [
+            "class",
+            "covenant"
+          ],
+          "className": "Discovering Deer Flat Church Class"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Attend the Discovering Deer Flat Church Class & sign the Covenant",
+            "path": "/next-steps",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "app": {
+        "value": {
+          "provider": "pushpay",
+          "name": "Pushpay"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "review it in the Pushpay App",
+            "path": "/give",
+            "read": "2026-08-12",
+            "basis": "stated"
           }
         ]
       }

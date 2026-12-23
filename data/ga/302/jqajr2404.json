@@ -27,11 +27,143 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays at 10:00 AM",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesdays at 7:00 PM",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "6 weeks",
+            "max": "2 years"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "MINIS 6 WEEKS - 2 YEARS OLD … Babies between 6weeks - 12months are cared for",
+            "path": "/childrens",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "City Lights Kids",
+            "ages": {
+              "min": "1st Grade",
+              "max": "5th grade"
+            }
+          },
+          {
+            "name": "Juniors",
+            "ages": {
+              "min": "3 years",
+              "max": "kindergarten"
+            }
+          },
+          {
+            "name": "Minis",
+            "ages": {
+              "min": "6 weeks",
+              "max": "2 years"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "KIDS 1st Grade - 5th grade … City Lights Kids is designed to equip children",
+            "path": "/childrens",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "JUNIORS 3YRS - kindergarten",
+            "path": "/childrens",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "MINIS 6 WEEKS - 2 YEARS OLD",
+            "path": "/childrens",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "ELEVATE LAGRANGE",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "E V E R Y   W E D N E S D A Y   N I G H T   //    7 P M",
+            "path": "/students",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "ELEVATE LAGRANGE",
+            "path": "/students",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Church of God believes the whole Bible to be completely and equally inspired and that it is the written Word of God.",
@@ -43,8 +175,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe in one living and true God, eternally existing in three persons: God the Father, God the Son, and God the Holy Spirit",
+            "path": "/beliefs",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
           {
             "quote": "In one God eternally existing in three persons; namely, the Father, Son, and Holy Ghost.",
             "path": "https://www.churchofgod.org/beliefs/declaration-of-faith",
@@ -70,6 +208,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "a genuine manifestation of spiritual gifts including faith, miracles, speaking in other tongues as the Spirit gives the utterance, wisdom, and divine healings",
+            "path": "/beliefs",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
             "quote": "In speaking with other tongues as the Spirit gives utterance and that it is the initial evidence of the baptism in the Holy Ghost.",
             "path": "https://www.churchofgod.org/beliefs/declaration-of-faith",
             "read": "2026-10-28",
@@ -79,7 +223,7 @@
       },
       "eschatology": {
         "value": "premillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "In the premillennial second coming of Jesus.",
@@ -95,8 +239,14 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "baptism in water by immersion as a symbol and witness of the new birth",
+            "path": "/beliefs",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
           {
             "quote": "In water baptism by immersion, and all who repent should be baptized in the name of the Father, and of the Son, and of the Holy Ghost.",
             "path": "https://www.churchofgod.org/beliefs/declaration-of-faith",
@@ -105,31 +255,109 @@
           }
         ]
       },
-      "baptismSubjects": {
-        "value": "believers_only",
+      "baptismMeaning": {
+        "value": "ordinance_symbol",
         "badge": "beta",
         "evidence": [
           {
-            "quote": "In water baptism by immersion, and all who repent should be baptized in the name of the Father, and of the Son, and of the Holy Ghost.",
-            "path": "https://www.churchofgod.org/beliefs/declaration-of-faith",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "baptism in water by immersion as a symbol and witness of the new birth",
+            "path": "/beliefs",
+            "read": "2026-10-31",
+            "basis": "stated"
           }
         ]
       },
       "ritesOffered": {
         "value": [
           "baptism",
-          "communion",
-          "foot_washing"
+          "communion"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "We believe in the sacraments of the church established by Jesus Christ our Lord; the Lord’s Supper … and baptism in water",
+            "path": "/beliefs",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
           {
             "quote": "In water baptism by immersion, and all who repent should be baptized in the name of the Father, and of the Son, and of the Holy Ghost. \\ Divine healing is provided for all in the atonement. \\ In the Lord’s Supper and washing of the saints’ feet.",
             "path": "https://www.churchofgod.org/beliefs/declaration-of-faith",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Mark Davenport",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Mark and Michelle Davenport are the Lead Pastors at City Light Church",
+            "path": "/our-pastors",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "summary": "Mark and Michelle have been partnering in marriage and ministry for over twenty years. Mark grew up in North Georgia and Michelle is from Texas."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "They have been partnering together in marriage and ministry for over twenty years",
+            "path": "/our-pastors",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "femaleLeadPastor": true,
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Mark and Michelle Davenport are the Lead Pastors at City Light Church",
+            "path": "/our-pastors",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "City Light Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "City Light Church",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "At City Light Church you will experience the reality of God’s presence through worship, the sincerity of God’s people through fellowship, and the truth of God’s word...",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "At City Light Church you will experience the reality of God’s presence through worship, the sincerity of God’s people through fellowship, and the truth of God’s word",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
           }
         ]
       }

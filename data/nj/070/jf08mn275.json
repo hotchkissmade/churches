@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -46,7 +46,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Please Click Here to Join Our 10am Sunday YouTube Service",
+            "quote": "Join Our 10am Sunday YouTube Service",
             "path": "/",
             "read": "2026-05-30",
             "basis": "stated"
@@ -81,13 +81,7 @@
         "value": [
           {
             "days": [
-              "tuesday"
-            ],
-            "time": "10:00",
-            "frequency": "weekly"
-          },
-          {
-            "days": [
+              "tuesday",
               "friday"
             ],
             "time": "10:00",
@@ -101,10 +95,38 @@
             "path": "/contact-us",
             "read": "2026-05-30",
             "basis": "stated"
-          },
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
           {
-            "quote": "Office Hours: Tuesday and Friday - 10am - 3pm",
-            "path": "/contact-us",
+            "quote": "Please Click Here to Join Our 10am Sunday YouTube Service",
+            "path": "/",
+            "read": "2026-05-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "prayer": {
+        "value": {
+          "requestPath": "[email]",
+          "groups": []
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Send all prayer requests to [email]",
+            "path": "/ministries",
             "read": "2026-05-30",
             "basis": "stated"
           }
@@ -112,15 +134,11 @@
       }
     },
     "community": {
-      "foodAssistance": {
+      "outreach": {
         "value": [
           {
-            "name": "Community Worship Service and Dinner",
-            "kind": "community_meal"
-          },
-          {
-            "name": "Food Pantry",
-            "kind": "food_pantry"
+            "kind": "community_events",
+            "name": "Community Worship Service and Dinner"
           }
         ],
         "badge": "beta",
@@ -130,9 +148,20 @@
             "path": "/ministries",
             "read": "2026-05-30",
             "basis": "stated"
-          },
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
           {
-            "quote": "food pantry donations\n\nFood Pantry Donation List",
+            "name": "Food Pantry",
+            "kind": "food_pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "food pantry donations",
             "path": "/ministries",
             "read": "2026-05-30",
             "basis": "stated"
@@ -156,25 +185,13 @@
             "path": "/walking-with-god",
             "read": "2026-05-30",
             "basis": "stated"
-          },
-          {
-            "quote": "Copyright © 2025 Covenant United Methodist Church",
-            "path": "/god-walks-with-me",
-            "read": "2026-05-30",
-            "basis": "stated"
-          },
-          {
-            "quote": "Pastor DR. Dale Caldwell of Covenant United Methodist Church",
-            "path": "/pastor",
-            "read": "2026-05-30",
-            "basis": "stated"
           }
         ]
       },
       "statementOfFaith": {
         "value": {
-          "summary": "Belief in a personal relationship with God through Jesus Christ and the Holy Spirit, enabled by Jesus' sacrifice for forgiveness and restoration.",
-          "path": "The sacrifice of Jesus enables us to have a personal and close relationship with God through the Holy Spirit"
+          "summary": "Believers find restoration through the sacrifice of Jesus, enabling a personal relationship with God through the Holy Spirit and walking in obedience to His Word.",
+          "path": "The sacrifice of Jesus enables us to have a personal and close relationship with God through the Holy Spirit."
         },
         "badge": "alpha",
         "evidence": [
@@ -204,6 +221,18 @@
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
+            "path": "https://www.umc.org/en/content/articles-of-religion",
+            "read": "2026-10-28",
+            "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Wherefore, that we are justified by faith, only, is a most wholesome doctrine, and very full of comfort.",
             "path": "https://www.umc.org/en/content/articles-of-religion",
             "read": "2026-10-28",
             "basis": "denomination_default"
@@ -284,29 +313,13 @@
       "leadPastorBio": {
         "value": {
           "since": 2021,
-          "summary": "Supporting the leadership and development of the lay members is one of his top priorities."
+          "summary": "Current Pastor who has made supporting the leadership and development of the lay members one of his top priorities."
         },
         "badge": "beta",
         "evidence": [
           {
             "quote": "Current Pastor Dr. Dale Caldwell, who was appointed in 2021, has made supporting the leadership and development of the lay members one of his top priorities",
             "path": "/history-of-covenant",
-            "read": "2026-05-30",
-            "basis": "stated"
-          }
-        ]
-      },
-      "staff": {
-        "value": [
-          {
-            "role": "lead_pastor"
-          }
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Dr. [name] became the Pastor of Covenant United Methodist Church",
-            "path": "/pastor",
             "read": "2026-05-30",
             "basis": "stated"
           }
@@ -339,12 +352,6 @@
             "basis": "stated"
           },
           {
-            "quote": "Covenant united methodist church",
-            "path": "/about",
-            "read": "2026-05-30",
-            "basis": "stated"
-          },
-          {
             "quote": "Covenant United Methodist Church",
             "path": "/contact-us",
             "read": "2026-05-30",
@@ -358,13 +365,13 @@
           }
         ]
       },
-      "selfDescription": {
-        "value": "a community-faith based organization focused on helping make the world around us a better, happier place using Biblical principles.",
-        "badge": "published",
+      "mission": {
+        "value": "demonstrate Christian Love and serve God by Living the Word!",
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "We are a community-faith based organization focused on helping make the world around us a better, happier place  using Biblical principles",
-            "path": "/about",
+            "quote": "demonstrate Christian Love and serve God by Living the Word",
+            "path": "/",
             "read": "2026-05-30",
             "basis": "stated"
           }
