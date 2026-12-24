@@ -27,11 +27,195 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We celebrate weekly services on Sunday mornings at 10 A.M",
+            "path": "/",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "The service begins at 10 A.M. every Sunday morning",
+            "path": "/worship-services",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "15 Santa Fe Ave",
+            "city": "El Cerrito",
+            "state": "CA",
+            "zip": "94530",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "15 Santa Fe Ave, El Cerrito, CA 94530",
+            "path": "/",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical",
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our Sunday morning service uses a traditional liturgy and style",
+            "path": "/worship-services",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We sing hymns, pray, partake of Holy Communion, and confess our faith together",
+            "path": "/worship-services",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "chapel",
+          "parish_hall"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "they dedicated the newly built parish hall-chapel on the ground where the church now stands",
+            "path": "/history",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "food",
+            "name": "neighborhood food drive",
+            "partner": "Bay Area Rescue Mission"
+          },
+          {
+            "kind": "other",
+            "name": "serving in word and action"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We held our first neighborhood food drive in November of 2019 to help others less fortunate than us",
+            "path": "/community-projects",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "To share and proclaim the saving love of God in Jesus Christ for everyone by serving in word and action",
+            "path": "/",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "missions": {
+        "value": [
+          {
+            "kind": "partner_organization",
+            "name": "Bay Area Rescue Mission",
+            "place": "Bay Area"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "All non-perishable food we collected was delivered to the Bay Area Rescue Mission",
+            "path": "/community-projects",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "a member of the Lutheran Church Missouri Synod",
+            "path": "/",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "one of the main statements of faith in the Lutheran denomination of Christianity",
+            "path": "/what-we-believe",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Grace Lutheran Church",
+            "path": "/history",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "one of the main statements of faith in the Lutheran denomination of Christianity",
+            "path": "/what-we-believe",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Grace Lutheran Church",
+            "path": "/church-year",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -43,8 +227,20 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe that God exists in three persons, Father, Son, and Holy Spirit, but is one God",
+            "path": "/what-we-believe",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "honors the Holy Trinity (God the Father, Son, and Holy Spirit. One God in three persons",
+            "path": "/church-year",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -55,13 +251,17 @@
       },
       "creeds": {
         "value": [
-          "apostles_creed",
           "nicene_creed",
-          "athanasian_creed",
-          "book_of_concord"
+          "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "Our understanding and belief in the Sacraments comes primarily from the Augsburg Confession",
+            "path": "/what-we-believe",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -89,6 +289,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "It works forgiveness of sins, rescues from death and the devil, and gives eternal salvation to all who believe this",
+            "path": "/what-we-believe",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
             "quote": "Baptism is a Sacrament, a physical means established by Christ to give salvation.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
@@ -96,9 +302,30 @@
           }
         ]
       },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Holy Sacraments observed in our belief consist of Baptism and Holy Communion",
+            "path": "/what-we-believe",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Maundy Thursday, which celebrates the last supper and institution of Holy Communion",
+            "path": "/church-year",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -110,17 +337,188 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Temesgen Dabsu",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Temesgen Dabsu currently serves as our pastor",
+            "path": "/history",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Rev. Temesgen Dabsu\n\nPastor\n\nCurrently pastoring Grace Lutheran Church in El Cerrito",
+            "path": "/our-people",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "Bachelor of Arts in Bible and Theology, Addis Ababa Bible College",
+            "M.Div from SFTS",
+            "certificate in Black Church and African Studies from the Graduate Theological Union, Berkeley",
+            "certificate in Clinical Pastoral Education from University of San Francisco Medical Center"
+          ],
+          "summary": "Temesgen has over two decades of ministry in Ethiopia and the US. He has served as a pastor, teacher, and National Director of a non-profit medical organization."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In his more than two-decades of ministry, Temesgen has served in different capacities, both at local and national churches in Ethiopia",
+            "path": "/our-people",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "worship_music"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] holds a B.A. of Music … [name] has been music coordinator at Grace Lutheran Church for over 15 years",
+            "path": "/our-people",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Grace Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to the website for Grace Lutheran Church",
+            "path": "/",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Grace Lutheran Church",
+            "path": "/our-people",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "To share and proclaim the saving love of God in Jesus Christ for everyone by serving in word and action.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "To share and proclaim the saving love of God in Jesus Christ for everyone by serving in word and action",
+            "path": "/",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our mission is To share and proclaim the saving love of God in Jesus Christ for everyone by serving in word and action",
+            "path": "/donations-and-stewardship",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We look forward to sharing God's Peace in Christ Jesus with you in hope you find solace in His loving grace for you!",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We look forward to sharing God's Peace in Christ Jesus with you in hope you find solace in His loving grace for you",
+            "path": "/",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1935,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "on April 15, 1935 the Grace congregation was organized",
+            "path": "/history",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Lutheran Church Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "a member of the Lutheran Church Missouri Synod",
+            "path": "/",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "watch our worship service Podcasts available here on our website, or through YouTube",
+            "path": "/",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "podcast": {
+        "value": {
+          "name": "Online Worship Services",
+          "platforms": [
+            "website"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Online worship podcasts are posted later in the day",
+            "path": "/",
+            "read": "2026-08-18",
+            "basis": "stated"
           }
         ]
       }

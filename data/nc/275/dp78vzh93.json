@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -142,6 +142,23 @@
           }
         ]
       },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Youtube",
+            "path": "/",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      },
       "parking": {
         "value": "Parking spaces in the church parking lot are open for worshippers with special needs, such as older and disabled members and families with multiple small children. There are spaces reserved for handicapped members. All downtown parking in Chapel Hill is FREE on Sundays.",
         "badge": "published",
@@ -190,6 +207,10 @@
           },
           {
             "name": "Baby Community",
+            "ages": {
+              "min": "infant",
+              "max": "toddler"
+            },
             "meets": [
               {
                 "days": [
@@ -211,6 +232,38 @@
           },
           {
             "quote": "Baby Community\n * Meets every  first Thursday of the month, at 10:30 a.m",
+            "path": "/children-and-families",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "vbsCamps": {
+        "value": [
+          {
+            "name": "Vacation Bible School",
+            "ages": {
+              "min": "child",
+              "max": "5th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "monday",
+                  "tuesday",
+                  "wednesday",
+                  "thursday",
+                  "friday"
+                ],
+                "frequency": "seasonal"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "our Vacation Bible School week in June",
             "path": "/children-and-families",
             "read": "2026-07-16",
             "basis": "stated"
@@ -242,34 +295,30 @@
       "smallGroups": {
         "value": [
           {
-            "name": "Morning Prayer",
+            "name": "Round Table Sunday School Class",
             "meets": [
               {
                 "days": [
-                  "monday"
+                  "sunday"
                 ],
-                "frequency": "weekly"
-              },
-              {
-                "days": [
-                  "tuesday"
-                ],
-                "frequency": "weekly"
-              },
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "frequency": "weekly"
-              },
-              {
-                "days": [
-                  "thursday"
-                ],
+                "time": "10:00",
                 "frequency": "weekly"
               }
             ],
-            "kind": "prayer"
+            "kind": "sunday_school"
+          },
+          {
+            "name": "Hearts and Hands",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:30",
+                "frequency": "biweekly"
+              }
+            ],
+            "kind": "community_group"
           },
           {
             "name": "After Hours Small Group",
@@ -309,16 +358,18 @@
               }
             ],
             "kind": "online"
-          },
-          {
-            "name": "Tar Heel Small Group",
-            "kind": "online"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Morning Prayer meets Monday through Thursday, 6-6:30 a.m",
+            "quote": "Round Table class invites you to join their in-person gatherings in room B5 or on Zoom on Sundays at 10 a.m",
+            "path": "/small-groups",
+            "read": "2026-07-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Hearts and Hands meets on the second and fourth Sundays in the Prayer room",
             "path": "/small-groups",
             "read": "2026-07-16",
             "basis": "stated"
@@ -340,30 +391,11 @@
             "path": "/small-groups",
             "read": "2026-07-16",
             "basis": "stated"
-          },
-          {
-            "quote": "This Zoom small group will help participants connect to the sermon and to each other",
-            "path": "/small-groups",
-            "read": "2026-07-16",
-            "basis": "stated"
           }
         ]
       },
       "adultEducation": {
         "value": [
-          {
-            "name": "Faith Conversations",
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "09:00",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "class"
-          },
           {
             "name": "Round Table Sunday School Class",
             "meets": [
@@ -376,18 +408,41 @@
               }
             ],
             "kind": "sunday_school"
+          },
+          {
+            "name": "[name]'s Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "Faith Meets Life Sunday School Class",
+            "kind": "sunday_school"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "You are invited to join the Faith Conversations class, Sundays at 9 a.m",
+            "quote": "Round Table class invites you to join their in-person gatherings in room B5 or on Zoom on Sundays at 10 a.m",
             "path": "/small-groups",
             "read": "2026-07-16",
             "basis": "stated"
           },
           {
-            "quote": "The Round Table class invites you to join their in-person gatherings in room B5 or on Zoom on Sundays at 10 a.m",
+            "quote": "[name]’s Bible study meets on Tuesdays at 10 a.m",
+            "path": "/small-groups",
+            "read": "2026-07-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Faith Meets Life is a group that discusses how to deal with life’s challenges through the lens of our faith",
             "path": "/small-groups",
             "read": "2026-07-16",
             "basis": "stated"
@@ -426,7 +481,7 @@
                   "saturday"
                 ],
                 "frequency": "monthly",
-                "note": "Breakfast meetings on the third Saturday"
+                "note": "Breakfast meetings"
               }
             ]
           }
@@ -450,29 +505,24 @@
                 "days": [
                   "thursday"
                 ],
-                "frequency": "monthly",
-                "note": "Typically on the second or third Thursday"
+                "frequency": "monthly"
               }
             ]
           },
           {
-            "name": "Senior Adults Ministry",
-            "ages": {
-              "min": "senior",
-              "max": "senior"
-            }
+            "name": "Senior Adults ministry"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The University UMC Joy Group has monthly events for fellowship, education, fun and good food … These events are typically on the second or third Thursday",
+            "quote": "The University UMC Joy Group has monthly events for fellowship, education, fun and good food … contact [name]",
             "path": "/adults",
             "read": "2026-07-16",
             "basis": "stated"
           },
           {
-            "quote": "Reverend [name]\n\n[name] to Senior Adults",
+            "quote": "[name] to Senior Adults",
             "path": "/pastors-and-staff",
             "read": "2026-07-16",
             "basis": "stated"
@@ -522,41 +572,14 @@
       "care": {
         "value": [
           {
-            "name": "Caring and Visitation Ministry"
-          },
-          {
             "name": "Helping Hands Ministry"
-          },
-          {
-            "name": "Hospital Visitation"
-          },
-          {
-            "name": "Quiet Care"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "The C/V team makes regular phone calls and sends “thinking of you” cards\nand notes – and occasionally they make in-home visits",
-            "path": "/congregational-care",
-            "read": "2026-07-16",
-            "basis": "stated"
-          },
-          {
             "quote": "In-home visits – play cards or games or just chat",
             "path": "/helping-hands",
-            "read": "2026-07-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "Hospital Visitation\n\nIf you or your loved one is going to the hospital and desire a visit, please call the church office",
-            "path": "/congregational-care",
-            "read": "2026-07-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "Quiet Care\n\nA supportive group who visits those who can no longer come to church and brings them flowers",
-            "path": "/congregational-care",
             "read": "2026-07-16",
             "basis": "stated"
           }
@@ -639,7 +662,7 @@
             "kind": "choir"
           },
           {
-            "name": "Children's Choirs",
+            "name": "Children's choirs",
             "kind": "choir"
           },
           {
@@ -680,7 +703,7 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nDirector of the Ministry of Music",
+            "quote": "Director of the Ministry of Music",
             "path": "/pastors-and-staff",
             "read": "2026-07-16",
             "basis": "stated"
@@ -701,21 +724,6 @@
           },
           {
             "quote": "University United Methodist Church",
-            "path": "/our-identity",
-            "read": "2026-07-16",
-            "basis": "stated"
-          }
-        ]
-      },
-      "statementOfFaith": {
-        "value": {
-          "summary": "The church believes in a Trinitarian God and that the gospel is the invitation to participate in divine kinship. They view the Bible as the Word of God made known through the Spirit and emphasize relational discipleship and serving neighbors to oppose injustice.",
-          "path": "/our-identity"
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Our God is a Trinity of Persons bound as One in kindred love. The gospel is that God created us and saves us for the purpose of fully participating in that divine kinship",
             "path": "/our-identity",
             "read": "2026-07-16",
             "basis": "stated"
@@ -848,6 +856,7 @@
       "leadPastor": {
         "value": {
           "name": "Justin Coleman",
+          "title": "Reverend",
           "role": "lead_pastor"
         },
         "badge": "beta",
@@ -866,12 +875,12 @@
             "Southern Methodist University",
             "Duke Divinity School"
           ],
-          "summary": "Justin grew up in Texas, and attended Southern Methodist University... graduated with a Master of Divinity in 2005 from Duke Divinity School."
+          "summary": "Justin grew up in Texas, and attended Southern Methodist University, graduating in 2000 with a major in religious studies. ... transferred to Duke Divinity School in 2003, and graduated with a Master of Divinity in 2005."
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Justin transferred to Duke Divinity School in 2003, and graduated with a Master of Divinity in 2005",
+            "quote": "Justin grew up in Texas, and attended Southern Methodist University, graduating in 2000 with a major in religious studies … transferred to Duke Divinity School in 2003, and graduated with a Master of Divinity in 2005",
             "path": "/pastors-and-staff",
             "read": "2026-07-16",
             "basis": "stated"
@@ -881,18 +890,23 @@
       "clergy": {
         "value": [
           {
+            "title": "Reverend",
             "role": "executive_pastor"
           },
           {
+            "title": "Reverend",
             "role": "youth"
           },
           {
+            "title": "Reverend",
             "role": "outreach_missions"
           },
           {
+            "title": "Reverend",
             "role": "other"
           },
           {
+            "title": "Reverend",
             "role": "other"
           }
         ],
@@ -1065,18 +1079,6 @@
           {
             "quote": "Lighthouse Congregations are local churches in The North Carolina Conference that are particularly equipped and willing to be a caring and hospitable place",
             "path": "/",
-            "read": "2026-07-16",
-            "basis": "stated"
-          }
-        ]
-      },
-      "foundedYear": {
-        "value": 1840,
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "In 1840, a small group of these dedicated worshippers started a new church",
-            "path": "/history",
             "read": "2026-07-16",
             "basis": "stated"
           }

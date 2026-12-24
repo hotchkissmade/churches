@@ -31,12 +31,430 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Jr. Church",
+            "ages": {
+              "min": "3 years",
+              "max": "4th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:45",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Awana Clubs",
+            "ages": {
+              "min": "toddler",
+              "max": "6th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly",
+                "note": "August through May"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "SUNDAY SCHOOL – Every Sunday at 9:30am",
+            "path": "/children",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Jr. Church takes place each Sunday during the 10:45am Worship Service. It is for children 3 years old through fourth grade",
+            "path": "/children",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "AWANA CLUBS – Every Wednesday from 6:30-8pm from Aug through May … We have classes for toddlers through 6th grade",
+            "path": "/children",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Student Ministries",
+            "ages": {
+              "min": "7th grade",
+              "max": "12th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              },
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "SUNDAY SCHOOL – Every Sunday at 9:30am … YOUTH GROUP – Every Wednesday from 6:30-8:15pm",
+            "path": "/youth",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "marriageFamily": {
+        "value": [
+          {
+            "name": "Bridal & Baby Showers",
+            "meets": []
+          },
+          {
+            "name": "New Mother Meals",
+            "meets": []
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Teams are as follows: Bridal & Baby Showers, Child Care, Cards & Communication, New Mother Meals, Funeral Diners, Kitchen Team, New Member Welcome, Prayer Groups, Visitation",
+            "path": "/adults",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Teams are as follows: Bridal & Baby Showers, Child Care, Cards & Communication, New Mother Meals, Funeral Diners, Kitchen Team, New Member Welcome, Prayer Groups, Visitation",
+            "path": "/adults",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "youngAdults": {
+        "value": [
+          {
+            "name": "Student & Young Adult ministry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "[name], Student & Young Adult Pastor",
+            "path": "/staff",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "singles": {
+        "value": [
+          {
+            "name": "Flamingos"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Flamingos is a social ministry to those who have lost their mates",
+            "path": "/adults",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "dinner",
+            "name": "Fall Dessert"
+          },
+          {
+            "kind": "dinner",
+            "name": "Mother/Daughter/Sister Friend Luncheon"
+          },
+          {
+            "kind": "dinner",
+            "name": "Winter Brunch"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Women’s Ministries hosts three annual events for all ladies: Winter Brunch, Mother/Daughter/Sister Friend Luncheon, and Fall Dessert",
+            "path": "/adults",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our Women’s Ministries hosts three annual events for all ladies: Winter Brunch, Mother/Daughter/Sister Friend Luncheon, and Fall Dessert",
+            "path": "/adults",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our Women’s Ministries hosts three annual events for all ladies: Winter Brunch, Mother/Daughter/Sister Friend Luncheon, and Fall Dessert",
+            "path": "/adults",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "missions": {
+        "value": [
+          {
+            "kind": "missionary",
+            "name": "Bekka Olandt",
+            "place": "Hungary"
+          },
+          {
+            "kind": "missionary",
+            "name": "Brian Ide",
+            "place": "USA"
+          },
+          {
+            "kind": "missionary",
+            "name": "Chris & Diane Marine",
+            "place": "USA"
+          },
+          {
+            "kind": "missionary",
+            "name": "Daniel & Sherri Lethers",
+            "place": "Togo"
+          },
+          {
+            "kind": "missionary",
+            "name": "Doug & Karen Phillips",
+            "place": "USA"
+          },
+          {
+            "kind": "missionary",
+            "name": "Ereina Totman",
+            "place": "Germany"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "Faith Baptist Mission (FBM)"
+          },
+          {
+            "kind": "missionary",
+            "name": "Gil & Denise Thomas",
+            "place": "USA"
+          },
+          {
+            "kind": "missionary",
+            "name": "Jim & Lori Spoto",
+            "place": "Italy"
+          },
+          {
+            "kind": "missionary",
+            "name": "Jon & Jenny Reiner",
+            "place": "Brazil"
+          },
+          {
+            "kind": "missionary",
+            "name": "Karen Williams",
+            "place": "USA"
+          },
+          {
+            "kind": "missionary",
+            "name": "Ken & BJ Armstrong",
+            "place": "Southeast Asia"
+          },
+          {
+            "kind": "missionary",
+            "name": "Kent & Kelly Craig",
+            "place": "USA"
+          },
+          {
+            "kind": "missionary",
+            "name": "Koku & Akpene Akakpo",
+            "place": "Togo"
+          },
+          {
+            "kind": "missionary",
+            "name": "Peter & Lisa Brock",
+            "place": "USA"
+          },
+          {
+            "kind": "missionary",
+            "name": "Peter & Mary Lou Jenks",
+            "place": "USA"
+          },
+          {
+            "kind": "missionary",
+            "name": "Ron & Susie Yeater",
+            "place": "USA"
+          },
+          {
+            "kind": "missionary",
+            "name": "Tim & Pam Darling",
+            "place": "Spain"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Bekka Olandt (ABWE) – Hungary",
+            "path": "/missions",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Brian Ide (CEF",
+            "path": "/missions",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Chris & Diane Marine (FBM",
+            "path": "/missions",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Daniel & Sherri Lethers (ABWE) – Togo",
+            "path": "/missions",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Doug & Karen Phillips (FBM",
+            "path": "/missions",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Ereina Totman (TeachBeyond) – Germany",
+            "path": "/missions",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Faith Baptist Mission (FBM",
+            "path": "/missions",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Gil & Denise Thomas (ABWE",
+            "path": "/missions",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Jim & Lori Spoto (ABWE) – Italy",
+            "path": "/missions",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Jon & Jenny Reiner (BMM) – Brazil",
+            "path": "/missions",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Karen Williams (CBM",
+            "path": "/missions",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Ken & BJ Armstrong (FBM) – Southeast Asia",
+            "path": "/missions",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Kent & Kelly Craig (ABWE",
+            "path": "/missions",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Koku & Akpene Akakpo (FBM) – Togo",
+            "path": "/missions",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Peter & Lisa Brock (RTIM",
+            "path": "/missions",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Peter & Mary Lou Jenks (BCP",
+            "path": "/missions",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Ron & Susie Yeater (Creation Critters",
+            "path": "/missions",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Tim & Pam Darling (BMM) – Spain",
+            "path": "/missions",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "the Holy Bible as originally written was verbally and plenary inspired and the product of Spirit-controlled men, and therefore, is true without any mixture of error",
+            "path": "/what-we-believe",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
           {
             "quote": "It has God for its author, salvation for its end, and truth, without any mixture of error, for its matter.",
             "path": "https://bfm.sbc.net/bfm2000/",
@@ -47,8 +465,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "The unity of the Godhead is in three persons, the Father, the Son and the Holy Spirit",
+            "path": "/what-we-believe",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
           {
             "quote": "The eternal triune God reveals Himself to us as Father, Son, and Holy Spirit, with distinct personal attributes, but without division of nature, essence, or being.",
             "path": "https://bfm.sbc.net/bfm2000/",
@@ -62,10 +486,40 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "salvation of sinners is divinely initiated and wholly of grace through the mediatorial offices of Jesus Christ",
+            "path": "/what-we-believe",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
             "quote": "There is no salvation apart from personal faith in Jesus Christ as Lord.",
             "path": "https://bfm.sbc.net/bfm2000/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "spiritualGifts": {
+        "value": "cessationist",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The gifts of tongues and healing were assigned until the Scriptures were completed. The gifts ceased at that time",
+            "path": "/what-we-believe",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "eschatology": {
+        "value": "premillennial_pretribulation",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe in the imminent, pre-millennial return of Christ for His Church … the rapture of the church saints will be followed by a seven-year period called the Tribulation",
+            "path": "/what-we-believe",
+            "read": "2026-07-18",
+            "basis": "stated"
           }
         ]
       },
@@ -75,6 +529,12 @@
         },
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "We believe that God has commanded that no intimate sexual activity be engaged in outside of a marriage between a man and a woman",
+            "path": "/what-we-believe",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
           {
             "quote": "churches which act to affirm, approve, or endorse homosexual behavior would be deemed not to be in cooperation with the Convention.",
             "path": "https://www.sbc.net/about/what-we-do/legal-documentation/constitution/",
@@ -89,8 +549,14 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "scriptural baptism is the immersion of a believer in water",
+            "path": "/what-we-believe",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
           {
             "quote": "Christian baptism is the immersion of a believer in water in the name of the Father, the Son, and the Holy Spirit.",
             "path": "https://bfm.sbc.net/bfm2000/",
@@ -104,6 +570,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "scriptural baptism is the immersion of a believer in water",
+            "path": "/what-we-believe",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
             "quote": "Christian baptism is the immersion of a believer in water in the name of the Father, the Son, and the Holy Spirit.",
             "path": "https://bfm.sbc.net/bfm2000/",
             "read": "2026-10-28",
@@ -115,6 +587,12 @@
         "value": "ordinance_symbol",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "shows forth in a solemn and beautiful emblem our faith in the crucified, buried and risen Savior",
+            "path": "/what-we-believe",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
           {
             "quote": "It is an act of obedience symbolizing the believer’s faith in a crucified, buried, and risen Saviour",
             "path": "https://bfm.sbc.net/bfm2000/",
@@ -131,19 +609,13 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Being a church ordinance, it is prerequisite to the privileges of church membership and to the Lord’s Supper. The Lord’s Supper is a symbolic act of obedience whereby members of the church",
-            "path": "https://bfm.sbc.net/bfm2000/",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
-      "communionAccess": {
-        "value": "baptized_christians",
-        "badge": "beta",
-        "evidence": [
+            "quote": "the biblical order of the ordinances is baptism and the Lord’s Supper",
+            "path": "/what-we-believe",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
           {
-            "quote": "Being a church ordinance, it is prerequisite to the privileges of church membership and to the Lord’s Supper.",
+            "quote": "Being a church ordinance, it is prerequisite to the privileges of church membership and to the Lord’s Supper. The Lord’s Supper is a symbolic act of obedience whereby members of the church",
             "path": "https://bfm.sbc.net/bfm2000/",
             "read": "2026-10-28",
             "basis": "denomination_default"
@@ -152,6 +624,78 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "David Totman",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor David Totman",
+            "path": "/staff",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "summary": "Pastor David Totman and his wife have been missionaries in Africa and Hungary since 2003. He previously served as Youth Pastor at Faith Baptist."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor David Totman and his wife, Anora and three children, have been missionaries in Africa and Hungary since 2003",
+            "path": "/staff",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "outreach_missions"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "business_finance"
+          },
+          {
+            "role": "facilities"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name], Faith Baptist Mission Executive Director",
+            "path": "/staff",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Office Manager & Assistant to Pastor Dave",
+            "path": "/staff",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Business Manager",
+            "path": "/staff",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Facilities Director",
+            "path": "/staff",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "congregational"
@@ -159,10 +703,35 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "the government of this church shall be democratic in its operation, remaining independent as it assumes sole responsibility for its actions and decisions",
+            "path": "/what-we-believe",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
             "quote": "Each congregation operates under the Lordship of Christ through democratic processes.",
             "path": "https://bfm.sbc.net/bfm2000/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "church_center",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are now using Church Center for online giving",
+            "path": "/give",
+            "read": "2026-07-18",
+            "basis": "stated"
           }
         ]
       }

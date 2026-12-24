@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -41,7 +41,7 @@
           {
             "day": "sunday",
             "time": "09:15",
-            "kind": "mass",
+            "kind": "other",
             "name": "Cathedral for Kids!",
             "language": "en",
             "seasonal": false
@@ -50,6 +50,13 @@
             "day": "sunday",
             "time": "11:15",
             "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "16:00",
+            "kind": "vespers",
             "language": "en",
             "seasonal": false
           },
@@ -84,8 +91,7 @@
           {
             "day": "saturday",
             "time": "17:00",
-            "kind": "mass",
-            "name": "Incarnation Chapel",
+            "kind": "vigil_mass",
             "language": "en",
             "seasonal": false
           },
@@ -101,7 +107,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Sundays\n\n8:00am Traditional Mass",
+            "quote": "8:00am Traditional Mass",
             "path": "/",
             "read": "2026-05-15",
             "basis": "stated"
@@ -139,6 +145,12 @@
           {
             "quote": "only our 11:15 Sunday Choral Eucharist and monthly Evensongs are livestreamed",
             "path": "/worship/live",
+            "read": "2026-05-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Evensong for Eastertide and Sherry Hour\n\nSunday, May 4, 2025\n\n4:00pm",
+            "path": "/visit/moon",
             "read": "2026-05-15",
             "basis": "stated"
           },
@@ -219,7 +231,7 @@
         "evidence": [
           {
             "quote": "8:00am Traditional Mass",
-            "path": "/worship/schedule",
+            "path": "/",
             "read": "2026-05-15",
             "basis": "stated"
           }
@@ -232,20 +244,8 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "with its thoughtful preaching, fine choral music, and strong lay participation",
+            "quote": "fine choral music, and strong lay participation",
             "path": "/worship",
-            "read": "2026-05-15",
-            "basis": "stated"
-          },
-          {
-            "quote": "11:15am Choral Mass",
-            "path": "/worship/schedule",
-            "read": "2026-05-15",
-            "basis": "stated"
-          },
-          {
-            "quote": "The Cathedral Choir is the beating heart of the Cathedral's weekly liturgical life — a dedicated ensemble of adult volunteer singers",
-            "path": "/worship/music",
             "read": "2026-05-15",
             "basis": "stated"
           }
@@ -279,7 +279,6 @@
       },
       "buildings": {
         "value": [
-          "sanctuary",
           "chapel"
         ],
         "badge": "published",
@@ -297,16 +296,17 @@
       "smallGroups": {
         "value": [
           {
-            "name": "Prayer Shawl Ministry",
+            "name": "Grief Support Group",
             "meets": [
               {
                 "days": [
                   "sunday"
                 ],
-                "frequency": "monthly"
+                "time": "14:00",
+                "frequency": "weekly"
               }
             ],
-            "kind": "affinity"
+            "kind": "community_group"
           },
           {
             "name": "Cathedral Yoga",
@@ -325,7 +325,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "This group meets in person on the 2nd Sunday of the month at the Mercer School during Fellowship in Faith",
+            "quote": "The Grief Support Group offers a different quality of support and connection that comes from being with people who have also experienced a loss",
             "path": "/connect/ministry-groups",
             "read": "2026-05-15",
             "basis": "stated"
@@ -358,26 +358,17 @@
       "care": {
         "value": [
           {
-            "name": "Cathedral for Pets"
-          },
-          {
-            "name": "Nassau County Correctional Center Ministry"
+            "name": "Ministry at the Nassau County Correctional Center"
           },
           {
             "name": "Neighbors Being Neighbors"
           },
           {
-            "name": "Pastoral Care Team"
+            "name": "Pastoral Care"
           }
         ],
         "badge": "alpha",
         "evidence": [
-          {
-            "quote": "Cathedral for Pets offers prayer services and pastoral care for animals and their caregivers",
-            "path": "/connect/pastoral-care",
-            "read": "2026-05-15",
-            "basis": "stated"
-          },
           {
             "quote": "The cathedral maintains an active and growing ministry at the Nassau County Correctional Center",
             "path": "/connect/pastoral-care",
@@ -400,12 +391,12 @@
       },
       "prayer": {
         "value": {
-          "requestPath": "online"
+          "requestPath": "[email]"
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "You can submit prayer requests online here",
+            "quote": "Mass cards, altar flowers, bread and wine donations, sanctuary candles, children’s birthdays and prayer requests can be sent to the cathedral office at [email]",
             "path": "/pages/prayer-list",
             "read": "2026-05-15",
             "basis": "stated"
@@ -432,7 +423,7 @@
             "basis": "stated"
           },
           {
-            "quote": "At the heart of the Cathedral's music program is its nationally recognized Chorister program",
+            "quote": "At the heart of the Cathedral's music program is its nationally recognized Chorister program … the program offers boys and girls an unparalleled musical education",
             "path": "/worship/music",
             "read": "2026-05-15",
             "basis": "stated"
@@ -445,36 +436,13 @@
         "value": [
           {
             "kind": "partner_organization",
-            "name": "Adelphi University Campus Ministry",
-            "place": "Garden City, NY"
-          },
-          {
-            "kind": "partner_organization",
-            "name": "Nassau County Correctional Center Ministry",
-            "place": "Nassau County, NY"
-          },
-          {
-            "kind": "partner_organization",
-            "name": "Neighbors Being Neighbors",
-            "place": "Hempstead, NY"
+            "name": "Nassau County Correctional Center"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Cathedral clergy serve as chaplains at neighboring Adelphi University",
-            "path": "/connect/pastoral-care",
-            "read": "2026-05-15",
-            "basis": "stated"
-          },
-          {
             "quote": "The cathedral maintains an active and growing ministry at the Nassau County Correctional Center",
-            "path": "/connect/pastoral-care",
-            "read": "2026-05-15",
-            "basis": "stated"
-          },
-          {
-            "quote": "our Neighbors Being Neighbors ministry brings the love of Christ directly to our neighbors on Jackson Street in Hempstead",
             "path": "/connect/pastoral-care",
             "read": "2026-05-15",
             "basis": "stated"
@@ -543,12 +511,18 @@
       "ritesOffered": {
         "value": [
           "baptism",
-          "communion",
           "confirmation",
+          "marriage",
           "funeral"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Baptisms\n * Confirmations\n * Funerals … Weddings",
+            "path": "/worship/baptisms",
+            "read": "2026-05-15",
+            "basis": "stated"
+          },
           {
             "quote": "Baptisms\n * Confirmations\n * Funerals",
             "path": "/worship/funerals",
@@ -596,6 +570,27 @@
           }
         ]
       },
+      "leadPastorBio": {
+        "value": {
+          "since": 2007,
+          "education": [
+            "B.A.",
+            "M.Phil.",
+            "M.Div.",
+            "Ph.D."
+          ],
+          "summary": "Dean Sniffen has served congregations in New Jersey and New York. He is a vowed member of the Community of the Incarnation and serves in the United States Navy as Command Chaplain."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Ordained in 2007, Dean Sniffen has served congregations in New Jersey and New York",
+            "path": "/about/staff1",
+            "read": "2026-05-15",
+            "basis": "stated"
+          }
+        ]
+      },
       "clergy": {
         "value": [
           {
@@ -615,15 +610,7 @@
             "role": "priest"
           },
           {
-            "title": "Honorary Canon in Residence",
-            "role": "priest"
-          },
-          {
             "title": "Deacon",
-            "role": "deacon"
-          },
-          {
-            "title": "Curate",
             "role": "deacon"
           }
         ],
@@ -654,13 +641,7 @@
             "basis": "stated"
           },
           {
-            "quote": "The Very Rev. Canon [name], Ph.D … is a priest at the Cathedral",
-            "path": "/about/staff1",
-            "read": "2026-05-15",
-            "basis": "stated"
-          },
-          {
-            "quote": "The Rev. Canon [name], ThD … is the Honorary Canon in Residence",
+            "quote": "The Very Rev. Canon [name], Ph.D … Co-Vicar of Incarnation Chapel",
             "path": "/about/staff1",
             "read": "2026-05-15",
             "basis": "stated"
@@ -674,12 +655,6 @@
           {
             "quote": "Led by the Rev. [name], Deacon and Director of Outreach",
             "path": "/connect/pastoral-care",
-            "read": "2026-05-15",
-            "basis": "stated"
-          },
-          {
-            "quote": "The Rev. Dr. [name] was ordained a Deacon in December 2025",
-            "path": "/about/staff1",
             "read": "2026-05-15",
             "basis": "stated"
           }
@@ -703,13 +678,13 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Rev. [name], Deacon and Director of Outreach",
+            "quote": "the Rev. [name], Deacon and Director of Outreach",
             "path": "/connect/pastoral-care",
             "read": "2026-05-15",
             "basis": "stated"
           },
           {
-            "quote": "[name] … Dean's Verger and Senior Administrative Aide",
+            "quote": "[name]\n\nDean's Verger and Senior Administrative Aide",
             "path": "/about/staff1",
             "read": "2026-05-15",
             "basis": "stated"
@@ -717,6 +692,21 @@
           {
             "quote": "Canon [name], Director of the Center for Spiritual Imagination",
             "path": "/connect/pastoral-care",
+            "read": "2026-05-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Rev. Denise Galloway serves as Deacon and Director of Outreach",
+            "path": "/about/staff1",
             "read": "2026-05-15",
             "basis": "stated"
           }
@@ -771,7 +761,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "A House of Prayer for Long Island Since 1885",
+            "quote": "Since 1885",
             "path": "/about",
             "read": "2026-05-15",
             "basis": "stated"
@@ -813,22 +803,18 @@
       },
       "coreValues": {
         "value": [
-          "openness and welcome",
-          "compassion and care",
-          "courage and service",
-          "environmental stewardship"
+          "openness",
+          "welcome",
+          "compassion",
+          "care",
+          "courage",
+          "service"
         ],
         "badge": "alpha",
         "evidence": [
           {
             "quote": "Here you will find a community of openness and welcome. A community of compassion and care. A community of courage and service",
             "path": "/about",
-            "read": "2026-05-15",
-            "basis": "stated"
-          },
-          {
-            "quote": "inviting reflection on our responsibility as stewards of creation",
-            "path": "/visit/gaia",
             "read": "2026-05-15",
             "basis": "stated"
           }
@@ -840,13 +826,14 @@
         "value": {
           "platforms": [
             "youtube"
-          ]
+          ],
+          "path": "@IncarnationGC"
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Sermons are available at our YouTube Channel",
-            "path": "/about/videos",
+            "quote": "You can also enjoy past sermons and Evensongs on our YouTube Channel, @IncarnationGC",
+            "path": "/worship/live",
             "read": "2026-05-15",
             "basis": "stated"
           }
@@ -854,44 +841,10 @@
       },
       "app": {
         "value": {
-          "provider": "other"
+          "provider": "other",
+          "name": "Realm"
         },
         "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Click here to add the app for iPhone or iPad",
-            "path": "/donate",
-            "read": "2026-05-15",
-            "basis": "stated"
-          }
-        ]
-      },
-      "socialMedia": {
-        "value": [
-          {
-            "platform": "vimeo",
-            "url": "https://vimeo.com/incarnationgc"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "visit the Cathedral's Vimeo channel at vimeo.com/incarnationgc",
-            "path": "/about/videos",
-            "read": "2026-05-15",
-            "basis": "stated"
-          }
-        ]
-      },
-      "onlineGiving": {
-        "value": {
-          "platform": "realm",
-          "methods": [
-            "online",
-            "app"
-          ]
-        },
-        "badge": "published",
         "evidence": [
           {
             "quote": "Log in or Create a Profile on Realm at onrealm.org/incarnationgc",

@@ -31,11 +31,106 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We gather for one worship service at 10:00am",
+            "path": "/",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "youth": {
+        "value": [
+          {
+            "name": "High School",
+            "ages": {
+              "min": "high school",
+              "max": "high school"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "00:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "High School meets with our youth director [name] on Sunday mornings",
+            "path": "/ministries",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School for all ages meets before worship at 9:00am",
+            "path": "/",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "volunteer": {
+        "value": [
+          "outreach"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Volunteers are always needed to sort, pack, and deliver the meals we share",
+            "path": "/ministries",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christians know God as the Holy Trinity: Father, Son and Holy Spirit.",
@@ -65,7 +160,7 @@
           "book_of_concord",
           "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Concord gathers the ecumenical creeds and Lutheran confessions, including the Augsburg Confession and Small and Large Catechisms. The ELCA affirms these teachings in its constitution",
@@ -77,17 +172,99 @@
       }
     },
     "leadership": {
-      "womenInLeadership": {
+      "leadPastor": {
         "value": {
-          "stance": "all_offices_open"
+          "name": "Breonna E.T. Roberts",
+          "role": "lead_pastor"
         },
         "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Rev. Breonna E.T. Roberts (she/her) has served as pastor of Christ Evangelical Lutheran Church since April 2021",
+            "path": "/pastor-bre",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2021,
+          "education": [
+            "Bachelor of Science degree in Molecular and Cellular Biology from the University of Arizona",
+            "graduate of Pacific Lutheran Theological Seminary"
+          ],
+          "summary": "Pastor Bre received a Bachelor of Science degree in Molecular and Cellular Biology from the University of Arizona in Tucson, Arizona and worked in a cancer pharmacology research laboratory at the Arizona Cancer Center before seminary. She is a graduate of Pacific Lutheran Theological Seminary in Berkeley, California."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Rev. Breonna E.T. Roberts (she/her) has served as pastor of Christ Evangelical Lutheran Church since April 2021 … She is a graduate of Pacific Lutheran Theological Seminary in Berkeley, California",
+            "path": "/pastor-bre",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] is the Director of Traditional Worship at Christ Evangelical Lutheran Church (CELC",
+            "path": "/pastor-bre",
+            "read": "2026-07-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] is the part time Office Administrator at CELC",
+            "path": "/pastor-bre",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "stance": "all_offices_open",
+          "femaleLeadPastor": true,
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The first female presiding bishop of the ELCA, Eaton was reelected to a second six-year term in 2019.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/elca-lutherans",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          },
+          {
+            "quote": "Breonna Roberts – Pastor … The Rev. Breonna E.T. Roberts (she/her) has served as pastor",
+            "path": "/pastor-bre",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "history": {
+        "value": "The church has a 100 year history.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Explore the 100 Year History of\nChrist Lutheran Church",
+            "path": "/",
+            "read": "2026-07-16",
+            "basis": "stated"
           }
         ]
       }

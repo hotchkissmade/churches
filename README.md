@@ -15,13 +15,13 @@ The enrichment (data extraction) job runs on small models on owned hardware and 
 
 ## Where it stands
 
-As of release 2026-12-23:
+As of release 2026-12-24:
 
 | | |
 | --- | ---: |
 | Published Churches | 230,891 |
-| Enriched Churches | 44,458 |
-| Enriched Churches Goal | 92,954 |
+| Enriched Churches | 45,507 |
+| Enriched Churches Goal | 92,714 |
 
 Records are sourced from government records, denominational listings, and mapping datasets, assembled with a custom pipeline, and published only when two different kinds of source vouch that the church exists.
 
@@ -149,8 +149,8 @@ come from [Overture Maps Foundation](https://overturemaps.org) data (CDLA Permis
 Each release is the commit tagged with its date, so a paper can point at exactly the data it used.
 
 ```text
-Hotchkiss, K. (2026). Constellation Churches Database, release 2026-12-23.
-https://github.com/hotchkissmade/churches/releases/tag/2026-12-23
+Hotchkiss, K. (2026). Constellation Churches Database, release 2026-12-24.
+https://github.com/hotchkissmade/churches/releases/tag/2026-12-24
 ```
 
 ## Who made this

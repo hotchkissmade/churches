@@ -27,11 +27,97 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "16:00",
+            "kind": "vigil_mass",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "9:30AM Sunday",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "4PM Saturday vigil",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "chapel"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Memorial Chapel was redecorated and included a Pieta carving",
+            "path": "/our-history",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "the unadorned concrete sanctuary walls were brightened by geometric designs",
+            "path": "/our-history",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "mediaTech": {
+        "value": [
+          {
+            "name": "[name]"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "[name] brings both his musical and tech gifts to St. Philip Neri. Along with designing and managing daily upkeep of the church’s website and newsletter",
+            "path": "/parish-staff",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Catholic",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "As Catholics, we are fortunate to receive and celebrate the gifts of the sacraments",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +129,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +153,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +196,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -152,10 +238,17 @@
           "reconciliation",
           "anointing_of_sick",
           "marriage",
-          "holy_orders"
+          "holy_orders",
+          "ocia"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "There are Seven Sacraments & OCIA:\n\n * O.C.I.A\n\n * Baptism\n\n * Reconciliation (Confession)\n\n * Holy Eucharist (Communion)\n\n * Confirmation\n\n * Marriage (Matrimony)\n\n * Anointing of the Sick\n\n * Holy Orders",
+            "path": "/sacraments",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
           {
             "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
             "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
@@ -166,7 +259,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,7 +271,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
@@ -190,6 +283,43 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Andrew Thomas",
+          "role": "priest"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In July of 2020, Archbishop Sample appointed Rev. Andrew Thomas to his first pastorate at St. Philip Neri",
+            "path": "/our-history",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Fr. Andrew Thomas",
+            "path": "/parish-staff",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "worship_music"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] | Music & IT Director",
+            "path": "/parish-staff",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "hierarchical"
@@ -206,15 +336,123 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "male_only_clergy"
+          "stance": "male_only_clergy",
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          },
+          {
+            "quote": "Debbie Guthrie … brings her years of experience to overall management",
+            "path": "/parish-staff",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "We, the welcoming community of St. Philip Neri, empowered by the compassion of Jesus Christ and supported by the Eucharist and the Word, dedicate ourselves to engage with and enrich the lives of those we touch.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We, the welcoming community of St. Philip Neri, empowered by the compassion of Jesus Christ and supported by the Eucharist and the Word, dedicate ourselves to engage with and enrich the lives of those we touch",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a multiethnic and welcoming community intent on showing genuine love for the human person and respect for all God’s creation.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Today it has evolved into a multiethnic and welcoming community intent on showing genuine love for the human person and respect for all God’s creation",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The church was founded in 1913 by the Paulist Fathers and has evolved from its Italian heritage into a multiethnic community.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Yes, our Italian heritage is still evident from the 1913 founding of our church by the Paulist Fathers",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1913,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "from the 1913 founding of our church",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "diocese",
+            "name": "Portland archdiocese"
+          },
+          {
+            "kind": "religious_order",
+            "name": "Paulist Fathers"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastoral care for the parish was assumed by the Portland archdiocese",
+            "path": "/our-history",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "founding of our church by the Paulist Fathers",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "genuine love for the human person",
+          "respect for all God’s creation",
+          "worship",
+          "education",
+          "service"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "intent on showing genuine love for the human person and respect for all God’s creation",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "strive to reach out to reconcile, and to promote unity for all of God’s creation through worship, education, and service toward the common good",
+            "path": "/our-history",
+            "read": "2026-08-04",
+            "basis": "stated"
           }
         ]
       }

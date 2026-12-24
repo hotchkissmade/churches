@@ -27,11 +27,161 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "SUNDAYS 11AM",
+            "path": "/app",
+            "read": "2026-07-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "SUNDAYS 11AM",
+            "path": "/timeofharvest",
+            "read": "2026-07-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "WEDNESDAYS 7PM",
+            "path": "/app",
+            "read": "2026-07-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "WEDNESDAYS 7PM",
+            "path": "/timeofharvest",
+            "read": "2026-07-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "classrooms"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We bring kid-inspired fun to every service and classroom through energetic worship music, interactive games, and bright, friendly environments",
+            "path": "/lc-kids",
+            "read": "2026-07-10",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "youth": {
+        "value": [
+          {
+            "name": "Next Gen Ministry",
+            "ages": {
+              "min": "12",
+              "max": "17"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Next Gen Ministry exists to give hope to the NEXT generation of Lighthouse Church, calling and equipping them to follow Jesus Christ",
+            "path": "/next-gen",
+            "read": "2026-07-10",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Growth Tracks",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:15",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "class"
+          },
+          {
+            "name": "Life Classes",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:15",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "class"
+          },
+          {
+            "name": "Bible Studies",
+            "kind": "bible_study"
+          },
+          {
+            "name": "First Steps",
+            "kind": "discipleship_course"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Growth Tracks is a powerful 30-minute class, held Sundays at 10:15am",
+            "path": "/disciple-makers",
+            "read": "2026-07-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "Life Classes: Our engaging Life Classes cover topics such as marriage, family, finances, health, and spiritual formation on Sundays at 10:15am",
+            "path": "/disciple-makers",
+            "read": "2026-07-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bible Studies are designed for individuals and families who want to mature in their understanding of God’s Word",
+            "path": "/disciple-makers",
+            "read": "2026-07-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "Be sure to take a look at this exciting 4 week series before beginning NEXT STEPS",
+            "path": "/disciple-makers",
+            "read": "2026-07-10",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "infallible",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Bible is the infallible Word of God and the authority for salvation and Christian living.",
@@ -43,7 +193,7 @@
       },
       "trinity": {
         "value": "oneness",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "There is one God, who has revealed Himself as Father; through His Son, in redemption; and as the Holy Spirit, by emanation.",
@@ -79,6 +229,20 @@
       }
     },
     "sacraments": {
+      "baptismMode": {
+        "value": [
+          "immersion"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe in water baptism by immersion",
+            "path": "/beliefs",
+            "read": "2026-07-10",
+            "basis": "stated"
+          }
+        ]
+      },
       "baptismMeaning": {
         "value": "required_for_salvation",
         "badge": "beta",
@@ -88,6 +252,156 @@
             "path": "https://upci.org/our-beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "ritesOffered": {
+        "value": [
+          "baptism"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We believe in water baptism by immersion",
+            "path": "/beliefs",
+            "read": "2026-07-10",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Joel Andrus",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Joel and Shenae Andrus have served Lighthouse Church as Lead Pastor since August of 2022",
+            "path": "/our-staff",
+            "read": "2026-07-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "Bishop",
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "BISHOP [name] & [name]",
+            "path": "/our-staff",
+            "read": "2026-07-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "BISHOP [name] & [name]",
+            "path": "/our-staff",
+            "read": "2026-07-10",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "LIGHTHOUSE CHURCH",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "LIGHTHOUSE CHURCH ~ MILFORD, DELAWARE",
+            "path": "/our-staff",
+            "read": "2026-07-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "We’re so glad you’ve chosen to visit LIGHTHOUSE CHURCH",
+            "path": "/contact",
+            "read": "2026-07-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "to bring people to Jesus and help them become His disciples.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our mission remains unchanged—to bring people to Jesus and help them become His disciples",
+            "path": "/mission-and-vision",
+            "read": "2026-07-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a missional church to the First State",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "humbled to lead Lighthouse as a missional church to the First State",
+            "path": "/our-staff",
+            "read": "2026-07-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Bishop Royce and Glenda Andrus founded Lighthouse Church in 1971 in a small Kiwanis center and have since experienced expansive growth.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Bishop Royce and Glenda Andrus founded Lighthouse Church in 1971 in a small Kiwanis center",
+            "path": "/our-staff",
+            "read": "2026-07-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1971,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "founded Lighthouse Church in 1971",
+            "path": "/our-staff",
+            "read": "2026-07-10",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "app"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Get the latest updates and info on the Lighthouse Church App: \n\n * Sermons",
+            "path": "/app",
+            "read": "2026-07-10",
+            "basis": "stated"
           }
         ]
       }

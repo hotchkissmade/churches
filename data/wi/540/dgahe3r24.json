@@ -27,11 +27,210 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "campus": "Moe Lutheran - Clear Lake, WI",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Moe Lutheran - Clear Lake, WI\n\nSunday: 11am",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Worship:\n\nSundays at 11:00 a.m",
+            "path": "/moe-lutheran-1",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Online service every Sunday at 11:00",
+            "path": "/worship-service",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Moe Lutheran - Clear Lake, WI\n\nSunday: 11am",
+            "path": "/worship-service",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "PO Box 124",
+            "city": "Clear Lake",
+            "state": "WI",
+            "zip": "54005",
+            "kind": "mailing"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Moe Lutheran Church\n\nPO Box 124\n\nClear Lake, WI 54005",
+            "path": "/moe-lutheran-1",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "url": "https://www.youtube.com/@cllutheran7032",
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Please follow the link below to subscribe to @cllutheran7032 to view our worship service",
+            "path": "/worship-service",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "seasonal"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School: 1st and 2nd Sundays during service, September-May",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School:\n\nFirst and Second Sunday\n\nSeptember through May",
+            "path": "/moe-lutheran-1",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "seasonal"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School: 1st and 2nd Sundays during service, September-May",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "fundraiser",
+            "name": "Lefse Sales"
+          },
+          {
+            "kind": "festival",
+            "name": "Syttende Mai"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "They also sell Lefse during the holidays",
+            "path": "/womenoftheelca",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "The group organizes Moe church's Syttende Mai in May",
+            "path": "/womenoftheelca",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Moe Lutheran - Clear Lake WI",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "It is their belief that God is present in all of us, but His active presence can only be felt through faith in Him.",
+          "path": "https://cllutheran.org/"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "It is our belief that God is present in all of us, but His active presence can only be felt through faith in Him",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christians know God as the Holy Trinity: Father, Son and Holy Spirit.",
@@ -61,7 +260,7 @@
           "book_of_concord",
           "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Concord gathers the ecumenical creeds and Lutheran confessions, including the Augsburg Confession and Small and Large Catechisms. The ELCA affirms these teachings in its constitution",
@@ -75,15 +274,177 @@
     "leadership": {
       "womenInLeadership": {
         "value": {
-          "stance": "all_offices_open"
+          "stance": "all_offices_open",
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The first female presiding bishop of the ELCA, Eaton was reelected to a second six-year term in 2019.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/elca-lutherans",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Moe Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Moe Lutheran - Clear Lake WI",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Moe Lutheran",
+            "path": "/moe-lutheran-1",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "We are dedicated to the service of God and all his people, and our goal is to inspire you through the holiness of our dwellings and our services.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are dedicated to the service of God and all his people, and our goal is to inspire you through the holiness of our dwellings and our services",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are steadfast congregations dedicated to serving the spiritual, educational, and cultural needs of the surrounding community.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are steadfast congregations dedicated to serving the spiritual, educational, and cultural needs of the surrounding community",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The church's beginnings trace back to approximately 1875. The congregation has undergone four rebuilds, with the current location established after the third church was built in 1889 and the fourth church was built at the current location.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Beginnings of Moe Church trace back to approximately 1875 … The congregation purchased land across the street and the fourth church was built at the current location",
+            "path": "/moe-lutheran-1",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1875,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "trace back to approximately 1875",
+            "path": "/moe-lutheran-1",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Northwest Synod of the Evangelical Lutheran Church of America"
+          },
+          {
+            "kind": "conference",
+            "name": "Apple River Conference"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Faith Lutheran became a member of the Northwest Synod of the Evangelical Lutheran Church of America (ELCA",
+            "path": "/faith-lutheran-1",
+            "read": "2026-10-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "is part of the Apple River Conference",
+            "path": "/faith-lutheran-1",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "open",
+          "inclusive"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "an open, inclusive place of worship, rooted in Christ",
+            "path": "/faith-lutheran-1",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "path": "https://www.youtube.com/@cllutheran7032"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our church services are converted to YouTube videos within a few days of the service",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "app": {
+        "value": {
+          "provider": "other",
+          "name": "Vanco Mobile app"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Get the Vanco Mobile app from Apple App Store or Google Play",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "socialMedia": {
+        "value": [
+          {
+            "platform": "youtube",
+            "url": "https://www.youtube.com/@cllutheran7032"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "You can find us at https://www.youtube.com/@cllutheran7032",
+            "path": "/",
+            "read": "2026-10-06",
+            "basis": "stated"
           }
         ]
       }

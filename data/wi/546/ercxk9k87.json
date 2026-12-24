@@ -31,11 +31,122 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We celebrate worship at 8:30am on Sunday morning",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 60,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our services last approximately an hour",
+            "path": "/time-details",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "brat feeds, auctions, blood drives, community meals, rummage sales, and a Halloween Candy Giveaways"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We host a variety of events for the community, including brat feeds, auctions, blood drives, community meals, rummage sales, and a Halloween Candy Giveaways",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "community_events",
+            "name": "brat feeds, auctions, blood drives, community meals, rummage sales, and a Halloween Candy Giveaways"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We host a variety of events for the community, including brat feeds, auctions, blood drives, community meals, rummage sales, and a Halloween Candy Giveaways",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are members of the ELCA, the largest branch of Lutheranism in the United States",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "is now a proud part of the Evangelical Lutheran Church in America (ELCA",
+            "path": "/what-we-believe",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "As a Lutheran church, we give central place to this gospel message in our ministry",
+            "path": "/what-is-the-elca",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church confesses Jesus Christ as savior and Lord, believes in the preaching of both women and men, and fully accepts LGBTQ+ people.",
+          "path": "Our Beliefs"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We confess Jesus Christ as savior and Lord, believe women and men should preach, and fully accept LGBTQ+ people as they are",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christians know God as the Holy Trinity: Father, Son and Holy Spirit.",
@@ -49,6 +160,12 @@
         "value": "grace_through_faith",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "it is God’s power for saving all people who trust the God who makes these promises",
+            "path": "/what-is-the-elca",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
           {
             "quote": "sinners are justified by grace through faith, not works.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/theology",
@@ -65,7 +182,7 @@
           "book_of_concord",
           "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Concord gathers the ecumenical creeds and Lutheran confessions, including the Augsburg Confession and Small and Large Catechisms. The ELCA affirms these teachings in its constitution",
@@ -76,18 +193,179 @@
         ]
       }
     },
+    "sacraments": {
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion",
+          "first_communion",
+          "marriage",
+          "funeral"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "presiding over baptism, communion, weddings, and funerals",
+            "path": "/what-we-believe",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "We practice open communion at Mt. Calvary, everyone is welcome to receive the elements",
+            "path": "/communion",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "If you would like your child to go through first communion classes, please see our page on First Communion",
+            "path": "/communion",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "leadership": {
-      "womenInLeadership": {
+      "leadPastor": {
         "value": {
-          "stance": "all_offices_open"
+          "name": "Paul Drees",
+          "role": "lead_pastor"
         },
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Pastor Paul Drees",
+            "path": "/pastor-staff",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "organist_pianist"
+          },
+          {
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nOrganist",
+            "path": "/pastor-staff",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nOffice Administrator",
+            "path": "/pastor-staff",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "stance": "all_offices_open",
+          "femaleClergyListed": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Women can be clergy, LGBTQ+ people can be clergy, anyone from any racial or ethnic background can serve as clergy",
+            "path": "/what-we-believe",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
           {
             "quote": "The first female presiding bishop of the ELCA, Eaton was reelected to a second six-year term in 2019.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/elca-lutherans",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Come and join us as we serve God & neighbor!",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Come and join us as we serve God & neighbor",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A kind, welcoming church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A kind, welcoming\n\n\nchurch",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Mt. Calvary Lutheran started as a church plant of Tamarack Lutheran Church (ELCA) and has been in the area for over 65 years.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Mt. Calvary Lutheran started as a church plant of Tamarack Lutheran Church (ELCA … We have been in the area for over 65 years",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1959,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "church since 1959",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "ELCA"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are members of the ELCA",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "generosity",
+          "compassion"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "so that they can act with generosity and compassion",
+            "path": "/",
+            "read": "2026-06-25",
+            "basis": "stated"
           }
         ]
       }

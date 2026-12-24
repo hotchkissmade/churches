@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -36,13 +36,6 @@
             "time": "08:30",
             "kind": "divine_service",
             "name": "Traditional Service",
-            "language": "en",
-            "seasonal": false
-          },
-          {
-            "day": "sunday",
-            "time": "11:00",
-            "kind": "divine_service",
             "language": "en",
             "seasonal": false
           }
@@ -54,15 +47,19 @@
             "path": "/",
             "read": "2026-08-19",
             "basis": "stated"
-          },
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "Reserved parking for first- and second-time visitors"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
           {
-            "quote": "We have divine service at 8:30am and 11:00am",
-            "path": "/about",
-            "read": "2026-08-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "We have divine service at 8:30am and 11:00am",
+            "quote": "We have a couple of spots reserved for first- and second-time visitors",
             "path": "/about",
             "read": "2026-08-19",
             "basis": "stated"
@@ -76,12 +73,6 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Both worship services follow the liturgy",
-            "path": "/about",
-            "read": "2026-08-19",
-            "basis": "stated"
-          },
-          {
             "quote": "Our divine service is based on the historic Christian pattern for worship, called the liturgy",
             "path": "/im-new",
             "read": "2026-08-19",
@@ -91,12 +82,13 @@
       },
       "musicStyle": {
         "value": [
-          "organ"
+          "organ",
+          "contemporary_band"
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The 8:30am service is accompanied by organ",
+            "quote": "The 8:30am service is accompanied by organ and the 11:00am service has contemporary music",
             "path": "/about",
             "read": "2026-08-19",
             "basis": "stated"
@@ -128,7 +120,7 @@
         ]
       },
       "parking": {
-        "value": "Plenty of parking both in front and behind our sanctuary. A couple of spots reserved for first- and second-time visitors. Handicap parking is available.",
+        "value": "Plenty of parking both in front and behind our sanctuary, including reserved spots for first- and second-time visitors and handicap parking.",
         "badge": "published",
         "evidence": [
           {
@@ -155,6 +147,38 @@
       }
     },
     "family": {
+      "vbsCamps": {
+        "value": [
+          {
+            "name": "Vacation Bible School",
+            "ages": {
+              "min": "child",
+              "max": "child"
+            },
+            "meets": [
+              {
+                "days": [
+                  "tuesday",
+                  "wednesday",
+                  "thursday",
+                  "friday"
+                ],
+                "time": "15:00",
+                "frequency": "seasonal"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Vacation Bible School August 3rd - August 7th",
+            "path": "/",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
       "school": {
         "value": {
           "name": "First Lutheran Preschool",
@@ -186,6 +210,7 @@
                 "days": [
                   "sunday"
                 ],
+                "time": "09:45",
                 "frequency": "weekly"
               }
             ],
@@ -207,23 +232,6 @@
               }
             ],
             "kind": "womens"
-          },
-          {
-            "name": "Men's Bible Study",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
-            "meets": [
-              {
-                "days": [
-                  "saturday"
-                ],
-                "time": "08:00",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "mens"
           }
         ],
         "badge": "beta",
@@ -236,12 +244,6 @@
           },
           {
             "quote": "Women’s Bible Study: Mondays at 7:00 PM",
-            "path": "/",
-            "read": "2026-08-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "Men’s Bible Study: Saturdays 8:00 AM",
             "path": "/",
             "read": "2026-08-19",
             "basis": "stated"
@@ -266,12 +268,35 @@
               }
             ],
             "kind": "bible_study"
+          },
+          {
+            "name": "Men's Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "time": "08:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
             "quote": "9:45 AM Adult Bible Study",
+            "path": "/",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Men’s Bible Study: Saturdays 8:00 AM",
             "path": "/",
             "read": "2026-08-19",
             "basis": "stated"
@@ -378,30 +403,10 @@
           }
         ]
       },
-      "theologicalTradition": {
-        "value": [
-          "lutheran"
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "First Evangelical Lutheran Church is a member of The Lutheran Church–Missouri Synod",
-            "path": "/about",
-            "read": "2026-08-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "If you are new to The Lutheran Church or to our congregation",
-            "path": "/im-new",
-            "read": "2026-08-19",
-            "basis": "stated"
-          }
-        ]
-      },
       "statementOfFaith": {
         "value": {
           "summary": "A confessional Lutheran church focusing on the grace of Jesus Christ through the word and sacraments, providing peace and freedom through his finished work on the cross.",
-          "path": "What’s A Lutheran?"
+          "path": "https://www.youhaveaplace.com"
         },
         "badge": "alpha",
         "evidence": [
@@ -547,7 +552,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "we practice close communion, meaning that only members of The Lutheran Church–Missouri Synod, and those who are fellowship with us, may take communion",
+            "quote": "We do, however, practice closed communion. That is, members of the LCMS are welcome to commune but all others should speak to the pastor",
             "path": "/about",
             "read": "2026-08-19",
             "basis": "stated"
@@ -577,6 +582,25 @@
         "evidence": [
           {
             "quote": "James Huenink\n   \n   PASTOR",
+            "path": "/about",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2021,
+          "education": [
+            "Concordia University Wisconsin",
+            "Concordia Seminary"
+          ],
+          "summary": "I began my work at First Lutheran Church in November 2021, having served churches in the Chicago area for my first 13 years of ministry."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "I began my work at First Lutheran Church in November 2021, having served churches in the Chicago area for my first 13 years of ministry. After graduating from Concordia University Wisconsin, I married my wife Kristan in 2003. We both moved to St. Louis where I attended Concordia Seminary before being placed in Chicago",
             "path": "/about",
             "read": "2026-08-19",
             "basis": "stated"
@@ -635,8 +659,7 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "male_only_clergy",
-          "femaleLeadersListed": true
+          "stance": "male_only_clergy"
         },
         "badge": "alpha",
         "evidence": [
@@ -681,7 +704,7 @@
         ]
       },
       "selfDescription": {
-        "value": "First Evangelical Lutheran Church is a confessional Lutheran Church that focuses on the grace of Jesus Christ given to us through the word and sacraments.",
+        "value": "A confessional Lutheran Church that focuses on the grace of Jesus Christ given to us through the word and sacraments.",
         "badge": "published",
         "evidence": [
           {
@@ -711,12 +734,21 @@
       },
       "coreValues": {
         "value": [
-          "children belong in the divine service with their families"
+          "Grace Alone",
+          "Faith Alone",
+          "Scripture Alone",
+          "children belong in the divine service"
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "We believe that children belong in the divine service with their families, because they are full members of the body of Christ",
+            "quote": "Grace Alone\n\nGod loves the people of the world … Faith Alone\n\nBy His suffering and death … Scripture Alone\n\nThe Bible is God's inerrant and infallible Word",
+            "path": "/about",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "We believe that children belong in the divine service with their families",
             "path": "/im-new",
             "read": "2026-08-19",
             "basis": "stated"

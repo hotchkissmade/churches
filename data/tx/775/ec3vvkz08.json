@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -67,7 +67,7 @@
             "basis": "stated"
           },
           {
-            "quote": "8:00 am\n\nThe Holy Eucharist, Rite I service features an organ and hymns",
+            "quote": "8:00 am",
             "path": "/worship",
             "read": "2026-08-18",
             "basis": "stated"
@@ -85,7 +85,7 @@
             "basis": "stated"
           },
           {
-            "quote": "10:30 am\n\nThe Holy Eucharist, Rite II service features contemporary music",
+            "quote": "10:30 am",
             "path": "/worship",
             "read": "2026-08-18",
             "basis": "stated"
@@ -94,18 +94,12 @@
       },
       "worshipStyle": {
         "value": [
-          "liturgical",
           "traditional",
-          "contemporary"
+          "contemporary",
+          "informal"
         ],
         "badge": "published",
         "evidence": [
-          {
-            "quote": "8:00 am Holy Eucharist Rite I \n\nwith traditional hymns (organ & piano)\n\n10:30 am Holy Eucharist Rite II\n\nwith contemporary music",
-            "path": "/",
-            "read": "2026-08-18",
-            "basis": "stated"
-          },
           {
             "quote": "We offer in-person and online traditional and contemporary worship services",
             "path": "/visit",
@@ -123,13 +117,30 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The Holy Eucharist, Rite I service features an organ and hymns",
+            "quote": "features an organ and hymns",
             "path": "/worship",
             "read": "2026-08-18",
             "basis": "stated"
           },
           {
-            "quote": "The Holy Eucharist, Rite II service features contemporary music led by our live band, Spero",
+            "quote": "features contemporary music led by our live band, Spero",
+            "path": "/worship",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Live stream of the 10:30 am service on Facebook Live",
             "path": "/worship",
             "read": "2026-08-18",
             "basis": "stated"
@@ -232,22 +243,6 @@
           }
         ]
       },
-      "care": {
-        "value": [
-          {
-            "name": "Senior Living Ministry"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Volunteers worship with and take Communion to the residents of The Landing retirement community and The Harbor assisted living facility every Sunday",
-            "path": "/ministry",
-            "read": "2026-08-18",
-            "basis": "stated"
-          }
-        ]
-      },
       "musicArts": {
         "value": [
           {
@@ -264,6 +259,51 @@
             "basis": "stated"
           }
         ]
+      },
+      "volunteer": {
+        "value": [
+          "youth",
+          "outreach"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Andrew’s has a deep history of reaching out into our community and actively participating to make lives better",
+            "path": "/serve",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Church members and community groups voluntarily pack and deliver the backpacks weekly throughout the school year",
+            "path": "/serve",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "our community’s all volunteer, local food pantry continues to assist the needy of Pearland and the surrounding communities",
+            "path": "/serve",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "members of our church deliver pre-made meals to homebound seniors in the central Pearland community every eighth week",
+            "path": "/serve",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Youth led for over 20 years, church members have adopted the children of Early Head Start for Christmas gifting",
+            "path": "/serve",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Each summer, our youth live their faith & travel to impoverished areas of the country to repair homes and facilities",
+            "path": "/serve",
+            "read": "2026-08-18",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "community": {
@@ -272,6 +312,10 @@
           {
             "kind": "service_projects",
             "name": "Agape"
+          },
+          {
+            "kind": "service_projects",
+            "name": "Community Outreach"
           }
         ],
         "badge": "beta",
@@ -279,6 +323,12 @@
           {
             "quote": "Agape is a sewing & crafting group that meets weekly to create handmade quilts and various other items for the community",
             "path": "/ministry",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Learn more about St. Andrew’s service to the community, including volunteer activities and outreach events",
+            "path": "/",
             "read": "2026-08-18",
             "basis": "stated"
           }
@@ -294,7 +344,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "A hot breakfast is prepared & served at 9 am every Sunday by teams of dedicated volunteers who rotate weekly",
+            "quote": "A hot breakfast is prepared & served at 9 am every Sunday by teams of dedicated volunteers",
             "path": "/ministry",
             "read": "2026-08-18",
             "basis": "stated"
@@ -383,7 +433,6 @@
       "leadPastor": {
         "value": {
           "name": "David Nelson",
-          "title": "Fr.",
           "role": "lead_pastor"
         },
         "badge": "beta",
@@ -399,7 +448,6 @@
       "clergy": {
         "value": [
           {
-            "title": "Fr.",
             "role": "priest"
           }
         ],
@@ -416,44 +464,40 @@
       "staff": {
         "value": [
           {
-            "title": "Director of Youth MInistry",
             "role": "youth"
           },
           {
-            "title": "Contemporary Music Coordinator",
             "role": "worship_music"
           },
           {
-            "title": "Contemporary Music Coordinator",
             "role": "worship_music"
           },
           {
-            "title": "Organist/Pianist",
             "role": "organist_pianist"
           },
           {
-            "title": "Parish Administrator",
             "role": "administration"
           },
           {
-            "title": "Bookkeeper",
             "role": "business_finance"
           },
           {
-            "title": "Media & Livestream Coordinator",
             "role": "communications"
           },
           {
-            "title": "Sexton",
             "role": "facilities"
           },
           {
-            "title": "Head of School",
             "role": "school_principal"
           },
           {
-            "title": "Nursery Supervisor",
-            "role": "other"
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
           }
         ],
         "badge": "published",
@@ -513,7 +557,19 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n   \n   Nursery Supervisor",
+            "quote": "[name], [name], [name]\n   \n   Membership Team",
+            "path": "/about-us",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], [name], [name]\n   \n   Membership Team",
+            "path": "/about-us",
+            "read": "2026-08-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], [name], [name]\n   \n   Membership Team",
             "path": "/about-us",
             "read": "2026-08-18",
             "basis": "stated"

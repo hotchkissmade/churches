@@ -31,11 +31,215 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "other",
+            "name": "Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "9 am         Sunday School",
+            "path": "/worship",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Berkeley's 10:30am livestream worship service on Sundays\ncan be found on YouTube",
+            "path": "/",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:30 am         In person (and on-line) Worship",
+            "path": "/worship",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "url": "https://www.youtube.com/@WorshipatBerkeley",
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Recordings of current and previous worship services can be found on YouTube at \"Worship at Berkeley\":\n\nhttps://www.youtube.com/@WorshipatBerkeley",
+            "path": "/",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "classrooms",
+          "playground"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Well-designed classrooms … Fenced, age appropriate, shaded playgrounds",
+            "path": "/about-6",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Additional classrooms were added in 1979",
+            "path": "/berkeley-umc-history-and-mission",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Berkeley United Methodist Child Care Center",
+            "ages": {
+              "min": "6 weeks",
+              "max": "5 years"
+            },
+            "meets": [
+              {
+                "days": [
+                  "monday",
+                  "tuesday",
+                  "wednesday",
+                  "thursday",
+                  "friday"
+                ],
+                "time": "07:00",
+                "frequency": "weekly",
+                "note": "Hours 7:00 AM to 6:00 PM Monday-Friday"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Berkeley United Methodist Child Care Center offers quality child care … licensed to accept children between the ages of 6 weeks to 5 years old",
+            "path": "/about-6",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "school": {
+        "value": {
+          "name": "Berkeley United Methodist Child Care Center",
+          "grades": [
+            "preschool",
+            "pre_k"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Age-divided classes, 6 weeks – pre-kindergarten",
+            "path": "/about-6",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We have a number of active Sunday School classes and small groups, as well as a growing children’s ministry, adult small groups and Bible studies",
+            "path": "/",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "kind": "bible_study"
+          },
+          {
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "as well as a growing children’s ministry, adult small groups and Bible studies",
+            "path": "/",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "We have a number of active Sunday School classes",
+            "path": "/",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "volunteer": {
+        "value": [
+          "facilities"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The men of Berkeley support the Wesley Student Ministry at the University of Texas and perform maintenance and repair work at the church",
+            "path": "/sunday-school-fellowship",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Methodist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Berkeley United Methodist Church",
+            "path": "/about-1",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -47,7 +251,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
@@ -95,24 +299,9 @@
           }
         ]
       },
-      "ritesOffered": {
-        "value": [
-          "baptism",
-          "communion"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "There are two Sacraments ordained of Christ our Lord in the Gospel; that is to say, Baptism and the Supper of the Lord.",
-            "path": "https://www.umc.org/en/content/articles-of-religion",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
@@ -124,17 +313,409 @@
       }
     },
     "leadership": {
+      "clergy": {
+        "value": [
+          {
+            "role": "associate_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Rev. [name]\n\nBerkeley UMC Campus Pastor",
+            "path": "/about-1",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "organist_pianist"
+          },
+          {
+            "title": "Treasurer",
+            "role": "business_finance"
+          },
+          {
+            "title": "Finance",
+            "role": "business_finance"
+          },
+          {
+            "title": "Finance",
+            "role": "business_finance"
+          },
+          {
+            "title": "Finance",
+            "role": "business_finance"
+          },
+          {
+            "title": "Finance",
+            "role": "business_finance"
+          },
+          {
+            "title": "Council Chair/Lay Delegate",
+            "role": "other"
+          },
+          {
+            "title": "Lay Leader/Lay Delegate",
+            "role": "other"
+          },
+          {
+            "title": "Trustee",
+            "role": "other"
+          },
+          {
+            "title": "Trustee",
+            "role": "other"
+          },
+          {
+            "title": "Trustee",
+            "role": "other"
+          },
+          {
+            "title": "Trustee",
+            "role": "other"
+          },
+          {
+            "title": "Trustee",
+            "role": "other"
+          },
+          {
+            "title": "SPRC",
+            "role": "other"
+          },
+          {
+            "title": "SPRC",
+            "role": "other"
+          },
+          {
+            "title": "SPRC",
+            "role": "other"
+          },
+          {
+            "title": "SPRC",
+            "role": "other"
+          },
+          {
+            "title": "SPRC",
+            "role": "other"
+          },
+          {
+            "title": "Secretary",
+            "role": "other"
+          },
+          {
+            "title": "At-Large",
+            "role": "other"
+          },
+          {
+            "title": "Endowment Fund Committee",
+            "role": "other"
+          },
+          {
+            "title": "Endowment Fund Committee",
+            "role": "other"
+          },
+          {
+            "title": "Endowment Fund Committee",
+            "role": "other"
+          },
+          {
+            "title": "Endowment Fund Committee",
+            "role": "other"
+          },
+          {
+            "title": "Endowment Fund Committee",
+            "role": "other"
+          },
+          {
+            "title": "Nominations",
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Dr. [name]\n\nAccompanist",
+            "path": "/about-1",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Treasurer                                         [name]",
+            "path": "/general-5",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Finance                                           [name]",
+            "path": "/general-5",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Finance                                           [name]",
+            "path": "/general-5",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Finance **                                       [name]",
+            "path": "/general-5",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Finance **                                       [name]",
+            "path": "/general-5",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Council Chair/Lay Delegate          [name]",
+            "path": "/general-5",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Lay Leader/Lay Delegate              [name]",
+            "path": "/general-5",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Trustee                                            [name]",
+            "path": "/general-5",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Trustee                                            [name]",
+            "path": "/general-5",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Trustee                                            [name]",
+            "path": "/general-5",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Trustee                                            [name]",
+            "path": "/general-5",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Trustee**                                        [name]",
+            "path": "/general-5",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "SPRC                                               [name]",
+            "path": "/general-5",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "SPRC                                               [name]",
+            "path": "/general-5",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "SPRC                                               [name]",
+            "path": "/general-5",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "SPRC                                               [name]",
+            "path": "/general-5",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "SPRC **                                           [name]",
+            "path": "/general-5",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Secretary                                         [name]",
+            "path": "/general-5",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "At-Large                                          [name]",
+            "path": "/general-5",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Endowment Fund Committee  \n\n[name]",
+            "path": "/general-5",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]",
+            "path": "/general-5",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]",
+            "path": "/general-5",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]",
+            "path": "/general-5",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]",
+            "path": "/general-5",
+            "read": "2026-05-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Nominations\n\n[name]",
+            "path": "/general-5",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
-          "stance": "all_offices_open"
+          "stance": "all_offices_open",
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          },
+          {
+            "quote": "Council Chair/Lay Delegate          Sandy Cox",
+            "path": "/general-5",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Berkeley has long had mission and service at the heart of how we live out our faith.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Berkeley has long had mission and service at the heart of how we live out our faith",
+            "path": "/",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Your Neighborhood. Your Church. Welcome Home",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Your Neighborhood. Your Church. Welcome Home",
+            "path": "/",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Berkeley United Methodist Church officially came into being on March 1, 1972, with Reverend W. B. Sandberg as the first pastor. After starting services at Cunningham Elementary School, the congregation moved into their new building in August 1974, later adding classrooms in 1979, a prayer room in 1993, and the Christian Life Center in 1998.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "On March 1, 1972, Berkeley United Methodist Church officially came into being",
+            "path": "/berkeley-umc-history-and-mission",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1972,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "On March 1, 1972, Berkeley United Methodist Church officially came into being",
+            "path": "/berkeley-umc-history-and-mission",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "United Methodist Church"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Board of Missions of the United Methodist Church purchased a five acre tract",
+            "path": "/berkeley-umc-history-and-mission",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "path": "https://www.youtube.com/@WorshipatBerkeley"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Recordings of current and previous worship services can be found on YouTube at \"Worship at Berkeley",
+            "path": "/",
+            "read": "2026-05-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "socialMedia": {
+        "value": [
+          {
+            "platform": "youtube",
+            "url": "https://www.youtube.com/@WorshipatBerkeley"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Recordings of current and previous worship services can be found on YouTube at \"Worship at Berkeley",
+            "path": "/",
+            "read": "2026-05-05",
+            "basis": "stated"
           }
         ]
       }
