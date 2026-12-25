@@ -27,14 +27,15 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
           {
             "day": "sunday",
             "time": "09:00",
-            "kind": "online_only",
+            "kind": "other",
+            "name": "Sunday School",
             "language": "en",
             "seasonal": false
           },
@@ -55,12 +56,6 @@
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "Sunday School (Zoom) · 9:00 AM – 10:00 AM",
-            "path": "/events",
-            "read": "2026-10-28",
-            "basis": "stated"
-          },
           {
             "quote": "Sunday School 9:00 AM",
             "path": "/plan-your-visit",
@@ -88,12 +83,6 @@
           {
             "quote": "Wednesday Bible Study 7:00 PM On Zoom and YouTube",
             "path": "/",
-            "read": "2026-10-28",
-            "basis": "stated"
-          },
-          {
-            "quote": "Next live: Wednesday 7:00 PM",
-            "path": "/watch",
             "read": "2026-10-28",
             "basis": "stated"
           },
@@ -182,13 +171,14 @@
       "firstVisit": {
         "value": {
           "steps": [
-            "greeted by our church family the moment you arrive"
+            "You'll be greeted by our church family the moment you arrive",
+            "Sit wherever you feel comfortable"
           ]
         },
         "badge": "published",
         "evidence": [
           {
-            "quote": "you'll be greeted by our church family the moment you arrive",
+            "quote": "From the ushers to the mothers, you'll be greeted by our church family the moment you arrive … Sit wherever you feel comfortable",
             "path": "/plan-your-visit",
             "read": "2026-10-28",
             "basis": "stated"
@@ -200,7 +190,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Our service is typically about two hours, from 11:15 AM to 1:15 PM",
+            "quote": "Our service is typically about two hours",
             "path": "/plan-your-visit",
             "read": "2026-10-28",
             "basis": "stated"
@@ -282,13 +272,21 @@
       "children": {
         "value": [
           {
-            "name": "children's ministry"
+            "name": "Children's Ministry",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "We have a large children's ministry, and children of all ages are welcome",
+            "quote": "We have a large children's ministry, and children of all ages are welcome. Sunday School is also available on Zoom",
             "path": "/plan-your-visit",
             "read": "2026-10-28",
             "basis": "stated"
@@ -297,31 +295,6 @@
       }
     },
     "ministries": {
-      "smallGroups": {
-        "value": [
-          {
-            "kind": "mens"
-          },
-          {
-            "kind": "womens"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Brotherhood Meeting",
-            "path": "/",
-            "read": "2026-10-28",
-            "basis": "stated"
-          },
-          {
-            "quote": "Kingdom Women's Study",
-            "path": "/",
-            "read": "2026-10-28",
-            "basis": "stated"
-          }
-        ]
-      },
       "adultEducation": {
         "value": [
           {
@@ -399,6 +372,21 @@
           }
         ]
       },
+      "statementOfFaith": {
+        "value": {
+          "summary": "A Bible-believing family that loves the Lord and each other.",
+          "path": "/"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "It is a Bible-believing family",
+            "path": "/",
+            "read": "2026-10-28",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "infallible",
         "badge": "published",
@@ -442,7 +430,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "it is the position of this body of believers to observe the Sabbath in the way God intended",
+            "quote": "it is the position of this body of believers to observe the Sabbath in the way God intended, offering holy thoughts of praise",
             "path": "/about",
             "read": "2026-10-28",
             "basis": "stated"
@@ -539,25 +527,27 @@
           }
         ]
       },
+      "history": {
+        "value": "Rev. Dr. Leonard E. White became the Pastor of Holy Mount Calvary Missionary Baptist Church on April 5, 1987.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Dr. Leonard E. White became the Pastor of Holy Mount Calvary Missionary Baptist Church on April 5, 1987",
+            "path": "/about",
+            "read": "2026-10-28",
+            "basis": "stated"
+          }
+        ]
+      },
       "affiliations": {
         "value": [
           {
             "kind": "convention",
             "name": "National Baptist Convention of America"
-          },
-          {
-            "kind": "convention",
-            "name": "Southern Baptist Convention of America"
           }
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "This church also maintains affiliation and cooperation with the Southern and National Baptist Convention of America",
-            "path": "/about",
-            "read": "2026-10-28",
-            "basis": "stated"
-          },
           {
             "quote": "This church also maintains affiliation and cooperation with the Southern and National Baptist Convention of America",
             "path": "/about",
@@ -568,19 +558,12 @@
       },
       "coreValues": {
         "value": [
-          "Christ-Centered",
-          "advancement on earth of the kingdom of our Lord and Savior Jesus Christ"
+          "Christ-Centered"
         ],
         "badge": "alpha",
         "evidence": [
           {
             "quote": "Holy Mount Calvary M.B.C. is a Christ-Centered Church",
-            "path": "/about",
-            "read": "2026-10-28",
-            "basis": "stated"
-          },
-          {
-            "quote": "The advancement on earth of the kingdom of our Lord and Savior Jesus Christ",
             "path": "/about",
             "read": "2026-10-28",
             "basis": "stated"
@@ -598,24 +581,13 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "All videos on YouTube",
-            "path": "/watch",
+            "quote": "Watch our services on YouTube and Facebook",
+            "path": "/",
             "read": "2026-10-28",
             "basis": "stated"
-          }
-        ]
-      },
-      "socialMedia": {
-        "value": [
+          },
           {
-            "platform": "youtube",
-            "url": "https://www.youtube.com/watch?v=pKFWx-ASmxY"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Watch our services on YouTube",
+            "quote": "All videos on YouTube",
             "path": "/watch",
             "read": "2026-10-28",
             "basis": "stated"
@@ -638,7 +610,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Give with your PayPal account or any debit or credit card",
+            "quote": "PayPal\n\nGive with your PayPal account or any debit or credit card",
             "path": "/give",
             "read": "2026-10-28",
             "basis": "stated"

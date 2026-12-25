@@ -31,11 +31,175 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "other",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday School/VBS 9:00 am",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Church Service 10:00 am",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Bible Study 7:00 pm",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Utilizing the rich and historic liturgy of the Lutheran Church",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "we have all our church services simulcast and archived on our Facebook Page",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Wednesday Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Wednesday Bible Study 7:00 pm",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Salvator is a Lutheran congregation belonging to the Lutheran Church Missouri Synod",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "St Salvator Lutheran Church",
+            "path": "/what-we-believe",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. Salvator Lutheran Church",
+            "path": "/our-history",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "At St Salvator Lutheran Church, we hold firm to the teachings of the Lutheran Church - Missouri Synod",
+            "path": "/what-we-believe",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The congregation follows the Lutheran tradition, centering services on Holy Scripture, the proclamation of God's Word, and the sacraments.",
+          "path": "https://stsalvator.org"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "our services are based in Holy Scripture, are centered on the proclamation of God's Holy Word, and the receiving of His gifts found in the sacraments",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,8 +211,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe that God is Father, Son, and Holy Spirit. He is three person in one God",
+            "path": "/what-we-believe",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -64,7 +234,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -102,7 +272,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -114,17 +284,149 @@
       }
     },
     "leadership": {
+      "leadPastorBio": {
+        "value": {
+          "since": 2024,
+          "education": [
+            "University of Missouri",
+            "Concordia Seminary in St Louis"
+          ],
+          "summary": "Pastor Jim is a 2016 graduate of Concordia Seminary in St Louis. In his pre-ministry life he graduated from the University of Missouri and had a successful career in the business world."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Jim is a 2016 graduate of Concordia Seminary in St Louis. In his pre-ministry life he graduated from the University of Missouri",
+            "path": "/our-history",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "worship_music"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "please contact our music director, [name]",
+            "path": "/service-ministry",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "ST. SALVATOR LUTHERAN CHURCH",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "ST. SALVATOR LUTHERAN CHURCH",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Made up of both young and old, and with members from all around Washington County and the surrounding areas, the members of St. Salvator warmly and eagerly invite you to join us",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Made up of both young and old, and with members from all around Washington County and the surrounding areas, the members of St. Salvator warmly and eagerly invite you to join us",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Established in 1840, St. Salvator is one of the oldest Lutheran churches in Washington County Illinois, and has been faithfully serving Venedy and the surrounding area for over 180 years!",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Established in 1840, St. Salvator is one of the oldest Lutheran churches in Washington County Illinois, and has been faithfully serving Venedy and the surrounding area for over 180 years",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1840,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Serving God's People Since 1840",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Lutheran Church Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "St. Salvator is a Lutheran congregation belonging to the Lutheran Church Missouri Synod",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "At St Salvator Lutheran Church, we hold firm to the teachings of the Lutheran Church - Missouri Synod",
+            "path": "/what-we-believe",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saint Salvator joined the Missouri Synod in 1848",
+            "path": "/our-history",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "facebook"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "we have all our church services simulcast and archived on our Facebook Page",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
           }
         ]
       }

@@ -27,13 +27,212 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "other",
+            "name": "SUNDAY SCHOOL",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "name": "The Link",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "SUNDAY SCHOOL\nSunday 9:00am - 10:00am",
+            "path": "/pages/service-times",
+            "read": "2026-07-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "THE LINK\" 10 AM Sundays",
+            "path": "/",
+            "read": "2026-07-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "SUNDAYS 10:00am - 11:30am",
+            "path": "/pages/service-times",
+            "read": "2026-07-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "707 New Byhalia Rd",
+            "city": "Collierville",
+            "state": "TN",
+            "zip": "38017",
+            "kind": "physical"
+          },
+          {
+            "street": "PO Box 1706",
+            "city": "Collierville",
+            "state": "TN",
+            "zip": "38027",
+            "kind": "mailing"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "707 New Byhalia Rd\nCollierville, TN\n38017 USA",
+            "path": "/contact",
+            "read": "2026-07-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mailing Address\n\nPO Box 1706\nCollierville, TN\n38027 USA",
+            "path": "/contact",
+            "read": "2026-07-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Collierville Christian Church",
+            "address": {
+              "street": "707 New Byhalia Rd",
+              "city": "Collierville",
+              "state": "TN",
+              "zip": "38017",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Physical Location\n\n707 New Byhalia Rd\nCollierville, TN\n38017 USA",
+            "path": "/contact",
+            "read": "2026-07-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday"
+            ],
+            "time": "09:00",
+            "frequency": "weekly",
+            "note": "The page lists Mon to Thurs 9AM - 3PM"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Mon to Thurs 9AM - 3PM",
+            "path": "/contact",
+            "read": "2026-07-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional",
+          "blended",
+          "contemporary",
+          "informal"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Link” is where contemporary and traditional worship come together—blending modern praise with timeless hymns",
+            "path": "/",
+            "read": "2026-07-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "blends contemporary and traditional worship together",
+            "path": "/pages/service-times",
+            "read": "2026-07-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our service is casual",
+            "path": "/pages/service-times",
+            "read": "2026-07-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns",
+          "organ",
+          "choir",
+          "contemporary_band",
+          "praise_team",
+          "handbells"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our praise team and band … The volunteer Chancel Choir and organ",
+            "path": "/pages/service-times",
+            "read": "2026-07-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "singing traditional hymns … and a beautiful Handbell choir",
+            "path": "/pages/service-times",
+            "read": "2026-07-26",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "prayer": {
+        "value": {
+          "requestPath": "/ministries/prayer-ministry",
+          "groups": [
+            {
+              "name": "prayer warriors"
+            }
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "If you are in need of prayer, please fill out our contact form and we will add you to the prayer list",
+            "path": "/ministries/prayer-ministry",
+            "read": "2026-07-26",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "sacraments": {
       "baptismMode": {
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Those who founded the Disciples movement taught baptism by immersion as the accepted form.",
@@ -56,26 +255,86 @@
         ]
       },
       "communionAccess": {
-        "value": "believers",
-        "badge": "beta",
+        "value": "open_to_all",
+        "badge": "published",
         "evidence": [
           {
-            "quote": "The Lord’s Supper or Communion is celebrated in weekly worship. It is open to all who are followers of Jesus Christ.",
-            "path": "https://disciples.org/our-identity/communion-and-baptism/",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "We believe that God's table is open to all who profess Jesus Christ as Lord and Savior",
+            "path": "/pages/service-times",
+            "read": "2026-07-26",
+            "basis": "stated"
           }
         ]
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "partaking in Communion with the Words of Institution are weekly a part of our worship service",
+            "path": "/pages/service-times",
+            "read": "2026-07-26",
+            "basis": "stated"
+          },
           {
             "quote": "Most congregations do this by celebrating communion every Sunday.",
             "path": "https://disciples.org/our-identity/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Collierville Christian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to Collierville Christian Church",
+            "path": "/",
+            "read": "2026-07-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Connecting the Community to Christ to Change the World!",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Connecting the Community to Christ to Change the World",
+            "path": "/",
+            "read": "2026-07-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a community of faith, family, and friends meeting in a place of warmth and comfort, striving to make a difference in our little corner of God's world.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Collierville Christian Church is a community of faith, family, and friends meeting in a place of warmth and comfort",
+            "path": "/",
+            "read": "2026-07-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "COMMUNITY",
+          "CONNECTING",
+          "CARING"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "COMMUNITY, CONNECTING, CARING",
+            "path": "/",
+            "read": "2026-07-26",
+            "basis": "stated"
           }
         ]
       }

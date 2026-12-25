@@ -27,13 +27,191 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "18:30",
+            "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "13:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "19:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:30",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "12:30",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "18:30",
+            "kind": "youth",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday Worship Service \nSunday - Worship 10:30am",
+            "path": "/calendar.html",
+            "read": "2026-06-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday - Prayer & Praise Meeting 6:30pm",
+            "path": "/calendar.html",
+            "read": "2026-06-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Tuesday - Bible Study 1:00pm",
+            "path": "/calendar.html",
+            "read": "2026-06-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Tuesday - LLV Bible Study 7:00pm in LLV conference room",
+            "path": "/calendar.html",
+            "read": "2026-06-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday - Bible Study 6:30pm",
+            "path": "/calendar.html",
+            "read": "2026-06-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Thursday - Heart n Hand Bible Study in church cafe. 12:30pm",
+            "path": "/calendar.html",
+            "read": "2026-06-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Thursday - Youth meeting 6:30pm in the Space Station",
+            "path": "/calendar.html",
+            "read": "2026-06-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "mixed",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "People wear everything from suits to jeans",
+            "path": "/plan-a-visit.html",
+            "read": "2026-06-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "cafe"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our Cuppa Cafe offers hot coffee, cold water and snacks free of charge",
+            "path": "/plan-a-visit.html",
+            "read": "2026-06-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "women": {
+        "value": [
+          {
+            "name": "Women's breakfast",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "time": "09:00",
+                "frequency": "monthly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Third Saturday of the month 9:00am - Women's breakfast at Moyer's Country Kitchen",
+            "path": "/calendar.html",
+            "read": "2026-06-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men's prayer breakfast",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "time": "07:00",
+                "frequency": "monthly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "First Saturday of the month 7:00am - Men's prayer breakfast at Moyers County Kitchen",
+            "path": "/calendar.html",
+            "read": "2026-06-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "This prepares for the crisis of entire sanctification which is wrought instantaneously when believers present themselves as living sacrifices",
@@ -43,9 +221,24 @@
           }
         ]
       },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in the Bible as God's Word and follows its teachings.",
+          "path": "/plan-a-visit.html"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe in          the Bible as God's Word and we do our best to understand and follow it's teachings",
+            "path": "/plan-a-visit.html",
+            "read": "2026-06-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "They are the inspired and infallibly written Word of God, fully inerrant in their original manuscripts and superior to all human authority",
@@ -57,13 +250,25 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Within this unity there are three persons of one essential nature, power and eternity — the Father, the Son and the Holy Spirit.",
             "path": "https://www.wesleyan.org/about/articles-of-religion",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "universal",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We believe that all people can be saved.  God does not decide who will accept or reject him; his grace is available to all",
+            "path": "/what-is-a-wesleyan.html",
+            "read": "2026-06-01",
+            "basis": "stated"
           }
         ]
       },
@@ -107,6 +312,80 @@
             "path": "https://www.wesleyan.org/about/articles-of-religion",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "selfDescription": {
+        "value": "A community of people who believe that God can and does transform lives, bringing together people of different generations, cultures, and life experiences.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Pocono Lake Wesleyan Church is a community of people who believe that God can and does transform lives",
+            "path": "/our-past-present-and-future.html",
+            "read": "2026-06-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Founded in 1926 following a revival service, the church has evolved from a simple country church in the mountains to a diverse community serving a growing population in the Poconos.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Founded in 1926 as the result of a revival service that was too good to stop, Pocono Lake Wesleyan Church is a community of people",
+            "path": "/our-past-present-and-future.html",
+            "read": "2026-06-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1926,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Founded in 1926 as the result of a revival service",
+            "path": "/our-past-present-and-future.html",
+            "read": "2026-06-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Deep",
+          "Beautiful",
+          "Fearless"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "God has given us an opportunity to be a deep, beautiful, and fearless church",
+            "path": "/our-past-present-and-future.html",
+            "read": "2026-06-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "tithely",
+          "methods": [
+            "online",
+            "app"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Electronic Giving through Tithe.ly\nWe use Tithe.ly as our electronic giving platform.\nYou can download an app for Tithe.ly at Google Play or Apple Store",
+            "path": "/giving.html",
+            "read": "2026-06-01",
+            "basis": "stated"
           }
         ]
       }

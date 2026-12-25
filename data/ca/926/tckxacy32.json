@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -48,13 +48,6 @@
           {
             "day": "sunday",
             "time": "11:00",
-            "kind": "mass",
-            "language": "en",
-            "seasonal": false
-          },
-          {
-            "day": "sunday",
-            "time": "13:00",
             "kind": "mass",
             "language": "en",
             "seasonal": false
@@ -168,12 +161,6 @@
             "basis": "stated"
           },
           {
-            "quote": "1:00 PM",
-            "path": "/",
-            "read": "2026-03-18",
-            "basis": "stated"
-          },
-          {
             "quote": "1:00 pm  |  Spanish",
             "path": "/im-new",
             "read": "2026-03-18",
@@ -182,12 +169,6 @@
           {
             "quote": "1:00 PM (Español",
             "path": "/mass-schedule",
-            "read": "2026-03-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "5:00 PM",
-            "path": "/",
             "read": "2026-03-18",
             "basis": "stated"
           },
@@ -260,12 +241,6 @@
           {
             "quote": "Daily Mass – Monday – Saturday\n\n8:30 AM (English",
             "path": "/mass-schedule",
-            "read": "2026-03-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "Daily Mass\n\n\nMonday – Saturday\n\n8:30 AM",
-            "path": "/",
             "read": "2026-03-18",
             "basis": "stated"
           },
@@ -378,12 +353,6 @@
             "path": "/mass-schedule",
             "read": "2026-03-18",
             "basis": "stated"
-          },
-          {
-            "quote": "English\nEspañol",
-            "path": "/ministry/mental-health-ministry",
-            "read": "2026-03-18",
-            "basis": "stated"
           }
         ]
       },
@@ -463,12 +432,19 @@
                 ],
                 "time": "16:00",
                 "frequency": "weekly",
-                "note": "September through May"
+                "note": "Every Wednesday September through May."
               }
             ]
           },
           {
             "name": "Altar Servers"
+          },
+          {
+            "name": "First Eucharist",
+            "ages": {
+              "min": "2nd grade",
+              "max": "2nd grade"
+            }
           }
         ],
         "badge": "alpha",
@@ -496,6 +472,12 @@
             "path": "/ministry/liturgical-ministries",
             "read": "2026-03-18",
             "basis": "stated"
+          },
+          {
+            "quote": "Second graders prepare for First Eucharist",
+            "path": "/",
+            "read": "2026-03-18",
+            "basis": "stated"
           }
         ]
       },
@@ -505,14 +487,10 @@
             "name": "AV Ministry"
           },
           {
-            "name": "Confirmation (High school teens grades 9 & 10)",
-            "ages": {
-              "min": "9th grade",
-              "max": "10th grade"
-            }
+            "name": "Lector Ministry"
           },
           {
-            "name": "Lector Ministry"
+            "name": "Youth Ministry"
           }
         ],
         "badge": "beta",
@@ -524,14 +502,14 @@
             "basis": "stated"
           },
           {
-            "quote": "Confirmation (High school teens grades 9 & 10",
+            "quote": "Anyone who is a Catholic in good standing, high school age and up, may serve in this ministry",
             "path": "/ministry/liturgical-ministries",
             "read": "2026-03-18",
             "basis": "stated"
           },
           {
-            "quote": "Anyone who is a Catholic in good standing, high school age and up, may serve in this ministry",
-            "path": "/ministry/liturgical-ministries",
+            "quote": "Our Ministry Of Youth This program provides the opportunity for all High School students",
+            "path": "/ministry",
             "read": "2026-03-18",
             "basis": "stated"
           }
@@ -594,16 +572,25 @@
       "adultEducation": {
         "value": [
           {
-            "name": "Adult's Confirmation",
+            "name": "Bible Studies",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "Confirmation",
             "ages": {
               "min": "adult",
               "max": "adult"
             },
             "kind": "catechesis"
-          },
-          {
-            "name": "Bible Studies",
-            "kind": "bible_study"
           },
           {
             "name": "OCIA/OICA",
@@ -613,14 +600,14 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Confirmation Home/Sacraments/Confirmation Adult’s Confirmation Sacrament Preparation Adults who",
-            "path": "/ministry/liturgical-ministries",
+            "quote": "Thursday Mornings at 9:30-11:00am. Ongoing Bible Study",
+            "path": "/ministry/parish-life-ministries",
             "read": "2026-03-18",
             "basis": "stated"
           },
           {
-            "quote": "Thursday Mornings at 9:30-11:00am. Ongoing Bible Study",
-            "path": "/ministry/parish-life-ministries",
+            "quote": "Confirmation Adult’s Confirmation Sacrament Preparation Adults who are baptized and practicing",
+            "path": "/",
             "read": "2026-03-18",
             "basis": "stated"
           },
@@ -751,7 +738,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "AV Ministry … This ministry is open to high school students and adults",
+            "quote": "Audio Visual technology is utilized to enhance the experience of Sunday Mass",
             "path": "/ministry/liturgical-ministries",
             "read": "2026-03-18",
             "basis": "stated"
@@ -759,19 +746,26 @@
         ]
       }
     },
-    "beliefs": {
-      "tradition": {
-        "value": "Catholic",
-        "badge": "published",
+    "community": {
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "Lenten Fish Dinners",
+            "kind": "community_meal"
+          }
+        ],
+        "badge": "beta",
         "evidence": [
           {
-            "quote": "Welcome to Our Lady of Fatima Catholic Church",
-            "path": "/about",
+            "quote": "the parish Fish Dinners are an opportunity to gather in fellowship with parishioners, friends and neighbors",
+            "path": "/ministry/parish-life-ministries",
             "read": "2026-03-18",
             "basis": "stated"
           }
         ]
-      },
+      }
+    },
+    "beliefs": {
       "theologicalTradition": {
         "value": [
           "catholic"
@@ -787,6 +781,21 @@
           {
             "quote": "Our Lady of Fatima Catholic Church",
             "path": "/im-new",
+            "read": "2026-03-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes the Sacraments of the Catholic Church are efficacious signs of grace instituted by Christ to assist in spiritual progress and holiness.",
+          "path": "https://olfchurch.net"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Sacraments of the Catholic Church, “instituted by Christ and entrusted to the Church, are efficacious signs of grace perceptible to the senses",
+            "path": "/",
             "read": "2026-03-18",
             "basis": "stated"
           }
@@ -888,14 +897,14 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Baptism of Infants and Young Children Infant baptism is the first",
-            "path": "/ministry/confirmation-and-youth-ministry",
+            "quote": "Baptism of Infants and Young Children\n\nInfant baptism is the first Sacrament of Initiation",
+            "path": "/sacraments/baptism",
             "read": "2026-03-18",
             "basis": "stated"
           },
           {
-            "quote": "Baptism of Infants and Young Children\n\nInfant baptism is the first Sacrament of Initiation",
-            "path": "/sacraments/baptism",
+            "quote": "Bautismo de bebés y niños pequeños … El bautismo infantil es el primer sacramento de iniciación",
+            "path": "/sacraments/bautismo",
             "read": "2026-03-18",
             "basis": "stated"
           },
@@ -927,26 +936,49 @@
           "first_communion",
           "reconciliation",
           "anointing_of_sick",
-          "marriage",
-          "ocia"
+          "marriage"
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "First Reconciliation and First Communion",
-            "path": "/faith-formation-for-children",
+            "quote": "Baptism",
+            "path": "/ministry/confirmation-and-youth-ministry",
             "read": "2026-03-18",
             "basis": "stated"
           },
           {
-            "quote": "The Order of Christian Initiation of Adults (RCIA) is a process, rooted in history",
-            "path": "/ocia-oica",
+            "quote": "Confirmation",
+            "path": "/ministry/confirmation-and-youth-ministry",
+            "read": "2026-03-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Eucharist",
+            "path": "/ministry/confirmation-and-youth-ministry",
             "read": "2026-03-18",
             "basis": "stated"
           },
           {
             "quote": "Anointing of the Sick",
-            "path": "/sacraments/anointing-of-the-sick",
+            "path": "/ministry/confirmation-and-youth-ministry",
+            "read": "2026-03-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Marriage",
+            "path": "/ministry/confirmation-and-youth-ministry",
+            "read": "2026-03-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Reconciliation (Confession",
+            "path": "/ministry/confirmation-and-youth-ministry",
+            "read": "2026-03-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "celebrate the sacraments of Reconciliation and First Eucharist",
+            "path": "/faith-formation-for-children",
             "read": "2026-03-18",
             "basis": "stated"
           },
@@ -1012,19 +1044,19 @@
             "role": "volunteer_leader"
           },
           {
-            "role": "other"
+            "role": "volunteer_leader"
           },
           {
-            "role": "other"
+            "role": "volunteer_leader"
           },
           {
-            "role": "other"
+            "role": "volunteer_leader"
           },
           {
-            "role": "other"
+            "role": "volunteer_leader"
           },
           {
-            "role": "other"
+            "role": "volunteer_leader"
           }
         ],
         "badge": "published",
@@ -1104,18 +1136,6 @@
         "evidence": [
           {
             "quote": "Welcome to Our Lady of Fatima Catholic Church",
-            "path": "/about",
-            "read": "2026-03-18",
-            "basis": "stated"
-          }
-        ]
-      },
-      "mission": {
-        "value": "continue to encounter, love, and serve Jesus, one another, and the world",
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "continue to encounter, love, and serve Jesus, one another, and the world",
             "path": "/about",
             "read": "2026-03-18",
             "basis": "stated"

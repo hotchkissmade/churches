@@ -31,11 +31,69 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "ministries": {
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "holiday",
+            "name": "Lenten Series",
+            "when": "Wednesday at 6pm, Maundy Thursday and Good Friday at 6pm"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Join us this Lent each Wednesday at 6pm, as well as Maundy Thursday and Good Friday at 6pm",
+            "path": "/announcements",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We belong to The Lutheran Church–Missouri Synod",
+            "path": "/about",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "We hold to the Lutheran Confessions",
+            "path": "/what-we-believe",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We belong to The Lutheran Church–Missouri Synod",
+            "path": "/about",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "We hold to the Lutheran Confessions, which are found in the Book of Concord",
+            "path": "/what-we-believe",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,7 +105,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -62,10 +120,23 @@
           "apostles_creed",
           "nicene_creed",
           "athanasian_creed",
-          "book_of_concord"
+          "book_of_concord",
+          "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We hold to the Lutheran Confessions, which are found in the Book of Concord",
+            "path": "/what-we-believe",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "We confess the three ecumenical creeds",
+            "path": "/what-we-believe",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -93,6 +164,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "Baptism which creates faith and brings you into the Kingdom",
+            "path": "/what-we-believe",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
             "quote": "Baptism is a Sacrament, a physical means established by Christ to give salvation.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
@@ -100,9 +177,30 @@
           }
         ]
       },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "God reaches into this world and is with you through His Sacraments, Baptism, the Lord's Supper",
+            "path": "/about",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "Baptism which creates faith and brings you into the Kingdom, and the Lord's Supper which strengthens you to life forever",
+            "path": "/what-we-believe",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -114,17 +212,175 @@
       }
     },
     "leadership": {
+      "staff": {
+        "value": [
+          {
+            "role": "elder"
+          },
+          {
+            "role": "elder"
+          },
+          {
+            "role": "elder"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Elders of our congregation, [name], [name], and [name], aren't pastors, but they help assist the pastor",
+            "path": "/staff",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Elders of our congregation, [name], [name], and [name], aren't pastors, but they help assist the pastor",
+            "path": "/staff",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Elders of our congregation, [name], [name], and [name], aren't pastors, but they help assist the pastor",
+            "path": "/staff",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Our entire mission revolves around reaching, teaching, and preaching.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our entire mission revolves around reaching, teaching, and preaching",
+            "path": "/about",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "your local community church since 1848, perfectly placed in NW MKE.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "SPI is your local community church since 1848, perfectly placed in NW MKE",
+            "path": "/about",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "SPI has been a local community church in NW Milwaukee since 1848 and has a long history of serving the community through festivals, community assistance, and a food pantry.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We have a long history of serving NW MKE",
+            "path": "/about",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1848,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "SPI is your local community church since 1848",
+            "path": "/about",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "The Lutheran Church–Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We belong to The Lutheran Church–Missouri Synod",
+            "path": "/about",
+            "read": "2026-06-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are a member church of The Lutheran Church–Missouri Synod",
+            "path": "/what-we-believe",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "membershipProcess": {
+        "value": {
+          "steps": [
+            "transfer_letter"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sometimes, joining looks like a simple membership transfer",
+            "path": "/join-us-1",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "reaching",
+          "teaching",
+          "preaching"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our entire mission revolves around reaching, teaching, and preaching",
+            "path": "/about",
+            "read": "2026-06-25",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "podcast": {
+        "value": {
+          "name": "Just & Sinner",
+          "platforms": [
+            "youtube"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Just & Sinner\n\nPodcast and Youtube",
+            "path": "/resources-and-links",
+            "read": "2026-06-25",
+            "basis": "stated"
           }
         ]
       }

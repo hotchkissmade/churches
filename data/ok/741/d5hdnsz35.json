@@ -23,14 +23,131 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:30",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We also offer a discussion based, interactive adult class at 8:30am every Sunday morning",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Join us each Sunday in-person at 10am for a multi-generational worship experience",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "app"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Vernon AMEC app is designed to help you connect with the church and our members. It provides an easy way to tune into our online services",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The congregation completed the current sanctuary in 1925",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Adult Class",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "08:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "class"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We also offer a discussion based, interactive adult class at 8:30am every Sunday morning",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "community_events",
+            "name": "Tours"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sign up to take a tour of the Historic Vernon AME Church",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian",
           "pentecostal_charismatic"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We believe that the Pentecostal baptism of the Holy Ghost and fire is obtainable by a definite act of appropriating faith on the part of the fully cleansed believer",
@@ -40,9 +157,24 @@
           }
         ]
       },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church focuses on learning God's biblical principles, spreading the good news of Jesus Christ, and enhancing the social development and wellbeing of all people.",
+          "path": "/"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "we focus on learning God's biblical principles, spreading the good news of Jesus Christ, and enhancing the social development and wellbeing of all people",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We are Trinitarian, as opposed to Unitarian, in our faith.",
@@ -66,13 +198,108 @@
       },
       "eschatology": {
         "value": "premillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We believe in the imminent, personal, premillennial second coming of our Lord Jesus Christ",
             "path": "https://iphc.org/beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Historic Vernon African Methodist Episcopal Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Historic Vernon African Methodist Episcopal Church",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "As a church community, we focus on learning God's biblical principles, spreading the good news of Jesus Christ, and enhancing the social development and wellbeing of all people.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "As a church community, we focus on learning God's biblical principles, spreading the good news of Jesus Christ, and enhancing the social development and wellbeing of all people",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a multi-generational worship experience",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Join us each Sunday in-person at 10am for a multi-generational worship experience",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Founded in 1905, the church's basement was built in 1919. Despite destruction during the 1921 Tulsa Race Massacre, the congregation completed the current sanctuary in 1925.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Historic Vernon African Methodist Episcopal Church was founded in 1905 and the basement of the current edifice was built in 1919 … The congregation completed the current sanctuary in 1925",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1905,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "was founded in 1905",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "learning God's biblical principles",
+          "spreading the good news of Jesus Christ",
+          "enhancing the social development and wellbeing of all people"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "we focus on learning God's biblical principles, spreading the good news of Jesus Christ, and enhancing the social development and wellbeing of all people",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "app": {
+        "value": {
+          "provider": "custom",
+          "name": "The Vernon AMEC app"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Vernon AMEC app is designed to help you connect with the church and our members",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
           }
         ]
       }

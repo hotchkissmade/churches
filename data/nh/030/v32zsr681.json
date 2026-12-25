@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -129,33 +129,34 @@
             "basis": "stated"
           }
         ]
-      }
-    },
-    "ministries": {
-      "adultEducation": {
-        "value": [
-          {
-            "name": "Adult Classes",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "09:00",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "class"
-          }
-        ],
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Adult Classes at 9 AM",
+            "quote": "Visit our YouTube page",
+            "path": "/",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "prayer": {
+        "value": {
+          "requestPath": "Let us lift you up in prayer."
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Let us lift you up in prayer",
             "path": "/",
             "read": "2026-05-12",
             "basis": "stated"
@@ -223,6 +224,22 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Malcolm Widness",
+          "title": "Pastor",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Malcolm Widness",
+            "path": "/pastor",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      },
       "leadPastorBio": {
         "value": {
           "since": 2011,
@@ -253,6 +270,20 @@
             "path": "https://www.abc-usa.org/what-we-believe-local-churches",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "The First Baptist Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The First Baptist Church",
+            "path": "/directions",
+            "read": "2026-05-12",
+            "basis": "stated"
           }
         ]
       }

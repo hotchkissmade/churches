@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -35,6 +35,7 @@
             "day": "sunday",
             "time": "11:00",
             "kind": "main_worship",
+            "name": "Servicio Evangelistico",
             "language": "en",
             "seasonal": false
           },
@@ -49,6 +50,7 @@
             "day": "thursday",
             "time": "19:30",
             "kind": "other",
+            "name": "Culto De Sociedades",
             "language": "en",
             "seasonal": false
           },
@@ -56,6 +58,7 @@
             "day": "friday",
             "time": "19:30",
             "kind": "other",
+            "name": "Culto De Sociedades",
             "language": "en",
             "seasonal": false
           }
@@ -191,11 +194,7 @@
             "name": "Ministerio de Hombres"
           },
           {
-            "name": "Ministerio de los Hombres",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            }
+            "name": "Ministerio de los Hombres"
           }
         ],
         "badge": "beta",
@@ -207,7 +206,26 @@
             "basis": "stated"
           },
           {
-            "quote": "Ministerio de los Hombres es un ministerio dedicado a la comunión de los hombres",
+            "quote": "El Ministerio de los Hombres es un ministerio dedicado a la comunión de los hombres",
+            "path": "/",
+            "read": "2026-08-25",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "community_events",
+            "name": "servir a nuestra comunidad"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "para traer las almas a sus pies y para servir a nuestra comunidad",
             "path": "/",
             "read": "2026-08-25",
             "basis": "stated"
@@ -216,21 +234,9 @@
       }
     },
     "beliefs": {
-      "tradition": {
-        "value": "Pentecostal",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Iglesia Cristiana de Dios Pentecostal",
-            "path": "/historial",
-            "read": "2026-08-25",
-            "basis": "stated"
-          }
-        ]
-      },
       "statementOfFaith": {
         "value": {
-          "summary": "Belief in salvation, water baptism, the Lord's Supper, and the promise of the Father which is the baptism of the Holy Spirit. They believe in the church of Christ and the ministry of evangelization, emphasizing worship and the Word.",
+          "summary": "The church believes in the salvation of man, water baptism, the Lord's Supper, and the promise of the Father which is the baptism of the Holy Spirit. They believe in the church of Christ and the ministry of evangelization, emphasizing worship and the Word.",
           "path": "https://christianpentecostalchurch.org/"
         },
         "badge": "alpha",
@@ -260,12 +266,6 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Se ha revelado y reuniendo parentesco y unidad, a saber: como Padre, Hijo y Espíritu Santo",
-            "path": "/nuestras-creencias",
-            "read": "2026-08-25",
-            "basis": "stated"
-          },
-          {
             "quote": "El término \"Trinidad\", según se relaciona a la Deidad, a la vez que no se halla en las Escrituras, determina que está en perfecta armonía con las Escrituras Sagradas",
             "path": "https://claiddp.org/wp-content/uploads/2026/04/2019-CONSTITUCION-REGLAMENTO-SPANISH.pdf",
             "read": "2026-10-28",
@@ -277,12 +277,6 @@
         "value": "grace_through_faith",
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "somos justificado por su gracia, por medio de la fe",
-            "path": "/nuestras-creencias",
-            "read": "2026-08-25",
-            "basis": "stated"
-          },
           {
             "quote": "siendo justificado por gracia, por medio de la fe, viene a ser heredero de Dios según la esperanza de la vida eterna.",
             "path": "https://claiddp.org/wp-content/uploads/2026/04/2019-CONSTITUCION-REGLAMENTO-SPANISH.pdf",
@@ -357,13 +351,14 @@
       "leadPastor": {
         "value": {
           "name": "Esteban Aponte",
+          "title": "Rev.",
           "role": "lead_pastor"
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Los pastores que han pastoreado esta iglesia han sido los siguientes … Esteban Aponte (presente",
-            "path": "/sobre-nosotros",
+            "quote": "actualmente Rev. Esteban Aponte quien pastorea la iglesia desde el 2001 hasta el presente",
+            "path": "/historial",
             "read": "2026-08-25",
             "basis": "stated"
           },
@@ -377,7 +372,8 @@
       },
       "leadPastorBio": {
         "value": {
-          "since": 2001
+          "since": 2001,
+          "summary": "Rev. Esteban Aponte has been pastoring the church since 2001."
         },
         "badge": "beta",
         "evidence": [
@@ -392,21 +388,27 @@
       "staff": {
         "value": [
           {
+            "title": "Lider del Ministerio Juvenil",
             "role": "youth"
           },
           {
+            "title": "Líder del Dept. De Educacion Cristiana",
             "role": "education_discipleship"
           },
           {
+            "title": "Tesorero General",
             "role": "administration"
           },
           {
+            "title": "Secretario General",
             "role": "administration"
           },
           {
+            "title": "Lider del Ministerio de Caballeros",
             "role": "other"
           },
           {
+            "title": "Líder del Ministerio de Damas",
             "role": "other"
           }
         ],
@@ -452,7 +454,8 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "all_offices_open"
+          "stance": "all_offices_open",
+          "femaleLeadersListed": true
         },
         "badge": "alpha",
         "evidence": [
@@ -466,8 +469,20 @@
       }
     },
     "about": {
+      "name": {
+        "value": "Iglesia Cristiana Pentecostal",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Iglesia Cristiana Pentecostal",
+            "path": "/sobre-nosotros",
+            "read": "2026-08-25",
+            "basis": "stated"
+          }
+        ]
+      },
       "mission": {
-        "value": "dar a conocer a Jesucristo quien es el salvador del mundo",
+        "value": "dar a conocer a Jesucristo quien es el salvador del mundo.",
         "badge": "alpha",
         "evidence": [
           {

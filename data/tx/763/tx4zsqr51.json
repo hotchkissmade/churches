@@ -27,13 +27,192 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:15",
+            "kind": "other",
+            "name": "Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays\n\n10:15am - Sunday School",
+            "path": "/",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "11:00am - Worship",
+            "path": "/",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "SUNDAY SERVICES\n\nEvery Sunday from 11am to 12:30pm",
+            "path": "/services",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "1401 Travis St.",
+            "city": "Wichita Falls",
+            "state": "TX",
+            "zip": "76301",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "1401 Travis St.\nWichita Falls, TX 76301",
+            "path": "/",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 90,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "1 hr 30 min",
+            "path": "/services",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "zoom"
+          ],
+          "url": "https://bit.ly/WFMCCWorship",
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Click and Join Zoom!\n\n https://bit.ly/WFMCCWorship",
+            "path": "/",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Join via Zoom at https://bit.ly/WFMCCWorship",
+            "path": "/services",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:15",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sundays\n\n10:15am - Sunday School",
+            "path": "/",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "other",
+            "name": "Documentation and benefit navigation assistance"
+          },
+          {
+            "kind": "other",
+            "name": "Job search and housing application assistance"
+          },
+          {
+            "kind": "housing_homeless",
+            "name": "Safe Harbor Campground"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Safe Harbor MCC helps campers:\n\n 1. Obtain all necessary documentation … 2. Navigate public services needed by campers, such as SSI, SSDI, and SNAP benefits",
+            "path": "/campground",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "3. Job Search.\n\n 4. Apply for Housing . . . and more",
+            "path": "/campground",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "the campground has provided a secure, private are of our church property for people experiencing streetside homelessness",
+            "path": "/campground",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "socialJustice": {
+        "value": [
+          "poverty_hunger"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In November 2024, the severe uptick in transience and streetside homelessness reached critical importance",
+            "path": "/campground",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "progressive"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Metropolitan Community Churches is also considered by many to be “progressive Christians.” Part of being “progressive” means we often see ourselves not only as a denomination, but as a spiritual movement",
@@ -45,10 +224,30 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We know You by many names, Triune God, beyond comprehension, revealed to us in Jesus Christ, who invites us to the feast.",
+            "path": "https://visitmccchurch.com/who-is-metropolitan-community-churches-mcc-and-what-do-you-believe/",
+            "read": "2026-10-28",
+            "basis": "denomination_default"
+          }
+        ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "affirming"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "our original task was to provide safe and affirming sanctuary for LGBTQIA+ people and their allies, advocates, and families",
+            "path": "/about-us",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "The idea that God fully loves and accepts gay, lesbian, bisexual, trans*, pansexual, intersexual, asexual, and various queer people is NOT new to us!",
             "path": "https://visitmccchurch.com/who-is-metropolitan-community-churches-mcc-and-what-do-you-believe/",
             "read": "2026-10-28",
             "basis": "denomination_default"
@@ -59,13 +258,141 @@
     "sacraments": {
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Jesus Christ, You invite all people to Your open table.",
             "path": "https://visitmccchurch.com/who-is-metropolitan-community-churches-mcc-and-what-do-you-believe/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Wichita Falls MCC",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Wichita Falls MCC continues to bring a message of God's all-inclusive love",
+            "path": "/about-us",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "to be a catalyst for positive change in society",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "aiming to be a catalyst for positive change in society",
+            "path": "/about-4",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A welcoming, affirming, and empowering community open to all people.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A WELCOMING, AFFIRMING, AND EMPOWERING COMMUNITY\nopen to all people",
+            "path": "/",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Founded in 1987, the church's original task was to provide safe and affirming sanctuary for LGBTQIA+ people and their allies, advocates, and families.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Founded in 1987, Wichita Falls MCC continues to bring a message of God's all-inclusive love to all of creation",
+            "path": "/about-us",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1987,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Founded in 1987",
+            "path": "/about-us",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "fellowship",
+            "name": "Universal Fellowship of Metropolitan Community Churches"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Part of the Universal Fellowship of Metropolitan Community Churches",
+            "path": "/about-us",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "compassion",
+          "non-violence",
+          "exuberantly inclusive",
+          "loving",
+          "serving"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "the church prioritizes compassion in addressing social issues",
+            "path": "/about-4",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "MCC is steadfast in its commitment to non-violence",
+            "path": "/about-4",
+            "read": "2026-08-09",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wichita Falls MCC is an exuberantly inclusive, loving, and serving community of faith",
+            "path": "/about-us",
+            "read": "2026-08-09",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "socialMedia": {
+        "value": [
+          {
+            "platform": "facebook",
+            "url": "https://Facebook.com/WFMCC"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Watch Only\n\nFacebook.com/WFMCC",
+            "path": "/",
+            "read": "2026-08-09",
+            "basis": "stated"
           }
         ]
       }

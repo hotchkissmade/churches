@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -36,6 +36,14 @@
             "time": "11:00",
             "kind": "main_worship",
             "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "campus": "636 Palisade Avenue, Yonkers, NY 10703",
             "seasonal": false
           },
           {
@@ -48,6 +56,13 @@
           {
             "day": "tuesday",
             "time": "06:00",
+            "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "06:30",
             "kind": "prayer",
             "language": "en",
             "seasonal": false
@@ -86,6 +101,13 @@
             "kind": "prayer",
             "language": "en",
             "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": true
           }
         ],
         "badge": "beta",
@@ -110,19 +132,13 @@
           },
           {
             "quote": "MORNING ALTER WEEKDAY PRAYER CALL Monday through Friday 6:00 a.m. ET",
-            "path": "/daughters-of-the-dust",
-            "read": "2026-05-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "MORNING ALTER WEEKDAY PRAYER CALL Monday through Friday 6:00 a.m. ET",
             "path": "/the-black-presence-in-the-bible",
             "read": "2026-05-19",
             "basis": "stated"
           },
           {
-            "quote": "MORNING ALTER WEEKDAY PRAYER CALL Monday through Friday 6:00 a.m. ET",
-            "path": "/daughters-of-the-dust",
+            "quote": "PRAYER & DEVOTIONs\n\nTuesdays @ 6:30 pm",
+            "path": "/services",
             "read": "2026-05-19",
             "basis": "stated"
           },
@@ -133,26 +149,14 @@
             "basis": "stated"
           },
           {
-            "quote": "Tuesdays @ 6:30 pm",
-            "path": "/services",
-            "read": "2026-05-19",
-            "basis": "stated"
-          },
-          {
             "quote": "Bible Study @ 7:00 pm",
             "path": "/",
             "read": "2026-05-19",
             "basis": "stated"
           },
           {
-            "quote": "MORNING ALTER WEEKDAY PRAYER CALL Monday through Friday 6:00 a.m. ET",
-            "path": "/the-black-presence-in-the-bible",
-            "read": "2026-05-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "MORNING ALTER WEEKDAY PRAYER CALL Monday through Friday 6:00 a.m. ET",
-            "path": "/daughters-of-the-dust",
+            "quote": "WORSHIP & THE WORD\n\nTuesdays @ 7:00 pm",
+            "path": "/services",
             "read": "2026-05-19",
             "basis": "stated"
           },
@@ -164,7 +168,7 @@
           },
           {
             "quote": "MORNING ALTER WEEKDAY PRAYER CALL Monday through Friday 6:00 a.m. ET",
-            "path": "/daughters-of-the-dust",
+            "path": "/the-black-presence-in-the-bible",
             "read": "2026-05-19",
             "basis": "stated"
           },
@@ -175,8 +179,34 @@
             "basis": "stated"
           },
           {
-            "quote": "MORNING ALTER WEEKDAY PRAYER CALL Monday through Friday 6:00 a.m. ET",
-            "path": "/daughters-of-the-dust",
+            "quote": "Summer Hours\n\nJul-Aug at 10:00 am",
+            "path": "/",
+            "read": "2026-05-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "636 Palisade Avenue",
+            "city": "Yonkers",
+            "state": "NY",
+            "zip": "10703",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "636 Palisade Avenue\n\nYonkers, NY 10703",
+            "path": "/",
+            "read": "2026-05-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Morning Star Church, 636 Palisade Ave, Yonkers, NY 10703, USA",
+            "path": "/event-details/pour-into-her",
             "read": "2026-05-19",
             "basis": "stated"
           }
@@ -227,30 +257,35 @@
             "path": "/parents-as-teachers",
             "read": "2026-05-19",
             "basis": "stated"
+          },
+          {
+            "quote": "Parents as Teachers: Children with Special Needs",
+            "path": "/parents-as-teachers",
+            "read": "2026-05-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Parents as Teachers: City Public Schools",
+            "path": "/parents-as-teachers",
+            "read": "2026-05-19",
+            "basis": "stated"
           }
         ]
       }
     },
     "ministries": {
-      "smallGroups": {
-        "value": [
-          {
-            "kind": "bible_study"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "introducing an upheld weekly Bible study for anyone in the community",
-            "path": "/about-us",
-            "read": "2026-05-19",
-            "basis": "stated"
-          }
-        ]
-      },
       "adultEducation": {
         "value": [
           {
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
             "kind": "bible_study"
           },
           {
@@ -282,7 +317,7 @@
       },
       "prayer": {
         "value": {
-          "requestPath": "email"
+          "requestPath": "Please email us your prayer requests and testimonials."
         },
         "badge": "alpha",
         "evidence": [
@@ -297,12 +332,22 @@
       "recurringEvents": {
         "value": [
           {
+            "kind": "community",
+            "name": "Morning Alter Weekday Prayer Call"
+          },
+          {
             "kind": "revival",
             "name": "RESET"
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "MORNING ALTER WEEKDAY PRAYER CALL Monday through Friday 6:00 a.m. ET",
+            "path": "/daughters-of-the-dust",
+            "read": "2026-05-19",
+            "basis": "stated"
+          },
           {
             "quote": "RESET is our annual 21-day prolonged period of fasting and prayer",
             "path": "/blog",
@@ -325,32 +370,6 @@
           {
             "quote": "Encouraging our local community with hope",
             "path": "/",
-            "read": "2026-05-19",
-            "basis": "stated"
-          }
-        ]
-      }
-    },
-    "beliefs": {
-      "scriptureView": {
-        "value": "infallible",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "We believe that the Bible is the inspired and infallible word of God",
-            "path": "/about-us",
-            "read": "2026-05-19",
-            "basis": "stated"
-          }
-        ]
-      },
-      "trinity": {
-        "value": "trinitarian",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "We believe in God the Father, God the Son, and God the Holy Spirit",
-            "path": "/about-us",
             "read": "2026-05-19",
             "basis": "stated"
           }
@@ -391,7 +410,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "We believe that Water Baptism by immersion following when Christ is accepted as personal Savior",
+            "quote": "All of our Pastors and Staff are available to talk with anyone at anytime about Baptism",
             "path": "/about-us",
             "read": "2026-05-19",
             "basis": "stated"
@@ -400,13 +419,29 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Beverly D. Frazier",
+          "title": "Reverend",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Beverly is the 6th pastor of Morning Star Church",
+            "path": "/about-us",
+            "read": "2026-05-19",
+            "basis": "stated"
+          }
+        ]
+      },
       "leadPastorBio": {
         "value": {
           "education": [
             "PhD in Social Welfare from the University of Pennsylvania",
             "Master of Divinity from Princeton Theological Seminary (PTS)"
           ],
-          "summary": "Pastor Beverly is an Assistant Professor at John Jay College and a Senior Fellow at the University of Pennsylvania. She has served in various ministry roles, including as an Associate Pastor at Elim International Fellowship and an Associate Minister at Shiloh Baptist Church."
+          "summary": "Pastor Beverly is an Assistant Professor at John Jay College and a Senior Fellow at the University of Pennsylvania. She has served in various ministry roles, including as an Associate Pastor at Elim International Fellowship and Associate Minister at Shiloh Baptist Church."
         },
         "badge": "beta",
         "evidence": [
@@ -454,6 +489,10 @@
           {
             "title": "DEACONESS",
             "role": "other"
+          },
+          {
+            "title": "SISTER",
+            "role": "other"
           }
         ],
         "badge": "published",
@@ -466,6 +505,29 @@
           },
           {
             "quote": "DEACONESS [name]",
+            "path": "/about-us",
+            "read": "2026-05-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "SISTER [name]",
+            "path": "/about-us",
+            "read": "2026-05-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "stance": "all_offices_open",
+          "femaleLeadPastor": true,
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "assistant Pastor Neil J. Ferguson … DEACONESS MARY MITCHELL … SISTER TANISHA FERGUSON",
             "path": "/about-us",
             "read": "2026-05-19",
             "basis": "stated"
@@ -516,6 +578,18 @@
           }
         ]
       },
+      "history": {
+        "value": "The church carries a deep legacy and history.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Learn about our church mission, vision, and values, the deep legacy and history we carry",
+            "path": "/",
+            "read": "2026-05-19",
+            "basis": "stated"
+          }
+        ]
+      },
       "culturalIdentity": {
         "value": [
           "multiethnic"
@@ -558,8 +632,8 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "visit our Facebook page every Tuesday in March at 7 P.M. ET. https://www.facebook.com/MorningStarConnect.NY",
-            "path": "/daughters-of-the-dust",
+            "quote": "Facebook: @MorningStarConnect.NY",
+            "path": "/the-black-presence-in-the-bible",
             "read": "2026-05-19",
             "basis": "stated"
           }
@@ -577,12 +651,6 @@
           {
             "quote": "PAYPAL http://www.paypal.com",
             "path": "/the-black-presence-in-the-bible",
-            "read": "2026-05-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "PAYPAL http://www.paypal.com",
-            "path": "/daughters-of-the-dust",
             "read": "2026-05-19",
             "basis": "stated"
           }

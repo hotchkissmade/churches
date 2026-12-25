@@ -27,11 +27,134 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "friday",
+            "time": "07:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "18:00",
+            "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "SUNDAY\n8AM & 10AM",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "SUNDAY\n8AM & 10AM",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "FRIDAY\nMEN'S STUDY | 7AM",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "SATURDAY\nPRAYER | 6PM",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "MEN'S STUDY | 7AM",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men's Ministry",
+            "meets": [
+              {
+                "days": [
+                  "friday"
+                ],
+                "time": "07:00",
+                "frequency": "weekly",
+                "note": "Men's Bible Study"
+              }
+            ]
+          },
+          {
+            "name": "Men's Study",
+            "meets": [
+              {
+                "days": [
+                  "friday"
+                ],
+                "time": "07:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Men‘s Bible Study\n\n\nFriday | 7am",
+            "path": "/men",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "FRIDAY\nMEN'S STUDY | 7AM",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We believe the Bible is the inspired, inerrant and authoritative Word of God.",
@@ -43,7 +166,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We believe there is one God who eternally exists as three persons: Father, Son and Holy Spirit.",
@@ -70,6 +193,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "We believe all the gifts of the Spirit are available and operational within the church",
+            "path": "/what-we-believe",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
             "quote": "We are continuationist. We believe that all of the gifts of the Holy Spirit mentioned in Scripture are available to and active in His church today",
             "path": "https://calvarychapel.com/beliefs/",
             "read": "2026-10-28",
@@ -79,13 +208,84 @@
       },
       "eschatology": {
         "value": "premillennial_pretribulation",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "Doctrinally, we are pre-tribulation, pre-millennial in our interpretation of last day's prophecy",
+            "path": "/what-we-believe",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
           {
             "quote": "We are pre-tribulational. We believe the church will be delivered from the “hour of trial” which will come upon all who dwell on the earth",
             "path": "https://calvarychapel.com/beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "polity": {
+        "value": {
+          "polity": "elder_led",
+          "bodies": [
+            "elders"
+          ]
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Therefore, the Elder Board, under the leadership of the Senior Pastor, is primarily responsible for direction and decision making",
+            "path": "/what-we-believe",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "SEEKING TO KNOW HIM & MAKE HIM KNOWN",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "SEEKING TO KNOW HIM\n& MAKE HIM KNOWN",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "This is a place where people can meet Jesus. Where they can grow, learn from God's Word & realize their giftings.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "This is a place where people can meet Jesus. Where they can grow, learn from God's Word & realize their giftings",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "subsplash",
+          "methods": [
+            "online",
+            "bank_transfer"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We use Subsplash, a Christian organization, as our online giving provider … We can accept debit and credit cards, and direct bank account transactions",
+            "path": "/give",
+            "read": "2026-07-31",
+            "basis": "stated"
           }
         ]
       }

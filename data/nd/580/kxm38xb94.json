@@ -31,11 +31,158 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:45",
+            "kind": "other",
+            "name": "Sunday school",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday worship service is at 9:30am",
+            "path": "/visit",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday school starts at 10:45am",
+            "path": "/visit",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "informal"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are not a formal congregation",
+            "path": "/visit",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "There is a mix of contemporary choruses and hymns",
+            "path": "/visit",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "parking": {
+        "value": "the church’s parking lot",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "on the south of the building is the church’s parking lot",
+            "path": "/visit",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "0",
+            "max": "3"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "There is nursery (for children under the age 4) available on the north side of the lobby. The nursery is staffed during the Sunday School hour and the worship service",
+            "path": "/visit",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "community_group"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "there are … small groups",
+            "path": "/about",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Evangelical",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Evangelical Free Church",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Eagle Valley\n\n\nEvangelical Free Church",
+            "path": "/statement-of-faith",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "God desires a relationship with humanity, but sin has broken that relationship. Jesus Christ died and rose again to repair this relationship and offer eternal life through the gospel.",
+          "path": "/visit"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Jesus lived a perfect life, died, and rose again to save us from our sins, so that not only can we have a relationship again, but a forever relationship with God",
+            "path": "/visit",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "As the verbally inspired Word of God, the Bible is without error in the original writings",
@@ -47,7 +194,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "eternally existing in a loving unity of three equally divine Persons: the Father, the Son and the Holy Spirit.",
@@ -62,10 +209,28 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "the shed blood of Jesus Christ and His resurrection provide the only ground for justification and salvation for all who believe",
+            "path": "/statement-of-faith",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
             "quote": "We believe that the true church comprises all who have been justified by God's grace through faith alone in Christ alone.",
             "path": "https://www.efca.org/resources/document/efca-statement-faith",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "eschatology": {
+        "value": "premillennial",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "In the personal and premillennial and imminent coming of our Lord Jesus Christ",
+            "path": "/statement-of-faith",
+            "read": "2026-10-31",
+            "basis": "stated"
           }
         ]
       }
@@ -75,6 +240,12 @@
         "value": "ordinance_symbol",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "That water baptism and the Lord's Supper are ordinances to be observed by the Church during the present age. They are, however, not to be regarded as means of salvation",
+            "path": "/statement-of-faith",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
           {
             "quote": "Though they are not the means of salvation, when celebrated by the church in genuine faith, these ordinances confirm and nourish the believer.",
             "path": "https://www.efca.org/resources/document/efca-statement-faith",
@@ -91,10 +262,78 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "That water baptism and the Lord's Supper are ordinances to be observed by the Church during the present age",
+            "path": "/statement-of-faith",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
             "quote": "The Lord Jesus mandated two ordinances, baptism and the Lord’s Supper, which visibly and tangibly express the gospel.",
             "path": "https://www.efca.org/resources/document/efca-statement-faith",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "communionAccess": {
+        "value": "believers",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We welcome all who believe in Jesus Christ as their Savior to come to the table",
+            "path": "/visit",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "communionFrequency": {
+        "value": "monthly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Communion is the first Sunday of the month",
+            "path": "/visit",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Eagle Valley Evangelical Free Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Eagle Valley\n\n\nEvangelical Free Church",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Eagle Valley is a church where people want to know the gospel, be transformed by the gospel, and share the gospel that Jesus Christ saves sinners.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Eagle Valley is a church where people want to know the gospel, be transformed by the gospel, and share the gospel that Jesus Christ saves sinners",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Eagle Valley is a church where people want to know the gospel, be transformed by the gospel, and share the gospel that Jesus Christ saves sinners.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Eagle Valley is a church where people want to know the gospel, be transformed by the gospel, and share the gospel that Jesus Christ saves sinners",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
           }
         ]
       }

@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -43,6 +43,7 @@
             "day": "sunday",
             "time": "17:00",
             "kind": "main_worship",
+            "name": "Evening Worship Service",
             "language": "en",
             "seasonal": false
           }
@@ -70,6 +71,12 @@
           {
             "quote": "5:00 PM Evening Worship Service",
             "path": "/",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Evening Worship Service @ 5 p.m",
+            "path": "/service-times",
             "read": "2026-03-16",
             "basis": "stated"
           },
@@ -199,7 +206,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "contemporary worship music, led by our worship leader and praise team, and classic hymns, led by our choir director and choir",
+            "quote": "contemporary worship music, led by our worship leader and praise team, and classic hymns, led by our choir director and choir … accompanied by piano",
             "path": "/service-times",
             "read": "2026-03-16",
             "basis": "stated"
@@ -309,6 +316,57 @@
           {
             "quote": "Children's Ministries",
             "path": "/welcome",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "TFB Youth High School",
+            "ages": {
+              "min": "9th grade",
+              "max": "12th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "TFB Youth Junior High",
+            "ages": {
+              "min": "6th grade",
+              "max": "8th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "TFB Youth High School - Sunday Evenings. 6:00 pm - 8:00pm in the Youth Center",
+            "path": "/Student-Ministries",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "TFB Youth Junior High - Wednesday Evenings. 6:00 pm - 8:00 pm in the Youth Center",
+            "path": "/Student-Ministries",
             "read": "2026-03-16",
             "basis": "stated"
           }
@@ -512,22 +570,17 @@
         "value": [
           {
             "name": "Women's Ministries"
+          },
+          {
+            "name": "Women's Ministry",
+            "ages": {
+              "min": "young women",
+              "max": "senior ones"
+            }
           }
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "Women's Ministries",
-            "path": "/Mens-Ministries",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "Women's Ministries",
-            "path": "/Womens-Ministries",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
           {
             "quote": "Women's Ministries",
             "path": "/Senior-Adult-Ministries",
@@ -537,6 +590,12 @@
           {
             "quote": "Women's Ministries",
             "path": "/calendar",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "TFB Women’s Ministry exists to help the women of our community discover Jesus Christ as their Savior [name] grow in relationship with Him",
+            "path": "/Womens-Ministries",
             "read": "2026-03-16",
             "basis": "stated"
           }
@@ -552,7 +611,7 @@
         "evidence": [
           {
             "quote": "Men's Ministries",
-            "path": "/Mens-Ministries",
+            "path": "/",
             "read": "2026-03-16",
             "basis": "stated"
           },
@@ -594,6 +653,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "College/Young Adult",
+            "path": "/staff",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
             "quote": "The College/Young Adult group meets at [name]'s house Friday nights from 7- 9 PM",
             "path": "/College-Young-Adult",
             "read": "2026-03-16",
@@ -604,10 +669,11 @@
       "seniors": {
         "value": [
           {
-            "name": "Senior Adult Ministries"
-          },
-          {
-            "name": "Seniors [name] Friends Ministry"
+            "name": "Senior Adult Ministries",
+            "ages": {
+              "min": "senior",
+              "max": "senior"
+            }
           }
         ],
         "badge": "beta",
@@ -631,14 +697,22 @@
             "basis": "stated"
           },
           {
-            "quote": "Senior Adult Ministries",
+            "quote": "Our Seniors [name] Friends Ministry helps bring our older adults together for faith [name] fellowship",
             "path": "/Senior-Adult-Ministries",
             "read": "2026-03-16",
             "basis": "stated"
-          },
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "Contact Us"
+        },
+        "badge": "alpha",
+        "evidence": [
           {
-            "quote": "Our Seniors [name] Friends Ministry helps bring our older adults together",
-            "path": "/Senior-Adult-Ministries",
+            "quote": "Prayer Requests",
+            "path": "/",
             "read": "2026-03-16",
             "basis": "stated"
           }
@@ -652,7 +726,7 @@
           },
           {
             "kind": "community",
-            "name": "regular luncheons and outings"
+            "name": "luncheons and outings"
           }
         ],
         "badge": "beta",
@@ -693,14 +767,14 @@
       },
       "statementOfFaith": {
         "value": {
-          "summary": "The church focuses on sharing Christ's message of hope and new life, helping people experience God's love and grace through a multi-generational community.",
-          "path": "/about-us/statement-of-beliefs"
+          "summary": "The church believes in the inspired, inerrant Bible; one God in three persons; Jesus as the sinless Son of God and Savior; the Holy Spirit as a guide and empowerer; salvation through faith in Christ; and the reality of Heaven and Hell.",
+          "path": "Statement of Beliefs"
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "We are committed to effectively sharing Christ’s timeless message of hope and new life. We desire to help everyone come to experience God’s amazing love and grace",
-            "path": "/about-us",
+            "quote": "THE BIBLE … alone is the inspired Word of God. It is without error in the original writings and is the complete revelation of God’s will",
+            "path": "/Statement-of-Beliefs",
             "read": "2026-03-16",
             "basis": "stated"
           }
@@ -711,7 +785,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "It is without error in the original writings and is the complete revelation of God’s will",
+            "quote": "It is without error in the original writings and is the complete revelation of God’s will for salvation",
             "path": "/Statement-of-Beliefs",
             "read": "2026-03-16",
             "basis": "stated"
@@ -724,6 +798,18 @@
         "evidence": [
           {
             "quote": "eternally existing in three co-equal persons:  Father, Son, and Holy Spirit",
+            "path": "/Statement-of-Beliefs",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "God offers this free gift of salvation to everyone who personally receives Jesus Christ as their Savior",
             "path": "/Statement-of-Beliefs",
             "read": "2026-03-16",
             "basis": "stated"
@@ -790,6 +876,22 @@
         "evidence": [
           {
             "quote": "Baptism is a public testimony of death to sin and resurrection to a new life after accepting Christ as personal Savior",
+            "path": "/Statement-of-Beliefs",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion",
+          "marriage"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We believe that Jesus commanded His followers to be baptized and to celebrate the Lord’s Supper … Only marriage ceremonies consistent with this definition will be performed",
             "path": "/Statement-of-Beliefs",
             "read": "2026-03-16",
             "basis": "stated"
@@ -865,10 +967,10 @@
             "role": "administration"
           },
           {
-            "role": "administration"
+            "role": "volunteer_leader"
           },
           {
-            "role": "volunteer_leader"
+            "role": "other"
           }
         ],
         "badge": "published",
@@ -892,13 +994,13 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\nReceptionist",
+            "quote": "[name]\nAdministrative Volunteer",
             "path": "/staff",
             "read": "2026-03-16",
             "basis": "stated"
           },
           {
-            "quote": "[name]\nAdministrative Volunteer",
+            "quote": "[name]\nReceptionist",
             "path": "/staff",
             "read": "2026-03-16",
             "basis": "stated"
@@ -983,6 +1085,12 @@
         ],
         "badge": "alpha",
         "evidence": [
+          {
+            "quote": "Love God. Love People. Teach Others to do the Same",
+            "path": "/",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
           {
             "quote": "OUR MISSION: Love God, Love People, \n\n\n\nTeach Others to do the Same",
             "path": "/about-us",

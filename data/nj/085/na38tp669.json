@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -49,13 +49,13 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Sunday\n\n9:30AM & 11:30AM",
+            "quote": "Sunday Service Times\n\nIn – Person or Online\n\nSunday\n\n9:30AM & 11:30AM",
             "path": "/im-new",
             "read": "2026-05-29",
             "basis": "stated"
           },
           {
-            "quote": "Sunday\n\n9:30AM & 11:30AM",
+            "quote": "Sunday Service Times\n\nIn – Person or Online\n\nSunday\n\n9:30AM & 11:30AM",
             "path": "/im-new",
             "read": "2026-05-29",
             "basis": "stated"
@@ -141,6 +141,23 @@
             "basis": "stated"
           }
         ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "PAC on YouTube",
+            "path": "/digital",
+            "read": "2026-05-29",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "family": {
@@ -165,6 +182,21 @@
       "children": {
         "value": [
           {
+            "name": "PAC Kids",
+            "ages": {
+              "min": "infant",
+              "max": "5th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
             "name": "Elementary",
             "ages": {
               "min": "Kindergarten",
@@ -183,22 +215,6 @@
                   "sunday"
                 ],
                 "time": "11:30",
-                "frequency": "weekly"
-              }
-            ]
-          },
-          {
-            "name": "PAC Kids",
-            "ages": {
-              "min": "infant",
-              "max": "5th grade"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "09:30",
                 "frequency": "weekly"
               }
             ]
@@ -230,14 +246,14 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Elementary (K – Grade 5)\n\nSundays at 9:30 & 11:30AM",
-            "path": "/kids",
+            "quote": "PAC Kids helps families know God and grow in relationship with Him. For infants through 5th graders, Sunday mornings are focused on spiritual, emotional and physical care",
+            "path": "/im-new",
             "read": "2026-05-29",
             "basis": "stated"
           },
           {
-            "quote": "PAC Kids helps families know God and grow in relationship with Him. For infants through 5th graders, Sunday mornings are focused on spiritual, emotional and physical care",
-            "path": "/im-new",
+            "quote": "Elementary (K – Grade 5)\n\nSundays at 9:30 & 11:30AM",
+            "path": "/kids",
             "read": "2026-05-29",
             "basis": "stated"
           },
@@ -249,34 +265,21 @@
           }
         ]
       },
-      "youth": {
+      "vbsCamps": {
         "value": [
           {
-            "name": "Youth"
+            "name": "Youth MS Summer Retreat",
+            "ages": {
+              "min": "middle school",
+              "max": "middle school"
+            }
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Youth",
-            "path": "/ministries",
-            "read": "2026-05-29",
-            "basis": "stated"
-          }
-        ]
-      },
-      "marriageFamily": {
-        "value": [
-          {
-            "name": "Weddings & Pre-Marital Counseling",
-            "meets": []
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Weddings & Pre-Marital Counseling",
-            "path": "/pastoralcare",
+            "quote": "Youth MS Summer Retreat 2026",
+            "path": "/",
             "read": "2026-05-29",
             "basis": "stated"
           }
@@ -327,6 +330,9 @@
           },
           {
             "kind": "bible_study"
+          },
+          {
+            "kind": "discipleship_course"
           }
         ],
         "badge": "alpha",
@@ -338,14 +344,20 @@
             "basis": "stated"
           },
           {
+            "quote": "Learning Groups\n\nAn academic approach to the study of specific topics in a classroom or a home",
+            "path": "/groups",
+            "read": "2026-05-29",
+            "basis": "stated"
+          },
+          {
             "quote": "Home Groups\n\nMeaningful discussion, bible study and prayer in the comfort of a host home",
             "path": "/groups",
             "read": "2026-05-29",
             "basis": "stated"
           },
           {
-            "quote": "Learning Groups\n\nAn academic approach to the study of specific topics in a classroom or a home",
-            "path": "/groups",
+            "quote": "Discipleship Pathways",
+            "path": "/",
             "read": "2026-05-29",
             "basis": "stated"
           }
@@ -369,20 +381,8 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Young Adults",
-            "path": "/ministries",
-            "read": "2026-05-29",
-            "basis": "stated"
-          },
-          {
             "quote": "Our Young Adult community meets on Wednesdays at 7PM",
             "path": "/young-adults",
-            "read": "2026-05-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "Young Adults",
-            "path": "/pastoralcare",
             "read": "2026-05-29",
             "basis": "stated"
           }
@@ -427,12 +427,10 @@
       "care": {
         "value": [
           {
-            "name": "Pastoral Care",
-            "meets": []
+            "name": "Pastoral Care"
           },
           {
-            "name": "Stephen Ministry",
-            "meets": []
+            "name": "Stephen Ministry"
           }
         ],
         "badge": "alpha",
@@ -453,45 +451,15 @@
       },
       "volunteer": {
         "value": [
+          "hospitality",
           "kids",
           "youth",
           "music",
-          "tech",
           "outreach",
           "care"
         ],
         "badge": "published",
         "evidence": [
-          {
-            "quote": "Buddies Ministry",
-            "path": "/sayyes",
-            "read": "2026-05-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "Community Groups",
-            "path": "/sayyes",
-            "read": "2026-05-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "Stephen Minister",
-            "path": "/sayyes",
-            "read": "2026-05-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "Discipleship or Marriage Mentor",
-            "path": "/sayyes",
-            "read": "2026-05-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "Cars/Pantry",
-            "path": "/sayyes",
-            "read": "2026-05-29",
-            "basis": "stated"
-          },
           {
             "quote": "English as a Second Language (ESL",
             "path": "/sayyes",
@@ -523,48 +491,32 @@
             "basis": "stated"
           },
           {
+            "quote": "Buddies Ministry",
+            "path": "/sayyes",
+            "read": "2026-05-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "care",
+            "path": "/sayyes",
+            "read": "2026-05-29",
+            "basis": "stated"
+          },
+          {
             "quote": "PAC Youth",
             "path": "/sayyes",
             "read": "2026-05-29",
             "basis": "stated"
           },
           {
-            "quote": "Worship Team",
+            "quote": "Worship & Media",
             "path": "/sayyes",
             "read": "2026-05-29",
             "basis": "stated"
           },
           {
-            "quote": "Tech Team",
+            "quote": "Welcome Team",
             "path": "/sayyes",
-            "read": "2026-05-29",
-            "basis": "stated"
-          }
-        ]
-      },
-      "mediaTech": {
-        "value": [
-          {
-            "name": "Tech Team",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "frequency": "weekly"
-              }
-            ]
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "[name]\n\nTech Director",
-            "path": "/our-team",
             "read": "2026-05-29",
             "basis": "stated"
           }
@@ -580,28 +532,15 @@
           },
           {
             "kind": "other",
-            "name": "Cars Ministry"
-          },
-          {
-            "kind": "other",
-            "name": "Clean Water and Job Training",
-            "partner": "Mission 2535"
-          },
-          {
-            "kind": "food",
-            "name": "delivering groceries"
+            "name": "Benevolence"
           },
           {
             "kind": "immigrant_refugee",
-            "name": "ESL Program"
+            "name": "Cars Ministry"
           },
           {
             "kind": "food",
             "partner": "Mission 2535"
-          },
-          {
-            "kind": "service_projects",
-            "name": "Global Outreach Ministry"
           },
           {
             "kind": "health_clinic",
@@ -612,13 +551,24 @@
             "name": "hearts+homes"
           },
           {
+            "kind": "immigrant_refugee"
+          },
+          {
             "kind": "service_projects",
             "name": "Missions"
           },
           {
+            "kind": "community_events",
+            "name": "Plainsboro Parks & Recreation"
+          },
+          {
             "kind": "immigrant_refugee",
             "name": "Refugee Resettlement",
-            "partner": "Alliance for Refugees (AFR)"
+            "partner": "Interfaith-RISE (I-RISE)"
+          },
+          {
+            "kind": "other",
+            "name": "relational ministry"
           },
           {
             "kind": "other",
@@ -629,12 +579,12 @@
             "name": "Street Church Ministries"
           },
           {
-            "kind": "food",
-            "name": "The Pantry"
+            "kind": "immigrant_refugee",
+            "name": "teaching English"
           },
           {
-            "kind": "tutoring_school",
-            "name": "tutoring"
+            "kind": "food",
+            "name": "The Pantry"
           }
         ],
         "badge": "beta",
@@ -646,7 +596,19 @@
             "basis": "stated"
           },
           {
+            "quote": "Benevolence",
+            "path": "/ministries",
+            "read": "2026-05-29",
+            "basis": "stated"
+          },
+          {
             "quote": "Cars Ministry provides vehicles to qualified families in need in the townships listed above and in partnership with local agencies",
+            "path": "/benevolence",
+            "read": "2026-05-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "Applicants are typically single-parent households, refugees, and individuals emerging from crisis",
             "path": "/benevolence",
             "read": "2026-05-29",
             "basis": "stated"
@@ -658,32 +620,14 @@
             "basis": "stated"
           },
           {
-            "quote": "delivering groceries to their home",
-            "path": "/refugee",
-            "read": "2026-05-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "PAC’s ESL (English as a Second Language) Team provides immigrants and refugees with classroom instruction",
-            "path": "/esl",
-            "read": "2026-05-29",
-            "basis": "stated"
-          },
-          {
             "quote": "addresses the 4 Pillars of sustainable communities: Clean Water, Food, Healthcare, and Job Training",
             "path": "/dominican-republic",
             "read": "2026-05-29",
             "basis": "stated"
           },
           {
-            "quote": "the Global Outreach Ministry emphasizes our commitment to global missions and sharing All of Jesus to All the World",
-            "path": "/missions",
-            "read": "2026-05-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "addresses the 4 Pillars of sustainable communities: Clean Water, Food, Healthcare, and Job Training",
-            "path": "/dominican-republic",
+            "quote": "hearts+homes",
+            "path": "/localpartners",
             "read": "2026-05-29",
             "basis": "stated"
           },
@@ -694,8 +638,26 @@
             "basis": "stated"
           },
           {
+            "quote": "provides for the furnishing needs of qualified underemployed single moms, families emerging from crises (such as homelessness and domestic violence), and refugees",
+            "path": "/benevolence",
+            "read": "2026-05-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "PAC’s ESL (English as a Second Language) Team provides immigrants and refugees with classroom instruction",
+            "path": "/esl",
+            "read": "2026-05-29",
+            "basis": "stated"
+          },
+          {
             "quote": "Missions",
             "path": "/",
+            "read": "2026-05-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "Plainsboro Parks & Recreation",
+            "path": "/localpartners",
             "read": "2026-05-29",
             "basis": "stated"
           },
@@ -706,8 +668,14 @@
             "basis": "stated"
           },
           {
-            "quote": "PAC volunteers … have assisted refugees received by I-RISE integrate into their own communities",
+            "quote": "Through our partnership with AFR, we welcome refugees as valued, thriving, contributing members of our community",
             "path": "/refugee",
+            "read": "2026-05-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "The focus of these missions is relational ministry—interacting with university students, professionals and young families",
+            "path": "/southeast-asia",
             "read": "2026-05-29",
             "basis": "stated"
           },
@@ -724,26 +692,14 @@
             "basis": "stated"
           },
           {
-            "quote": "Their experienced team of volunteers bring food, clothing, and personal hygiene products to the people we minister to on the streets",
-            "path": "/benevolence",
-            "read": "2026-05-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "Their experienced team of volunteers bring food, clothing, and personal hygiene products to the people we minister to on the streets",
-            "path": "/benevolence",
+            "quote": "teaching English, etc",
+            "path": "/refugee",
             "read": "2026-05-29",
             "basis": "stated"
           },
           {
             "quote": "The Pantry exists to bring hope and improve the quality of life of families in need, through the provision of supplemental groceries and domestic items",
             "path": "/benevolence",
-            "read": "2026-05-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "tutoring, teaching English, etc",
-            "path": "/refugee",
             "read": "2026-05-29",
             "basis": "stated"
           }
@@ -756,7 +712,7 @@
             "name": "Alliance for Refugees (AFR)"
           },
           {
-            "kind": "partner_organization",
+            "kind": "missionary",
             "name": "Dominican Republic",
             "place": "Dominican Republic"
           },
@@ -766,7 +722,8 @@
           },
           {
             "kind": "short_term_trip",
-            "name": "Ecuador Trip"
+            "name": "Ecuador Trip",
+            "place": "Ecuador"
           },
           {
             "kind": "partner_organization",
@@ -778,7 +735,8 @@
           },
           {
             "kind": "missionary",
-            "name": "Japan"
+            "name": "Japan",
+            "place": "Japan"
           },
           {
             "kind": "partner_organization",
@@ -786,7 +744,8 @@
           },
           {
             "kind": "missionary",
-            "name": "Latin America"
+            "name": "Latin America",
+            "place": "Latin America"
           },
           {
             "kind": "partner_organization",
@@ -812,7 +771,8 @@
           },
           {
             "kind": "missionary",
-            "name": "Southeast Asia"
+            "name": "Southeast Asia",
+            "place": "Southeast Asia"
           },
           {
             "kind": "partner_organization",
@@ -823,9 +783,9 @@
             "name": "Thailand partnerships"
           },
           {
-            "kind": "missionary",
-            "name": "Tou Lee and Tang",
-            "place": "Thailand"
+            "kind": "short_term_trip",
+            "name": "Youth Trip",
+            "place": "Dominican Republic"
           }
         ],
         "badge": "beta",
@@ -839,12 +799,6 @@
           {
             "quote": "Dominican Republic",
             "path": "/our-team",
-            "read": "2026-05-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "Missions\n   * Dominican Republic",
-            "path": "/localpartners",
             "read": "2026-05-29",
             "basis": "stated"
           },
@@ -867,12 +821,6 @@
             "basis": "stated"
           },
           {
-            "quote": "Missions\n   * Dominican Republic",
-            "path": "/esl",
-            "read": "2026-05-29",
-            "basis": "stated"
-          },
-          {
             "quote": "Dominican Republic",
             "path": "/missions",
             "read": "2026-05-29",
@@ -885,13 +833,13 @@
             "basis": "stated"
           },
           {
-            "quote": "Inca Link was established in Peru in 2006 with a vision to reach 300 million Latin American youths",
+            "quote": "PAC’s partnership with Inca Link",
             "path": "/latin-america",
             "read": "2026-05-29",
             "basis": "stated"
           },
           {
-            "quote": "We encourage you to continue supporting I-RISE",
+            "quote": "PAC volunteers … have assisted refugees received by I-RISE",
             "path": "/refugee",
             "read": "2026-05-29",
             "basis": "stated"
@@ -957,13 +905,13 @@
             "basis": "stated"
           },
           {
-            "quote": "In the mountainous region of 'El Cibao', M2535 plants new churches and addresses the 4 Pillars of sustainable communities",
+            "quote": "PAC’s partnership with Mission 2535",
             "path": "/dominican-republic",
             "read": "2026-05-29",
             "basis": "stated"
           },
           {
-            "quote": "It takes faith to respond to God's call to serve Him on a short-term mission",
+            "quote": "Start by completing the PAC Mission Team Application",
             "path": "/missions",
             "read": "2026-05-29",
             "basis": "stated"
@@ -1017,8 +965,8 @@
             "basis": "stated"
           },
           {
-            "quote": "Our partners Tou Lee and Tang have entered a new chapter of missions in Japan. Hear about their journey into full-time missions in their previous location: Thailand",
-            "path": "/thailand",
+            "quote": "Upcoming Trips\n\nJuly 11-18th (Youth",
+            "path": "/dominican-republic",
             "read": "2026-05-29",
             "basis": "stated"
           }
@@ -1027,22 +975,12 @@
       "foodAssistance": {
         "value": [
           {
-            "name": "delivering groceries",
-            "kind": "food_pantry"
-          },
-          {
             "name": "The Pantry",
             "kind": "food_pantry"
           }
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "delivering groceries to their home",
-            "path": "/refugee",
-            "read": "2026-05-29",
-            "basis": "stated"
-          },
           {
             "quote": "The Pantry exists to bring hope and improve the quality of life of families in need, through the provision of supplemental groceries and domestic items",
             "path": "/benevolence",
@@ -1062,7 +1000,7 @@
                 ],
                 "time": "18:30",
                 "frequency": "weekly",
-                "note": "10-week program, offered each semester during the spring and fall."
+                "note": "10-week program offered each semester during the spring and fall"
               }
             ]
           },
@@ -1089,16 +1027,11 @@
       "socialJustice": {
         "value": [
           "immigration_refugees",
-          "poverty_hunger"
+          "poverty_hunger",
+          "religious_liberty"
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "Alliance for Refugees",
-            "path": "/localpartners",
-            "read": "2026-05-29",
-            "basis": "stated"
-          },
           {
             "quote": "Applicants are typically single-parent households, refugees, and individuals emerging from crisis",
             "path": "/benevolence",
@@ -1116,11 +1049,32 @@
             "path": "/esl",
             "read": "2026-05-29",
             "basis": "stated"
+          },
+          {
+            "quote": "The Pantry exists to bring hope and improve the quality of life of families in need",
+            "path": "/benevolence",
+            "read": "2026-05-29",
+            "basis": "stated"
           }
         ]
       }
     },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in one God in three persons, the deity and humanity of Jesus Christ, the divinity of the Holy Spirit, the inerrancy of the Bible, and that salvation is provided through the atoning work of Jesus Christ for all who repent and believe.",
+          "path": "Our Statement of Faith"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "There is one God … existing eternally in three persons: Father, Son, and Holy Spirit",
+            "path": "/doctrine",
+            "read": "2026-05-29",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
         "badge": "published",
@@ -1162,7 +1116,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "all who believe in Him are justified on the ground of His shed blood",
+            "quote": "those who repent and believe in Him are born again of the Holy Spirit, receive the gift of eternal life",
             "path": "/doctrine",
             "read": "2026-05-29",
             "basis": "stated"
@@ -1180,7 +1134,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "The second coming of the Lord Jesus Christ is imminent (Hebrews 10:37) and will be personal, visible, and premillennial",
+            "quote": "The second coming of the Lord Jesus Christ is imminent … and will be personal, visible, and premillennial",
             "path": "/doctrine",
             "read": "2026-05-29",
             "basis": "stated"
@@ -1240,15 +1194,6 @@
           },
           {
             "role": "executive_pastor"
-          },
-          {
-            "role": "youth"
-          },
-          {
-            "role": "youth"
-          },
-          {
-            "role": "worship_music"
           }
         ],
         "badge": "published",
@@ -1276,24 +1221,6 @@
             "path": "/our-team",
             "read": "2026-05-29",
             "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nYouth Pastor",
-            "path": "/our-team",
-            "read": "2026-05-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nYoung Adults Pastor",
-            "path": "/our-team",
-            "read": "2026-05-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nWorship Pastor",
-            "path": "/our-team",
-            "read": "2026-05-29",
-            "basis": "stated"
           }
         ]
       },
@@ -1301,12 +1228,6 @@
         "value": [
           {
             "role": "children"
-          },
-          {
-            "role": "children"
-          },
-          {
-            "role": "administration"
           },
           {
             "role": "administration"
@@ -1330,7 +1251,13 @@
             "role": "facilities"
           },
           {
-            "role": "volunteer_leader"
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
           },
           {
             "role": "other"
@@ -1340,18 +1267,6 @@
         "evidence": [
           {
             "quote": "[name]\n\nKids Ministry Director",
-            "path": "/our-team",
-            "read": "2026-05-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nElementary Coordinator",
-            "path": "/our-team",
-            "read": "2026-05-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nTech Director",
             "path": "/our-team",
             "read": "2026-05-29",
             "basis": "stated"
@@ -1400,6 +1315,18 @@
           },
           {
             "quote": "[name]\n\nFacilities Manager",
+            "path": "/our-team",
+            "read": "2026-05-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nTech Director",
+            "path": "/our-team",
+            "read": "2026-05-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nElementary Coordinator",
             "path": "/our-team",
             "read": "2026-05-29",
             "basis": "stated"
@@ -1466,12 +1393,12 @@
         ]
       },
       "mission": {
-        "value": "Growing God’s Kingdom",
+        "value": "We exist to help people know God, develop community, and bring hope.",
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Growing God’s Kingdom is part of our DNA",
-            "path": "/our-network",
+            "quote": "We exist to help people know God, develop community, and bring hope",
+            "path": "/esl",
             "read": "2026-05-29",
             "basis": "stated"
           }

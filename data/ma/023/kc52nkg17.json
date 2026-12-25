@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -128,6 +128,12 @@
           },
           {
             "quote": "11:00 a.m. (English",
+            "path": "/",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "11:00 a.m. (English",
             "path": "/bulletins",
             "read": "2026-05-13",
             "basis": "stated"
@@ -194,6 +200,12 @@
           },
           {
             "quote": "6:30 pm (Vietnamese",
+            "path": "/",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "6:30 pm (Vietnamese",
             "path": "/bulletins",
             "read": "2026-05-13",
             "basis": "stated"
@@ -291,6 +303,12 @@
           {
             "quote": "Friday:\n9:00am (English",
             "path": "/news-updates",
+            "read": "2026-05-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "6:30pm (Vietnamese",
+            "path": "/",
             "read": "2026-05-13",
             "basis": "stated"
           },
@@ -365,13 +383,6 @@
       "address": {
         "value": [
           {
-            "street": "1020 North Main Street",
-            "city": "Randolph",
-            "state": "MA",
-            "zip": "02368-3005",
-            "kind": "physical"
-          },
-          {
             "street": "1031 North Main Street",
             "city": "Randolph",
             "state": "MA",
@@ -382,12 +393,6 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Office Building\n1020 North Main Street\nRandolph, MA 02368-3005",
-            "path": "/",
-            "read": "2026-05-13",
-            "basis": "stated"
-          },
-          {
             "quote": "1031 North Main Street\nRandolph, MA 02368",
             "path": "/",
             "read": "2026-05-13",
@@ -395,24 +400,24 @@
           }
         ]
       },
-      "officeHours": {
+      "locations": {
         "value": [
           {
-            "days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "time": "09:00",
-            "frequency": "weekly"
+            "name": "Church Building",
+            "address": {
+              "street": "1031 North Main Street",
+              "city": "Randolph",
+              "state": "MA",
+              "zip": "02368",
+              "kind": "physical"
+            },
+            "kind": "main"
           }
         ],
-        "badge": "published",
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "Monday-Friday from 9 a.m. to 1 p.m",
+            "quote": "Church Building\n1031 North Main Street\nRandolph, MA 02368",
             "path": "/",
             "read": "2026-05-13",
             "basis": "stated"
@@ -427,7 +432,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "4 p.m. (English … 9 a.m. (Vietnamese",
+            "quote": "Saturday:\n4 p.m. (English)\nSunday:\n9 a.m. (Vietnamese",
             "path": "/",
             "read": "2026-05-13",
             "basis": "stated"
@@ -452,13 +457,30 @@
     "ministries": {
       "prayer": {
         "value": {
-          "requestPath": "Call the parish office to request visitation for the sick or to notify of hospital confinement.",
-          "groups": []
+          "requestPath": "Call the parish office for visitation of the sick or to request communion for the homebound.",
+          "groups": [
+            {
+              "name": "Adoration",
+              "ages": {
+                "min": "adult",
+                "max": "adult"
+              },
+              "meets": [
+                {
+                  "days": [
+                    "thursday"
+                  ],
+                  "time": "18:00",
+                  "frequency": "weekly"
+                }
+              ]
+            }
+          ]
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Parish Priest, Deacon, and Eucharistic Ministers will bring communion to the homebound. Please call the parish office",
+            "quote": "ADORATION (Chapel) Chầu Thánh Thể (tại Nhà Nguyện)\nEvery Thursday from 6 p.m. to 7:30 p.m",
             "path": "/",
             "read": "2026-05-13",
             "basis": "stated"
@@ -481,7 +503,7 @@
       },
       "statementOfFaith": {
         "value": {
-          "summary": "A community of faith devoted to the Eucharist, striving to be an example of Christ and His teachings to pass on the Christian experience.",
+          "summary": "A community of faith devoted to the Eucharist and the Gospel Message, striving to be the Body of Christ.",
           "path": "Parish Mission Statement"
         },
         "badge": "alpha",
@@ -612,13 +634,14 @@
       "ritesOffered": {
         "value": [
           "baptism",
+          "communion",
           "reconciliation",
           "marriage"
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "SACRAMENT OF RECONCILIATION … SACRAMENT OF BAPTISM … SACRAMENT OF MARRIAGE",
+            "quote": "SACRAMENT OF RECONCILIATION … SACRAMENT OF BAPTISM … SACRAMENT OF MARRIAGE … bring communion to the homebound",
             "path": "/",
             "read": "2026-05-13",
             "basis": "stated"
@@ -725,7 +748,7 @@
     },
     "about": {
       "mission": {
-        "value": "We are a community of faith, proud of our Catholic identity, welcoming people from all walks of life and from all over the world. We strive to be united as an example of Christ and His teachings, and to pass on our Christian experience from generation to generation. Our Parish is devoted to the Eucharist as it gathers, nourishes, and challenges us to live out the Gospel Message. We seek to grow in number and faith, working together in the hope that we will become what we receive—the Body of Christ.",
+        "value": "We are a community of faith, proud of our Catholic identity, welcoming people from all walks of life and from all over the world. We strive to be united as an example of Christ and His teachings, and to pass on our Christian experience from generation to generation.",
         "badge": "alpha",
         "evidence": [
           {

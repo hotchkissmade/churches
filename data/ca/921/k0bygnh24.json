@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -108,8 +108,14 @@
             "basis": "stated"
           },
           {
-            "quote": "9:00 & 10:30am — 8076 La Mesa Blvd",
+            "quote": "9:00 & 10:30am",
             "path": "/",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "at the La Mesa campus every Sunday, at 9:00 & 10:30am",
+            "path": "/lamesa",
             "read": "2026-03-16",
             "basis": "stated"
           },
@@ -120,8 +126,14 @@
             "basis": "stated"
           },
           {
-            "quote": "9:00 & 10:30am — 8076 La Mesa Blvd",
+            "quote": "9:00 & 10:30am",
             "path": "/",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "at the La Mesa campus every Sunday, at 9:00 & 10:30am",
+            "path": "/lamesa",
             "read": "2026-03-16",
             "basis": "stated"
           },
@@ -140,61 +152,6 @@
           {
             "quote": "Services are at 8:50, 10:30, and 11:55am",
             "path": "/makingroom",
-            "read": "2026-03-16",
-            "basis": "stated"
-          }
-        ]
-      },
-      "locations": {
-        "value": [
-          {
-            "name": "College Area Campus",
-            "address": {
-              "street": "4747 College Ave",
-              "city": "San Diego",
-              "state": "CA",
-              "zip": "92115",
-              "kind": "physical"
-            },
-            "kind": "campus"
-          },
-          {
-            "name": "La Mesa Campus",
-            "address": {
-              "street": "8076 La Mesa Blvd",
-              "city": "La Mesa",
-              "state": "CA",
-              "zip": "91940",
-              "kind": "physical"
-            },
-            "kind": "campus"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "College Area Campus\n8:50, 10:30, & 11:55am — 4747 College Ave",
-            "path": "/",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "La Mesa Campus\n9:00 & 10:30am — 8076 La Mesa Blvd",
-            "path": "/",
-            "read": "2026-03-16",
-            "basis": "stated"
-          }
-        ]
-      },
-      "multisite": {
-        "value": {
-          "campusCount": 2
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "College Area Campus … La Mesa Campus",
-            "path": "/",
             "read": "2026-03-16",
             "basis": "stated"
           }
@@ -257,6 +214,20 @@
       }
     },
     "family": {
+      "nursery": {
+        "value": {
+          "duringService": true
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Infants-5th graders will learn Biblical, age-appropriate lessons in a fun and creative way in Kids Ministry",
+            "path": "/lamesa",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
       "children": {
         "value": [
           {
@@ -270,6 +241,32 @@
                 "days": [
                   "sunday"
                 ],
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Kids Programs",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "08:50",
+                "frequency": "weekly"
+              },
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:30",
+                "frequency": "weekly"
+              },
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "11:55",
                 "frequency": "weekly"
               }
             ]
@@ -303,6 +300,12 @@
           {
             "quote": "Kids program is provided for birth through 5th grade",
             "path": "/",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "KIDS PROGRAMS AT 8:50AM - 10:30AM - 11:55AM SERVICES",
+            "path": "/kids",
             "read": "2026-03-16",
             "basis": "stated"
           },
@@ -357,70 +360,8 @@
       "outreach": {
         "value": [
           {
-            "kind": "clothing",
-            "name": "Clothing"
-          },
-          {
-            "kind": "food",
-            "name": "Food bags"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Food bags & clothing are available to anyone visiting our campus",
-            "path": "/benevolence",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "Food bags & clothing are available to anyone visiting our campus",
-            "path": "/benevolence",
-            "read": "2026-03-16",
-            "basis": "stated"
-          }
-        ]
-      },
-      "missions": {
-        "value": [
-          {
-            "kind": "missionary",
-            "name": "Messenger"
-          },
-          {
-            "kind": "church_plant",
-            "name": "Multiply"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "MESSENGER\n\n(SENDING MISSIONARIES",
-            "path": "/missions",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "Multiply\n\n(CHURCH PLANTING",
-            "path": "/missions",
-            "read": "2026-03-16",
-            "basis": "stated"
-          }
-        ]
-      },
-      "foodAssistance": {
-        "value": [
-          {
-            "name": "Benevolence Fund",
-            "kind": "financial_assistance"
-          },
-          {
-            "name": "Clothing",
-            "kind": "clothing"
-          },
-          {
-            "name": "Food bags",
-            "kind": "food_pantry"
+            "kind": "other",
+            "name": "Benevolence Fund"
           }
         ],
         "badge": "beta",
@@ -430,7 +371,50 @@
             "path": "/benevolence",
             "read": "2026-03-16",
             "basis": "stated"
+          }
+        ]
+      },
+      "missions": {
+        "value": [
+          {
+            "kind": "church_plant",
+            "name": "churches we multiply"
           },
+          {
+            "kind": "missionary",
+            "name": "messengers we send"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "build up the kingdom of God through the churches we multiply",
+            "path": "/missions",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "the messengers we send",
+            "path": "/missions",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "kind": "clothing"
+          },
+          {
+            "kind": "financial_assistance"
+          },
+          {
+            "kind": "utility_rent_help"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
           {
             "quote": "Food bags & clothing are available to anyone visiting our campus",
             "path": "/benevolence",
@@ -438,7 +422,13 @@
             "basis": "stated"
           },
           {
-            "quote": "Food bags & clothing are available to anyone visiting our campus",
+            "quote": "the Benevolence Fund provides the necessary resources and aid to ensure families' basic needs are met during a crisis",
+            "path": "/benevolence",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "They may be:\n   \n    * Physical: Food, shelter, utilities, transportation, auto repairs",
             "path": "/benevolence",
             "read": "2026-03-16",
             "basis": "stated"
@@ -454,6 +444,21 @@
           {
             "quote": "Bethel Swedish Baptist Church",
             "path": "/ourstory",
+            "read": "2026-03-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in one God in three persons (Father, Son, and Holy Spirit), the virgin birth, atoning death, and bodily resurrection of Jesus Christ. They believe the Bible is the inspired, authoritative Word of God and that the Church is the body of Christ called to worship and glorify God.",
+          "path": "GOD THE FATHER... JESUS THE SON... THE HOLY SPIRIT... TRINITY... BIBLE... CHURCH"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe in God, the Father … We believe in Jesus Christ … We believe in the Holy Spirit … We believe that there is one living and true God",
+            "path": "/whatwebelieve",
             "read": "2026-03-16",
             "basis": "stated"
           }
@@ -581,9 +586,37 @@
             "path": "/ourstory",
             "read": "2026-03-16",
             "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "executive_pastor"
           },
           {
-            "quote": "Chris Hilken\n   \n   Senior Pastor",
+            "role": "care_visitation"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n   \n   Executive Pastor",
+            "path": "/staff",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Spiritual Care Pastor",
+            "path": "/staff",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Worship Center Venue Pastor",
             "path": "/staff",
             "read": "2026-03-16",
             "basis": "stated"
@@ -593,9 +626,6 @@
       "staff": {
         "value": [
           {
-            "role": "executive_pastor"
-          },
-          {
             "role": "children"
           },
           {
@@ -603,6 +633,27 @@
           },
           {
             "role": "children"
+          },
+          {
+            "role": "education_discipleship"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "administration"
           },
           {
             "role": "administration"
@@ -642,76 +693,10 @@
           },
           {
             "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
           }
         ],
         "badge": "published",
         "evidence": [
-          {
-            "quote": "[name]\n   \n   Executive Pastor",
-            "path": "/staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
           {
             "quote": "[name]\n   \n   Kids Director",
             "path": "/staff",
@@ -731,13 +716,55 @@
             "basis": "stated"
           },
           {
+            "quote": "[name]\n   \n   Next Gen and Spiritual Development Director",
+            "path": "/staff",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
             "quote": "[name]\n   \n   Front Office Admin",
             "path": "/staff",
             "read": "2026-03-16",
             "basis": "stated"
           },
           {
+            "quote": "[name]\n   \n   Operations Director",
+            "path": "/staff",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
             "quote": "[name]\n   \n   HR Administrator",
+            "path": "/staff",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Next Gen Admin Coordinator + Volunteers Coordinator",
+            "path": "/staff",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Kids Admin Assistant",
+            "path": "/staff",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Life Groups Admin Coordinator",
+            "path": "/staff",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Kid’s Ministry Interim Admin Coordinator",
+            "path": "/staff",
+            "read": "2026-03-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n   \n   Worship Admin",
             "path": "/staff",
             "read": "2026-03-16",
             "basis": "stated"
@@ -767,19 +794,7 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n   \n   Next Gen and Spiritual Development Director",
-            "path": "/staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
             "quote": "[name]\n   \n   Residency and Young Adults Director",
-            "path": "/staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n   \n   Operations Director",
             "path": "/staff",
             "read": "2026-03-16",
             "basis": "stated"
@@ -803,12 +818,6 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n   \n   Next Gen Admin Coordinator + Volunteers Coordinator",
-            "path": "/staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
             "quote": "[name]\n   \n   Worship Center Venue Director/Volunteer Coordinator",
             "path": "/staff",
             "read": "2026-03-16",
@@ -821,109 +830,7 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n   \n   Kids Admin Assistant",
-            "path": "/staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
             "quote": "[name]\n   \n   Tech Associate",
-            "path": "/staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n   \n   Life Groups Admin Coordinator",
-            "path": "/staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n   \n   Kid’s Ministry Interim Admin Coordinator",
-            "path": "/staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n   \n   Worship Admin",
-            "path": "/staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n   \n   Internship Resident Assistant",
-            "path": "/staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n   \n   Internship Resident Assistant",
-            "path": "/staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n   \n   Internship Director Assistant",
-            "path": "/staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n   \n   Middle School Intern",
-            "path": "/staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n   \n   Life Groups Intern",
-            "path": "/staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n   \n   Life Groups Intern",
-            "path": "/staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n   \n   High School Intern",
-            "path": "/staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n   \n   Children’s Ministry Intern",
-            "path": "/staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n   \n   Children’s Ministry Intern",
-            "path": "/staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n   \n   Next Gen Intern",
-            "path": "/staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n   \n   Worship Intern",
-            "path": "/staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n   \n   Communications Intern",
-            "path": "/staff",
-            "read": "2026-03-16",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n   \n   Middle School Intern",
             "path": "/staff",
             "read": "2026-03-16",
             "basis": "stated"
@@ -945,7 +852,7 @@
         ]
       },
       "history": {
-        "value": "Founded in 1892 as Bethel Swedish Baptist Church, the congregation moved to the college area in 1940 and has grown from its Swedish roots to a large community.",
+        "value": "Founded in 1892 as Bethel Swedish Baptist Church, the congregation moved from downtown San Diego to the college area in 1940. It has grown from its Swedish roots to a large congregation with various leadership through the decades.",
         "badge": "beta",
         "evidence": [
           {
