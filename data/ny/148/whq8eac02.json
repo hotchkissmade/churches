@@ -31,19 +31,329 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday Worship at 10:30 am",
+            "path": "/services",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional",
+          "contemporary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "a blend of traditional hymns and contemporary praise music",
+            "path": "/about",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube",
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We livestream our Sunday services on Facebook … You can catch the recording anytime on our YouTube channel",
+            "path": "/services",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "chapel",
+          "fellowship_hall",
+          "kitchen",
+          "classrooms",
+          "library"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "addition to the sanctuary … provide a kitchen, dining area, Sunday school classrooms … a chapel … include Sunday school and meeting rooms, a choir room, a new library … a fellowship hall",
+            "path": "/about",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "we offer active Bible study groups",
+            "path": "/about",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "other",
+            "name": "Family Hope Center diaper and infant item giveaway"
+          },
+          {
+            "kind": "food",
+            "name": "The Kitchen Cupboard"
+          },
+          {
+            "kind": "clothing",
+            "name": "Winter clothing giveaway"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We also offer families in need of diapers and infant items a monthly giveaway through the Family Hope Center",
+            "path": "/food-pantry",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Interlaken Reformed Church hosts a weekly Food Pantry every Friday at 3:00 pm",
+            "path": "/food-pantry",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "In December, we give away hats, scarves, mittens, and socks donated in November by our congregation",
+            "path": "/food-pantry",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "The Kitchen Cupboard",
+            "meets": [
+              {
+                "days": [
+                  "friday"
+                ],
+                "time": "15:00",
+                "frequency": "weekly",
+                "note": "Open from 3:00 to 5:30 PM"
+              }
+            ],
+            "kind": "food_pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Today The Kitchen Cupboard is open on Fridays from 3:00 to 5:30 PM",
+            "path": "/food-pantry",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "socialJustice": {
+        "value": [
+          "poverty_hunger"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The loss of the only grocery store in the south end of Seneca County along with the stressed economy has created serious food insecurity",
+            "path": "/food-pantry",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Reformed",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "inspired by the inclusive spirit of the Reformed tradition",
+            "path": "/about",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "reformed"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "inspired by the inclusive spirit of the Reformed tradition",
+            "path": "/about",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "A Bible-centered congregation committed to sound teaching based on the Word of God and proclaiming the gospel.",
+          "path": "/about"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "committed to sound teaching based on the Word of God and to proclaiming the gospel in our community and abroad",
+            "path": "/about",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "three_forms_of_unity"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "known in the RCA as Standards of Unity, express what the Reformed Church believes: the Heidelberg Catechism, the Belgic Confession, the Canons of Dort, and the Confession of Belhar.",
             "path": "https://www.rca.org/about/theology/creeds-and-confessions/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Sulia Mason",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are blessed to be led by Pastor Sulia Mason",
+            "path": "/about",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "summary": "Brings deep faith, compassionate leadership, and a heart for community; inspired by the inclusive spirit of the Reformed tradition."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Sulia Mason who brings deep faith, compassionate leadership, and a heart for community to everything he does",
+            "path": "/about",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Interlaken Reformed Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Interlaken Reformed Church is a warm, Bible-centered congregation",
+            "path": "/about",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A warm, Bible-centered congregation in the heart of the Finger Lakes.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Interlaken Reformed Church is a warm, Bible-centered congregation in the heart of the Finger Lakes",
+            "path": "/about",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1830,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Interlaken Reformed Church was first organized in 1830",
+            "path": "/about",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Bible-centered",
+          "sound teaching based on the Word of God",
+          "proclaiming the gospel"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Interlaken Reformed Church is a warm, Bible-centered congregation in the heart of the Finger Lakes",
+            "path": "/about",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "we remain committed to sound teaching based on the Word of God",
+            "path": "/about",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "to proclaiming the gospel in our community and abroad",
+            "path": "/about",
+            "read": "2026-06-04",
+            "basis": "stated"
           }
         ]
       }

@@ -31,11 +31,114 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Join us Wednesday nights at 7pm for a weekly Bible Study",
+            "path": "/church-events",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "sign the guest book in the back of the sanctuary"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "If you are a guest and this will be your first time visiting with us, please remember to sign the guest book in the back of the sanctuary",
+            "path": "/events/sunday-services",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Join us Wednesday nights at 7pm for a weekly Bible Study",
+            "path": "/church-events",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a church committed to confessional, Presbyterian/Reformed Christianity",
+            "path": "/about-us",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "reformed"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a church committed to confessional, Presbyterian/Reformed Christianity",
+            "path": "/about-us",
+            "read": "2026-06-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "grateful to God for such a solidly Reformed and Presbyterian church home",
+            "path": "/about-us/people-profiles",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in the majesty and supremacy of God, that Jesus Christ died for sinners to reconcile the church to Himself, and that believers are adopted into God's family.",
+          "path": "worship"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "the majesty and supremacy of God, who has reconciled the church to Himself in Christ",
+            "path": "/what-is-worship",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "subordinate to the Scriptures of the Old and New Testaments, the inerrant Word Of God",
@@ -45,11 +148,23 @@
           }
         ]
       },
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "He is true and coeternal God with the Father and the Son",
+            "path": "/heidelberg-catechism-lords-day-20",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "westminster_standards"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "consists of its doctrinal standards set forth in the Westminster Confession of Faith, together with the Larger and Shorter Catechisms, and the Book of Church Order",
@@ -66,7 +181,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "he is to baptize the child with water, by pouring or sprinkling it on the head of the child, without adding any other ceremony",
@@ -90,7 +205,7 @@
       },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "may either invite all those who profess the true religion, and are communicants in good standing in any evangelical church, to participate in the ordinance",
@@ -99,18 +214,66 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We celebrate communion every Lord’s Day, unless a Teaching Elder is not present",
+            "path": "/events/sunday-services",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
-      "polity": {
+      "leadPastor": {
         "value": {
-          "polity": "presbyterian",
-          "bodies": [
-            "session"
-          ]
+          "name": "Tony",
+          "role": "lead_pastor"
         },
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Tony has served as the pastor of Providence PCA since 2016",
+            "path": "/about-us/people-profiles",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2016,
+          "education": [
+            "Westminster Seminary in Escondido, CA"
+          ],
+          "summary": "Tony has served as the pastor of Providence PCA since 2016. He is a graduate of Westminster Seminary in Escondido, CA."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Tony has served as the pastor of Providence PCA since 2016. He is a graduate of Westminster Seminary in Escondido, CA",
+            "path": "/about-us/people-profiles",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "polity": {
+        "value": {
+          "polity": "presbyterian"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are a church committed to confessional, Presbyterian/Reformed Christianity",
+            "path": "/about-us",
+            "read": "2026-06-17",
+            "basis": "stated"
+          },
           {
             "quote": "These courts are church Sessions, Presbyteries, and the General Assembly.",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
@@ -123,13 +286,88 @@
         "value": {
           "stance": "male_clergy_and_elders"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "In accord with Scripture, these offices are open to men only.",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Providence Presbyterian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Providence Presbyterian Church is a congregation of believers",
+            "path": "/about-us",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "We are seeking families and individuals to join together with us to grow a biblically faithful Presbyterian church in the Fort Wayne area.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are seeking families and individuals to join together with us to grow a biblically faithful Presbyterian church in the Fort Wayne area",
+            "path": "/about-us",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Biblical, Confessional, Reformed",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Biblical, Confessional, Reformed",
+            "path": "/about-us",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The church began as a small group meeting in a home following a 1991 Fort Wayne newspaper advertisement seeking Reformed Christians for Bible study.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "A small group, including a family from Ohio, began meeting in the home of the couple",
+            "path": "/about-us",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Biblical",
+          "Confessional",
+          "Reformed",
+          "passionate about the Gospel",
+          "serious about worship",
+          "seek to live our lives to the glory of God alone"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Biblical, Confessional, Reformed",
+            "path": "/about-us",
+            "read": "2026-06-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "we are passionate about the Gospel, serious about worship, and seek to live our lives to the glory of God alone",
+            "path": "/about-us",
+            "read": "2026-06-17",
+            "basis": "stated"
           }
         ]
       }

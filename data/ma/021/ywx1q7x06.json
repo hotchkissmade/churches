@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -42,6 +42,7 @@
             "day": "sunday",
             "time": "10:30",
             "kind": "other",
+            "name": "Sunday School",
             "language": "en",
             "seasonal": false
           },
@@ -216,6 +217,22 @@
       }
     },
     "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Bible Study",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
       "women": {
         "value": [
           {
@@ -267,13 +284,18 @@
       },
       "prayer": {
         "value": {
-          "requestPath": "Submit a Prayer Request"
+          "requestPath": "",
+          "groups": [
+            {
+              "name": "Prayer Ministry"
+            }
+          ]
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Submit a Prayer Request",
-            "path": "/prayer",
+            "quote": "Prayer Ministry",
+            "path": "/ministries",
             "read": "2026-10-31",
             "basis": "stated"
           }
@@ -283,6 +305,10 @@
     "community": {
       "outreach": {
         "value": [
+          {
+            "kind": "other",
+            "name": "Counseling Ministry"
+          },
           {
             "kind": "food",
             "name": "Shepherd's Kitchen"
@@ -295,6 +321,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "Counseling Ministry",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
             "quote": "Shepherd's Kitchen\n\nFood Pantry",
             "path": "/",
             "read": "2026-10-31",
@@ -303,6 +335,33 @@
           {
             "quote": "Tabitha's\nCloset\n\nNew & Gently Used Clothing",
             "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "Shepherd's Kitchen",
+            "kind": "food_pantry"
+          },
+          {
+            "name": "Tabitha's Closet",
+            "kind": "clothing"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Shepherd's Kitchen",
+            "path": "/ministries",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Tabitha's Closet",
+            "path": "/ministries",
             "read": "2026-10-31",
             "basis": "stated"
           }
@@ -333,6 +392,32 @@
         "evidence": [
           {
             "quote": "Pastor Malcolm Mitchell",
+            "path": "/about-mission",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Mission Church Of Our Lord Jesus Christ",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Mission Church Of Our Lord Jesus Christ",
+            "path": "/about-mission",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a friendly congregation",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "you’ll find we are a friendly congregation",
             "path": "/about-mission",
             "read": "2026-10-31",
             "basis": "stated"

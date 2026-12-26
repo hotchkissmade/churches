@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -160,9 +160,44 @@
             "basis": "stated"
           }
         ]
+      },
+      "buildings": {
+        "value": [
+          "classrooms",
+          "cafe"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "our classrooms are secure",
+            "path": "/children",
+            "read": "2026-03-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "information about our current classrooms",
+            "path": "/i-m-new",
+            "read": "2026-03-17",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "family": {
+      "nursery": {
+        "value": {
+          "duringService": true
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We offer fun, engaging, and age-appropriate classes for your kids during all 3 of our services",
+            "path": "/i-m-new",
+            "read": "2026-03-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "children": {
         "value": [
           {
@@ -195,6 +230,9 @@
                 "frequency": "weekly"
               }
             ]
+          },
+          {
+            "name": "Kids' classes"
           }
         ],
         "badge": "alpha",
@@ -208,6 +246,12 @@
           {
             "quote": "Wednesdays, Sept - May\n 6-7:30p",
             "path": "/children",
+            "read": "2026-03-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "We offer fun, engaging, and age-appropriate classes for your kids during all 3 of our services",
+            "path": "/i-m-new",
             "read": "2026-03-17",
             "basis": "stated"
           }
@@ -238,18 +282,6 @@
                 "frequency": "weekly"
               }
             ]
-          },
-          {
-            "name": "Exchange",
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "time": "18:00",
-                "frequency": "weekly"
-              }
-            ]
           }
         ],
         "badge": "beta",
@@ -262,12 +294,6 @@
           },
           {
             "quote": "Disciple Series\n\nSundays | 10:15a | The Box (C111)\nJunior High Students",
-            "path": "/students",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Exchange\n\nWed. Nights | 6:00 – 7:45p | The Loft\nAll Students",
             "path": "/students",
             "read": "2026-03-17",
             "basis": "stated"
@@ -300,7 +326,7 @@
                   "sunday"
                 ],
                 "frequency": "weekly",
-                "note": "Sunday Couples Hour gatherings"
+                "note": "Sunday Couples Hour gatherings mentioned"
               }
             ]
           },
@@ -315,7 +341,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Sunday Couples Hour gatherings",
+            "quote": "Sunday Couples Hour gatherings—and most recently expanded into couples counseling",
             "path": "/couples",
             "read": "2026-03-17",
             "basis": "stated"
@@ -342,47 +368,31 @@
       }
     },
     "ministries": {
-      "adultEducation": {
-        "value": [
-          {
-            "kind": "bible_study"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Bible Study Fellowship (BSF",
-            "path": "/",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Men's Tues Morning Bible Study",
-            "path": "/",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Women's Tuesday Morning Bible Study",
-            "path": "/",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Women's Tuesday Night Bible Study",
-            "path": "/",
-            "read": "2026-03-17",
-            "basis": "stated"
-          }
-        ]
-      },
       "women": {
         "value": [
           {
-            "name": "Women's Tuesday Morning Bible Study"
+            "name": "Women's Tuesday Morning Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ]
           },
           {
-            "name": "Women's Tuesday Night Bible Study"
+            "name": "Women's Tuesday Night Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ]
           }
         ],
         "badge": "beta",
@@ -404,51 +414,18 @@
       "men": {
         "value": [
           {
-            "name": "Hartland Man Camp"
-          },
-          {
             "name": "Men's Ministry",
             "ages": {
               "min": "adult",
               "max": "adult"
             }
-          },
-          {
-            "name": "Men's Tuesday Morning Bible Study"
-          },
-          {
-            "name": "The Fight"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Men | Hartland Man Camp",
-            "path": "/events",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "mens",
-            "path": "/",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
             "quote": "Our Men’s Ministry is designed to help every man grow in his relationship with Christ",
             "path": "/men",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Men's | Men's Tues Morning Bible Study",
-            "path": "/events",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Men's | The Fight",
-            "path": "/events",
             "read": "2026-03-17",
             "basis": "stated"
           }
@@ -476,7 +453,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Join us on Monday nights at 7 pm for our weekly program",
+            "quote": "Revive is for all Young Adults ages 17-29(ish … Mondays in The Loft at FCC … 7:00pm Worship & The Word",
             "path": "/young-adults",
             "read": "2026-03-17",
             "basis": "stated"
@@ -497,23 +474,7 @@
         "evidence": [
           {
             "quote": "Singles | Singles Fellowship Potluck",
-            "path": "/men",
-            "read": "2026-03-17",
-            "basis": "stated"
-          }
-        ]
-      },
-      "supportRecovery": {
-        "value": [
-          {
-            "kind": "griefshare"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Adults | Grief Share",
-            "path": "/",
+            "path": "/women",
             "read": "2026-03-17",
             "basis": "stated"
           }
@@ -521,13 +482,29 @@
       },
       "prayer": {
         "value": {
-          "requestPath": "submit prayer requests via the church app"
+          "requestPath": "submit prayer requests"
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Find our church app in your app store to watch or listen to messages; submit prayer requests",
+            "quote": "submit prayer requests",
             "path": "/",
+            "read": "2026-03-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "kind": "media_tech"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Student & Young Adult Media Coordinator",
+            "path": "/leadership",
             "read": "2026-03-17",
             "basis": "stated"
           }
@@ -547,53 +524,6 @@
           }
         ]
       },
-      "recurringEvents": {
-        "value": [
-          {
-            "kind": "holiday",
-            "name": "Annual Holiday Market"
-          },
-          {
-            "kind": "holiday",
-            "name": "Christmas Tea"
-          },
-          {
-            "kind": "retreat",
-            "name": "Couples Retreats"
-          },
-          {
-            "kind": "retreat",
-            "name": "Retreats"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Annual Holiday Market",
-            "path": "/women",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Christmas Tea",
-            "path": "/women",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Couples Retreats",
-            "path": "/couples",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Retreats",
-            "path": "/women",
-            "read": "2026-03-17",
-            "basis": "stated"
-          }
-        ]
-      },
       "mediaTech": {
         "value": [
           {
@@ -601,12 +531,6 @@
           },
           {
             "name": "Student & Young Adult Tech Coordinator"
-          },
-          {
-            "name": "Sunday Production Coordinator"
-          },
-          {
-            "name": "Video Editor"
           }
         ],
         "badge": "alpha",
@@ -619,18 +543,6 @@
           },
           {
             "quote": "Madi Moffett\nStudents and Young Adult Tech Coordinator",
-            "path": "/leadership",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name] [name] (Paco)\nSunday Production Coordinator",
-            "path": "/leadership",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\nVideo Editor",
             "path": "/leadership",
             "read": "2026-03-17",
             "basis": "stated"
@@ -661,12 +573,13 @@
             "name": "Good Samaritan Shelter Meal"
           },
           {
+            "kind": "service_projects",
+            "name": "missions"
+          },
+          {
             "kind": "housing_homeless",
             "name": "Rescue Mission Alliance | Central Coast",
             "partner": "Rescue Mission Alliance"
-          },
-          {
-            "kind": "service_projects"
           }
         ],
         "badge": "beta",
@@ -696,14 +609,14 @@
             "basis": "stated"
           },
           {
-            "quote": "The Rescue Mission Alliance offers refuge, recovery and restoration to the poor and homeless right here in Santa Maria and on the Central Coast",
-            "path": "/missions",
+            "quote": "doing missions around the world",
+            "path": "/",
             "read": "2026-03-17",
             "basis": "stated"
           },
           {
-            "quote": "doing missions around the world",
-            "path": "/",
+            "quote": "The Rescue Mission Alliance offers refuge, recovery and restoration to the poor and homeless right here in Santa Maria and on the Central Coast",
+            "path": "/missions",
             "read": "2026-03-17",
             "basis": "stated"
           }
@@ -712,32 +625,28 @@
       "missions": {
         "value": [
           {
-            "kind": "partner_organization",
-            "name": "Asian Hope"
+            "kind": "missionary",
+            "name": "Alban and Dori Pasho"
           },
           {
-            "kind": "partner_organization",
-            "name": "Bridges to the Nation"
+            "kind": "missionary",
+            "name": "Brandon Lambert"
           },
           {
-            "kind": "partner_organization",
-            "name": "Captive Hearts"
-          },
-          {
-            "kind": "partner_organization",
-            "name": "CareNet Santa Maria"
+            "kind": "missionary",
+            "name": "Chris Comstock"
           },
           {
             "kind": "partner_organization",
             "name": "Christ's Hope International"
           },
           {
-            "kind": "partner_organization",
-            "name": "CRU"
+            "kind": "missionary",
+            "name": "Deb Crough"
           },
           {
-            "kind": "partner_organization",
-            "name": "Fellowship of Christian Athletes"
+            "kind": "missionary",
+            "name": "Dr. Aneel Yousaf"
           },
           {
             "kind": "partner_organization",
@@ -749,39 +658,39 @@
           },
           {
             "kind": "partner_organization",
-            "name": "Global Training Network"
-          },
-          {
-            "kind": "partner_organization",
             "name": "Hugs Center"
           },
           {
-            "kind": "partner_organization",
-            "name": "Jews for Jesus"
+            "kind": "missionary",
+            "name": "Joel and Kathy Madson"
           },
           {
-            "kind": "partner_organization",
-            "name": "Mighty Oaks"
+            "kind": "missionary",
+            "name": "Jordan Fox"
+          },
+          {
+            "kind": "missionary",
+            "name": "Josh and Annette Sofaer"
+          },
+          {
+            "kind": "missionary",
+            "name": "Kathie Kelly"
           },
           {
             "kind": "partner_organization",
             "name": "Missions of Hope International"
           },
           {
-            "kind": "partner_organization",
-            "name": "New Life Christian Church"
+            "kind": "missionary",
+            "name": "Randy and Edie Nelson"
           },
           {
-            "kind": "partner_organization",
-            "name": "Newlove Christian Church"
+            "kind": "missionary",
+            "name": "Russell and Sharla Weisner"
           },
           {
-            "kind": "partner_organization",
-            "name": "Rescue Mission Alliance | Central Coast"
-          },
-          {
-            "kind": "partner_organization",
-            "name": "Rocklin Global"
+            "kind": "missionary",
+            "name": "Sam and Debra"
           },
           {
             "kind": "partner_organization",
@@ -789,31 +698,25 @@
           },
           {
             "kind": "partner_organization",
-            "name": "Wycliffe Bible Translators"
+            "name": "The Timothy Initiative"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Russell and Sharla work with Asian Hope in Cambodia",
+            "quote": "Alban and Dori Pasho … Ministering to college students and young adults on campuses in Albania, representing a bright hope for the Gospel in the Muslim world. Supported through the ministry of CRU",
             "path": "/missions",
             "read": "2026-03-17",
             "basis": "stated"
           },
           {
-            "quote": "Serving with Bridges to the Nation",
+            "quote": "Brandon Lambert … Building Disciples and spreading the Gospel among young athletes and coaches. Ministering with Fellowship of Christian Athletes in the Santa Maria Valley",
             "path": "/missions",
             "read": "2026-03-17",
             "basis": "stated"
           },
           {
-            "quote": "A Christ-Centered 12 Step Ministry that provides a safe, structured living environment for women",
-            "path": "/missions",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Supported through the ministry of CareNet",
+            "quote": "Chris Comstock … Helping students at USCB to obey and implement the Great Commission in their lives. Supported through the ministry of CRU",
             "path": "/missions",
             "read": "2026-03-17",
             "basis": "stated"
@@ -825,19 +728,13 @@
             "basis": "stated"
           },
           {
-            "quote": "Supported through the ministry of CRU",
+            "quote": "Deb has served with Wycliffe Bible Translators since 1984, currently working as an editor for a project on the history of Wycliffe",
             "path": "/missions",
             "read": "2026-03-17",
             "basis": "stated"
           },
           {
-            "quote": "Supported through the ministry of CRU",
-            "path": "/missions",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Ministering with Fellowship of Christian Athletes in the Santa Maria Valley",
+            "quote": "Dr. Aneel Yousaf … Equipping Pakistani believers for effective ministry through the Kingdom Bible College in Pakistan",
             "path": "/missions",
             "read": "2026-03-17",
             "basis": "stated"
@@ -849,31 +746,37 @@
             "basis": "stated"
           },
           {
-            "quote": "With a mission to feed the hungry of the world, both physically and spiritually, Gleanings for the Hungry produces food packets free of charge",
+            "quote": "Gleanings for the Hungry … With a mission to feed the hungry of the world, both physically and spiritually, Gleanings for the Hungry produces food packets free of charge",
             "path": "/missions",
             "read": "2026-03-17",
             "basis": "stated"
           },
           {
-            "quote": "Supported through the ministry of Global Training Network",
+            "quote": "The Hugs Center unites with Nepalese churches to offer slum children with AIDS a safe place to learn about their value, God, and English",
             "path": "/missions",
             "read": "2026-03-17",
             "basis": "stated"
           },
           {
-            "quote": "The Hugs Center unites with Nepalese churches to offer slum children with AIDS a safe place",
+            "quote": "Joel and Kathy Madson … Equipping local pastors and leaders around the world to make disciples of all the nations. Supported through the ministry of Global Training Network",
             "path": "/missions",
             "read": "2026-03-17",
             "basis": "stated"
           },
           {
-            "quote": "Serving with Jews for Jesus, Los Angeles",
+            "quote": "Jordan Fox … Ministering to college students on the Northern Arizona University campus in Flagstaff. Supported through the ministry of New Life Christian Church",
             "path": "/missions",
             "read": "2026-03-17",
             "basis": "stated"
           },
           {
-            "quote": "Mighty Oaks seeks to save lives, restore families, and change legacies through the restoring power of Jesus Christ",
+            "quote": "Josh and Annette Sofaer … Raising awareness of Jesus as the Jewish Messiah, facilitate Jewish community, and provide spiritual care that meet needs in local Jewish communities. Serving with Jews for Jesus, Los Angeles",
+            "path": "/missions",
+            "read": "2026-03-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Kathie is serving as a missionary and teaching English to students at HIS International School in Phnom Penh, Cambodia. Supported through the ministry of Rocklin Global",
             "path": "/missions",
             "read": "2026-03-17",
             "basis": "stated"
@@ -885,25 +788,19 @@
             "basis": "stated"
           },
           {
-            "quote": "Supported through the ministry of New Life Christian Church",
+            "quote": "Randy and Edie Nelson … Strategically linking organizations to develop and implement strategies for community transformation, with a focus on Pattaya, Thailand and Turkana, Kenya. Serving with Bridges to the Nation",
             "path": "/missions",
             "read": "2026-03-17",
             "basis": "stated"
           },
           {
-            "quote": "Newlove Christian Church ministers to the migrant and Hispanic community of Santa Maria",
+            "quote": "Russell and Sharla work with Asian Hope in Cambodia",
             "path": "/missions",
             "read": "2026-03-17",
             "basis": "stated"
           },
           {
-            "quote": "The Rescue Mission Alliance offers refuge, recovery and restoration to the poor and homeless right here in Santa Maria and on the Central Coast",
-            "path": "/missions",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Supported through the ministry of Rocklin Global",
+            "quote": "Sam ministers Jesus Christ to Farsi speaking Muslims in Iran through a radio and online ministry",
             "path": "/missions",
             "read": "2026-03-17",
             "basis": "stated"
@@ -915,21 +812,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Deb has served with Wycliffe Bible Translators since 1984",
-            "path": "/missions",
-            "read": "2026-03-17",
-            "basis": "stated"
-          }
-        ]
-      },
-      "socialJustice": {
-        "value": [
-          "pro_life_advocacy"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Empowering women and men considering abortion to choose life for their unborn children",
+            "quote": "TTI is a global movement that makes and multiplies disciples, churches, and leaders",
             "path": "/missions",
             "read": "2026-03-17",
             "basis": "stated"
@@ -938,6 +821,57 @@
       }
     },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church is focused on Jesus and creating space for authentic encounters with Christ and community.",
+          "path": "/i-m-new"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are all about Jesus … First Christian Church Santa Maria  is a place where people can meet Jesus,  engage in life-giving community",
+            "path": "/i-m-new",
+            "read": "2026-03-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inerrant",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We hold that the Scriptures, in their original manuscripts, are infallible and inerrant",
+            "path": "/what-we-believe",
+            "read": "2026-03-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe there is one, true, holy God, eternally existing in three equal persons-Father, Son, and Holy Spirit",
+            "path": "/what-we-believe",
+            "read": "2026-03-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The salvation of humanity is completely a work of God’s free grace; it is not in any way the result of human works or goodness",
+            "path": "/what-we-believe",
+            "read": "2026-03-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "lgbtqStance": {
         "value": {
           "stance": "traditional"
@@ -968,6 +902,18 @@
           }
         ]
       },
+      "baptismMeaning": {
+        "value": "ordinance_symbol",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "It is an outward symbol that represents an inward change.  It carries no saving power",
+            "path": "/what-we-believe",
+            "read": "2026-03-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "ritesOffered": {
         "value": [
           "baptism",
@@ -976,7 +922,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "We believe that the Lord Jesus Christ has committed two ordinances to the local church: baptism and communion",
+            "quote": "to observe baptism and communion as established by Jesus Christ",
             "path": "/what-we-believe",
             "read": "2026-03-17",
             "basis": "stated"
@@ -1018,7 +964,7 @@
             "role": "worship_music"
           },
           {
-            "role": "administration"
+            "role": "outreach_missions"
           },
           {
             "role": "administration"
@@ -1105,6 +1051,12 @@
             "basis": "stated"
           },
           {
+            "quote": "[name]\nMissions  Admin",
+            "path": "/leadership",
+            "read": "2026-03-17",
+            "basis": "stated"
+          },
+          {
             "quote": "[name]\nOffice Administrator / Communications",
             "path": "/leadership",
             "read": "2026-03-17",
@@ -1142,12 +1094,6 @@
           },
           {
             "quote": "[name]\nWorship Admin",
-            "path": "/leadership",
-            "read": "2026-03-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\nMissions  Admin",
             "path": "/leadership",
             "read": "2026-03-17",
             "basis": "stated"
@@ -1212,8 +1158,8 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "2026 Elder Board",
-            "path": "/leadership",
+            "quote": "Cared for and led by Pastors, Elders, and leaders",
+            "path": "/what-we-believe",
             "read": "2026-03-17",
             "basis": "stated"
           }
@@ -1221,18 +1167,6 @@
       }
     },
     "about": {
-      "name": {
-        "value": "FCC - Santa Maria",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "FCC - Santa Maria is a place where people can meet Jesus",
-            "path": "/",
-            "read": "2026-03-17",
-            "basis": "stated"
-          }
-        ]
-      },
       "mission": {
         "value": "Love Jesus | Love People | Go Live it",
         "badge": "alpha",
@@ -1263,7 +1197,8 @@
           "Love People",
           "Go Live it",
           "meet Jesus",
-          "engage in life-giving community"
+          "engage in life-giving community",
+          "everyone is welcome"
         ],
         "badge": "alpha",
         "evidence": [

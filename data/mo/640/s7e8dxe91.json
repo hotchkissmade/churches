@@ -27,14 +27,204 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:15",
+            "kind": "main_worship",
+            "name": "Traditional Worship Service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:45",
+            "kind": "other",
+            "name": "Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:45",
+            "kind": "main_worship",
+            "name": "Contemporary Worship Service",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Traditional Worship Service at 8:15am",
+            "path": "/",
+            "read": "2026-06-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School at 9:45am",
+            "path": "/",
+            "read": "2026-06-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "Contemporary Worship Service at 10:45am",
+            "path": "/",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "401 East South Front St.",
+            "city": "Orrick",
+            "state": "MO",
+            "zip": "64077",
+            "kind": "physical"
+          },
+          {
+            "street": "P.O. Box 355",
+            "city": "Orrick",
+            "state": "MO",
+            "zip": "64077",
+            "kind": "mailing"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Orrick Christian Church\n401 East South Front St",
+            "path": "/",
+            "read": "2026-06-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "P.O. Box 355\nOrrick, MO 64077",
+            "path": "/",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Orrick Christian Church",
+            "address": {
+              "street": "401 East South Front St.",
+              "city": "Orrick",
+              "state": "MO",
+              "zip": "64077",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Orrick Christian Church\n401 East South Front St",
+            "path": "/",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional",
+          "contemporary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Traditional Worship Service at 8:15am\n\n\nSunday School at 9:45am\n\n\nContemporary Worship Service at 10:45am",
+            "path": "/",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School at 9:45am",
+            "path": "/",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "email [email]"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "To add someone to the Prayer List … please email [email]",
+            "path": "/",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in the triune God (Father, Son, and Holy Spirit), the authority of the Bible as a guide, and the mission to bring the light of Christ to the world through discipleship and evangelism.",
+          "path": "Our mission is to bring the light of Christ to a dark world... We believe in the triune God – Father, Son, and Holy Spirit."
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe in the triune God – Father, Son, and Holy Spirit",
+            "path": "/occ",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe in the triune God – Father, Son, and Holy Spirit",
+            "path": "/occ",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "sacraments": {
       "baptismMode": {
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe in water Baptism by submersion",
+            "path": "/occ",
+            "read": "2026-06-29",
+            "basis": "stated"
+          },
           {
             "quote": "Those who founded the Disciples movement taught baptism by immersion as the accepted form.",
             "path": "https://disciples.org/our-identity/communion-and-baptism/",
@@ -55,27 +245,74 @@
           }
         ]
       },
-      "communionAccess": {
-        "value": "believers",
+      "baptismMeaning": {
+        "value": "ordinance_symbol",
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The Lord’s Supper or Communion is celebrated in weekly worship. It is open to all who are followers of Jesus Christ.",
-            "path": "https://disciples.org/our-identity/communion-and-baptism/",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "do not see it as a way to salvation but as a sign of obedience and witnessing out faith",
+            "path": "/occ",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We believe in water Baptism by submersion",
+            "path": "/occ",
+            "read": "2026-06-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our congregation celebrates Holy Communion each Sunday",
+            "path": "/occ",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "communionAccess": {
+        "value": "open_to_all",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "our table is open to al believers",
+            "path": "/occ",
+            "read": "2026-06-29",
+            "basis": "stated"
           }
         ]
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Most congregations do this by celebrating communion every Sunday.",
             "path": "https://disciples.org/our-identity/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Orrick Christian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Orrick Christian Church",
+            "path": "/",
+            "read": "2026-06-29",
+            "basis": "stated"
           }
         ]
       }

@@ -27,8 +27,104 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We gather to worship Sunday mornings at 9:00 a.m",
+            "path": "/worship",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our services are liturgical, which means that it follows a set order each week",
+            "path": "/worship",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Every Sunday we have the opportunity to gather for donuts, coffee, and God’s Word",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are affiliated with the Evangelical Lutheran Synod",
+            "path": "/about",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in the inerrant Bible as the sole source of doctrine, a Triune God, and that humanity is fallen and incapable of self-salvation. Salvation is offered freely through the substitutionary death and resurrection of Jesus Christ and is received by faith alone.",
+          "path": "/about"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We hold the Bible to be the verbally inspired Word of God … We believe in one Triune God … all mankind was redeemed from sin … by the innocent life, substitutionary death, and triumphant resurrection of Jesus Christ",
+            "path": "/about",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "apostles_creed",
@@ -36,13 +132,105 @@
           "athanasian_creed",
           "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We Believe, Teach and Confess The Augsburg Confession Luther’s Small Catechism The Three Ecumenical Creeds",
             "path": "https://els.org/beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "sacraments": {
+      "communionAccess": {
+        "value": "members_only",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "At Holy Scripture we practice Close Communion, this means only our members receive Communion",
+            "path": "/worship",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Max Kerr",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Max Kerr joined the congregation in June of 2023",
+            "path": "/about",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2023,
+          "summary": "Pastor Max Kerr joined the congregation in June of 2023."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Max Kerr joined the congregation in June of 2023",
+            "path": "/about",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "selfDescription": {
+        "value": "Holy Scripture is a close and supportive congregation. We are deeply devoted to God's word and love to gather and serve in small groups and events throughout the week.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Holy Scripture is a close and supportive congregation. We are deeply devoted to God's word and love to gather and serve in small groups and events throughout the week",
+            "path": "/about",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Evangelical Lutheran Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are affiliated with the Evangelical Lutheran Synod",
+            "path": "/about",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "devoted to God's word",
+          "love to gather and serve in small groups"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are deeply devoted to God's word and love to gather and serve in small groups and events throughout the week",
+            "path": "/about",
+            "read": "2026-08-23",
+            "basis": "stated"
           }
         ]
       }

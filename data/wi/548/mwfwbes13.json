@@ -31,12 +31,147 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "scriptureView": {
-        "value": "inerrant",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:30",
+            "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "9:00 AM ADULT SUNDAY SCHOOL",
+            "path": "/",
+            "read": "2026-06-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "NEXT SUNDAY                     9:00 AM                                    Adult Sunday School",
+            "path": "/church-calendar.html",
+            "read": "2026-06-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:00 AM WORSHIP SERVICE",
+            "path": "/",
+            "read": "2026-06-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:00 AM                                        Worship Service",
+            "path": "/church-calendar.html",
+            "read": "2026-06-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "WEDNESDAY                       6:30  PM                                All-Church Prayer Time",
+            "path": "/church-calendar.html",
+            "read": "2026-06-10",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Adult Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "9:00 AM ADULT SUNDAY SCHOOL",
+            "path": "/",
+            "read": "2026-06-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men's Group",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "THURSDAY                           6:30 PM                                          Men's Group",
+            "path": "/church-calendar.html",
+            "read": "2026-06-10",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Baptist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Doctrinal Statement of Faith Baptist Church, Bayfield,  Wisconsin",
+            "path": "/what-we-believe.html",
+            "read": "2026-06-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inerrant",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "to be the plenary, verbally inspired Word of God, inerrant in the original manuscripts, authoritative, infallible, and God-breathed",
+            "path": "/what-we-believe.html",
+            "read": "2026-06-10",
+            "basis": "stated"
+          },
           {
             "quote": "We believe that the Bible is the Word of God, fully inspired and without error in the original manuscripts",
             "path": "https://converge.org/who-we-are/vision-mission-and-beliefs/",
@@ -47,13 +182,31 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe in one triune God, existing in three persons: Father, Son, and Holy Spirit",
+            "path": "/what-we-believe.html",
+            "read": "2026-06-10",
+            "basis": "stated"
+          },
           {
             "quote": "We believe that there is one living and true God, eternally existing in three persons",
             "path": "https://converge.org/who-we-are/vision-mission-and-beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "salvation is a gift of God brought to men by grace and received by personal faith in the Lord Jesus Christ",
+            "path": "/what-we-believe.html",
+            "read": "2026-06-10",
+            "basis": "stated"
           }
         ]
       }
@@ -63,8 +216,14 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "Christian Baptism is the immersion of the believer in water",
+            "path": "/what-we-believe.html",
+            "read": "2026-06-10",
+            "basis": "stated"
+          },
           {
             "quote": "We believe that Christian baptism is the immersion of a believer in water into the name of the triune God.",
             "path": "https://converge.org/who-we-are/vision-mission-and-beliefs/",
@@ -78,10 +237,28 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "We believe that infant baptism is not taught, nor is there any allusion, precept or example of such practice anywhere in the Scriptures",
+            "path": "/what-we-believe.html",
+            "read": "2026-06-10",
+            "basis": "stated"
+          },
+          {
             "quote": "We believe that Christian baptism is the immersion of a believer in water into the name of the triune God.",
             "path": "https://converge.org/who-we-are/vision-mission-and-beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "baptismMeaning": {
+        "value": "ordinance_symbol",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "to show forth in a solemn and beautiful emblem of our faith",
+            "path": "/what-we-believe.html",
+            "read": "2026-06-10",
+            "basis": "stated"
           }
         ]
       },
@@ -97,6 +274,85 @@
             "path": "https://converge.org/who-we-are/vision-mission-and-beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "polity": {
+        "value": {
+          "polity": "congregational"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The local church has absolute right of self-government; free from any interference of ecclesiastical or political hierarchy",
+            "path": "/what-we-believe.html",
+            "read": "2026-06-10",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Faith Baptist Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Faith Baptist Church",
+            "path": "/",
+            "read": "2026-06-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "Faith Baptist Church is a caring group of believers",
+            "path": "/where-we-are.html",
+            "read": "2026-06-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Join Us As Together We Love God, Love Each Other And Love Our Neighbors, Sharing The Hope Of Jesus With Everyone We Meet!",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Join Us As Together We Love God, Love Each Other And Love Our Neighbors,\n                         Sharing The Hope Of Jesus With Everyone We Meet",
+            "path": "/",
+            "read": "2026-06-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Loving, & Sharing Hope",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Loving, & Sharing Hope",
+            "path": "/",
+            "read": "2026-06-10",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "website"
+          ],
+          "path": "/sermons"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sermons",
+            "path": "/where-we-are.html",
+            "read": "2026-06-10",
+            "basis": "stated"
           }
         ]
       }

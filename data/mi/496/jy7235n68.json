@@ -31,11 +31,108 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday Morning Service\n\n\n9:30 AM",
+            "path": "/",
+            "read": "2026-06-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "fellowship_hall"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A large fellowship hall was added, and the sanctuary interior was redesigned",
+            "path": "/history",
+            "read": "2026-06-24",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "mediaTech": {
+        "value": [
+          {
+            "name": "IT Director",
+            "meets": []
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "[name]\n\nIT Director",
+            "path": "/leadership",
+            "read": "2026-06-24",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Reformed",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Rooted in the Reformed faith since 1894",
+            "path": "/",
+            "read": "2026-06-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "reformed"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We align with the Reformation theology, holding to salvation by grace alone, through Christ alone, by faith alone, to the glory of God alone",
+            "path": "/beliefs",
+            "read": "2026-06-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church is rooted in the Reformed faith, seeking to pass on the gospel, disciple families, and serve neighbors with Christ's love, centered on Christ and rooted in Scripture.",
+          "path": "https://prospercrc.org"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Rooted in Scripture Centered on Christ … Rooted in the Reformed faith since 1894, we seek to pass on the gospel, disciple families, and serve our neighbors with Christ’s love",
+            "path": "/",
+            "read": "2026-06-24",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "infallible",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We believe that the Old and New Testaments are the inspired Word of God, the only infallible rule for faith and life.",
@@ -47,18 +144,244 @@
       },
       "creeds": {
         "value": [
-          "apostles_creed",
-          "nicene_creed",
-          "athanasian_creed",
           "three_forms_of_unity"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "Prosper CRC formally affirms the Chicago Statement on Biblical Inerrancy (1978) as a faithful expression of the doctrine of Scripture taught in the Bible and confessed in the Three Forms of Unity",
+            "path": "/beliefs",
+            "read": "2026-06-24",
+            "basis": "stated"
+          },
           {
             "quote": "We affirm three creeds—the Apostles’ Creed, the Nicene Creed, and the Athanasian Creed—as ecumenical expressions of the Christian faith. We also affirm three confessions—the Belgic Confession, the Heidelberg Catechism, and the Canons of Dort",
             "path": "https://www.crcna.org/welcome/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "traditional"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We believe God designed marriage to be between one man and one woman for life and for sex to remain within such a marriage",
+            "path": "/beliefs",
+            "read": "2026-06-24",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "sacraments": {
+      "baptismSubjects": {
+        "value": "infants_and_believers",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "At Prosper CRC, we baptize infants because we believe baptism is a sign of God’s covenant",
+            "path": "/infantbaptism",
+            "read": "2026-06-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "marriage"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Jesus has commanded all those who are His to be baptized",
+            "path": "/beliefs",
+            "read": "2026-06-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "To schedule an infant baptism at Prosper CRC, please fill out the form",
+            "path": "/infantbaptism",
+            "read": "2026-06-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "Prosper CRC is happy to participate in instituting Christian marriages",
+            "path": "/wedding",
+            "read": "2026-06-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "weddings": {
+        "value": {
+          "forNonMembers": false,
+          "prepRequired": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "At least one individual must be a member of Prosper CRC",
+            "path": "/wedding",
+            "read": "2026-06-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "The couple must participate in pre-marital counseling (3-5 sessions) with a CRC Pastor",
+            "path": "/wedding",
+            "read": "2026-06-24",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Mitchell Leach",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Mitchell Leach\n\nLead Pastor",
+            "path": "/leadership",
+            "read": "2026-06-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "administration"
+          },
+          {
+            "role": "facilities"
+          },
+          {
+            "role": "facilities"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nOffice Administrator",
+            "path": "/leadership",
+            "read": "2026-06-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nCustodian",
+            "path": "/leadership",
+            "read": "2026-06-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nCustodian",
+            "path": "/leadership",
+            "read": "2026-06-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "stance": "male_only_clergy"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Specifically — within the church — we believe God calls men exclusively to be pastors and elders",
+            "path": "/beliefs",
+            "read": "2026-06-24",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "we seek to pass on the gospel, disciple families, and serve our neighbors with Christ’s love.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "we seek to pass on the gospel, disciple families, and serve our neighbors with Christ’s love",
+            "path": "/",
+            "read": "2026-06-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Rooted in Scripture Centered on Christ Engaged in Our Community",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Rooted in Scripture Centered on Christ\nEngaged in Our Community",
+            "path": "/",
+            "read": "2026-06-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Rooted in the Reformed faith since 1894.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rooted in the Reformed faith since 1894",
+            "path": "/",
+            "read": "2026-06-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1894,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "since 1894",
+            "path": "/",
+            "read": "2026-06-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "Originally known as North Clam Church the congregation was officially organized on September 13, 1894",
+            "path": "/history",
+            "read": "2026-06-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Rooted in Scripture",
+          "Centered on Christ",
+          "Engaged in Our Community",
+          "worship",
+          "discipleship",
+          "fellowship",
+          "outreach"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Rooted in Scripture Centered on Christ\nEngaged in Our Community",
+            "path": "/",
+            "read": "2026-06-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "continues its mission of glorifying God through worship, discipleship, fellowship, and outreach",
+            "path": "/history",
+            "read": "2026-06-24",
+            "basis": "stated"
           }
         ]
       }

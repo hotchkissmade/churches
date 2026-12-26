@@ -31,11 +31,202 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Please Join Us on Sunday Mornings at 10:30 a.m",
+            "path": "/",
+            "read": "2026-08-11",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:30 am Worship Service",
+            "path": "/calendar",
+            "read": "2026-08-11",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship Service\n\nEvery Sunday\n\nSunday\nAugust 16\n\n10:30 am",
+            "path": "/events",
+            "read": "2026-08-11",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "wednesday"
+            ],
+            "time": "09:00",
+            "frequency": "weekly",
+            "note": "9a-12p"
+          },
+          {
+            "days": [
+              "friday"
+            ],
+            "time": "09:00",
+            "frequency": "weekly",
+            "note": "9a-3p"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Pastor Office Hours 9a-12p\n\nEvery Wednesday",
+            "path": "/events",
+            "read": "2026-08-11",
+            "basis": "stated"
+          },
+          {
+            "quote": "Pastor Office Hours 9a-3p\n\nEvery Friday",
+            "path": "/events",
+            "read": "2026-08-11",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Click Here to View Us On Facebook Live",
+            "path": "/",
+            "read": "2026-08-11",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "prayer": {
+        "value": {
+          "requestPath": "The website mentions welcoming those in need of prayer."
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We welcome you if you’re … in need of a prayer",
+            "path": "/",
+            "read": "2026-08-11",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Just Breakfast",
+            "when": "Second and Fourth Saturdays of every month"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Just Breakfast\n\nSecond and Fourth Saturdays of every month",
+            "path": "/events",
+            "read": "2026-08-11",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "food",
+            "name": "Feeding people"
+          },
+          {
+            "kind": "clothing",
+            "name": "Providing clothing"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "You are invited to join us in our work to feed people",
+            "path": "/",
+            "read": "2026-08-11",
+            "basis": "stated"
+          },
+          {
+            "quote": "support our school children and teachers, provide clothing",
+            "path": "/",
+            "read": "2026-08-11",
+            "basis": "stated"
+          }
+        ]
+      },
+      "socialJustice": {
+        "value": [
+          "racial_justice",
+          "poverty_hunger"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Seeking to address and uproot racist, sexist, and other dehumanizing and demeaning attitudes … Providing food and clothing for those who need it",
+            "path": "/statement-of-faith-and-life",
+            "read": "2026-08-11",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Methodist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Junction City United Methodist Church",
+            "path": "/statement-of-faith-and-life",
+            "read": "2026-08-11",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "Grounded in historic Christianity, the church explores what it means to follow Jesus, love neighbors, and believe in God.",
+          "path": "Beliefs and Action"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Grounded in historic Christianity, we find room to explore, examine, and question what it means to follow Jesus, love our neighbor, and believe in God",
+            "path": "/",
+            "read": "2026-08-11",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -47,7 +238,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
@@ -112,7 +303,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
@@ -128,13 +319,90 @@
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Serving from the Heart of Jesus Christ.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Serving from the Heart of Jesus Christ",
+            "path": "/",
+            "read": "2026-08-11",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "All Means All: JCUMC Welcomes You!",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "All Means All: JCUMC Welcomes You",
+            "path": "/",
+            "read": "2026-08-11",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The church has evolved since its founding in 1889 as the white, wooden-sided Methodist Episcopal Church on Ivy Street.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We have evolved since our founding in 1889 as the white, wooden-sided Methodist Episcopal Church on Ivy Street",
+            "path": "/",
+            "read": "2026-08-11",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1889,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We have evolved since our founding in 1889",
+            "path": "/",
+            "read": "2026-08-11",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "conference",
+            "name": "Oregon-Idaho Annual Conference"
+          },
+          {
+            "kind": "network",
+            "name": "Reconciling Ministries Network"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We have a full-time pastor appointed by the Oregon-Idaho Annual Conference",
+            "path": "/",
+            "read": "2026-08-11",
+            "basis": "stated"
+          },
+          {
+            "quote": "Reconciling Ministries Network",
+            "path": "/",
+            "read": "2026-08-11",
+            "basis": "stated"
           }
         ]
       }

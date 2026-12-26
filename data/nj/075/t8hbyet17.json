@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -76,26 +76,17 @@
       "children": {
         "value": [
           {
-            "name": "[name] Boys' Club",
-            "ages": {
-              "min": "1st grade",
-              "max": "8th grade"
-            },
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "time": "19:00",
-                "frequency": "biweekly"
-              }
-            ]
-          },
-          {
-            "name": "Childcare and activities",
+            "name": "Children's Ministry",
             "ages": {
               "min": "infant",
               "max": "5th grade"
+            }
+          },
+          {
+            "name": "Kids Rock",
+            "ages": {
+              "min": "K",
+              "max": "5"
             }
           },
           {
@@ -116,14 +107,14 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "[name] is a club for boys in grades 1-8. We meet on the 1st and 3rd Wednesday from 7-8:30pm",
-            "path": "/cadets",
+            "quote": "Childcare and activities are available for all ages from infant through 5th grade",
+            "path": "/i-m-new",
             "read": "2026-05-29",
             "basis": "stated"
           },
           {
-            "quote": "Childcare and activities are available for all ages from infant through 5th grade",
-            "path": "/i-m-new",
+            "quote": "Kids Rock\n\nChildren in grades K-5 are welcome at Kid’s ROCK",
+            "path": "/kids-on-sundays",
             "read": "2026-05-29",
             "basis": "stated"
           },
@@ -155,7 +146,8 @@
                   "sunday"
                 ],
                 "time": "17:00",
-                "frequency": "weekly"
+                "frequency": "weekly",
+                "note": "Sundays from 5 to 7pm"
               }
             ]
           },
@@ -171,7 +163,8 @@
                   "sunday"
                 ],
                 "time": "19:00",
-                "frequency": "weekly"
+                "frequency": "weekly",
+                "note": "Sundays from 7pm to 9pm"
               }
             ]
           }
@@ -187,26 +180,6 @@
           {
             "quote": "Anyone in 9th through 12th grade, Sundays from 7pm to 9pm (High School",
             "path": "/rock-youth",
-            "read": "2026-05-29",
-            "basis": "stated"
-          }
-        ]
-      },
-      "vbsCamps": {
-        "value": [
-          {
-            "name": "Crossroads Summer Camp",
-            "ages": {
-              "min": "2nd grade",
-              "max": "8th grade"
-            }
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Crossroads Summer Camp, hosted by Rockpoint Community Church … Designed for children entering 2nd through 8th grade",
-            "path": "/crossroads",
             "read": "2026-05-29",
             "basis": "stated"
           }
@@ -259,44 +232,28 @@
           }
         ]
       },
-      "musicArts": {
+      "adultEducation": {
         "value": [
           {
-            "name": "Crossroads Drama",
-            "ages": {
-              "min": "elementary",
-              "max": "middle school"
-            },
-            "meets": [
-              {
-                "days": [
-                  "monday",
-                  "tuesday",
-                  "wednesday",
-                  "thursday",
-                  "friday"
-                ],
-                "time": "16:00",
-                "frequency": "weekly",
-                "note": "Fall and spring programs rehearse twice a week after school"
-              },
-              {
-                "days": [
-                  "saturday"
-                ],
-                "time": "12:00",
-                "frequency": "seasonal",
-                "note": "Select Saturday afternoon rehearsals"
-              }
-            ],
-            "kind": "drama"
+            "name": "Men's Bible Study",
+            "kind": "bible_study"
+          },
+          {
+            "name": "Women's Bible Study",
+            "kind": "bible_study"
           }
         ],
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "Crossroads Drama produces three shows a year: an afterschool fall program, a spring program, and a summer program",
-            "path": "/crossroads-drama",
+            "quote": "Our on-campus men’s group meets at 6:30am-7:30am on Wednesday mornings for Bible Study",
+            "path": "/education-and-fellowship",
+            "read": "2026-05-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Women’s Bible study meets every other Thursday from 7-8:30 pm, using Ray Vander Laan’s Discipleship Study",
+            "path": "/education-and-fellowship",
             "read": "2026-05-29",
             "basis": "stated"
           }
@@ -322,6 +279,12 @@
           },
           {
             "quote": "This team also supports hospitality on Sunday mornings",
+            "path": "/serve",
+            "read": "2026-05-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "Help plan and host events that bring our church and community together, such as gatherings, yard sales, and holiday events",
             "path": "/serve",
             "read": "2026-05-29",
             "basis": "stated"
@@ -402,7 +365,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "These books are inspired by God, infallible, and our final authority to understanding God’s perspective",
+            "quote": "These books are inspired by God, infallible, and our final authority to understanding God’s perspective for true faith and our life",
             "path": "/mission",
             "read": "2026-05-29",
             "basis": "stated"
@@ -420,7 +383,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "salvation comes through Jesus Christ and is a free gift to all who trust Christ as their Savior",
+            "quote": "We believe that salvation comes through Jesus Christ and is a free gift to all who trust Christ as their Savior",
             "path": "/mission",
             "read": "2026-05-29",
             "basis": "stated"
@@ -501,7 +464,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "[name]\n\n\nYouth Ministry [name]",
+            "quote": "[name]\n\n\nYouth Ministry Coordinator",
             "path": "/staff",
             "read": "2026-05-29",
             "basis": "stated"
@@ -531,22 +494,26 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\n\nSpecial Music\n [name]",
+            "quote": "[name]\n\n\nSpecial Music\n Coordinator",
             "path": "/staff",
             "read": "2026-05-29",
             "basis": "stated"
           }
         ]
       },
-      "womenInLeadership": {
+      "polity": {
         "value": {
-          "femaleLeadersListed": true
+          "polity": "elder_led",
+          "bodies": [
+            "elders",
+            "deacons"
+          ]
         },
-        "badge": "alpha",
+        "badge": "beta",
         "evidence": [
           {
-            "quote": "Becky Denekamp\n\n\nYouth Ministry Coordinator",
-            "path": "/staff",
+            "quote": "Rockpoint Community Church is governed by what we call “Council … It is made up of:\n\n * Elders\n * Deacons & Deaconesses (the Diaconate)\n * Pastors",
+            "path": "/church-governance",
             "read": "2026-05-29",
             "basis": "stated"
           }

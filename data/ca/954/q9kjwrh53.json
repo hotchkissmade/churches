@@ -23,11 +23,146 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "13:00",
+            "kind": "mass",
+            "language": "es",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "mass",
+            "language": "es",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "19:00",
+            "kind": "mass",
+            "language": "es",
+            "seasonal": false
+          },
+          {
+            "day": "friday",
+            "time": "19:00",
+            "kind": "mass",
+            "language": "es",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays:\n10:00am in English",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "1:00pm in Spanish",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "Daily Wednesday-Friday at 7pm in Spanish",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "Daily Wednesday-Friday at 7pm in Spanish",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "Daily Wednesday-Friday at 7pm in Spanish",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "languages": {
+        "value": [
+          "en",
+          "es"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Saturday 6:00pm Bilingual",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "prayer": {
+        "value": {
+          "requestPath": "Facebook"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Queen of Peace on Facebook Prayers Online",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "First Friday Service",
+            "when": "First Friday of the month"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Cada primer viernes del mes a las 12:00 pm en inglés",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Catholic",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Queen of Peace Catholic Church",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -39,7 +174,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -63,7 +198,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -106,7 +241,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -143,15 +278,16 @@
       "ritesOffered": {
         "value": [
           "baptism",
-          "communion",
-          "confirmation",
-          "reconciliation",
-          "anointing_of_sick",
-          "marriage",
-          "holy_orders"
+          "reconciliation"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Baptism - English Information",
+            "path": "/home/sacraments/baptisms.html",
+            "read": "2026-08-24",
+            "basis": "stated"
+          },
           {
             "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
             "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
@@ -162,7 +298,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -174,13 +310,33 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
             "path": "https://www.vatican.va/archive/ENG0015/__P7O.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "thursday"
+            ],
+            "time": "19:00",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Holy hour after the 7 PM Thursday Mass (Confessions",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
           }
         ]
       }
@@ -204,13 +360,80 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Queen of Peace Catholic Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Queen of Peace Catholic Church",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Small Town Church, Small town congregation",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Small Town Church\n\nSmall town congregation",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Serving the community of Clearlake since 1954!",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Serving the community of Clearlake since 1954",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1954,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "since 1954",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "diocese",
+            "name": "Diocese of Santa Rosa"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Diocese of Santa Rosa",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
           }
         ]
       }

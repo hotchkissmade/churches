@@ -23,11 +23,176 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Join us for worship Sunday mornings at 9:30 AM",
+            "path": "/",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Traditional ELCA Lutheran worship",
+            "path": "/what_to_expect",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "organ",
+          "piano",
+          "choir"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Traditional worship with organ or piano accompaniment … Our choir sings almost every Sunday",
+            "path": "/what_to_expect",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube",
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Facebook Worship Service \n\nYou Tube Worship Service",
+            "path": "/",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Bible Study\n10:00 AM to 11:00 AM",
+            "path": "/",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "food",
+            "name": "Genesis Project"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Genesis Project offers a free hot meal to everyone Monday through Friday from Noon to 2 pm",
+            "path": "/",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "socialJustice": {
+        "value": [
+          "racial_justice",
+          "poverty_hunger"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We recognize and will challenge dynamics of power and privilege … for women, people of color, minority ethnic groups, people with disabilities, people who are marginalized or living in poverty, and the LGBTQ community",
+            "path": "/our_beliefs",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Epiphany of Christ Lutheran Church is part of the Evangelical Lutheran Church in America (or ELCA) denomination",
+            "path": "/what_to_expect",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes that salvation is assured by God's grace through faith alone in Jesus Christ, and that every person is created in God's image as a beloved child of God.",
+          "path": "God's grace through faith in Jesus Christ"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our salvation is assured by God's grace through faith alone in Jesus Christ, God's Son and our Savior",
+            "path": "/our_beliefs",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christians know God as the Holy Trinity: Father, Son and Holy Spirit.",
@@ -41,6 +206,12 @@
         "value": "grace_through_faith",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Our salvation is assured by God's grace through faith alone in Jesus Christ",
+            "path": "/our_beliefs",
+            "read": "2026-10-05",
+            "basis": "stated"
+          },
           {
             "quote": "sinners are justified by grace through faith, not works.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/theology",
@@ -57,7 +228,7 @@
           "book_of_concord",
           "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Concord gathers the ecumenical creeds and Lutheran confessions, including the Augsburg Confession and Small and Large Catechisms. The ELCA affirms these teachings in its constitution",
@@ -66,20 +237,122 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "affirming"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We recognize and will challenge dynamics of power and privilege that create barriers to participation and equity in this church and society – for … the LGBTQ community",
+            "path": "/our_beliefs",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "sacraments": {
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We celebrate Holy Communion every Sunday",
+            "path": "/what_to_expect",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
-      "womenInLeadership": {
+      "leadPastor": {
         "value": {
-          "stance": "all_offices_open"
+          "name": "Patsy Koeneke",
+          "title": "The Rev.",
+          "role": "lead_pastor"
         },
         "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Rev. Patsy Koeneke\n\nPastor Patsy was installed as our settled pastor",
+            "path": "/staff",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Administrator\n\n\n[name]\n\n[name] helps out in the office in various ways",
+            "path": "/staff",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "stance": "all_offices_open",
+          "femaleLeadPastor": true,
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The first female presiding bishop of the ELCA, Eaton was reelected to a second six-year term in 2019.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/elca-lutherans",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          },
+          {
+            "quote": "The Rev. Patsy Koeneke",
+            "path": "/staff",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "selfDescription": {
+        "value": "Everyone is welcome!",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Everyone Welcome",
+            "path": "/",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "zelle",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Online Giving with Zelle",
+            "path": "/",
+            "read": "2026-10-05",
+            "basis": "stated"
           }
         ]
       }

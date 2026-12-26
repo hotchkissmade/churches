@@ -31,11 +31,167 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "10:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "9:30 am\n\nSunday\nWorship",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship starts at 9:30AM",
+            "path": "/about-us",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "11 am – Noon\n\nSunday\nBible Study",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Tuesdays at 10AM",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube",
+            "facebook",
+            "website"
+          ],
+          "url": "https://www.facebook.com/Shepherd-of-The-Hills-Lutheran-Church-117110298307836/?ref=bookmarks",
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "worship services and bible studies are available via live streaming. we will make the live streaming links available via email, facebook, and this website",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "11:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "Tuesday Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday at 11AM: https://zoom.us/j/93981497439",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Tuesdays at 10AM: https://zoom.us/j/223227501",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Shepherd-of-The-Hills-Lutheran-Church",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes the Bible is the true, inerrant Word of God and the rule for faith and life. They confess the truths found in Scripture as expounded in the Book of Concord and follow the traditions of the Apostles.",
+          "path": "/about-us"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe that the Bible is the true Word of God, without error, and that it serves as the rule and norm for our faith and life",
+            "path": "/about-us",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,7 +203,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -59,18 +215,35 @@
       },
       "creeds": {
         "value": [
-          "apostles_creed",
-          "nicene_creed",
-          "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We are a collection of churches that believe and confess the same truth found in Scripture and expounded upon in the Book of Concord",
+            "path": "/about-us",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "lifestyleStandards": {
+        "value": [
+          "modest_dress"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Dress as you please; but as Christians we are interested at all times in dressing modestly",
+            "path": "/about-us",
+            "read": "2026-08-04",
+            "basis": "stated"
           }
         ]
       }
@@ -102,7 +275,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -111,20 +284,216 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Every Sunday we celebrate the Lord’s Supper",
+            "path": "/about-us",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Adam Burke",
+          "title": "Rev.",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Adam Burke … I have the pleasure and honor to serve Shepherd of the Hills as pastor",
+            "path": "/about-us",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2018,
+          "education": [
+            "Concordia University in Irvine, California",
+            "Concordia Seminary, St. Louis"
+          ],
+          "summary": "Adam Burke earned a degree in Theological Studies from Concordia University in Irvine and attended Concordia Seminary in St. Louis. He has served as a pastor since 2012."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "I accepted the call to serve Shepherd of the Hills in 2018",
+            "path": "/about-us",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Shepherd of the Hills",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to the website for Shepherd of the Hills in Prescott, AZ",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Shepherd of the Hills is a member congregation",
+            "path": "/about-us",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Touching Lives Through Christ",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Mission Statement: Touching Lives Through Christ",
+            "path": "/about-us",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "The intent of this site is to get you the information you need to visit and worship Jesus with us.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The intent of this site is to get you the information you need to visit and worship Jesus with us",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Lutheran Church—Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Shepherd of the Hills is a member congregation of the Lutheran Church—Missouri Synod (LCMS",
+            "path": "/about-us",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Caring and love for each other",
+          "Forgiveness",
+          "Outreach",
+          "Strong Biblical Preaching and Teaching",
+          "Sharing God’s Message"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Caring and love for each other: John 13:34-35",
+            "path": "/about-us",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Forgiveness: Col 3:12–13",
+            "path": "/about-us",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Outreach – Mt 28:18–20",
+            "path": "/about-us",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Strong Biblical Preaching and Teaching – 2 Ti 3:16–17",
+            "path": "/about-us",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sharing God’s Message: Ro 10:14–15",
+            "path": "/about-us",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "path": "https://www.youtube.com/channel/UCUdXf56VwCQ6Im1NKmJNIHQ?view_as=subscriber"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "There you can watch any of the streams or posted sermons done in the past",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "socialMedia": {
+        "value": [
+          {
+            "platform": "facebook",
+            "url": "https://www.facebook.com/Shepherd-of-The-Hills-Lutheran-Church-117110298307836/?ref=bookmarks"
+          },
+          {
+            "platform": "youtube",
+            "url": "https://www.youtube.com/channel/UCUdXf56VwCQ6Im1NKmJNIHQ?view_as=subscriber"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "You are  encouraged to “Follow” us on FacebooK",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "WE ALSO RECOMMEND THAT you subscribe to the church’s YouTube channel",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
           }
         ]
       }

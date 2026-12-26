@@ -27,11 +27,136 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "19:00",
+            "kind": "other",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday mornings at 9:30",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "Thursday evenings at 7:00 PM",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical",
+          "informal"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our primary form of worship follows the liturgy in the Lutheran Worship hymnal. We also worship in a less formal style through our “Celebrations!” services",
+            "path": "/who-we-are",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:45",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School for all ages at 10:45",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to St. Paul’s Lutheran Church",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our identity is Lutheran",
+            "path": "/who-we-are",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our identity is Lutheran",
+            "path": "/who-we-are",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes the Gospel is central, the Bible is the inspired and infallible Word of God, and follows the historic Christian creeds and the Lutheran Book of Concord. They practice Baptism and the Lord's Supper as sacraments.",
+          "path": "Who We Are"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The message of the Gospel … is the center of our faith, life and teaching … The Old and New Testaments are the revealed, inspired and infallible Word of God",
+            "path": "/who-we-are",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -43,7 +168,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -60,8 +185,14 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We subscribe to the three ancient historic Christian Creeds: the Apostles, the Nicene and the Athansian. And to the confessional book of the Lutheran Church known as the The Book of Concord of 1580",
+            "path": "/who-we-are",
+            "read": "2026-08-24",
+            "basis": "stated"
+          },
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -96,9 +227,24 @@
           }
         ]
       },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We believes God has given two Sacraments in His Church: Baptism … and the Lord’s Supper",
+            "path": "/who-we-are",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -114,13 +260,63 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Our mission is to enthusiastically share Christ as our savior by nurturing a strong church family and by reaching out with Christ’s love to the community.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our mission is to enthusiastically share Christ as our savior by nurturing a strong church family and by reaching out with Christ’s love to the community",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We welcome you.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We welcome you",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The church has been serving the Indianapolis south side area since 1842.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We have been serving the Indianapolis south side area since 1842",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1842,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We have been serving the Indianapolis south side area since 1842",
+            "path": "/",
+            "read": "2026-08-24",
+            "basis": "stated"
           }
         ]
       }

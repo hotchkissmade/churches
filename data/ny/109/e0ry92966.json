@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -288,47 +288,6 @@
           }
         ]
       },
-      "locations": {
-        "value": [
-          {
-            "name": "St Paul's Church",
-            "address": {
-              "street": "82 Lake Rd. W.",
-              "city": "Congers",
-              "state": "NY",
-              "zip": "10924",
-              "kind": "physical"
-            },
-            "kind": "main"
-          },
-          {
-            "name": "St. Ann’s Church",
-            "address": {
-              "street": "16 Jefferson St.",
-              "city": "Nyack",
-              "state": "NY",
-              "zip": "10960",
-              "kind": "physical"
-            },
-            "kind": "campus"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "St Paul's Church 82 Lake Rd. W., Congers, NY",
-            "path": "/",
-            "read": "2026-08-02",
-            "basis": "stated"
-          },
-          {
-            "quote": "St. Ann’s Church 16 Jefferson St., Nyack, NY",
-            "path": "/",
-            "read": "2026-08-02",
-            "basis": "stated"
-          }
-        ]
-      },
       "multisite": {
         "value": {
           "campusCount": 2
@@ -353,17 +312,12 @@
               "thursday"
             ],
             "time": "09:00",
-            "frequency": "weekly"
+            "frequency": "weekly",
+            "note": "The office hours are for the Rectory."
           }
         ],
         "badge": "published",
         "evidence": [
-          {
-            "quote": "Rectory Office Hours 9AM to 3PM, Mon.-Thu",
-            "path": "/",
-            "read": "2026-08-02",
-            "basis": "stated"
-          },
           {
             "quote": "Rectory Office Hours 9AM to 3PM, Mon.-Thu",
             "path": "/food-cupboard",
@@ -381,6 +335,21 @@
         "evidence": [
           {
             "quote": "Saturday: 5:00 PM EnglishEnglishEN St. Paul’s Church 5:30 PM EnglishEnglishEN St. Ann’s Church 7:00 PM SpanishEspañolES St. Ann’s Church",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "prayer_garden",
+          "parish_hall"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our Lady of the Rosary Garden",
             "path": "/",
             "read": "2026-08-02",
             "basis": "stated"
@@ -412,7 +381,8 @@
                   "sunday"
                 ],
                 "time": "10:10",
-                "frequency": "seasonal"
+                "frequency": "seasonal",
+                "note": "Runs from September through the 1st week in May"
               }
             ]
           },
@@ -425,7 +395,7 @@
                 ],
                 "time": "11:30",
                 "frequency": "monthly",
-                "note": "Provides music at the monthly children's mass"
+                "note": "Held on the second Sunday of the month"
               }
             ]
           }
@@ -445,7 +415,7 @@
             "basis": "stated"
           },
           {
-            "quote": "The St. Ann's Children's Choir will continue\n   to provide music at the monthly children's mass during the coming year",
+            "quote": "The St. Ann's Children's Choir will continue\n   to provide music at the monthly children's mass … Children in grades three and above are eligible to join",
             "path": "/st-anns-childrens-choir",
             "read": "2026-08-02",
             "basis": "stated"
@@ -457,34 +427,49 @@
       "smallGroups": {
         "value": [
           {
-            "name": "Prayer Group",
-            "kind": "prayer"
-          },
-          {
             "name": "Saint Ann Rosary Society",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "monthly"
+              }
+            ],
             "kind": "affinity"
           },
           {
-            "name": "Spanish Prayer Group",
+            "name": "Prayer Group",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "monday"
+                ],
+                "time": "19:30",
+                "frequency": "weekly"
+              }
+            ],
             "kind": "prayer"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
+            "quote": "The Saint Ann Rosary Society meets on the first Sunday of the Month",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
             "quote": "Prayer Group meets every Monday at 7:30pm at St Paul's Church",
-            "path": "/",
-            "read": "2026-08-02",
-            "basis": "stated"
-          },
-          {
-            "quote": "Saint Ann Rosary Society",
-            "path": "/",
-            "read": "2026-08-02",
-            "basis": "stated"
-          },
-          {
-            "quote": "Spanish Prayer Group",
             "path": "/",
             "read": "2026-08-02",
             "basis": "stated"
@@ -503,64 +488,6 @@
           {
             "quote": "OCIA (Order of Christian Initiation of Adults … is the process by which people who are interested in learning about the Catholic Faith can attend classes",
             "path": "/rcia",
-            "read": "2026-08-02",
-            "basis": "stated"
-          }
-        ]
-      },
-      "women": {
-        "value": [
-          {
-            "name": "Rosary Altar Society",
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "frequency": "monthly"
-              }
-            ]
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "The ladies of the Society pray the Rosary and take selfless care of the altar  linens",
-            "path": "/rosary-altar-society",
-            "read": "2026-08-02",
-            "basis": "stated"
-          }
-        ]
-      },
-      "care": {
-        "value": [
-          {
-            "name": "Homebound Friends"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "When sick or aging parishioners are unable to attend Mass, we will be pleased to bring Holy Communion to them on a regular basis",
-            "path": "/homebound-friends",
-            "read": "2026-08-02",
-            "basis": "stated"
-          }
-        ]
-      },
-      "prayer": {
-        "value": {
-          "groups": [
-            {
-              "name": "Prayer Group"
-            }
-          ]
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Prayer Group meets every Monday at 7:30pm at St Paul's Church",
-            "path": "/",
             "read": "2026-08-02",
             "basis": "stated"
           }
@@ -604,6 +531,10 @@
             "name": "Annual dinner"
           },
           {
+            "kind": "fundraiser",
+            "name": "Bakeless Sale or a flower sale"
+          },
+          {
             "kind": "holiday",
             "name": "Christmas party and pageant"
           }
@@ -623,6 +554,12 @@
             "basis": "stated"
           },
           {
+            "quote": "At least once a year the Rosary Altar Society plans of fundraiser, a Bakeless Sale or a flower sale",
+            "path": "/rosary-altar-society",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
             "quote": "Christmas party and pageant --  held following our December meeting",
             "path": "/rosary-altar-society",
             "read": "2026-08-02",
@@ -635,7 +572,7 @@
       "outreach": {
         "value": [
           {
-            "kind": "food",
+            "kind": "service_projects",
             "name": "Interfaith Breakfast Program",
             "partner": "Interfaith Breakfast Program of Spring Valley"
           },
@@ -831,12 +768,6 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "2026 FIRST COMMUNION 81 Photos\n    * 2026 CONFIRMATION 142 Photos",
-            "path": "/",
-            "read": "2026-08-02",
-            "basis": "stated"
-          },
-          {
             "quote": "The Sacrament of Baptism",
             "path": "/baptism",
             "read": "2026-08-02",
@@ -886,18 +817,6 @@
           }
         ]
       },
-      "communionFrequency": {
-        "value": "weekly",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
-            "path": "https://www.vatican.va/archive/ENG0015/__P7O.HTM",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
       "confessionSchedule": {
         "value": [
           {
@@ -911,23 +830,7 @@
               "saturday"
             ],
             "time": "16:00",
-            "frequency": "by_appointment",
-            "note": "St Paul's confession is by request"
-          },
-          {
-            "days": [
-              "saturday"
-            ],
-            "time": "16:00",
             "frequency": "weekly"
-          },
-          {
-            "days": [
-              "saturday"
-            ],
-            "time": "16:30",
-            "frequency": "by_appointment",
-            "note": "St Ann's confession is by request"
           },
           {
             "days": [
@@ -946,20 +849,8 @@
             "basis": "stated"
           },
           {
-            "quote": "Saturday: 4:00 PM to 4:45 PM Anytime by request. (St Paul",
-            "path": "/",
-            "read": "2026-08-02",
-            "basis": "stated"
-          },
-          {
             "quote": "St. Paul Church:\n   Saturdays 4:00-4:45 pm",
             "path": "/reconciliation",
-            "read": "2026-08-02",
-            "basis": "stated"
-          },
-          {
-            "quote": "4:30 PM to 5:15 PM Anytime by request. (St Ann",
-            "path": "/",
             "read": "2026-08-02",
             "basis": "stated"
           },
@@ -1018,6 +909,18 @@
       }
     },
     "about": {
+      "name": {
+        "value": "St. Paul's Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St Paul's Church 82 Lake Rd. W., Congers, NY",
+            "path": "/food-cupboard",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
       "affiliations": {
         "value": [
           {

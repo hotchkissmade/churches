@@ -24,11 +24,164 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "other",
+            "name": "Sunday Morning Connection (Education)",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "name": "Sunday Worship - New Music",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "18:00",
+            "kind": "main_worship",
+            "name": "Saturday Worship - Traditional",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "9:00 am Sunday Morning Connection (Education",
+            "path": "/",
+            "read": "2026-06-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:30 am Sunday Worship - New Music",
+            "path": "/",
+            "read": "2026-06-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "6:00 pm Saturday Worship - Traditional",
+            "path": "/",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "221 Malone Street",
+            "city": "Branson",
+            "state": "MO",
+            "zip": "65616",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Physical Address:  221 Malone Street, Branson, MO 65616",
+            "path": "/",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "6:00 pm Saturday Worship - Traditional",
+            "path": "/",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "mens"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "9am Men's Bible Study",
+            "path": "/calendar",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "women": {
+        "value": [
+          {
+            "name": "Ladies Bible Study"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "10am Ladies Bible Study June Meeting",
+            "path": "/calendar",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men's Bible Study"
+          },
+          {
+            "name": "Men's Club"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "9am Men's Bible Study",
+            "path": "/calendar",
+            "read": "2026-06-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "5:30pm Men's Club",
+            "path": "/calendar",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -40,7 +193,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -57,7 +210,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -95,7 +248,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -111,13 +264,27 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Faith Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Faith Lutheran Church - Branson",
+            "path": "/",
+            "read": "2026-06-29",
+            "basis": "stated"
           }
         ]
       }

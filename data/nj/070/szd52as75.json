@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -41,15 +41,7 @@
           {
             "day": "sunday",
             "time": "10:00",
-            "kind": "divine_liturgy",
-            "language": "en",
-            "seasonal": false
-          },
-          {
-            "day": "sunday",
-            "time": "11:15",
-            "kind": "other",
-            "name": "Sunday School/Sermon",
+            "kind": "mass",
             "language": "en",
             "seasonal": false
           }
@@ -70,12 +62,6 @@
           },
           {
             "quote": "Holy Eucharist: 10:00 AM",
-            "path": "/masstimes.php",
-            "read": "2026-10-05",
-            "basis": "stated"
-          },
-          {
-            "quote": "Sunday School/Sermon: 11:15 AM",
             "path": "/masstimes.php",
             "read": "2026-10-05",
             "basis": "stated"
@@ -140,7 +126,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "the Holy Eucharist will be celebrated in English. Service will be in Malayalam all other Sunday's",
+            "quote": "Service will be in Malayalam all other Sunday's unless otherwise annouced",
             "path": "/masstimes.php",
             "read": "2026-10-05",
             "basis": "stated"
@@ -152,21 +138,6 @@
       "children": {
         "value": [
           {
-            "name": "Sunday School",
-            "ages": {
-              "min": "pre-school",
-              "max": "18"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "frequency": "weekly"
-              }
-            ]
-          },
-          {
             "name": "Kid's Club"
           },
           {
@@ -174,32 +145,25 @@
             "ages": {
               "min": "child",
               "max": "child"
-            },
-            "meets": []
+            }
+          },
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "child",
+              "max": "child"
+            }
           },
           {
             "name": "Vacation Bible School",
             "ages": {
               "min": "child",
               "max": "child"
-            },
-            "meets": []
+            }
           }
         ],
         "badge": "alpha",
         "evidence": [
-          {
-            "quote": "Sunday School",
-            "path": "/patron.php",
-            "read": "2026-10-05",
-            "basis": "stated"
-          },
-          {
-            "quote": "Sunday School is currently held after the Qurbana and before lunch is served, or roughly at noon each week",
-            "path": "/sundayschool.php",
-            "read": "2026-10-05",
-            "basis": "stated"
-          },
           {
             "quote": "Kid's Club\n\nPresident:\n[name]",
             "path": "/kidsclub.php",
@@ -213,14 +177,14 @@
             "basis": "stated"
           },
           {
-            "quote": "Vacation Bible School",
+            "quote": "Sunday School",
             "path": "/patron.php",
             "read": "2026-10-05",
             "basis": "stated"
           },
           {
             "quote": "Vacation Bible School",
-            "path": "/kidsclub.php",
+            "path": "/patron.php",
             "read": "2026-10-05",
             "basis": "stated"
           }
@@ -241,13 +205,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Current Youth Leaders\n\n * [name]\n * Matthew Perincheril\n * Vineeth Thomas",
-            "path": "/youth.php",
-            "read": "2026-10-05",
-            "basis": "stated"
-          },
-          {
-            "quote": "Current Youth Leaders\n\n * [name]\n * Matthew Perincheril\n * Vineeth Thomas",
+            "quote": "Church Youth Organization",
             "path": "/youth.php",
             "read": "2026-10-05",
             "basis": "stated"
@@ -257,16 +215,7 @@
       "vbsCamps": {
         "value": [
           {
-            "name": "Vacation Bible School",
-            "meets": [
-              {
-                "days": [
-                  "tuesday",
-                  "wednesday"
-                ],
-                "frequency": "seasonal"
-              }
-            ]
+            "name": "Vacation Bible School"
           }
         ],
         "badge": "beta",
@@ -315,22 +264,6 @@
             "basis": "stated"
           }
         ]
-      },
-      "women": {
-        "value": [
-          {
-            "name": "Women's Association"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Women's Association LOCAL office bearers:\n\n \n\n\nPresident:\n[name]",
-            "path": "/womens.php",
-            "read": "2026-10-05",
-            "basis": "stated"
-          }
-        ]
       }
     },
     "beliefs": {
@@ -353,6 +286,12 @@
           {
             "quote": "St. Thomas Syrian Orthodox Knanaya Church",
             "path": "/patron.php",
+            "read": "2026-10-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Universal Syrian Orthodox Church",
+            "path": "/metropolitans.php",
             "read": "2026-10-05",
             "basis": "stated"
           },
@@ -381,18 +320,24 @@
             "path": "/patron.php",
             "read": "2026-10-05",
             "basis": "stated"
+          },
+          {
+            "quote": "St. Thomas Syrian Orthodox Knanaya Church",
+            "path": "/clergy.php",
+            "read": "2026-10-05",
+            "basis": "stated"
           }
         ]
       },
       "statementOfFaith": {
         "value": {
-          "summary": "The church affirms the divinity of Jesus Christ and the truth of His Resurrection, as evidenced by the profession of faith made by St. Thomas.",
+          "summary": "The church affirms the divinity of Jesus Christ through the profession of faith made by St. Thomas: 'My Lord and My God.'",
           "path": "/patron.php"
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "St. Thomas became convinced of the truth of the Resurrection and exclaimed: \"My Lord and My God,\" thus making a public Profession of Faith in the Divinity of Jesus",
+            "quote": "exclaimed: \"My Lord and My God,\" thus making a public Profession of Faith in the Divinity of Jesus",
             "path": "/patron.php",
             "read": "2026-10-05",
             "basis": "stated"
@@ -479,19 +424,19 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]",
+            "quote": "Rev. Fr. [name]",
             "path": "/clergy.php",
             "read": "2026-10-05",
             "basis": "stated"
           },
           {
-            "quote": "[name]",
+            "quote": "Rev. Fr. [name]",
             "path": "/clergy.php",
             "read": "2026-10-05",
             "basis": "stated"
           },
           {
-            "quote": "[name]",
+            "quote": "Rev. Dn. [name]",
             "path": "/clergy.php",
             "read": "2026-10-05",
             "basis": "stated"
@@ -578,7 +523,7 @@
         ]
       },
       "history": {
-        "value": "The parish was founded by H.E. Abraham Mor Clemis in 1987. After serving in rented buildings in Clifton, Nutley, and Long Island, the church purchased its current building in February 2000.",
+        "value": "The parish was founded by H.E. Abraham Mor Clemis in 1987. After years of service in rented buildings, the church purchased its current building in Clifton in February 2000.",
         "badge": "beta",
         "evidence": [
           {
@@ -608,7 +553,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Members of St. Thomas Church are mostly first generation Immigrants and their children from the mother community in Kerala, India, the Knanaya diocese of the Universal Orthodox Churches",
+            "quote": "Members of St. Thomas Church are mostly first generation Immigrants and their children from the mother community in Kerala, India, the Knanaya diocese",
             "path": "/about.php",
             "read": "2026-10-05",
             "basis": "stated"
@@ -619,21 +564,11 @@
         "value": [
           {
             "kind": "diocese",
-            "name": "Holy See of Antioch"
-          },
-          {
-            "kind": "diocese",
             "name": "Knanaya diocese of the Universal Orthodox Churches"
           }
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "The Knanaya Church owe its allegiance and faith to the Holy See of Antioch",
-            "path": "/about.php",
-            "read": "2026-10-05",
-            "basis": "stated"
-          },
           {
             "quote": "the Knanaya diocese of the Universal Orthodox Churches",
             "path": "/about.php",
