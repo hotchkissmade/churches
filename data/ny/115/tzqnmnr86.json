@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -55,13 +55,6 @@
             "kind": "prayer",
             "language": "en",
             "seasonal": false
-          },
-          {
-            "day": "saturday",
-            "time": "17:00",
-            "kind": "mass",
-            "language": "en",
-            "seasonal": true
           }
         ],
         "badge": "beta",
@@ -104,12 +97,6 @@
           },
           {
             "quote": "Tuesday and Thursday at 9:30 am",
-            "path": "/music-events/upcoming",
-            "read": "2026-07-22",
-            "basis": "stated"
-          },
-          {
-            "quote": "Saturdays in Lent: 5pm Holy Eucharist, informal and relaxed",
             "path": "/music-events/upcoming",
             "read": "2026-07-22",
             "basis": "stated"
@@ -203,7 +190,8 @@
               "sunday"
             ],
             "time": "09:00",
-            "frequency": "weekly"
+            "frequency": "weekly",
+            "note": "The page lists Sun 9:00 am-1:00 pm"
           },
           {
             "days": [
@@ -214,7 +202,8 @@
               "friday"
             ],
             "time": "08:00",
-            "frequency": "weekly"
+            "frequency": "weekly",
+            "note": "The page lists Mon-Fri 8:00-10:00 am"
           }
         ],
         "badge": "published",
@@ -227,7 +216,7 @@
           },
           {
             "quote": "Sun 9:00 am-1:00 pm",
-            "path": "/donate",
+            "path": "/welcome/clergy",
             "read": "2026-07-22",
             "basis": "stated"
           },
@@ -245,7 +234,7 @@
           },
           {
             "quote": "Mon-Fri 8:00-10:00 am",
-            "path": "/donate",
+            "path": "/welcome/clergy",
             "read": "2026-07-22",
             "basis": "stated"
           },
@@ -271,23 +260,6 @@
           }
         ]
       },
-      "livestream": {
-        "value": {
-          "platforms": [
-            "zoom"
-          ],
-          "live": true
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "stay home and zoom in",
-            "path": "/worship/schedule",
-            "read": "2026-07-22",
-            "basis": "stated"
-          }
-        ]
-      },
       "buildings": {
         "value": [
           "parish_hall"
@@ -307,24 +279,27 @@
       "smallGroups": {
         "value": [
           {
+            "kind": "bible_study"
+          },
+          {
             "name": "Trinity Women",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
-            "meets": [
-              {
-                "days": [
-                  "tuesday"
-                ],
-                "frequency": "monthly"
-              }
-            ],
             "kind": "womens"
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Bible 101",
+            "path": "/music-events/upcoming",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "CONVERSATIONS WITH SCRIPTURE",
+            "path": "/music-events/upcoming",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
           {
             "quote": "Once a month on Tuesdays the women of Trinity Church gather together",
             "path": "/",
@@ -336,12 +311,31 @@
       "adultEducation": {
         "value": [
           {
+            "name": "Adult Christian Formation",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:45",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
             "name": "Christian Formation",
             "kind": "class"
           }
         ],
         "badge": "alpha",
         "evidence": [
+          {
+            "quote": "We meet one evening a week on Wednesdays from 6:45 to 7:45 p.m. to reflect on scripture, discussing a book of the Bible or a topic",
+            "path": "/ministries/formation",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
           {
             "quote": "Christian Formation",
             "path": "/ministries",
@@ -353,22 +347,24 @@
       "musicArts": {
         "value": [
           {
-            "name": "Trinity Children’s Choir",
-            "kind": "choir"
-          },
-          {
             "name": "Trinity Choir",
+            "ages": {
+              "min": "high school age",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
             "kind": "choir"
           }
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "The Children’s Choir is open to all school age children and prepares music for various services throughout the year",
-            "path": "/music-events/choir",
-            "read": "2026-07-22",
-            "basis": "stated"
-          },
           {
             "quote": "She began singing with Trinity Choir while pursuing her BA in Music",
             "path": "/music-events/music",
@@ -376,7 +372,7 @@
             "basis": "stated"
           },
           {
-            "quote": "The adult Choir is a vibrant, highly accomplished SATB choral group that sings at the weekly Sunday 10am service and rehearses every Wednesday evening",
+            "quote": "The adult choir is open to all regardless of experience and welcomes high school age students as well … rehearses every Wednesday evening",
             "path": "/music-events/choir",
             "read": "2026-07-22",
             "basis": "stated"
@@ -385,7 +381,8 @@
       },
       "volunteer": {
         "value": [
-          "outreach"
+          "outreach",
+          "liturgical"
         ],
         "badge": "published",
         "evidence": [
@@ -424,6 +421,10 @@
             "name": "Adopt A Family"
           },
           {
+            "kind": "other",
+            "name": "Alcoholics Anonymous"
+          },
+          {
             "kind": "housing_homeless",
             "name": "Blessing Bag - Hidden homeless mission"
           },
@@ -439,12 +440,22 @@
             "kind": "food",
             "name": "Food Pantry",
             "partner": "Long Island Council of Churches (LICC)"
+          },
+          {
+            "kind": "other",
+            "name": "Narcotics Anonymous"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
             "quote": "Around Christmas time, parishioners can participate in a program to provide gifts for a needy family",
+            "path": "/ministries/outreach",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "Alcoholics Anonymous and Narcotics Anonymous\n\nWe make our space available for their meetings",
             "path": "/ministries/outreach",
             "read": "2026-07-22",
             "basis": "stated"
@@ -472,6 +483,12 @@
             "path": "/ministries/outreach",
             "read": "2026-07-22",
             "basis": "stated"
+          },
+          {
+            "quote": "Alcoholics Anonymous and Narcotics Anonymous\n\nWe make our space available for their meetings",
+            "path": "/ministries/outreach",
+            "read": "2026-07-22",
+            "basis": "stated"
           }
         ]
       },
@@ -485,7 +502,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Food Pantry\n\nWe collect food and panty items and then work with the Long Island Council of Churches (LICC",
+            "quote": "Food Pantry\n\nWe collect food and panty items and then work with the Long Island Council of Churches (LICC) to distribute them to those in need",
             "path": "/ministries/outreach",
             "read": "2026-07-22",
             "basis": "stated"
@@ -539,7 +556,6 @@
       },
       "ritesOffered": {
         "value": [
-          "baptism",
           "marriage",
           "funeral"
         ],
@@ -558,20 +574,8 @@
             "basis": "stated"
           },
           {
-            "quote": "Worship Schedule\n * Baptisms\n * Weddings\n * Funerals",
-            "path": "/worship/baptisms",
-            "read": "2026-07-22",
-            "basis": "stated"
-          },
-          {
             "quote": "Weddings",
-            "path": "/worship/funerals",
-            "read": "2026-07-22",
-            "basis": "stated"
-          },
-          {
-            "quote": "Baptisms",
-            "path": "/worship/funerals",
+            "path": "/worship/baptisms",
             "read": "2026-07-22",
             "basis": "stated"
           },
@@ -598,6 +602,84 @@
         ]
       }
     },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "George Sherrill",
+          "title": "Rector",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Father George Sherrill\n\nRector",
+            "path": "/welcome/clergy",
+            "read": "2026-07-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "Virginia Theo. Seminary"
+          ],
+          "summary": "Graduated from Virginia Theo. Seminary in 2006 and has served churches in WV, OH, and Long Island. Prior to the Priesthood George was in the Recycling Industry."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Rev George Sherrill graduated from Virginia Theo. Seminary in 2006 and has served churches in WV, OH, and Long Island",
+            "path": "/welcome/clergy",
+            "read": "2026-07-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "organist_pianist"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "facilities"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nChoirmaster",
+            "path": "/welcome/clergy",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nOrganist",
+            "path": "/welcome/clergy",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nOffice Manager",
+            "path": "/welcome/clergy",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nSexton",
+            "path": "/welcome/clergy",
+            "read": "2026-07-22",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "about": {
       "name": {
         "value": "Trinity Episcopal Church",
@@ -610,6 +692,12 @@
             "basis": "stated"
           },
           {
+            "quote": "Trinity Episcopal Church",
+            "path": "/welcome/clergy",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
+          {
             "quote": "Trinity Episcopal Church is an open-hearted, open-minded Christian community",
             "path": "/welcome/directions",
             "read": "2026-07-22",
@@ -618,12 +706,12 @@
         ]
       },
       "mission": {
-        "value": "Share your life with us as part of a joyful community of disciples making a difference in the world.",
+        "value": "Creating community that seeks to live and serve more joyfully through loving God and each other.",
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Share your life with us as part of a joyful community of disciples making a difference in the world",
-            "path": "/welcome/about",
+            "quote": "Our mission is to:\n\nCreating community\n\nthat seeks to live and serve more joyfully\n\nthrough loving God and each other",
+            "path": "/",
             "read": "2026-07-22",
             "basis": "stated"
           }
@@ -641,19 +729,19 @@
           },
           {
             "quote": "Trinity Episcopal Church is an open-hearted, open-minded Christian community that welcomes all people",
-            "path": "/welcome/about",
-            "read": "2026-07-22",
-            "basis": "stated"
-          },
-          {
-            "quote": "Trinity Episcopal Church is an open-hearted, open-minded Christian community that welcomes all people",
             "path": "/welcome/history",
             "read": "2026-07-22",
             "basis": "stated"
-          },
+          }
+        ]
+      },
+      "history": {
+        "value": "The current church buildings were constructed following a decision by Katherine Duer MacKay to replace a 1862 Gothic Revival structure. Designed by architect Stanford White and featuring stained glass by Louis Comfort Tiffany, the church is a significant example of the American Renaissance.",
+        "badge": "beta",
+        "evidence": [
           {
-            "quote": "Trinity Episcopal Church is an open-hearted, open-minded Christian community that welcomes all people",
-            "path": "/donate",
+            "quote": "The construction of the church buildings housing the Trinity congregation and community programs joined three distinctive early twentieth century personalities, Katherine Duer MacKay, Stanford White and Louis Comfort Tiffany",
+            "path": "/welcome/history",
             "read": "2026-07-22",
             "basis": "stated"
           }

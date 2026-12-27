@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -173,8 +173,7 @@
               "friday"
             ],
             "time": "09:00",
-            "frequency": "weekly",
-            "note": "The office is open from 9:00 a.m. to 4:00 p.m. Tuesday through Friday."
+            "frequency": "weekly"
           }
         ],
         "badge": "published",
@@ -249,11 +248,42 @@
       "children": {
         "value": [
           {
+            "name": "LT KIDS",
+            "ages": {
+              "min": "child",
+              "max": "elementary"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly",
+                "note": "Sunday morning services"
+              },
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly",
+                "note": "Wednesday nights with KINGDOM KIDS"
+              }
+            ]
+          },
+          {
             "name": "Childcare"
           }
         ],
         "badge": "alpha",
         "evidence": [
+          {
+            "quote": "Our faithful teachers consistently pour into the children the truths of the faith on Sunday mornings and  Wednesday nights with KINGDOM KIDS",
+            "path": "/ministries",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
           {
             "quote": "CHILDCARE PROVIDED",
             "path": "/",
@@ -262,27 +292,50 @@
           }
         ]
       },
-      "vbsCamps": {
+      "youth": {
         "value": [
           {
-            "name": "Royal Family KIDS Camp",
+            "name": "Breakthrough Youth Ministry",
             "ages": {
-              "min": "6",
-              "max": "12"
-            }
-          },
+              "min": "middle school",
+              "max": "high school"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "11:00",
+                "frequency": "weekly"
+              },
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our youth groups meet on Sundays at 11:00 am and on Wednesday nights at 6:30 pm",
+            "path": "/ministries",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "vbsCamps": {
+        "value": [
           {
             "name": "VBS"
           }
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "RFKC is a transformative faith-based summer camp for foster kids, ages 6-12 years",
-            "path": "/ministries",
-            "read": "2026-07-23",
-            "basis": "stated"
-          },
           {
             "quote": "VBS is coming July 20-24",
             "path": "/",
@@ -296,22 +349,24 @@
       "adultEducation": {
         "value": [
           {
-            "name": "Men's Ministry Bible Studies",
-            "kind": "bible_study"
-          },
-          {
             "name": "Women's Ministry Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
             "kind": "bible_study"
           }
         ],
         "badge": "alpha",
         "evidence": [
-          {
-            "quote": "We hold multiple Bible studies throughout the week",
-            "path": "/ministries",
-            "read": "2026-07-23",
-            "basis": "stated"
-          },
           {
             "quote": "Our regular Bible study meets on Thursday morning and evening",
             "path": "/ministries",
@@ -329,7 +384,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Our Women’s Ministry of Living Truth helps women grow in the grace and knowledge of our Lord",
+            "quote": "Women’s Ministry of Living Truth helps women grow in the grace and knowledge of our Lord",
             "path": "/ministries",
             "read": "2026-07-23",
             "basis": "stated"
@@ -352,6 +407,23 @@
           }
         ]
       },
+      "supportRecovery": {
+        "value": [
+          {
+            "name": "Widow/Divorce Support",
+            "kind": "other"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We also offer support for widows and women that have gone through a divorce",
+            "path": "/ministries",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
       "prayer": {
         "value": {
           "requestPath": "PRAYER REQUESTS"
@@ -361,6 +433,12 @@
           {
             "quote": "PRAYER REQUESTS",
             "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "PRAYER REQUESTS",
+            "path": "/ministries",
             "read": "2026-07-23",
             "basis": "stated"
           }
@@ -387,18 +465,21 @@
         "value": [
           {
             "name": "Media Tech"
+          },
+          {
+            "name": "Walk In Truth Media"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "[name]\n\nTECH DIRECTOR",
+            "quote": "[name]\n\nMEDIA TECH",
             "path": "/staff",
             "read": "2026-07-23",
             "basis": "stated"
           },
           {
-            "quote": "JARRETT SALINAS\n\nMEDIA TECH",
+            "quote": "[name]\n\nPROGRAM DIRECTOR  |  WALK IN TRUTH MEDIA",
             "path": "/staff",
             "read": "2026-07-23",
             "basis": "stated"
@@ -416,10 +497,6 @@
           {
             "kind": "community_events",
             "name": "Harvest Fest Outreach Event"
-          },
-          {
-            "kind": "service_projects",
-            "name": "Royal Family Kids Camp"
           }
         ],
         "badge": "beta",
@@ -432,12 +509,6 @@
           },
           {
             "quote": "Our LT KIDS Ministry also offers an annual VBS and an annual Harvest Fest Outreach Event",
-            "path": "/ministries",
-            "read": "2026-07-23",
-            "basis": "stated"
-          },
-          {
-            "quote": "Living Truth has joined with several groups such at Royal Family Kids Camp",
             "path": "/ministries",
             "read": "2026-07-23",
             "basis": "stated"
@@ -460,8 +531,8 @@
       },
       "statementOfFaith": {
         "value": {
-          "summary": "The church believes in faithful Bible teaching and application. All Scripture is inspired by God, profitable for shaping and equipping believers, and serves as the ultimate authority for Christian beliefs and living.",
-          "path": "who we are"
+          "summary": "The church believes in faithful Bible teaching and application. All Scripture is inspired by God, profitable for shaping and equipping, and serves as the authority for Christian beliefs and living.",
+          "path": "Doctrine"
         },
         "badge": "alpha",
         "evidence": [
@@ -484,42 +555,6 @@
             "basis": "stated"
           }
         ]
-      },
-      "trinity": {
-        "value": "trinitarian",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Within the Nature of the One True God, there simultaneously exist three Eternal Persons, namely God the Father, God the Son, and God the Holy Spirit",
-            "path": "/doctrine",
-            "read": "2026-07-23",
-            "basis": "stated"
-          }
-        ]
-      },
-      "salvation": {
-        "value": "grace_through_faith",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "We believe that salvation from sin is by God’s grace through faith, is not earned or deserved, and is based upon the work of Jesus Christ alone",
-            "path": "/doctrine",
-            "read": "2026-07-23",
-            "basis": "stated"
-          }
-        ]
-      },
-      "spiritualGifts": {
-        "value": "continuationist",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "We believe in the present ministry of the Holy Spirit and that the Biblical gifts of the Spirit are available to believers today",
-            "path": "/doctrine",
-            "read": "2026-07-23",
-            "basis": "stated"
-          }
-        ]
       }
     },
     "leadership": {
@@ -535,58 +570,23 @@
             "path": "/",
             "read": "2026-07-23",
             "basis": "stated"
+          },
+          {
+            "quote": "MICHAEL LANTZ\n\nSENIOR PASTOR",
+            "path": "/staff",
+            "read": "2026-07-23",
+            "basis": "stated"
           }
         ]
       },
       "clergy": {
         "value": [
           {
-            "title": "Pastor",
-            "role": "associate_pastor"
-          },
-          {
-            "title": "Pastor",
-            "role": "associate_pastor"
-          },
-          {
-            "title": "Pastor",
-            "role": "associate_pastor"
-          },
-          {
-            "title": "Pastor",
-            "role": "associate_pastor"
-          },
-          {
-            "title": "Executive Pastor",
             "role": "executive_pastor"
           }
         ],
         "badge": "published",
         "evidence": [
-          {
-            "quote": "[name]\n\nPASTOR",
-            "path": "/staff",
-            "read": "2026-07-23",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nPASTOR",
-            "path": "/staff",
-            "read": "2026-07-23",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nPASTOR",
-            "path": "/staff",
-            "read": "2026-07-23",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nPASTOR",
-            "path": "/staff",
-            "read": "2026-07-23",
-            "basis": "stated"
-          },
           {
             "quote": "[name]\n\nEXECUTIVE PASTOR",
             "path": "/staff",
@@ -628,7 +628,16 @@
             "role": "business_finance"
           },
           {
-            "role": "other"
+            "role": "facilities"
+          },
+          {
+            "role": "facilities"
+          },
+          {
+            "role": "facilities"
+          },
+          {
+            "role": "volunteer_leader"
           }
         ],
         "badge": "published",
@@ -694,7 +703,25 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nART DIRECTOR",
+            "quote": "[name]\n\nTECH DIRECTOR",
+            "path": "/staff",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nBUILDING & GROUNDS SUPERVISOR",
+            "path": "/staff",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nCUSTODIAN",
+            "path": "/staff",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nWOMEN'S MINISTRY DIRECTOR",
             "path": "/staff",
             "read": "2026-07-23",
             "basis": "stated"
@@ -761,6 +788,25 @@
         "evidence": [
           {
             "quote": "TRUTH MATTERS is our church motto",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "podcast": {
+        "value": {
+          "name": "WALK IN TRUTH",
+          "platforms": [
+            "website"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Home of\nWALK IN TRUTH\nwith Pastor Michael Lantz\npodcasts & radio programming",
             "path": "/",
             "read": "2026-07-23",
             "basis": "stated"

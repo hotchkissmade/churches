@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -42,15 +42,21 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Gather with us at our new church building location on Sundays at 10:00am",
-            "path": "/home",
-            "read": "2026-03-01",
+            "quote": "every Sunday at 10:00 AM",
+            "path": "/",
+            "read": "2026-12-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "join us live in person every Sunday at 10:00 AM",
+            "path": "/sermons",
+            "read": "2026-12-26",
             "basis": "stated"
           },
           {
             "quote": "Join us every Sunday at 10:00 AM",
-            "path": "/faqs-3",
-            "read": "2026-03-01",
+            "path": "/visit",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
@@ -58,7 +64,7 @@
       "address": {
         "value": [
           {
-            "street": "23655 Via Del Rio",
+            "street": "23655 Via Del Rio Suite A",
             "city": "Yorba Linda",
             "state": "CA",
             "zip": "92887",
@@ -68,21 +74,15 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "23655 Via Del Rio, Yorba Linda, CA 92887",
+            "quote": "23655 Via Del Rio Suite A\n\nYorba Linda, CA 92887",
             "path": "/",
-            "read": "2026-03-01",
+            "read": "2026-12-26",
             "basis": "stated"
           },
           {
-            "quote": "We are located at 23655 Via Del Rio, Yorba Linda, CA 92887",
-            "path": "/home",
-            "read": "2026-03-01",
-            "basis": "stated"
-          },
-          {
-            "quote": "23655 Via Del Rio, Yorba Linda, CA 92887",
-            "path": "/faqs-3",
-            "read": "2026-03-01",
+            "quote": "23655 Via Del Rio Suite A, Yorba Linda, CA 92887",
+            "path": "/visit",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
@@ -92,7 +92,7 @@
           {
             "name": "New Life Church",
             "address": {
-              "street": "23655 Via Del Rio",
+              "street": "23655 Via Del Rio Suite A",
               "city": "Yorba Linda",
               "state": "CA",
               "zip": "92887",
@@ -104,15 +104,56 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "23655 Via Del Rio, Yorba Linda, CA 92887",
-            "path": "/home",
-            "read": "2026-03-01",
+            "quote": "23655 Via Del Rio Suite A, Yorba Linda, CA 92887",
+            "path": "/visit",
+            "read": "2026-12-26",
             "basis": "stated"
-          },
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "Check in at the Kids Table when you arrive",
+            "Our team will walk your family through the process",
+            "Look for our greeters — they'll help you find your way in"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
           {
-            "quote": "Join us every Sunday at 10:00 AM at 23655 Via Del Rio, Yorba Linda, CA 92887",
-            "path": "/faqs-3",
-            "read": "2026-03-01",
+            "quote": "Check in at the Kids Table when you arrive. Our team will walk your family through the process … Look for our greeters",
+            "path": "/visit",
+            "read": "2026-12-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our latest full-length messages live on YouTube",
+            "path": "/sermons",
+            "read": "2026-12-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "parking": {
+        "value": "Free parking is available on-site.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Free parking is available on-site",
+            "path": "/visit",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
@@ -125,13 +166,14 @@
             "name": "New Life Kids",
             "ages": {
               "min": "infant",
-              "max": "5th grade"
+              "max": "5th Grade"
             },
             "meets": [
               {
                 "days": [
                   "sunday"
                 ],
+                "time": "10:00",
                 "frequency": "weekly"
               }
             ]
@@ -140,15 +182,21 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "We serve children infant through 5th grade",
-            "path": "/newlifekids",
-            "read": "2026-03-01",
+            "quote": "New Life Kids … Bible lessons, worship, and prayer for infants through 5th grade",
+            "path": "/",
+            "read": "2026-12-26",
             "basis": "stated"
           },
           {
-            "quote": "New Life Kids meets during Sunday service for fun, hands-on Bible lessons",
-            "path": "/faqs-3",
-            "read": "2026-03-01",
+            "quote": "New Life Kids meets during our 10:00 AM service, teaching age-appropriate Bible lessons",
+            "path": "/ministries/kids",
+            "read": "2026-12-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "New Life Kids",
+            "path": "/visit",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
@@ -162,19 +210,159 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Our team will help you check in at the Kids Table when you arrive … Our volunteers are trained and background-checked",
-            "path": "/newlifekids",
-            "read": "2026-03-01",
+            "quote": "All volunteers undergo training and background checks",
+            "path": "/ministries/kids",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
       }
     },
     "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "meets": [
+              {
+                "days": [
+                  "monday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "community_group"
+          },
+          {
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "young_adults"
+          },
+          {
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "mens"
+          },
+          {
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "womens"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Adults\n\nMondays, 6:30 PM",
+            "path": "/ministries/groups",
+            "read": "2026-12-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Young Marrieds\n\nThursdays, 6:30 PM",
+            "path": "/ministries/groups",
+            "read": "2026-12-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Young Adults\n\nTuesdays, 7:00 PM",
+            "path": "/ministries/groups",
+            "read": "2026-12-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Men\n\nWednesdays, 6:30 PM",
+            "path": "/ministries/groups",
+            "read": "2026-12-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Women\n\nWednesdays, 6:30 PM",
+            "path": "/ministries/groups",
+            "read": "2026-12-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Community Groups",
+            "meets": [
+              {
+                "days": [
+                  "monday",
+                  "tuesday",
+                  "wednesday",
+                  "thursday",
+                  "friday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "Discipleship with Ed",
+            "kind": "discipleship_course"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "meet weeknights to dig into Scripture together",
+            "path": "/",
+            "read": "2026-12-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Discipleship with Ed\n\nFor men\nLed by [name]",
+            "path": "/ministries/groups",
+            "read": "2026-12-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Community Groups"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Adults, men, women, and young marrieds meet weeknights",
+            "path": "/",
+            "read": "2026-12-26",
+            "basis": "stated"
+          }
+        ]
+      },
       "youngAdults": {
         "value": [
           {
-            "name": "Interactive Bible Study",
+            "name": "Young Adults",
             "ages": {
               "min": "18",
               "max": "25"
@@ -193,120 +381,111 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Ages 18-25 Interactive Bible Study\n\n * Tuesday Nights at 7:00pm",
-            "path": "/young-adults",
-            "read": "2026-03-01",
+            "quote": "Young adults gather every Tuesday night to study Scripture together … Tuesday Nights, 7:00 PM",
+            "path": "/ministries/young-adults",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
       }
     },
     "community": {
-      "missions": {
+      "outreach": {
         "value": [
           {
-            "kind": "short_term_trip",
-            "name": "mission trips to the Philippines"
+            "kind": "food",
+            "name": "feeding centers",
+            "partner": "Manna World-Wide"
           },
           {
-            "kind": "short_term_trip",
-            "name": "mission's trips",
-            "place": "around the world"
+            "kind": "service_projects",
+            "name": "Missions"
+          },
+          {
+            "kind": "food",
+            "name": "nutrition",
+            "partner": "Manna World-Wide"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Meet the children and families on one of our mission trips to the Philippines",
-            "path": "/missions",
-            "read": "2026-03-01",
+            "quote": "Alongside Manna World-Wide, we support feeding centers, orphan care, education, and spiritual outreach in the Philippines",
+            "path": "/ministries/missions",
+            "read": "2026-12-26",
             "basis": "stated"
           },
           {
-            "quote": "I have led hundreds of students from our city on mission's trips around the world",
-            "path": "/our-team",
-            "read": "2026-03-01",
+            "quote": "partnering in Honduras and the Philippines, and serving Orange County locally",
+            "path": "/",
+            "read": "2026-12-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Partnering with Manna World-Wide, we help provide nutrition, education, orphan support, and church planting in Honduras",
+            "path": "/ministries/missions",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
       },
-      "socialJustice": {
+      "missions": {
         "value": [
-          "poverty_hunger"
+          {
+            "kind": "short_term_trip",
+            "name": "Casa Hogar de los Niños",
+            "place": "Tijuana, Mexico"
+          },
+          {
+            "kind": "partner_organization",
+            "name": "Manna World-Wide",
+            "place": "Honduras"
+          }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Our mission is the same as Christ’s mission, to minister to the needs of the spiritually and physically poor",
-            "path": "/missions",
-            "read": "2026-03-01",
+            "quote": "Mission trips to Casa Hogar de los Niños in Tijuana, Mexico",
+            "path": "/ministries/missions",
+            "read": "2026-12-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Partnering with Manna World-Wide, we help provide nutrition, education, orphan support, and church planting in Honduras",
+            "path": "/ministries/missions",
+            "read": "2026-12-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "Alongside Manna World-Wide, we support feeding centers, orphan care, education, and spiritual outreach in the Philippines",
+            "path": "/ministries/missions",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
       }
     },
     "beliefs": {
+      "tradition": {
+        "value": "Christian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "New Life Church is a Christian church in Yorba Linda",
+            "path": "/",
+            "read": "2026-12-26",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
-        "value": "inerrant",
+        "value": "inspired_authoritative",
         "badge": "published",
         "evidence": [
           {
-            "quote": "The Holy Scriptures … are the verbally inspired and divinely preserved Word of God, inerrant in the original languages",
-            "path": "/beliefs",
-            "read": "2026-03-01",
-            "basis": "stated"
-          }
-        ]
-      },
-      "trinity": {
-        "value": "trinitarian",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "There is one Triune God, eternally existing in three persons – Father, Son and Holy Spirit",
-            "path": "/beliefs",
-            "read": "2026-03-01",
-            "basis": "stated"
-          }
-        ]
-      },
-      "salvation": {
-        "value": "grace_through_faith",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Salvation is the gift of God brought to man by grace alone and received by personal faith in the Lord Jesus Christ",
-            "path": "/beliefs",
-            "read": "2026-03-01",
-            "basis": "stated"
-          }
-        ]
-      }
-    },
-    "sacraments": {
-      "baptismSubjects": {
-        "value": "believers_only",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "There are two church ordinances: water baptism for believers",
-            "path": "/beliefs",
-            "read": "2026-03-01",
-            "basis": "stated"
-          }
-        ]
-      },
-      "ritesOffered": {
-        "value": [
-          "baptism",
-          "communion"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "There are two church ordinances: water baptism for believers and the Lord’s Supper",
-            "path": "/beliefs",
-            "read": "2026-03-01",
+            "quote": "The Holy Scriptures of the Old and New Testaments are the verbally inspired and divinely preserved Word of God",
+            "path": "/about/beliefs",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
@@ -315,40 +494,20 @@
     "leadership": {
       "leadPastor": {
         "value": {
-          "name": "Jeff",
+          "name": "Jeff Craig",
           "role": "lead_pastor"
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Hi, I’m Jeff, pastor at New Life Church",
+            "quote": "Led by Lead Pastor Jeff Craig",
             "path": "/",
-            "read": "2026-03-01",
-            "basis": "stated"
-          },
-          {
-            "quote": "Hi, my name is Pastor Jeff",
-            "path": "/home",
-            "read": "2026-03-01",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
       },
-      "leadPastorBio": {
-        "value": {
-          "summary": "Jeff Craig has served as a pastor for all age groups in Yorba Linda for many years, focusing on community outreach, counseling, and reaching the next generation."
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "I served as a pastor for all age groups in this city",
-            "path": "/our-team",
-            "read": "2026-03-01",
-            "basis": "stated"
-          }
-        ]
-      },
-      "staff": {
+      "clergy": {
         "value": [
           {
             "role": "worship_music"
@@ -357,109 +516,137 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Worship Minister: [name]",
-            "path": "/our-team",
-            "read": "2026-03-01",
+            "quote": "[name]\n\nWorship Minister",
+            "path": "/about/team",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
       },
-      "womenInLeadership": {
-        "value": {
-          "femaleLeadersListed": true
-        },
-        "badge": "alpha",
+      "staff": {
+        "value": [
+          {
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
         "evidence": [
           {
-            "quote": "Campus Administrator: Brittani Rodriguez",
-            "path": "/our-team",
-            "read": "2026-03-01",
+            "quote": "[name]\n\nCampus Administrator",
+            "path": "/about/team",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
       }
     },
     "about": {
-      "name": {
-        "value": "New Life Church",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Join us for worship at New Life Church",
-            "path": "/home",
-            "read": "2026-03-01",
-            "basis": "stated"
-          }
-        ]
-      },
       "mission": {
-        "value": "To make disciples that make disciples of all nations",
+        "value": "To know Christ, and make Christ known.",
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "To make disciples that make disciples of all nations",
-            "path": "/our-vision/mission",
-            "read": "2026-03-01",
+            "quote": "To know Christ\nand make\nChrist known",
+            "path": "/",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
       },
       "selfDescription": {
-        "value": "A welcoming, relaxed atmosphere with powerful worship and a message of hope where you don't have to pretend.",
+        "value": "A growing family of everyday people learning to walk with Jesus and live by His presence.",
         "badge": "published",
         "evidence": [
           {
-            "quote": "A welcoming, relaxed atmosphere\n✔ Powerful worship and a message of hope\n✔ A place where you don’t have to pretend",
+            "quote": "New Life Church is now a growing family of everyday people learning to walk with Jesus and live by His presence",
             "path": "/",
-            "read": "2026-03-01",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
       },
       "history": {
-        "value": "New Life Church was founded during the pandemic in a backyard with a few hungry hearts and has since grown into a community of people learning to walk with Jesus.",
+        "value": "Founded during the pandemic in a backyard with a few hungry hearts, New Life Church has grown into a family of everyday people.",
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Founded during the pandemic in a backyard with a few hungry hearts, New Life Church is now a growing family",
-            "path": "/our-story",
-            "read": "2026-03-01",
+            "quote": "Founded during the pandemic in a backyard with a few hungry hearts, New Life Church is now a growing family of everyday people",
+            "path": "/",
+            "read": "2026-12-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 2020,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "2020\n\nFounded",
+            "path": "/",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
       },
       "coreValues": {
         "value": [
-          "DIG – We dig deep into God’s Word and spiritual disciplines.",
-          "DWELL – We slow down to dwell with God and each other.",
-          "GO – We go into the world as Presence-carriers to make disciples.",
+          "Every person matters to Him",
+          "Every story can be redeemed",
+          "Real hope is found in Jesus",
+          "John 3:16",
           "Prayer",
           "Worship",
           "Word",
-          "Walk",
-          "Presence-Driven",
-          "helping people encounter God",
-          "grow as disciples",
-          "live out their faith with purpose"
+          "Walk"
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "built on three simple rhythms:\n\nDIG … DWELL … Go",
-            "path": "/our-story",
-            "read": "2026-03-01",
+            "quote": "Every person matters to Him✦Every story can be redeemed✦Real hope is found in Jesus✦John 3:16",
+            "path": "/",
+            "read": "2026-12-26",
             "basis": "stated"
           },
           {
-            "quote": "Disciples are devoted to: \n\n• Devoted to Prayer\n\n• Devoted to Worship\n\n• Devoted to Word\n\n• Devoted to Walk",
-            "path": "/our-vision/mission",
-            "read": "2026-03-01",
+            "quote": "Devoted to Prayer, Worship, Word & Walk",
+            "path": "/about/mission",
+            "read": "2026-12-26",
             "basis": "stated"
-          },
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
           {
-            "quote": "New Life Church is a Presence-Driven Christian community … passionate about helping people encounter God, grow as disciples, and live out their faith with purpose",
-            "path": "/faqs-3",
-            "read": "2026-03-01",
+            "quote": "Our latest full-length messages live on YouTube",
+            "path": "/sermons",
+            "read": "2026-12-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "onlineGiving": {
+        "value": {
+          "methods": [
+            "online"
+          ],
+          "path": "Give Online"
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Give Online",
+            "path": "/give",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]

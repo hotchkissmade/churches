@@ -6,7 +6,7 @@
 
 Constellation Churches Database is the largest open-source database of US churches, with the intention of helping people get out of unhealthy churches and into great ones.
 
-The project was designed to solve two goals. First, attempt to build a de-duplicated set of as many American congregations as possible, and assign them a place in the database, using our own custom-designed identification scheme. Second, parse as many congregations into our standardized church schema ([learn about it here](https://www.constellation.church/learn-more/schema)) as we can. Finally, the data is released free for researchers and developers to build tools to help better understand the American church and build tools to help people connect with the best congregation for them.
+The project was designed to solve two goals. First, attempt to build a de-duplicated set of as many American congregations as possible, and assign them a place in the database, using our own custom-designed identification scheme. Second, parse as many congregations into our standardized church schema ([learn about it here](https://www.constellation.church/dataset/fields)) as we can. Finally, the data is released free for researchers and developers to build tools to help better understand the American church and build tools to help people connect with the best congregation for them.
 
 The enrichment (data extraction) job runs on small models on owned hardware and it takes several months to process the entire set of enrichable church records. So a new release goes out every night here as JSON, CSV and Parquet.
 
@@ -15,13 +15,13 @@ The enrichment (data extraction) job runs on small models on owned hardware and 
 
 ## Where it stands
 
-As of release 2026-12-26:
+As of release 2026-12-27:
 
 | | |
 | --- | ---: |
 | Published Churches | 230,891 |
-| Enriched Churches | 47,986 |
-| Enriched Churches Goal | 92,259 |
+| Enriched Churches | 49,206 |
+| Enriched Churches Goal | 92,027 |
 
 Records are sourced from government records, denominational listings, and mapping datasets, assembled with a custom pipeline, and published only when two different kinds of source vouch that the church exists.
 
@@ -100,7 +100,7 @@ Phone numbers, email addresses and the names of anyone but the lead pastor are n
 
 Every church has a Constellation Church ID. We'll show the information publicly available for one here `https://constellation.church/{id}`.
 
-IDs are immutable, favour no location or denomination, and are designed to survive congregations splitting and merging. Keep them, and support the retired IDs file: `retired-identifiers.json` holds every ID that was merged into another church or split into several, with the churches it leads to now. If you hold an old ID, look it up there. [More about Church IDs](https://www.constellation.church/learn-more/ids).
+IDs are immutable, favour no location or denomination, and are designed to survive congregations splitting and merging. Keep them, and support the retired IDs file: `retired-identifiers.json` holds every ID that was merged into another church or split into several, with the churches it leads to now. If you hold an old ID, look it up there. [More about Church IDs](https://www.constellation.church/dataset/ids).
 
 ## Using this data
 
@@ -127,7 +127,7 @@ Poke around. Everything here is meant to be opened, read, and built on.
   Identifiers and ZIP codes are text; do not let a spreadsheet convert them.
 - **Dig into the profiles.** `church_profiles.parquet` / `.csv` hold the same profiles flat,
   one row per church: per field its value (text; JSON for a list or a structure) and
-  `<field>_badge`. `enriched_name` is `profile.about.name`, renamed so it never reads as the source record's `name`. The [fields dictionary](https://www.constellation.church/learn-more/schema) explains every field.
+  `<field>_badge`. `enriched_name` is `profile.about.name`, renamed so it never reads as the source record's `name`. The [fields dictionary](https://www.constellation.church/dataset/fields) explains every field.
 - **Check our work.** `citations.parquet` / `.csv` hold one row per piece of evidence behind
   a profile field: church, field, quote, path, date read and basis. A `basis` of `stated` is
   the church's own website; `denomination_default` is its denomination's document. The quotes are the churches' own words, copyright theirs, included to substantiate each fact.
@@ -149,8 +149,8 @@ come from [Overture Maps Foundation](https://overturemaps.org) data (CDLA Permis
 Each release is the commit tagged with its date, so a paper can point at exactly the data it used.
 
 ```text
-Hotchkiss, K. (2026). Constellation Churches Database, release 2026-12-26.
-https://github.com/hotchkissmade/churches/releases/tag/2026-12-26
+Hotchkiss, K. (2026). Constellation Churches Database, release 2026-12-27.
+https://github.com/hotchkissmade/churches/releases/tag/2026-12-27
 ```
 
 ## Who made this

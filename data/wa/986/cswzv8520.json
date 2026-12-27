@@ -31,13 +31,448 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:00",
+            "kind": "divine_service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:15",
+            "kind": "divine_liturgy",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "divine_liturgy",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "18:00",
+            "kind": "vespers",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday\n   * 8:00am - Matins (unless Vigil the night before",
+            "path": "/about",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Воскресенье\n\n * 8:00 - Утреня",
+            "path": "/russian",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "9:15am - Divine Liturgy, potluck lunch, Sunday school",
+            "path": "/about",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "9:15 - Божественная Литургия",
+            "path": "/russian",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday: 9:30am Liturgy",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday: 6pm Vespers",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday\n   * 6:00pm - Great Vespers or Vigil, confessions",
+            "path": "/about",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Суббота\n\n * 18:00 - Великая Вечерня или Всенощная",
+            "path": "/russian",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "3814 Franklin St",
+            "city": "Vancouver",
+            "state": "WA",
+            "zip": "98660",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "3814 Franklin St, Vancouver, WA 98660",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our address is: 3814 Franklin St, Vancouver, WA 98660",
+            "path": "/about",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Holy Apostles Orthodox Christian Church",
+            "address": {
+              "street": "3814 Franklin St",
+              "city": "Vancouver",
+              "state": "WA",
+              "zip": "98660",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "3814 Franklin St, Vancouver, WA 98660",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "languages": {
+        "value": [
+          "en",
+          "ru"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "predominantly English services",
+            "path": "/about",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Богослужения проходят на английском языке",
+            "path": "/russian",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "integrates a small amount of Church Slavonic and Russian",
+            "path": "/about",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Sunday school",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:15",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Early Elementary",
+            "ages": {
+              "min": "early elementary",
+              "max": "early elementary"
+            }
+          },
+          {
+            "name": "Late Elementary",
+            "ages": {
+              "min": "late elementary",
+              "max": "late elementary"
+            }
+          },
+          {
+            "name": "Middle Elementary",
+            "ages": {
+              "min": "middle elementary",
+              "max": "middle elementary"
+            }
+          },
+          {
+            "name": "Preschoolers",
+            "ages": {
+              "min": "preschooler",
+              "max": "preschooler"
+            }
+          },
+          {
+            "name": "Teens",
+            "ages": {
+              "min": "teen",
+              "max": "teen"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "9:15am - Divine Liturgy, potluck lunch, Sunday school",
+            "path": "/about",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Early Elementary” - augmented Dr. Pat and OCEC curriculum, mat. Olga",
+            "path": "/sunday-school",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Late Elementary” - custom curriculum, dn. [name]",
+            "path": "/sunday-school",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Middle Elementary” - augmented Dr. Pat and OCEC curriculum, Stephanie",
+            "path": "/sunday-school",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Preschoolers” - Lives of the Saints, crafts and songs, mat. [name]",
+            "path": "/sunday-school",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Teens” - custom curriculum/discussion groups, Matthew",
+            "path": "/sunday-school",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "women": {
+        "value": [
+          {
+            "name": "Sisterhood"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Holy Apostles sisterhood is comprised of all of the women in the church",
+            "path": "/ministries",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Brotherhood"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Holy Apostles brotherhood is comprised of all of the men in the church",
+            "path": "/ministries",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "care": {
+        "value": [
+          {
+            "name": "Meals for the sick & new mothers"
+          },
+          {
+            "name": "Visitation"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Volunteers work with a meal coordinator to bring meals to families with new babies, and those who are sick",
+            "path": "/ministries",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Volunteers for this ministry visit people who are sick or shut-ins",
+            "path": "/ministries",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "name": "Choir",
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our church choir consists of musically talented and dedicated volunteers",
+            "path": "/ministries",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "service_projects",
+            "name": "Adopt a family via open house ministries"
+          },
+          {
+            "kind": "housing_homeless",
+            "name": "Grab ‘n’ go bags for homeless"
+          },
+          {
+            "kind": "other",
+            "name": "Orthodox christians for life"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sponsor a family through the holidays by gifting items listed on their wish list",
+            "path": "/ministries",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Holy Apostles volunteers prepare care packages for the homeless",
+            "path": "/ministries",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Volunteers organize Orthodox Christians to participate in memorials and walks for life",
+            "path": "/ministries",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "Grab ‘n’ go bags for homeless",
+            "kind": "other"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Holy Apostles volunteers prepare care packages for the homeless by collecting useful items",
+            "path": "/ministries",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Orthodox",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are an Eastern Orthodox church in Vancouver, WA",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are an Orthodox Christian parish",
+            "path": "/about",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "orthodox"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are an Orthodox Christian parish",
+            "path": "/about",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church follows the Orthodox Faith which traces back to the Apostolic times, after Christ's Resurrection.",
+          "path": "https://holy12.org/our-faith/"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Orthodox Faith traces back to the Apostolic times, after Christ’s Resurrection",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "sacraments": {
       "baptismMode": {
         "value": [
           "trine_immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the person is immersed three times in the water in the name of the Father, the Son and the Holy Spirit.",
@@ -74,20 +509,203 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "saturday"
+            ],
+            "time": "18:00",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Saturday\n   * 6:00pm - Great Vespers or Vigil, confessions",
+            "path": "/about",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "18:00 - Великая Вечерня или Всенощная, исповедь",
+            "path": "/russian",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
-      "polity": {
+      "leadPastor": {
         "value": {
-          "polity": "episcopal"
+          "name": "Michael Rozdilski",
+          "title": "Rev.",
+          "role": "priest"
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "In the Orthodox Church, the office of bishop is the leading Church ministry.",
-            "path": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/holy-orders",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "Rev. Michael Rozdilski, rector",
+            "path": "/about",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "Dn.",
+            "role": "deacon"
+          },
+          {
+            "title": "Dn.",
+            "role": "deacon"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Dn. [name]",
+            "path": "/about",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Dn. [name]",
+            "path": "/about",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "title": "warden",
+            "role": "other"
+          },
+          {
+            "title": "treasurer",
+            "role": "other"
+          },
+          {
+            "title": "secretary",
+            "role": "other"
+          },
+          {
+            "title": "memeber at large",
+            "role": "other"
+          },
+          {
+            "title": "memeber at large",
+            "role": "other"
+          },
+          {
+            "title": "memeber at large",
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "under the direction of the choir director, [name]",
+            "path": "/ministries",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] is our current Sunday School Director",
+            "path": "/ministries",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], warden",
+            "path": "/about",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], treasurer",
+            "path": "/about",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], secretary",
+            "path": "/about",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], memeber at large",
+            "path": "/about",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], memeber at large",
+            "path": "/about",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], memeber at large",
+            "path": "/about",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Holy Apostles Orthodox Christian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Holy Apostles Orthodox Christian Church",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are an Eastern Orthodox church in Vancouver, WA. We invite you to join us for worship and fellowship!",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are an Eastern Orthodox church in Vancouver, WA. We invite you to join us for worship and fellowship",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "diocese",
+            "name": "Diocese of the West of the Orthodox Church in America"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "belongs to Diocese of the West of the Orthodox Church in America",
+            "path": "/about",
+            "read": "2026-08-02",
+            "basis": "stated"
           }
         ]
       }

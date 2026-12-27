@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -51,6 +51,20 @@
             "kind": "prayer",
             "language": "en",
             "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": true
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": true
           }
         ],
         "badge": "beta",
@@ -96,6 +110,42 @@
             "path": "/events",
             "read": "2026-10-31",
             "basis": "stated"
+          },
+          {
+            "quote": "From June thru August, our worship service begins at 10:00 am",
+            "path": "/about",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "From September thru May, our morning worship begins at 11:00 am",
+            "path": "/about",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Greater Cornerstone Baptist Church",
+            "address": {
+              "street": "235-237 North 18th Street",
+              "city": "East Orange",
+              "state": "NJ",
+              "zip": "07018",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Greater Cornerstone Baptist Church, 235-237 North 18th Street",
+            "path": "/events",
+            "read": "2026-10-31",
+            "basis": "stated"
           }
         ]
       },
@@ -118,11 +168,11 @@
         ]
       },
       "parking": {
-        "value": "Limited street parking on North 18th Street and along Ampere Plaza. Off-street parking is available in two parking lots located directly behind the church, accessible via Centerway Street.",
+        "value": "Limited street parking on North 18th Street and Ampere Plaza. Off-street parking is available in two parking lots located directly behind the church, accessible via Centerway Street.",
         "badge": "published",
         "evidence": [
           {
-            "quote": "OFF STREET parking is avilable in our two parking lots located directly behind the church.  To access the parking lots enter Centerway Street from Sprindale Avenue",
+            "quote": "OFF STREET parking is avilable in our two parking lots located directly behind the church",
             "path": "/about",
             "read": "2026-10-31",
             "basis": "stated"
@@ -131,6 +181,30 @@
       }
     },
     "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Sunday Church School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We offer Sunday Church School before the morning worship",
+            "path": "/about",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
       "youth": {
         "value": [
           {
@@ -155,7 +229,7 @@
             "kind": "bible_study"
           },
           {
-            "kind": "womens"
+            "kind": "prayer"
           }
         ],
         "badge": "beta",
@@ -186,43 +260,38 @@
             "kind": "bible_study"
           },
           {
-            "name": "GCBC Christian Education Ministries",
-            "kind": "discipleship_course"
-          },
-          {
             "kind": "sunday_school"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Bible Study",
+            "quote": "Bible Study\nHide His Word in your heart",
             "path": "/",
             "read": "2026-10-31",
             "basis": "stated"
           },
           {
-            "quote": "GCBC Christian Education Ministries",
-            "path": "/ministries",
-            "read": "2026-10-31",
-            "basis": "stated"
-          },
-          {
-            "quote": "Sunday School",
+            "quote": "Sunday School\nLearn to live by God's word at any age",
             "path": "/",
             "read": "2026-10-31",
             "basis": "stated"
           }
         ]
-      },
-      "prayer": {
-        "value": {
-          "requestPath": "Submit an anonymous request"
-        },
-        "badge": "alpha",
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "community_events",
+            "name": "GCBC Business Directory"
+          }
+        ],
+        "badge": "beta",
         "evidence": [
           {
-            "quote": "Submit an anonymous request\nfor prayer",
+            "quote": "Join our new GCBC Business Directory to strengthen community bonds",
             "path": "/",
             "read": "2026-10-31",
             "basis": "stated"
@@ -234,7 +303,7 @@
       "leadPastor": {
         "value": {
           "name": "Niles Wilson",
-          "title": "Rev. Dr. Niles R. Wilson",
+          "title": "Rev. Dr.",
           "role": "lead_pastor"
         },
         "badge": "beta",
@@ -250,11 +319,11 @@
       "clergy": {
         "value": [
           {
-            "title": "Rev. [name]",
+            "title": "Rev.",
             "role": "associate_pastor"
           },
           {
-            "title": "Rev. [name]",
+            "title": "Rev.",
             "role": "associate_pastor"
           }
         ],

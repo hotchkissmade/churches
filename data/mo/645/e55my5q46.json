@@ -31,8 +31,125 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday Service is 10:00am",
+            "path": "/",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "4501 Maxwell Road",
+            "city": "St. Jospeh",
+            "state": "MO",
+            "zip": "64505",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "4501 Maxwell Road, St. Jospeh, MO 64505",
+            "path": "/",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Maxwell Heights",
+            "address": {
+              "street": "4501 Maxwell Road",
+              "city": "St. Jospeh",
+              "state": "MO",
+              "zip": "64505",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "4501 Maxwell Road, St. Jospeh, MO 64505",
+            "path": "/",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in the inerrant Bible, the Trinity (Father, Son, and Holy Spirit), the Virgin Birth, the crucifixion, resurrection, and return of Jesus Christ. They believe in the necessity of faith in Jesus for salvation, the symbolic nature of baptism, and the importance of communion. They view the church as the Body of Christ tasked with the Great Commission.",
+          "path": "/about"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe the Bible is the inerrant word of God … He has eternally existed as the Father, the Son, and the Holy Spirit",
+            "path": "/about",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inerrant",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe the Bible is the inerrant word of God",
+            "path": "/about",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "He has eternally existed as the Father, the Son, and the Holy Spirit. The three are coequal and are one God",
+            "path": "/about",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "all men and women are sinners, in their unrepentant state destined for hell and in need of faith in the Savior Jesus Christ for forgiveness of sin and eternal life",
+            "path": "/about",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "apostles_creed",
@@ -40,7 +157,7 @@
           "westminster_standards",
           "book_of_confessions"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Confessions contains the Nicene Creed, the Apostles’ Creed, the Scots Confession, the Heidelberg Catechism, the Second Helvetic Confession, the Westminster Confession of Faith, the Shorter Catechism, the Larger Catechism",
@@ -58,7 +175,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The water used for Baptism should be from a local source, and may be applied with the hand, by pouring, or through immersion.",
@@ -80,9 +197,36 @@
           }
         ]
       },
+      "baptismMeaning": {
+        "value": "ordinance_symbol",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Baptism is symbolic of the death, burial, and resurrection of Jesus",
+            "path": "/about",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We believe Baptism is symbolic … We believe in a unique time of communion",
+            "path": "/about",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "All who come to the table are offered the bread and cup, regardless of their age or understanding.",
@@ -94,7 +238,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lord’s Supper shall be celebrated as a regular part of the Service for the Lord’s Day, preceded by the proclamation of the Word, in the gathering of the people of God.",
@@ -127,13 +271,39 @@
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Christ alone rules, calls, teaches, and uses the Church as he wills, exercising his authority by the ministry of women and men for the establishment and extension of God’s new creation.",
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Maxwell Heights",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Maxwell Heights",
+            "path": "/",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Our purpose is to win souls for heaven and declare God’s grace by ministering to the emotional, physical and spiritual needs of the family of God.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our purpose is to win souls for heaven and declare God’s grace by ministering to the emotional, physical and spiritual needs of the family of God",
+            "path": "/",
+            "read": "2026-08-17",
+            "basis": "stated"
           }
         ]
       }

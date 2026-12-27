@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -130,7 +130,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Join Us\n\n106 Central Street, Foxborough, MA 02035",
+            "quote": "106 Central Street, Foxborough, MA 02035",
             "path": "/nextsteps",
             "read": "2026-06-04",
             "basis": "stated"
@@ -202,6 +202,20 @@
           }
         ]
       },
+      "worshipStyle": {
+        "value": [
+          "informal"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Casual, relaxed, inviting atmosphere",
+            "path": "/what-to-expect",
+            "read": "2026-06-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "serviceDuration": {
         "value": 75,
         "badge": "published",
@@ -214,15 +228,13 @@
           }
         ]
       },
-      "languages": {
-        "value": [
-          "ase"
-        ],
-        "badge": "beta",
+      "dressCode": {
+        "value": "casual",
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "ASL Interpreter available for the 8:30 AM service",
-            "path": "/",
+            "quote": "Casual, relaxed, inviting atmosphere",
+            "path": "/what-to-expect",
             "read": "2026-06-04",
             "basis": "stated"
           }
@@ -230,6 +242,8 @@
       },
       "buildings": {
         "value": [
+          "sanctuary",
+          "classrooms",
           "cafe"
         ],
         "badge": "published",
@@ -269,6 +283,12 @@
             "path": "/",
             "read": "2026-06-04",
             "basis": "stated"
+          },
+          {
+            "quote": "At Emmanuel, our kids (infant through 5th grade) experience safe, age-appropriate environments where they learn about Jesus in a creative, fun [name] relevant way every Sunday morning",
+            "path": "/what-to-expect",
+            "read": "2026-06-04",
+            "basis": "stated"
           }
         ]
       },
@@ -298,23 +318,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Kids Week … Every year during the summer",
-            "path": "/kids",
-            "read": "2026-06-04",
-            "basis": "stated"
-          }
-        ]
-      },
-      "safeguarding": {
-        "value": {
-          "program": "other",
-          "backgroundChecks": true,
-          "secureCheckIn": true
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "looked after by our team of well-trained, extensively background-checked childcare volunteers",
+            "quote": "Kids Week",
             "path": "/kids",
             "read": "2026-06-04",
             "basis": "stated"
@@ -355,11 +359,12 @@
             "kind": "discipleship_course"
           },
           {
-            "name": "Parenting classes [name] workshops",
+            "name": "Parenting classes [name] groups",
             "ages": {
               "min": "adult",
               "max": "adult"
             },
+            "meets": [],
             "kind": "class"
           }
         ],
@@ -384,7 +389,7 @@
             "basis": "stated"
           },
           {
-            "quote": "We invest in parents through classes, groups, [name] workshops",
+            "quote": "We invest in parents through classes, groups, [name] workshops, empowering you to disciple your kids effectively",
             "path": "/",
             "read": "2026-06-04",
             "basis": "stated"
@@ -394,13 +399,47 @@
       "women": {
         "value": [
           {
+            "name": "Forty Forty Challenge",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              },
+              {
+                "days": [
+                  "monday"
+                ],
+                "time": "07:30",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
             "name": "Women's Ministry"
+          },
+          {
+            "name": "Women's Small Groups"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
+            "quote": "we will meet every Wednesday at 7:00 PM outside the church. Beginning July 6, participants can also meet on Mondays at the church at 7:30 AM",
+            "path": "/women",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
             "quote": "Led by leaders, [name], our Women's Ministry guides women on a path of faith [name] friendship",
+            "path": "/women",
+            "read": "2026-06-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "If you're eager to dive deeper into fellowship [name] spiritual growth, we encourage you to join one of our women's small groups",
             "path": "/women",
             "read": "2026-06-04",
             "basis": "stated"
@@ -410,28 +449,32 @@
       "men": {
         "value": [
           {
+            "name": "Men's Breakfast",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "frequency": "monthly",
+                "note": "Held on the 2nd Saturday of the month from September through May."
+              }
+            ]
+          },
+          {
             "name": "Men's Small Groups"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Men's Small Groups\n\nThese smaller gatherings provide an environment where you can deepen your faith",
+            "quote": "Men's Breakfast\n\n2nd Saturday of the month from 8-9:30AM from September through May",
             "path": "/men",
             "read": "2026-06-04",
             "basis": "stated"
-          }
-        ]
-      },
-      "prayer": {
-        "value": {
-          "requestPath": "Request prayer via the website to have a Deacon team member get in touch."
-        },
-        "badge": "alpha",
-        "evidence": [
+          },
           {
-            "quote": "Click the button below to request help or to ask for prayer [name] someone from our Deacon team will be in touch",
-            "path": "/",
+            "quote": "Men's Small Groups\n\nThese smaller gatherings provide an environment where you can deepen your faith",
+            "path": "/men",
             "read": "2026-06-04",
             "basis": "stated"
           }
@@ -456,73 +499,13 @@
       },
       "volunteer": {
         "value": [
-          "hospitality",
           "kids",
-          "youth",
-          "music",
-          "tech",
-          "outreach",
-          "care",
-          "facilities"
+          "tech"
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "Our First Impressions Team makes every person who walks through our doors feel seen, valued, and at home",
-            "path": "/serve",
-            "read": "2026-06-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "Cafe Team\n\nServing on the Café Team helps create a warm, welcoming space where people feel at home",
-            "path": "/serve",
-            "read": "2026-06-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "Worship Band\n\nServing on the worship team is a meaningful way to help the church focus on the beauty and truth",
-            "path": "/serve",
-            "read": "2026-06-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "Emmanuel Kids\n\nServing in Emmanuel Kids means helping children feel safe, loved, and excited to be at church",
-            "path": "/serve",
-            "read": "2026-06-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "Emmanuel Youth\n\nServing in Emmanuel Youth is all about walking alongside middle and high school students",
-            "path": "/serve",
-            "read": "2026-06-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "Production Team\n\nThe production team is a group of technical artists that plays a key behind-the-scenes role",
-            "path": "/serve",
-            "read": "2026-06-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "Prayer Team\n\nServing on the Prayer Team is a powerful way to care for others by lifting their needs before God",
-            "path": "/serve",
-            "read": "2026-06-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "Missions Team \n\nOur Missions Team joins in both local and global efforts to share the gospel",
-            "path": "/serve",
-            "read": "2026-06-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "Facilities Team\n\nServing on the Facilities Team means using your unique skills to assist our Facilities Manager",
-            "path": "/serve",
-            "read": "2026-06-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "We’re building an amazing volunteer team—from crew leaders to tech and everything in between",
+            "quote": "from crew leaders to tech and everything in between",
             "path": "/kids",
             "read": "2026-06-04",
             "basis": "stated"
@@ -539,7 +522,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The 40/40 Challenge is a 40-day, faith-based run or walk",
+            "quote": "The 40/40 Challenge is a 40-day, faith-based run or walk where participants aim to complete 1 mile or 20 minutes of exercise each day",
             "path": "/women",
             "read": "2026-06-04",
             "basis": "stated"
@@ -558,13 +541,13 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Photography Team\n\nServing on the Photography Team means capturing moments that tell the story of what God is doing at Emmanuel",
+            "quote": "Serving on the Photography Team means capturing moments that tell the story of what God is doing at Emmanuel",
             "path": "/serve",
             "read": "2026-06-04",
             "basis": "stated"
           },
           {
-            "quote": "Production Team\n\nThe production team is a group of technical artists that plays a key behind-the-scenes role",
+            "quote": "The production team is a group of technical artists that plays a key behind-the-scenes role: Supporting clear communication [name] distraction-free worship",
             "path": "/serve",
             "read": "2026-06-04",
             "basis": "stated"
@@ -616,12 +599,6 @@
             "basis": "stated"
           },
           {
-            "quote": "Adult & Teen Challenge Southern New England Women’s Home\n\nServing women overcoming addiction in Taunton, MA",
-            "path": "/missions",
-            "read": "2026-06-04",
-            "basis": "stated"
-          },
-          {
             "quote": "Foxboro Food Pantry\n\nProviding food to eligible Foxboro residents who are experiencing economic hardship",
             "path": "/missions",
             "read": "2026-06-04",
@@ -653,8 +630,7 @@
           },
           {
             "kind": "missionary",
-            "name": "Daniel & Tori Greenfield",
-            "place": "Uruguay"
+            "name": "Daniel & Tori Greenfield"
           },
           {
             "kind": "partner_organization",
@@ -666,18 +642,15 @@
           },
           {
             "kind": "missionary",
-            "name": "Isaiah & Erin Huber",
-            "place": "Brazil"
+            "name": "Isaiah & Erin Huber"
           },
           {
             "kind": "missionary",
-            "name": "Jess Bryant",
-            "place": "Japan"
+            "name": "Jess Bryant"
           },
           {
             "kind": "missionary",
-            "name": "Joyce Fleck",
-            "place": "Thailand"
+            "name": "Joyce Fleck"
           },
           {
             "kind": "partner_organization",
@@ -685,18 +658,15 @@
           },
           {
             "kind": "missionary",
-            "name": "Marc & Kora Taube",
-            "place": "Uruguay"
+            "name": "Marc & Kora Taube"
           },
           {
             "kind": "missionary",
-            "name": "Matt & Jeanette Griffin",
-            "place": "Uruguay"
+            "name": "Matt & Jeanette Griffin"
           },
           {
             "kind": "missionary",
-            "name": "Oscar & Charlotte García-Maltés",
-            "place": "Uruguay"
+            "name": "Oscar & Charlotte García-Maltés"
           }
         ],
         "badge": "beta",
@@ -901,19 +871,19 @@
         ]
       },
       "mission": {
-        "value": "Our mission is to inform, equip, and mobilize our church community to actively participate in proclaiming the good news of Jesus Christ.",
+        "value": "We want to see lives along the Boston to Providence corridor transformed by the good news of Jesus. We want to see families flourish, to see sins forgiven, to see hearts changed, and to connect the people of God with the Son of God, by the Spirit of God, through the word of God.",
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Our mission is to inform, equip, and mobilize our church community to actively participate in proclaiming the good news of Jesus Christ",
-            "path": "/missions",
+            "quote": "We want to see lives along the Boston to Providence corridor transformed by the good news of Jesus. We want to see families flourish, to see sins forgiven, to see hearts changed, and to connect the people of God with the Son of God, by the Spirit of God, through the word of God",
+            "path": "/about",
             "read": "2026-06-04",
             "basis": "stated"
           }
         ]
       },
       "selfDescription": {
-        "value": "a church family, trusting God as He expands His kingdom in and through us.",
+        "value": "We are excited to step into this journey together as a church family, trusting God as He expands His kingdom in and through us.",
         "badge": "published",
         "evidence": [
           {
@@ -926,25 +896,13 @@
       },
       "coreValues": {
         "value": [
-          "We prioritize families.",
-          "The Church is healthy when its families are healthy.",
-          "transforming lives along the Boston to Providence corridor",
-          "families flourish",
-          "sins forgiven",
-          "hearts changed",
-          "connect the people of God with the Son of God"
+          "The Church is healthy when its families are healthy."
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "We prioritize families.\n\nThe Church is healthy when its families are healthy",
+            "quote": "The Church is healthy when its families are healthy",
             "path": "/",
-            "read": "2026-06-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "We want to see lives along the Boston to Providence corridor transformed by the good news of Jesus. We want to see families flourish",
-            "path": "/about",
             "read": "2026-06-04",
             "basis": "stated"
           }

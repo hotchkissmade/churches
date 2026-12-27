@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -36,7 +36,15 @@
             "time": "09:15",
             "kind": "main_worship",
             "name": "1부 예배",
-            "language": "ko",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:15",
+            "kind": "main_worship",
+            "language": "en",
+            "campus": "Madison High School Room 903",
             "seasonal": false
           },
           {
@@ -44,33 +52,27 @@
             "time": "11:00",
             "kind": "main_worship",
             "name": "2부 예배",
-            "language": "ko",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "campus": "Madison High School Auditorium",
             "seasonal": false
           },
           {
             "day": "wednesday",
             "time": "10:00",
-            "kind": "other",
+            "kind": "midweek",
             "language": "en",
             "seasonal": false
           },
           {
             "day": "wednesday",
             "time": "19:00",
-            "kind": "youth",
-            "language": "en",
-            "seasonal": false
-          },
-          {
-            "day": "friday",
-            "time": "19:00",
-            "kind": "prayer",
-            "language": "en",
-            "seasonal": false
-          },
-          {
-            "day": "saturday",
-            "time": "17:30",
             "kind": "youth",
             "language": "en",
             "seasonal": false
@@ -79,57 +81,39 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "1부 예배\n9:15 AM\n\n메디슨 고등학교 903호",
-            "path": "/",
-            "read": "2026-03-15",
-            "basis": "stated"
-          },
-          {
             "quote": "1부 예배\n9:15 AM",
-            "path": "/service",
-            "read": "2026-03-15",
+            "path": "/",
+            "read": "2026-12-26",
             "basis": "stated"
           },
           {
-            "quote": "2부 예배\n11:00 AM\n\n메디슨 고등학교 강당",
-            "path": "/",
-            "read": "2026-03-15",
+            "quote": "1부 예배\n9:15 AM\n\n메디슨 고등학교 903 호",
+            "path": "/service",
+            "read": "2026-12-26",
             "basis": "stated"
           },
           {
             "quote": "2부 예배\n11:00 AM",
+            "path": "/",
+            "read": "2026-12-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "2부 예배\n11:00 AM\n\n메디슨 고등학교 강당",
             "path": "/service",
-            "read": "2026-03-15",
+            "read": "2026-12-26",
             "basis": "stated"
           },
           {
             "quote": "수요여성예배\n수요일 10:00 AM",
             "path": "/service",
-            "read": "2026-03-15",
+            "read": "2026-12-26",
             "basis": "stated"
           },
           {
             "quote": "YOUTH PRAYER MEETING\n수요일 7:00 PM",
             "path": "/service",
-            "read": "2026-03-15",
-            "basis": "stated"
-          },
-          {
-            "quote": "금요성령집회\n금요일 7:00 PM",
-            "path": "/service",
-            "read": "2026-03-15",
-            "basis": "stated"
-          },
-          {
-            "quote": "주일학교 금요성경학교 LITTE LIGHTS\n금요일 7:00 PM",
-            "path": "/service",
-            "read": "2026-03-15",
-            "basis": "stated"
-          },
-          {
-            "quote": "YOUTH FLOW NIGHT\n토요일 5:30 PM",
-            "path": "/service",
-            "read": "2026-03-15",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
@@ -146,55 +130,13 @@
           {
             "quote": "주일예배 YOUTUBE",
             "path": "/",
-            "read": "2026-03-15",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
       }
     },
     "family": {
-      "children": {
-        "value": [
-          {
-            "name": "주일학교",
-            "ages": {
-              "min": "child",
-              "max": "elementary"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "11:00",
-                "frequency": "weekly"
-              }
-            ]
-          },
-          {
-            "name": "영유아부",
-            "ages": {
-              "min": "infant",
-              "max": "preschool"
-            }
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "주일학교\n11:00 AM\n\n메디슨 고등학교 “오토 토리움",
-            "path": "/",
-            "read": "2026-03-15",
-            "basis": "stated"
-          },
-          {
-            "quote": "이우주 ([name] LEE)\n영유아부 전도사",
-            "path": "/",
-            "read": "2026-03-15",
-            "basis": "stated"
-          }
-        ]
-      },
       "youth": {
         "value": [
           {
@@ -212,6 +154,22 @@
                 "frequency": "weekly"
               }
             ]
+          },
+          {
+            "name": "중/고등부",
+            "ages": {
+              "min": "middle school",
+              "max": "high school"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "11:00",
+                "frequency": "weekly"
+              }
+            ]
           }
         ],
         "badge": "beta",
@@ -219,27 +177,44 @@
           {
             "quote": "중고등부 FLOW MINISTRY (대상 : 6학년~12학년)\n주일 11:00 AM @ Classroom 1101 (Auto Torium … 전도사님: [name]",
             "path": "/youth",
-            "read": "2026-03-15",
+            "read": "2026-12-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "중/고등부\n11:00 AM",
+            "path": "/",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
       }
     },
     "ministries": {
-      "recurringEvents": {
+      "adultEducation": {
         "value": [
           {
-            "kind": "community",
-            "name": "주사랑 러닝클럽",
-            "when": "Every Saturday morning"
+            "name": "금요일 성경교실",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "friday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
           }
         ],
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "주사랑 러닝클럽 … 매주 토요일 오전 미라마레이크에서 만나요",
+            "quote": "주일학교 금요일 성경교실",
             "path": "/",
-            "read": "2026-03-15",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
@@ -249,16 +224,17 @@
       "outreach": {
         "value": [
           {
-            "kind": "service_projects",
-            "name": "Mexico Mission"
+            "kind": "other",
+            "name": "Compassion International partnership",
+            "partner": "Compassion International"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "2025 멕시코 산타페 선교",
+            "quote": "샌디에고 주사랑교회는 미주 컴패션(Compassion International)과 협력하여 우간다 어린이 35명과 결연을 맺고",
             "path": "/",
-            "read": "2026-03-15",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
@@ -272,13 +248,13 @@
           {
             "quote": "미국 남 침례교 Southern Baptist Convention (SBC) 소속 이요한목사는",
             "path": "/",
-            "read": "2026-03-15",
+            "read": "2026-12-26",
             "basis": "stated"
           },
           {
             "quote": "미국 남 침례교 Southern Baptist Convention (SBC) 소속",
             "path": "/staff",
-            "read": "2026-03-15",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
@@ -287,15 +263,15 @@
     "leadership": {
       "leadPastor": {
         "value": {
-          "name": "YOHAN LEE",
+          "name": "이요한 (YOHAN LEE)",
           "role": "lead_pastor"
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "이요한 목사(YOHAN LEE) 는 … 사명 다해 사역하는 목사입니다",
+            "quote": "이요한 담임목사 (샌디에고 주사랑교회",
             "path": "/",
-            "read": "2026-03-15",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
@@ -303,51 +279,17 @@
       "leadPastorBio": {
         "value": {
           "education": [
-            "백석대학교",
-            "Fuller Theological Seminary"
+            "백석대학교 M.Div",
+            "Fuller Theological Seminary D.Min"
           ],
-          "summary": "M.Div from Baekseok University and D.Min from Fuller Theological Seminary. Previously served in YWAM and several other churches."
+          "summary": "He served in YWAM for 10 years and at Saenuri Church for 7 years before his current ministry."
         },
         "badge": "beta",
         "evidence": [
           {
             "quote": "백석대학교와 동대학원에서 M.Div 학위를 받고 2012년 Fuller Theological Seminary 대학원에서 선교목회학 박사학위(D.Min) 를 받았습니다",
             "path": "/staff",
-            "read": "2026-03-15",
-            "basis": "stated"
-          }
-        ]
-      },
-      "clergy": {
-        "value": [
-          {
-            "role": "youth"
-          },
-          {
-            "role": "children"
-          },
-          {
-            "role": "children"
-          }
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "[name]\n중고등부 전도사",
-            "path": "/staff",
-            "read": "2026-03-15",
-            "basis": "stated"
-          },
-          {
-            "quote": "강지민([name])\n유초등부 전도사",
-            "path": "/staff",
-            "read": "2026-03-15",
-            "basis": "stated"
-          },
-          {
-            "quote": "이우주([name])\n영유아부 전도사",
-            "path": "/staff",
-            "read": "2026-03-15",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
@@ -361,7 +303,7 @@
           {
             "quote": "샌디에고 주사랑교회",
             "path": "/",
-            "read": "2026-03-15",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
@@ -373,7 +315,7 @@
           {
             "quote": "하나님의 사랑으로\n세상을 변화시키는 예수 공동체",
             "path": "/",
-            "read": "2026-03-15",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
@@ -385,7 +327,7 @@
           {
             "quote": "우리는 움직이는 교회입니다",
             "path": "/",
-            "read": "2026-03-15",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
@@ -402,7 +344,23 @@
           {
             "quote": "미국 남 침례교 Southern Baptist Convention (SBC) 소속",
             "path": "/",
-            "read": "2026-03-15",
+            "read": "2026-12-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "하나님을 사랑하고 이웃을 사랑하며",
+          "예배와 선교",
+          "다음 세대의 복음화"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "하나님을 사랑하고 이웃을 사랑하라는 예수 그리스도의 말씀을 따라, 예배와 선교, 다음 세대의 복음화에 힘쓰며",
+            "path": "/",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
@@ -420,13 +378,13 @@
           {
             "quote": "주일예배 YOUTUBE",
             "path": "/",
-            "read": "2026-03-15",
+            "read": "2026-12-26",
             "basis": "stated"
           },
           {
             "quote": "설교 영상",
             "path": "/sermon",
-            "read": "2026-03-15",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]

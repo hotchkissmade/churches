@@ -27,11 +27,129 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Emmaus Group",
+            "meets": [
+              {
+                "days": [
+                  "monday"
+                ],
+                "time": "20:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "life_group"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Meetings on Mondays at 8pm in the parish hall behind the chapel",
+            "path": "/emmaus",
+            "read": "2026-08-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "name": "OCIA",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "class"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "there are Spanish OCIA classes (Ritual de Iniciación Cristiana de Adultos + R.C.I.A.), on Sunday mornings at 9am",
+            "path": "/",
+            "read": "2026-08-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Knights of Columbus Council #12880",
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "frequency": "monthly",
+                "note": "Meets every second Tuesday of each month"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Knights of Columbus Council #12880 meets every second Tuesday of each month",
+            "path": "/knights_of_columbus",
+            "read": "2026-08-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "groups": [
+            {
+              "name": "Eucharistic Adoration",
+              "meets": [
+                {
+                  "days": [
+                    "friday"
+                  ],
+                  "time": "07:30",
+                  "frequency": "weekly"
+                }
+              ]
+            }
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Saint Monica Catholic Church devotional Holy Hours of Eucharistic Adoration in the presence of the Blessed Sacrament are on Fridays starting from 7:30am through 6:45pm",
+            "path": "/",
+            "read": "2026-08-22",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Catholic",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Saint Monica Catholic Church",
+            "path": "/",
+            "read": "2026-08-22",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +161,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +185,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +228,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -146,16 +264,24 @@
       },
       "ritesOffered": {
         "value": [
-          "baptism",
           "communion",
-          "confirmation",
           "reconciliation",
-          "anointing_of_sick",
-          "marriage",
-          "holy_orders"
+          "ocia"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "The OCIA is a pastoral plan and ritual process for welcoming and forming adults",
+            "path": "/",
+            "read": "2026-08-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "La Reconciliación (también conocida como confesión) es un sacramento instituido por Jesucristo",
+            "path": "/reconciliation__reconciliacion",
+            "read": "2026-08-22",
+            "basis": "stated"
+          },
           {
             "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
             "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
@@ -166,7 +292,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,7 +304,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
@@ -187,9 +313,105 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "saturday"
+            ],
+            "time": "16:30",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Confession on Saturdays\n4:30 PM - 5:30 PM",
+            "path": "/reconciliation__reconciliacion",
+            "read": "2026-08-22",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Fr. Samuel Muodiaju, C.S.Sp.",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Fr. Samuel Muodiaju, C.S.Sp.\nPastor",
+            "path": "/",
+            "read": "2026-08-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "priest"
+          },
+          {
+            "role": "priest"
+          },
+          {
+            "role": "deacon"
+          },
+          {
+            "role": "education_discipleship"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Church Pastor: Fr. Samuel Muodiaju, C.S.Sp",
+            "path": "/site_map",
+            "read": "2026-08-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "Resident Priest: [name]",
+            "path": "/site_map",
+            "read": "2026-08-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "Parish Deacon: [name]",
+            "path": "/site_map",
+            "read": "2026-08-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "Religious Education: [name]",
+            "path": "/site_map",
+            "read": "2026-08-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "Office Manager: [name]",
+            "path": "/site_map",
+            "read": "2026-08-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "Secretary: [name]",
+            "path": "/site_map",
+            "read": "2026-08-22",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "hierarchical"
@@ -208,13 +430,44 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "selfDescription": {
+        "value": "Our parish is a warm and loving community. Here you will find a caring congregation, preaching centered on the Word of God, ministries set out to meet the spiritual needs of every age, and an outlet for truth-filled and moving praise and worship.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our parish is a warm and loving community. Here you will find\n\n * A caring congregation\n * Preaching centered on the Word of God",
+            "path": "/",
+            "read": "2026-08-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "diocese",
+            "name": "Archdiocese of Miami"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Lady of Charity is the Patroness of Cuba and co-patroness of our Archdiocese of Miami",
+            "path": "/",
+            "read": "2026-08-22",
+            "basis": "stated"
           }
         ]
       }

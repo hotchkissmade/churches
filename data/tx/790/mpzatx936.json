@@ -27,14 +27,135 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "bible_study",
+            "name": "Adult Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:45",
+            "kind": "main_worship",
+            "name": "Worship Service",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Adult Sunday School 10am",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship Service 10:45am",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Adult Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Adult Sunday School 10am",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "service_projects",
+            "name": "local community service projects"
+          },
+          {
+            "kind": "other",
+            "name": "missions"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "From local community service projects to supporting missions",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "supporting missions",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church identifies as part of the Disciples of Christ, emphasizing communion as a central focus of worship and a means to encounter the living Christ. They view baptism as a public declaration of God's grace and a symbol of the believer's death and resurrection with Jesus.",
+          "path": "/about-us"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Communion, or the Lord’s Supper, is a central focus of our weekly worship … Baptism symbolizes the death, burial, and resurrection of Jesus Christ",
+            "path": "/about-us",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "sacraments": {
       "baptismMode": {
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "The founders of the Disciples movement taught that immersion is the accepted form of baptism",
+            "path": "/about-us",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
           {
             "quote": "Those who founded the Disciples movement taught baptism by immersion as the accepted form.",
             "path": "https://disciples.org/our-identity/communion-and-baptism/",
@@ -55,9 +176,21 @@
           }
         ]
       },
+      "baptismMeaning": {
+        "value": "covenant_sign",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "It serves as a visible sign of God’s initiative and the individual’s response in faith",
+            "path": "/about-us",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "believers",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lord’s Supper or Communion is celebrated in weekly worship. It is open to all who are followers of Jesus Christ.",
@@ -69,13 +202,91 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "Communion, or the Lord’s Supper, is a central focus of our weekly worship",
+            "path": "/about-us",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
           {
             "quote": "Most congregations do this by celebrating communion every Sunday.",
             "path": "https://disciples.org/our-identity/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "First Christian Church Plainview Texas",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "First Christian Church Plainview Texas",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "A Place of Love and Community",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "First Christian Church: A Place of Love and Community",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a small but diverse and welcoming community where everyone is embraced with warmth and love.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "At First Christian Church, we are a small but diverse and welcoming community where everyone is embraced with warmth and love",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "inclusivity",
+          "mission"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Together, the chalice and the cross reflect our commitment to inclusivity and mission",
+            "path": "/about-us",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "paypal",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "PayPal",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
           }
         ]
       }

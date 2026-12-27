@@ -24,12 +24,146 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "scriptureView": {
-        "value": "inerrant",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "divine_service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:30",
+            "kind": "divine_service",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Divine Service is at 9am every Sunday in Grand Marais",
+            "path": "/",
+            "read": "2026-06-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday morning worship at 9:am, in Grand Marais",
+            "path": "/about-us",
+            "read": "2026-06-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "at 11:30am July and August at Gunflint Lake, Heston’s Lodge",
+            "path": "/",
+            "read": "2026-06-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "and 11:30am (July through August) at Heston’s Lodge on Gunflint Lake",
+            "path": "/about-us",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical",
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "In our traditional worship, we follow the historic liturgy of the Church",
+            "path": "/",
+            "read": "2026-06-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Liturgical Worship – We follow the historic liturgy of the Church, rich in Scripture and theology",
+            "path": "/about-us",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns",
+          "chant"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Hymns & Chanting – We sing the great hymns of the faith, drawing from Lutheran and historic Christian tradition",
+            "path": "/about-us",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Life In Christ is a congregation of the Lutheran Church-Missouri Synod",
+            "path": "/",
+            "read": "2026-06-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "As a congregation of the Lutheran Church—Missouri Synod (LCMS",
+            "path": "/about-us",
+            "read": "2026-06-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "God would grace Cook County with a Confessional Lutheran Church",
+            "path": "/history",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church holds to the historic Christian faith through the Lutheran Confessions, emphasizing Grace Alone, Faith Alone, and Scripture Alone. They believe in the authority of the inspired, inerrant Word of God and the importance of Word and Sacrament.",
+          "path": "/about-us"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe in the unchanging truth of God’s Word and the teachings of the Lutheran Reformation",
+            "path": "/about-us",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inerrant",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe that the Bible is the inerrant Word of God",
+            "path": "/",
+            "read": "2026-06-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Bible is the inspired, inerrant Word of God and the sole authority for faith and life",
+            "path": "/about-us",
+            "read": "2026-06-17",
+            "basis": "stated"
+          },
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -40,7 +174,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -50,15 +184,31 @@
           }
         ]
       },
-      "creeds": {
-        "value": [
-          "apostles_creed",
-          "nicene_creed",
-          "athanasian_creed",
-          "book_of_concord"
-        ],
+      "salvation": {
+        "value": "grace_through_faith",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Grace Alone – We are saved not by our works, but by God’s free gift of grace",
+            "path": "/about-us",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "book_of_concord",
+          "augsburg_confession"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We hold to the Book of Concord (1580) as a faithful exposition of Scripture",
+            "path": "/about-us",
+            "read": "2026-06-17",
+            "basis": "stated"
+          },
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -81,21 +231,24 @@
           }
         ]
       },
-      "baptismMeaning": {
-        "value": "means_of_grace",
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Baptism is a Sacrament, a physical means established by Christ to give salvation.",
-            "path": "https://www.lcms.org/what-we-believe/beliefs",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "We receive God’s gifts through Baptism and Holy Communion",
+            "path": "/about-us",
+            "read": "2026-06-17",
+            "basis": "stated"
           }
         ]
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -104,20 +257,191 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Each week, we gather to receive the gifts of Christ in Word and Sacrament",
+            "path": "/about-us",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Jonathan Watt",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Jonathan Watt (2018-Present). Pastor Watt is the Congregation’s first resident pastor",
+            "path": "/history",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2018
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Jonathan Watt (2018-Present",
+            "path": "/history",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Life In Christ Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Life in Christ Lutheran Church",
+            "path": "/",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Alive in Christ bringing Life in Christ",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Alive in Christ bringing Life in Christ",
+            "path": "/about-us",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Traditional Church. Traditional Belief. Traditional Worship.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Traditional Church. Traditional Belief. Traditional Worship",
+            "path": "/",
+            "read": "2026-06-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Traditional Church. Traditional Belief. Traditional Worship",
+            "path": "/about-us",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1998,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "In February of 1998, a hopeful group of ten Lutherans met",
+            "path": "/history",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Lutheran Church-Missouri Synod"
+          },
+          {
+            "kind": "district",
+            "name": "Minnesota North District of the LCMS"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Life In Christ is a congregation of the Lutheran Church-Missouri Synod",
+            "path": "/",
+            "read": "2026-06-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "As a congregation of the Lutheran Church—Missouri Synod (LCMS",
+            "path": "/about-us",
+            "read": "2026-06-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "We could not have succeeded except for the support of the Minnesota North District of the LCMS",
+            "path": "/history",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Grace Alone",
+          "Faith Alone",
+          "Scripture Alone",
+          "Christ-Centered Preaching",
+          "Sacramental Worship",
+          "Fellowship in Faith"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Grace Alone – Salvation is a free gift from God … Faith Alone – We are justified before God … Scripture Alone – The Bible is God’s perfect and final authority",
+            "path": "/",
+            "read": "2026-06-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Christ-Centered Preaching … Sacramental Worship … Fellowship in Faith … Grace Alone … Faith Alone … Scripture Alone",
+            "path": "/about-us",
+            "read": "2026-06-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "app": {
+        "value": {
+          "name": "LIFE IN CHRIST APP"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "DOWNLOAD lIFE IN cHRIST APP",
+            "path": "/",
+            "read": "2026-06-17",
+            "basis": "stated"
           }
         ]
       }

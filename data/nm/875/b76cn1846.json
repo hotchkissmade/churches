@@ -27,11 +27,130 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Adult confirmation class",
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "17:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "class"
+          },
+          {
+            "name": "RCIA",
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "class"
+          },
+          {
+            "name": "Adult class/Bible study",
+            "meets": [
+              {
+                "days": [
+                  "friday"
+                ],
+                "time": "08:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "Parent classes",
+            "kind": "class"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "For those adults who are 19 or older … we have an adult confirmation class. The adult confirmation class will meet on Tuesdays from 5:30-6:30 p.m",
+            "path": "/religious-education-classes",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "RCIA: This class is for adults who are interested in joining the Catholic Church … These classes will be held on Tuesday nights from 6:30-7:30 p.m",
+            "path": "/religious-education-classes",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "We have an adult class/Bible study on Friday mornings after the 8:00 a.m. mass",
+            "path": "/religious-education-classes",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Archdiocese requires that we offer classes to all the parents whose child is making their First Confession and First Holy Communion",
+            "path": "/catechism",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "PreCana"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We also offer PreCana, or marriage preparation classes, every three months",
+            "path": "/marriage",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Catholic",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Anne Catholic Church depends on the generosity of our parishioners",
+            "path": "/about",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "catholic"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "helping to educate our youth on our beautiful Catholic faith",
+            "path": "/about",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +162,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +186,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,7 +229,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -124,6 +243,12 @@
         "value": "infants_and_believers",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "For infant baptism, for anyone under the age of 6, please come by the Parish Office to pick up a packet",
+            "path": "/sacraments",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
           {
             "quote": "Born with a fallen human nature and tainted by original sin, children also have need of the new birth in Baptism",
             "path": "https://www.vatican.va/archive/ENG0015/__P3K.HTM",
@@ -149,13 +274,23 @@
           "baptism",
           "communion",
           "confirmation",
-          "reconciliation",
-          "anointing_of_sick",
-          "marriage",
-          "holy_orders"
+          "first_communion",
+          "reconciliation"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "These children prepare for their baptism, confirmation, First Holy Communion, and First Confession",
+            "path": "/catechism",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Teens also needing Baptism or First Holy Communion are also welcome",
+            "path": "/teen-confirmation",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
           {
             "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
             "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
@@ -166,7 +301,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,13 +313,53 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
             "path": "https://www.vatican.va/archive/ENG0015/__P7O.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "saturday"
+            ],
+            "time": "14:30",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Saturday - 2:30 -5:00 p.m",
+            "path": "/sacraments",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "weddings": {
+        "value": {
+          "prepRequired": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We also offer PreCana, or marriage preparation classes, every three months",
+            "path": "/sacraments",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "We also offer PreCana, or marriage preparation classes, every three months",
+            "path": "/marriage",
+            "read": "2026-08-06",
+            "basis": "stated"
           }
         ]
       }
@@ -208,13 +383,85 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Saint Anne Parish",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Saint Anne Parish",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are a stewardship parish!",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a stewardship parish",
+            "path": "/about",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The church was built in 1942.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "since 1942 when the church was built",
+            "path": "/about",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1942,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "since 1942 when the church was built",
+            "path": "/about",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "stewardship",
+          "preaching the Gospel",
+          "serving the needs of the less fortunate"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a stewardship parish",
+            "path": "/about",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are committed to preaching the Gospel and serving the needs of the less fortunate",
+            "path": "/about",
+            "read": "2026-08-06",
+            "basis": "stated"
           }
         ]
       }
