@@ -31,11 +31,222 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Worship Service at 11 AM",
+            "path": "/home",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Adult Bible Study and prayer at 7PM",
+            "path": "/home",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Kids in Kindergarten - High School meet each Wednesday at 7PM",
+            "path": "/home",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "907 Hornsbyville Rd",
+            "city": "Yorktown",
+            "state": "VA",
+            "zip": "23692",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "907 Hornsbyville Rd\nYorktown, VA 23692",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Hornsbyville Baptist Church",
+            "address": {
+              "street": "907 Hornsbyville Rd",
+              "city": "Yorktown",
+              "state": "VA",
+              "zip": "23692",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "907 Hornsbyville Rd\nYorktown, VA 23692",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "907 Hornsbyville Rd, Yorktown, VA",
+            "path": "/home",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "907 Hornsbyville Rd\nYorktown, VA 23692",
+            "path": "/contact",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Adult Sunday school",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          },
+          {
+            "name": "Adult Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School at 10:00 AM",
+            "path": "/home",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Adult Bible Study and prayer at 7PM",
+            "path": "/home",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "",
+          "groups": [
+            {
+              "name": "Adult prayer",
+              "ages": {
+                "min": "adult",
+                "max": "adult"
+              },
+              "meets": [
+                {
+                  "days": [
+                    "wednesday"
+                  ],
+                  "time": "19:00",
+                  "frequency": "weekly"
+                }
+              ]
+            }
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Adult Bible Study and prayer at 7PM",
+            "path": "/home",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Baptist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Hornsbyville Baptist Church",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church follows the Lordship of Jesus Christ, as expressed in Colossians 1:18.",
+          "path": "/home"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Come and Worship Jesus Christ Who is Lord of All! \"that in all things He might have the preeminence",
+            "path": "/home",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "It has God for its author, salvation for its end, and truth, without any mixture of error, for its matter.",
@@ -47,7 +258,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The eternal triune God reveals Himself to us as Father, Son, and Holy Spirit, with distinct personal attributes, but without division of nature, essence, or being.",
@@ -66,6 +277,20 @@
             "path": "https://bfm.sbc.net/bfm2000/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "bfm_2000"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "For our Statement of Faith, please click on the following link for The Baptist Faith and Message by the Southern Baptist Convention",
+            "path": "/beliefs",
+            "read": "2026-07-14",
+            "basis": "stated"
           }
         ]
       },
@@ -89,7 +314,7 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christian baptism is the immersion of a believer in water in the name of the Father, the Son, and the Holy Spirit.",
@@ -140,7 +365,7 @@
       },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Being a church ordinance, it is prerequisite to the privileges of church membership and to the Lord’s Supper.",
@@ -163,6 +388,107 @@
             "path": "https://bfm.sbc.net/bfm2000/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Hornsbyville Baptist Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Hornsbyville Baptist Church",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Hornsbyville Baptist Church",
+            "path": "/home",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Copyright © 2026 Hornsbyville Baptist Church",
+            "path": "/contact",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Hornsbyville Baptist Church exists for the purpose of magnifying Jesus through worship and the Word, making Jesus known to our neighbors and the nations, and moving believers in Jesus toward maturity and ministry.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Hornsbyville Baptist Church exists for the purpose of magnifying Jesus through worship and the Word, making Jesus known to our neighbors and the nations, and moving believers in Jesus toward maturity and ministry",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A growing church with a big heart.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A growing church with a big heart",
+            "path": "/home",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The church began as a mission in 1966 under Seaford Baptist Church and was constituted as a church on April 9, 1989, under the leadership of Rev. Claud Barkley. The church building itself dates back to 1878.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "On April 9, 1989, under the leadership of Rev. Claud Barkley the mission constituted as a church",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1989,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "On April 9, 1989, under the leadership of Rev. Claud Barkley the mission constituted as a church",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Southern Baptist Convention"
+          },
+          {
+            "kind": "association",
+            "name": "Dover Association"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Baptist Faith and Message by the Southern Baptist Convention",
+            "path": "/beliefs",
+            "read": "2026-07-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "The church united with the Dover Association",
+            "path": "/",
+            "read": "2026-07-14",
+            "basis": "stated"
           }
         ]
       }

@@ -23,14 +23,142 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "campus": "Santa Cruz Campus",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "14:30",
+            "kind": "main_worship",
+            "language": "en",
+            "campus": "San Jose Campus",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Santa Cruz Campus\n\nSunday Service 10:00 am",
+            "path": "/",
+            "read": "2026-07-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "San jose Campus\n\nSunday Service 2:30 pm",
+            "path": "/",
+            "read": "2026-07-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "2245 Capitola Rd",
+            "city": "Santa Cruz",
+            "state": "CA",
+            "zip": "95062",
+            "kind": "physical"
+          },
+          {
+            "street": "2700 Booksin Ave",
+            "city": "San Jose",
+            "state": "CA",
+            "zip": "95125",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "2245 Capitola Rd\nSanta Cruz, Ca 95062",
+            "path": "/",
+            "read": "2026-07-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "2700 Booksin Ave\nSan Jose, Ca 95125",
+            "path": "/",
+            "read": "2026-07-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "San jose Campus",
+            "address": {
+              "street": "2700 Booksin Ave",
+              "city": "San Jose",
+              "state": "CA",
+              "zip": "95125",
+              "kind": "physical"
+            },
+            "kind": "campus"
+          },
+          {
+            "name": "Santa Cruz Campus",
+            "address": {
+              "street": "2245 Capitola Rd",
+              "city": "Santa Cruz",
+              "state": "CA",
+              "zip": "95062",
+              "kind": "physical"
+            },
+            "kind": "campus"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "San jose Campus",
+            "path": "/",
+            "read": "2026-07-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "Santa Cruz Campus",
+            "path": "/",
+            "read": "2026-07-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "10 am Live Stream on YouTube",
+            "path": "/",
+            "read": "2026-07-25",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian",
           "pentecostal_charismatic"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We believe that the Pentecostal baptism of the Holy Ghost and fire is obtainable by a definite act of appropriating faith on the part of the fully cleansed believer",
@@ -40,10 +168,28 @@
           }
         ]
       },
+      "scriptureView": {
+        "value": "inerrant",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The scriptures are infallible, inerrant and the sole and final authority for all matters of faith and conduct",
+            "path": "/ourbeliefs",
+            "read": "2026-07-25",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe in the eternal Godhead who has revealed Himself as one God existing in three persons, Father, Son and Holy Spirit",
+            "path": "/ourbeliefs",
+            "read": "2026-07-25",
+            "basis": "stated"
+          },
           {
             "quote": "We are Trinitarian, as opposed to Unitarian, in our faith.",
             "path": "https://iphc.org/beliefs/",
@@ -57,6 +203,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "We believe in the baptism in the Holy Spirit as a real experience at or subsequent to salvation, with the scriptural evidence, namely, speaking in other tongues",
+            "path": "/ourbeliefs",
+            "read": "2026-07-25",
+            "basis": "stated"
+          },
+          {
             "quote": "the initial evidence of the reception of this experience is speaking with other tongues",
             "path": "https://iphc.org/beliefs/",
             "read": "2026-10-28",
@@ -66,13 +218,159 @@
       },
       "eschatology": {
         "value": "premillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We believe in the imminent, personal, premillennial second coming of our Lord Jesus Christ",
             "path": "https://iphc.org/beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "sacraments": {
+      "baptismMode": {
+        "value": [
+          "immersion"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe in the necessity of water baptism by immersion",
+            "path": "/ourbeliefs",
+            "read": "2026-07-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We believe in the table of the Lord, commonly called the Communion",
+            "path": "/ourbeliefs",
+            "read": "2026-07-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "communionAccess": {
+        "value": "believers",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe in the table of the Lord, commonly called the Communion or the Lord's Supper, for believers",
+            "path": "/ourbeliefs",
+            "read": "2026-07-25",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Robert Burbatt",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Robert Burbatt\nLead Pastor",
+            "path": "/pastors",
+            "read": "2026-07-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "summary": "Robert has been involved in ministry worldwide for over 20 years with an apostolic calling. He spent ten years in Asia, where he engaged in itinerant ministry to strengthen churches, establish Bible colleges, and lead missions teams."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Robert has been involved in ministry worldwide for over 20 years with an apostolic calling. He spent ten years in Asia",
+            "path": "/pastors",
+            "read": "2026-07-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "femaleLeadPastor": true,
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Wendy Burbatt\nLead Pastor",
+            "path": "/pastors",
+            "read": "2026-07-25",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Freedomhouse",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Freedomhouse",
+            "path": "/",
+            "read": "2026-07-25",
+            "basis": "stated"
+          },
+          {
+            "quote": "They founded Freedomhouse in 2007",
+            "path": "/pastors",
+            "read": "2026-07-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Get Free, Live Free, and Set Free!",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "our Vision is to Get Free, Live Free, and Set Free",
+            "path": "/",
+            "read": "2026-07-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Robert and Wendy Burbatt founded Freedomhouse in 2007 in Santa Cruz, CA, after receiving a message from the Lord to pastor a church there. They also founded the Freedomhouse Ministerial Association in 2018.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "They founded Freedomhouse in 2007 and the Freedomhouse Ministerial Association in 2018",
+            "path": "/pastors",
+            "read": "2026-07-25",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 2007,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "They founded Freedomhouse in 2007",
+            "path": "/pastors",
+            "read": "2026-07-25",
+            "basis": "stated"
           }
         ]
       }

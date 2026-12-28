@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -45,14 +45,6 @@
             "kind": "main_worship",
             "language": "en",
             "seasonal": false
-          },
-          {
-            "day": "sunday",
-            "time": "11:45",
-            "kind": "other",
-            "name": "Fellowship & Refreshments",
-            "language": "en",
-            "seasonal": false
           }
         ],
         "badge": "beta",
@@ -64,20 +56,8 @@
             "basis": "stated"
           },
           {
-            "quote": "Worship Service\n\nSunday\n\n10:30 am",
-            "path": "/",
-            "read": "2026-05-20",
-            "basis": "stated"
-          },
-          {
             "quote": "Sunday Morning Service\n10:30 am",
             "path": "/visit",
-            "read": "2026-05-20",
-            "basis": "stated"
-          },
-          {
-            "quote": "Fellowship & Refreshments\n\nSunday\n\n11:45 am",
-            "path": "/",
             "read": "2026-05-20",
             "basis": "stated"
           }
@@ -156,11 +136,11 @@
         ]
       },
       "parking": {
-        "value": "Parking in the church lot is available for everyone attending worship. Park anywhere, numbered or un-numbered spots on Sunday morning.",
+        "value": "Free parking is available in the church lot for everyone attending worship.",
         "badge": "published",
         "evidence": [
           {
-            "quote": "Parking in the church lot is available for everyone attending worship.\n\nPark anywhere, numbered or un-numbered spots on Sunday morning",
+            "quote": "Parking in the church lot is available for everyone attending worship",
             "path": "/visit",
             "read": "2026-05-20",
             "basis": "stated"
@@ -184,24 +164,6 @@
       }
     },
     "family": {
-      "nursery": {
-        "value": {
-          "duringService": true,
-          "ages": {
-            "min": "infant",
-            "max": "3 years old"
-          }
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Nursery care is also provided throughout the morning for children from infant to 3 years old",
-            "path": "/connect/kids",
-            "read": "2026-05-20",
-            "basis": "stated"
-          }
-        ]
-      },
       "children": {
         "value": [
           {
@@ -221,19 +183,14 @@
             ]
           },
           {
-            "name": "Children's Church",
-            "ages": {
-              "min": "4",
-              "max": "10"
-            },
+            "name": "Children's Worship",
             "meets": [
               {
                 "days": [
                   "sunday"
                 ],
-                "time": "10:30",
-                "frequency": "weekly",
-                "note": "Starts halfway through the service"
+                "time": "11:00",
+                "frequency": "weekly"
               }
             ]
           }
@@ -247,8 +204,33 @@
             "basis": "stated"
           },
           {
-            "quote": "Children's Church for elementary-age children (4-10 years) starts about halfway through the service",
-            "path": "/visit",
+            "quote": "Children’s Worship takes place on Sundays from 11:00AM-11:30AM",
+            "path": "/connect/kids",
+            "read": "2026-05-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Youth Bible Education",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday morning Bible study is from 9:30AM-10:15AM",
+            "path": "/connect/youth",
             "read": "2026-05-20",
             "basis": "stated"
           }
@@ -329,26 +311,15 @@
             "basis": "stated"
           }
         ]
-      },
-      "volunteer": {
-        "value": [
-          "youth",
-          "music"
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Older kids can serve as group leaders and helpers",
-            "path": "/connect/kids",
-            "read": "2026-05-20",
-            "basis": "stated"
-          }
-        ]
       }
     },
     "community": {
       "outreach": {
         "value": [
+          {
+            "kind": "service_projects",
+            "name": "Material needs service"
+          },
           {
             "kind": "service_projects",
             "name": "Service to the community, nation, and world"
@@ -357,8 +328,45 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "We reach out to our village, we serve the material needs of the larger Metro area",
+            "path": "/connect",
+            "read": "2026-05-20",
+            "basis": "stated"
+          },
+          {
             "quote": "Service to the community, nation, and world",
             "path": "/",
+            "read": "2026-05-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "missions": {
+        "value": [
+          {
+            "kind": "missionary",
+            "name": "Missionaries"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "we send missionaries into the world",
+            "path": "/connect",
+            "read": "2026-05-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "socialJustice": {
+        "value": [
+          "human_trafficking"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Faith Village cares for children who are … in danger of being trafficked for child prostitution or slave labor",
+            "path": "/international-gospel-partnerships",
             "read": "2026-05-20",
             "basis": "stated"
           }
@@ -368,19 +376,13 @@
     "beliefs": {
       "statementOfFaith": {
         "value": {
-          "summary": "The church believes in the Trinity (Father, Son, and Holy Spirit), the inerrancy of the Bible, the substitutionary atoning death and resurrection of Jesus Christ, and salvation as a free gift of grace through faith in Christ alone.",
-          "path": "I-VI"
+          "summary": "The church believes in the inspired, inerrant Word of God; the Trinity (Father, Son, and Holy Spirit); salvation by grace through faith in Jesus Christ's atoning death; and the local church as a body of believers tasked with spreading the gospel.",
+          "path": "I. The Scriptures, II. The Trinity, III. God the Father, IV. Jesus Christ, V. The Holy Spirit, VI. Salvation, VII. The Church"
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "We believe that the Holy Scriptures of the Bible are the inspired Word of God",
-            "path": "/statements-of-belief",
-            "read": "2026-05-20",
-            "basis": "stated"
-          },
-          {
-            "quote": "We believe in His substitutionary atoning death, bodily resurrection",
+            "quote": "We believe that the Holy Scriptures of the Bible are the inspired Word of God in all its parts and in the whole, and without error",
             "path": "/statements-of-belief",
             "read": "2026-05-20",
             "basis": "stated"
@@ -422,7 +424,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "salvation comes only through the shed blood of Jesus Christ; it is a free gift by grace through faith",
+            "quote": "salvation comes only through the shed blood of Jesus Christ; it is a free gift by grace through faith and is wholly without human works",
             "path": "/statements-of-belief",
             "read": "2026-05-20",
             "basis": "stated"
@@ -431,6 +433,18 @@
       }
     },
     "sacraments": {
+      "baptismSubjects": {
+        "value": "believers_only",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "American Baptists share a tradition that has emphasized the Lordship and atoning sacrifice of Jesus Christ, believers' baptism",
+            "path": "https://www.abc-usa.org/what-we-believe",
+            "read": "2026-10-28",
+            "basis": "denomination_default"
+          }
+        ]
+      },
       "ritesOffered": {
         "value": [
           "baptism"
@@ -494,7 +508,7 @@
         ]
       },
       "history": {
-        "value": "The church began in 1928 and completed its building in 1931. It purchased its building in 1946 and added an educational wing in 1950.",
+        "value": "The church began in 1928 and completed its building in 1931. The congregation purchased its building in 1946 and added an educational wing in 1950.",
         "badge": "beta",
         "evidence": [
           {
@@ -522,23 +536,13 @@
           "Worship",
           "Christian Education",
           "Fellowship",
-          "Service",
-          "Friendly People",
-          "Meaningful Worship",
-          "Relevant Teachings",
-          "Imperfect People"
+          "Service"
         ],
         "badge": "alpha",
         "evidence": [
           {
             "quote": "Our vision is to develop a closer relationship with Jesus Christ through Worship, Christian Education, Fellowship, and Service to the community, nation and world",
             "path": "/about",
-            "read": "2026-05-20",
-            "basis": "stated"
-          },
-          {
-            "quote": "Friendly People who will welcome you & make you feel at home\n\nMeaningful Worship that honors and glorifies God\n\nRelevant Teachings designed to draw you closer to God\n\nImperfect People who are journeying together",
-            "path": "/visit",
             "read": "2026-05-20",
             "basis": "stated"
           }

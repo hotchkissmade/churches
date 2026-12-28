@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -41,6 +41,13 @@
             "kind": "main_worship",
             "name": "English service",
             "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "kik",
             "seasonal": false
           },
           {
@@ -63,6 +70,12 @@
           {
             "quote": "English service\n\nEvery Sunday at 9:45 AM - 10:45 AM",
             "path": "/services.php",
+            "read": "2026-06-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "the Kikuyu service 11.00am to 1:00pm",
+            "path": "/aboutus.php",
             "read": "2026-06-13",
             "basis": "stated"
           },
@@ -164,13 +177,12 @@
       "languages": {
         "value": [
           "en",
-          "kik",
-          "ki"
+          "kik"
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "the English service starts 9:45 am",
+            "quote": "the English service starts 9:45 am to 10:45am; the Kikuyu service 11.00am to 1:00pm",
             "path": "/aboutus.php",
             "read": "2026-06-13",
             "basis": "stated"
@@ -200,7 +212,66 @@
         ]
       }
     },
+    "family": {
+      "youth": {
+        "value": [
+          {
+            "name": "Youth"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Youth- [name] (Leaders",
+            "path": "/",
+            "read": "2026-06-13",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "ministries": {
+      "women": {
+        "value": [
+          {
+            "name": "Mothers Union"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Mothers Union – [name] (Chair Lady",
+            "path": "/ministries.php",
+            "read": "2026-06-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men’s Club – New England Christian Men Association (NECMA)"
+          },
+          {
+            "name": "New England Christian Men Association (NECMA)"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Men’s Club – New England Christian Men Association (NECMA) – [name] (Chairman",
+            "path": "/ministries.php",
+            "read": "2026-06-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Men’s Club – New England Christian Men Association (NECMA) – [name] (Chairman",
+            "path": "/",
+            "read": "2026-06-13",
+            "basis": "stated"
+          }
+        ]
+      },
       "musicArts": {
         "value": [
           {
@@ -224,8 +295,7 @@
         "value": [
           {
             "kind": "service_projects",
-            "name": "Mothers Mercy Home support",
-            "partner": "Mothers Mercy Home, Kianjogu, Limuru, Kenya"
+            "name": "Mothers Mercy Home support"
           }
         ],
         "badge": "beta",
@@ -237,7 +307,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Our church has been involved in supporting destitute children at the Mercy Home for over ten years",
+            "quote": "Our church has been involved in supporting destitute children at the Mercy Home",
             "path": "/ministries.php",
             "read": "2026-06-13",
             "basis": "stated"
@@ -298,8 +368,8 @@
       },
       "statementOfFaith": {
         "value": {
-          "summary": "Belief in the Holy Trinity, salvation through Jesus Christ, and the divinity of Christ as revealed in the Bible. Adheres to the 3 historic creeds, four ecumenical councils, and the 39 Articles of Religion.",
-          "path": "aboutus.php"
+          "summary": "The church believes in the Holy Trinity, salvation through Jesus Christ, and the divinity of Christ as revealed in the Bible. They adhere to the 3 historic creeds, the four ecumenical councils, and the 39 Articles of Religion.",
+          "path": "Who we are and our Core Values"
         },
         "badge": "alpha",
         "evidence": [
@@ -393,12 +463,48 @@
         "value": [
           {
             "role": "assistant_pastor"
+          },
+          {
+            "role": "priest"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "business_finance"
+          },
+          {
+            "role": "volunteer_leader"
           }
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "Rev. [name] (Assistant Pastor",
+            "quote": "[name] (Assistant Pastor",
+            "path": "/ministries.php",
+            "read": "2026-06-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] (Rector",
+            "path": "/ministries.php",
+            "read": "2026-06-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Church Secretary - [name]",
+            "path": "/ministries.php",
+            "read": "2026-06-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Church Treasurer - [name]",
+            "path": "/ministries.php",
+            "read": "2026-06-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Church Warden - [name]",
             "path": "/ministries.php",
             "read": "2026-06-13",
             "basis": "stated"
@@ -440,7 +546,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "St Paul’s Community Church",
+            "quote": "St Paul’s Community Church exists to glorify God",
             "path": "/aboutus.php",
             "read": "2026-06-13",
             "basis": "stated"
@@ -460,12 +566,12 @@
         ]
       },
       "selfDescription": {
-        "value": "a community of believers joined together with the purpose of worshipping and glorifying the Lord Almighty",
+        "value": "A close-knit congregation of about 60 active families who share a common desire to worship and fellowship together, and value each other as brothers and sisters.",
         "badge": "published",
         "evidence": [
           {
-            "quote": "St Paul’s Community Church is a community of believers joined together with the purpose of worshipping and glorifying the Lord Almighty",
-            "path": "/",
+            "quote": "We are a close-knit congregation of about 60 active families who share a common desire to worship and fellowship together, and value each other as brothers and sisters",
+            "path": "/aboutus.php",
             "read": "2026-06-13",
             "basis": "stated"
           }
@@ -503,10 +609,6 @@
           },
           {
             "kind": "diocese",
-            "name": "Anglican Dioc"
-          },
-          {
-            "kind": "diocese",
             "name": "Anglican Diocese in New England"
           }
         ],
@@ -515,12 +617,6 @@
           {
             "quote": "a diocese in the Anglican Church in North America",
             "path": "/aboutus.php",
-            "read": "2026-06-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "joined to the Anglican Dioc",
-            "path": "/",
             "read": "2026-06-13",
             "basis": "stated"
           },
@@ -535,12 +631,12 @@
       "coreValues": {
         "value": [
           "Christ-centered",
-          "Full inclusiveness in choosing leaders",
-          "Priesthood of the believer",
-          "Service to God, members, and community",
-          "Strong Biblical study",
-          "The whole Bible",
-          "Acceptance"
+          "full inclusiveness in choosing leaders",
+          "priesthood of the believer",
+          "service to God, other members and the community",
+          "strong Biblical study",
+          "the whole Bible",
+          "acceptance"
         ],
         "badge": "alpha",
         "evidence": [

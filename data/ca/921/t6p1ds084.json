@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -35,6 +35,15 @@
             "day": "sunday",
             "time": "09:00",
             "kind": "divine_service",
+            "name": "Divine Service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:40",
+            "kind": "bible_study",
+            "name": "The Gospel According to Mark",
             "language": "en",
             "seasonal": false
           },
@@ -44,13 +53,6 @@
             "kind": "prayer",
             "language": "en",
             "seasonal": false
-          },
-          {
-            "day": "wednesday",
-            "time": "18:30",
-            "kind": "midweek",
-            "language": "en",
-            "seasonal": true
           }
         ],
         "badge": "beta",
@@ -58,31 +60,31 @@
           {
             "quote": "Divine Service — Sundays at 9:00 a.m",
             "path": "/",
-            "read": "2026-03-18",
+            "read": "2026-12-26",
             "basis": "stated"
           },
           {
             "quote": "Worship is each Sunday at 9:00 a.m",
             "path": "/what-to-expect",
-            "read": "2026-03-18",
+            "read": "2026-12-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Gospel According to Mark — Sundays at 10:40 a.m",
+            "path": "/",
+            "read": "2026-12-26",
             "basis": "stated"
           },
           {
             "quote": "Matins — Tuesdays at 9:00 a.m",
             "path": "/",
-            "read": "2026-03-18",
+            "read": "2026-12-26",
             "basis": "stated"
           },
           {
             "quote": "We also observe Matins each Tuesday at 9:00 a.m",
             "path": "/what-to-expect",
-            "read": "2026-03-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "Midweek Lenten Worship Services\n\n\nWednesdays at 6:30 p.m",
-            "path": "/",
-            "read": "2026-03-18",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
@@ -96,17 +98,42 @@
           {
             "quote": "we follow the order of service of Divine Service, Setting Three",
             "path": "/what-to-expect",
-            "read": "2026-03-18",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
       }
     },
     "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "PoP Lunch Group",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "community_group"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "PoP Lunch Group — Second Thursday of the month at 11:30 a.m",
+            "path": "/events",
+            "read": "2026-12-26",
+            "basis": "stated"
+          }
+        ]
+      },
       "adultEducation": {
         "value": [
           {
-            "name": "Bible Studies",
+            "name": "The Gospel According to Mark",
             "ages": {
               "min": "adult",
               "max": "adult"
@@ -118,19 +145,22 @@
                 ],
                 "time": "10:40",
                 "frequency": "weekly"
-              },
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "The Book of Exodus",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
               {
                 "days": [
                   "tuesday"
                 ],
                 "time": "09:30",
-                "frequency": "weekly"
-              },
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "time": "19:00",
                 "frequency": "weekly"
               }
             ],
@@ -140,9 +170,93 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Bible Studies",
+            "quote": "The Gospel According to Mark — Sundays at 10:40 a.m",
             "path": "/",
-            "read": "2026-03-18",
+            "read": "2026-12-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Book of Exodus — Tuesdays at 9:30 a.m",
+            "path": "/",
+            "read": "2026-12-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Book of Exodus — Wednesdays at 7:00 p.m",
+            "path": "/",
+            "read": "2026-12-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Mens Breakfast",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "frequency": "monthly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Mens Breakfast — First Thursday of the month at 9:00 a.m",
+            "path": "/events",
+            "read": "2026-12-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Mens Breakfast",
+            "when": "First Thursday of the month"
+          },
+          {
+            "kind": "community",
+            "name": "PoP Lunch Group",
+            "when": "Second Thursday of the month"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Mens Breakfast — First Thursday of the month at 9:00 a.m",
+            "path": "/events",
+            "read": "2026-12-26",
+            "basis": "stated"
+          },
+          {
+            "quote": "PoP Lunch Group — Second Thursday of the month at 11:30 a.m",
+            "path": "/events",
+            "read": "2026-12-26",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "other",
+            "name": "Christian witness and love locally, domestically, and abroad"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Engages in acts of Christian witness and love locally, domestically, and abroad",
+            "path": "/",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
@@ -156,19 +270,19 @@
           {
             "quote": "Prince of Peace is a Lutheran Church",
             "path": "/",
-            "read": "2026-03-18",
+            "read": "2026-12-26",
             "basis": "stated"
           },
           {
             "quote": "Prince of Peace Lutheran Church is a member congregation of The Lutheran Church—Missouri Synod (LCMS",
             "path": "/statement-of-beliefs-1",
-            "read": "2026-03-18",
+            "read": "2026-12-26",
             "basis": "stated"
           },
           {
             "quote": "We are a congregation of The Lutheran Church—Missouri Synod (LCMS",
             "path": "/about-us",
-            "read": "2026-03-18",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
@@ -182,22 +296,22 @@
           {
             "quote": "We are a congregation of The Lutheran Church—Missouri Synod (LCMS",
             "path": "/about-us",
-            "read": "2026-03-18",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
       },
       "statementOfFaith": {
         "value": {
-          "summary": "The church bases its teachings on the Bible, emphasizes salvation by grace through faith in Jesus Christ, and embraces God's Word, the sacraments, and prayer as the center of worship.",
-          "path": "/"
+          "summary": "A Christian church that bases teachings on the Bible, emphasizes salvation by grace through faith in Jesus Christ, and embraces God's Word, sacraments, and prayer.",
+          "path": "https://princeofpeacesd.net/"
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Bases its teachings on the Bible.\n\n * Emphasizes salvation by grace through faith in Jesus Christ and His death on the cross.\n\n * Embraces God’s Word, the sacraments, and prayer as the center of Christian worship",
+            "quote": "Bases its teachings on the Bible.\n\n * Emphasizes salvation by grace through faith in Jesus Christ and His death on the cross",
             "path": "/",
-            "read": "2026-03-18",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
@@ -236,7 +350,7 @@
           {
             "quote": "We further hold to those documents of faith called the Lutheran Confessions, also known as the Book of Concord of 1580",
             "path": "/statement-of-beliefs-1",
-            "read": "2026-03-18",
+            "read": "2026-12-26",
             "basis": "stated"
           },
           {
@@ -292,13 +406,13 @@
           {
             "quote": "Holy Communion every Sunday",
             "path": "/",
-            "read": "2026-03-18",
+            "read": "2026-12-26",
             "basis": "stated"
           },
           {
             "quote": "We celebrate Holy Communion each Sunday",
             "path": "/what-to-expect",
-            "read": "2026-03-18",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
@@ -315,7 +429,26 @@
           {
             "quote": "Our Pastor — Rev. Paul Willweber",
             "path": "/about-us",
-            "read": "2026-03-18",
+            "read": "2026-12-26",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 1998,
+          "education": [
+            "Concordia College",
+            "Concordia Seminary"
+          ],
+          "summary": "Pastor Willweber received a Master of Divinity from Concordia Seminary in St. Louis, MO in 1995 and has served Prince of Peace since 1998."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In 1998 he was called to Prince of Peace Lutheran Church in San Diego, where he continues to serve as pastor",
+            "path": "/about-us",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
@@ -337,27 +470,26 @@
           {
             "quote": "Our Organist and Choir Director -- [name]",
             "path": "/about-us",
-            "read": "2026-03-18",
+            "read": "2026-12-26",
             "basis": "stated"
           },
           {
             "quote": "[name] serves Prince of Peace as secretary",
             "path": "/about-us",
-            "read": "2026-03-18",
+            "read": "2026-12-26",
             "basis": "stated"
           },
           {
             "quote": "Our Custodian and Groundskeeper\n\n[name] maintains our facilities and grounds",
             "path": "/about-us",
-            "read": "2026-03-18",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
       },
       "womenInLeadership": {
         "value": {
-          "stance": "male_only_clergy",
-          "femaleLeadersListed": true
+          "stance": "male_only_clergy"
         },
         "badge": "alpha",
         "evidence": [
@@ -378,7 +510,7 @@
           {
             "quote": "Prince of Peace Lutheran Church",
             "path": "/",
-            "read": "2026-03-18",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
@@ -390,19 +522,19 @@
           {
             "quote": "A San Diego Church Centered around the Gospel of Jesus Christ",
             "path": "/",
-            "read": "2026-03-18",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
       },
       "history": {
-        "value": "The congregation has been located in the Allied Gardens neighborhood of San Diego since 1956.",
+        "value": "Prince of Peace Lutheran Church has been located in the Allied Gardens neighborhood of San Diego since 1956.",
         "badge": "beta",
         "evidence": [
           {
             "quote": "Our congregation has been in the Allied Gardens neighborhood of San Diego since 1956",
             "path": "/about-us",
-            "read": "2026-03-18",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
@@ -414,7 +546,7 @@
           {
             "quote": "Our congregation has been in the Allied Gardens neighborhood of San Diego since 1956",
             "path": "/about-us",
-            "read": "2026-03-18",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]
@@ -428,10 +560,6 @@
           {
             "kind": "synod",
             "name": "The Lutheran Church—Missouri Synod"
-          },
-          {
-            "kind": "synod",
-            "name": "The Lutheran Church—Missouri Synod (LCMS)"
           }
         ],
         "badge": "beta",
@@ -439,36 +567,19 @@
           {
             "quote": "Missouri Synod (LCMS) Church in San Diego",
             "path": "/",
-            "read": "2026-03-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "We are a congregation of The Lutheran Church—Missouri Synod (LCMS",
-            "path": "/about-us",
-            "read": "2026-03-18",
+            "read": "2026-12-26",
             "basis": "stated"
           },
           {
             "quote": "Prince of Peace Lutheran Church is a member congregation of The Lutheran Church—Missouri Synod (LCMS",
             "path": "/statement-of-beliefs-1",
-            "read": "2026-03-18",
+            "read": "2026-12-26",
             "basis": "stated"
-          }
-        ]
-      },
-      "coreValues": {
-        "value": [
-          "Bases its teachings on the Bible",
-          "Emphasizes salvation by grace through faith in Jesus Christ",
-          "Embraces God’s Word, the sacraments, and prayer",
-          "Engages in acts of Christian witness and love"
-        ],
-        "badge": "alpha",
-        "evidence": [
+          },
           {
-            "quote": "Bases its teachings on the Bible.\n\n * Emphasizes salvation by grace through faith in Jesus Christ … Embraces God’s Word, the sacraments, and prayer … Engages in acts of Christian witness and love",
-            "path": "/",
-            "read": "2026-03-18",
+            "quote": "We are a congregation of The Lutheran Church—Missouri Synod (LCMS",
+            "path": "/about-us",
+            "read": "2026-12-26",
             "basis": "stated"
           }
         ]

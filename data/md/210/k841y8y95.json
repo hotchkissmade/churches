@@ -31,11 +31,94 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "cmn",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "eng",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "中文崇拜：星期日上午 11:00",
+            "path": "/home",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "英文崇拜：星期日上午 11:00",
+            "path": "/home",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "languages": {
+        "value": [
+          "eng",
+          "cmn"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "中文崇拜 … 英文崇拜",
+            "path": "/home",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "主日學 ： 星期日上午 9:45",
+            "path": "/home",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church adheres to the Southern Baptist Faith and Message (1963, revised 2000). It emphasizes the authority of the Bible, baptism by immersion, and the Lord's Supper.",
+          "path": "/about-us"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "本會遵守主後1963年(並於2000年修訂)美南浸信會的信仰宣言( 中文 ,English",
+            "path": "/about-us",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "It has God for its author, salvation for its end, and truth, without any mixture of error, for its matter.",
@@ -47,7 +130,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The eternal triune God reveals Himself to us as Father, Son, and Holy Spirit, with distinct personal attributes, but without division of nature, essence, or being.",
@@ -69,6 +152,20 @@
           }
         ]
       },
+      "creeds": {
+        "value": [
+          "bfm_2000"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "本會遵守主後1963年(並於2000年修訂)美南浸信會的信仰宣言",
+            "path": "/about-us",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "lgbtqStance": {
         "value": {
           "stance": "traditional"
@@ -85,32 +182,6 @@
       }
     },
     "sacraments": {
-      "baptismMode": {
-        "value": [
-          "immersion"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Christian baptism is the immersion of a believer in water in the name of the Father, the Son, and the Holy Spirit.",
-            "path": "https://bfm.sbc.net/bfm2000/",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
-      "baptismSubjects": {
-        "value": "believers_only",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Christian baptism is the immersion of a believer in water in the name of the Father, the Son, and the Holy Spirit.",
-            "path": "https://bfm.sbc.net/bfm2000/",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
       "baptismMeaning": {
         "value": "ordinance_symbol",
         "badge": "beta",
@@ -131,6 +202,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "本會持守的聖禮是浸禮和主餐",
+            "path": "/about-us",
+            "read": "2026-07-17",
+            "basis": "stated"
+          },
+          {
             "quote": "Being a church ordinance, it is prerequisite to the privileges of church membership and to the Lord’s Supper. The Lord’s Supper is a symbolic act of obedience whereby members of the church",
             "path": "https://bfm.sbc.net/bfm2000/",
             "read": "2026-10-28",
@@ -140,7 +217,7 @@
       },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Being a church ordinance, it is prerequisite to the privileges of church membership and to the Lord’s Supper.",
@@ -152,6 +229,21 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "張瑞新",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "牧師：張瑞新牧師",
+            "path": "/home",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "congregational"
@@ -163,6 +255,93 @@
             "path": "https://bfm.sbc.net/bfm2000/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "遵照聖經造就能夠舍己，背著十字架跟從主，結出善果的門徒。",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "使命\n\n\n\n遵照聖經造就能夠舍己，背著十字架跟從主，結出善果的門徒",
+            "path": "/home",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Founded in January 1981 by Pastor Jianzhong Zhou with a dozen members, the church moved through several locations including Oakland Mill Village Center and Wilde Lake Village Center before settling in Ellicott City in 1995 and purchasing its permanent facility in 2001.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "在神的帶領下, 本會於一九八一年一月, 由周建中牧師召集十幾位弟兄姊妹成立",
+            "path": "/about-us",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1981,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "本會於一九八一年一月",
+            "path": "/about-us",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "culturalIdentity": {
+        "value": [
+          "chinese"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "哥倫比亞華人浸信會",
+            "path": "/about-us",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Southern Baptist Convention"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "本會遵守主後1963年(並於2000年修訂)美南浸信會的信仰宣言",
+            "path": "/about-us",
+            "read": "2026-07-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Worship",
+          "Fellowship",
+          "Discipleship",
+          "Ministry",
+          "Missions"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "崇拜是基督徒的生活方式, 團契是主內肢體的連結, 門徒訓練使我們學習更像耶穌, 教會服事讓我們在事奉中成長, 而差傳乃是基督交付我們的大使命",
+            "path": "/about-us",
+            "read": "2026-07-17",
+            "basis": "stated"
           }
         ]
       }

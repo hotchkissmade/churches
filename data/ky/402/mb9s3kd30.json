@@ -35,7 +35,119 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "17:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays at 10:30 AM at Maybe It’s Fate",
+            "path": "/",
+            "read": "2026-07-11",
+            "basis": "stated"
+          },
+          {
+            "quote": "Fourth Sundays at 5 PM, location changes monthly",
+            "path": "/worship",
+            "read": "2026-07-11",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Maybe It’s Fate",
+            "address": {
+              "street": "1425 Story Ave.",
+              "city": "Louisville",
+              "state": "KY",
+              "zip": "40206",
+              "kind": "physical"
+            },
+            "kind": "rented_venue"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "at Maybe It’s Fate, an artist coop third space located at 1425 Story Ave",
+            "path": "/",
+            "read": "2026-07-11",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "informal"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "make our worship informal and inviting",
+            "path": "/worship",
+            "read": "2026-07-11",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Group Spiritual Companionship",
+            "kind": "community_group"
+          },
+          {
+            "name": "IGIC",
+            "kind": "community_group"
+          },
+          {
+            "name": "Sacred Belovedness Small Group",
+            "kind": "affinity"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Group Spiritual Companionship is a small group where committed participants have a facilitated structure to process our spiritual questions",
+            "path": "/small-groups",
+            "read": "2026-07-11",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our Intergenerational Intentional Community (IGIC) is a mixture of multi-age adults and youth exploring faith and mission together",
+            "path": "/small-groups",
+            "read": "2026-07-11",
+            "basis": "stated"
+          },
+          {
+            "quote": "In this small group we’ll unpack the harmful messages of diet culture specifically, and wrestle with where God is",
+            "path": "/small-groups",
+            "read": "2026-07-11",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "creeds": {
         "value": [
@@ -44,10 +156,30 @@
           "westminster_standards",
           "book_of_confessions"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Confessions contains the Nicene Creed, the Apostles’ Creed, the Scots Confession, the Heidelberg Catechism, the Second Helvetic Confession, the Westminster Confession of Faith, the Shorter Catechism, the Larger Catechism",
+            "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
+            "read": "2026-10-28",
+            "basis": "denomination_default"
+          }
+        ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "affirming"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are LGBTQIA+ individuals and allies who boldly gather as a faith community of practice",
+            "path": "/about-us",
+            "read": "2026-07-11",
+            "basis": "stated"
+          },
+          {
+            "quote": "God unites persons through baptism regardless of race, ethnicity, age, sex, gender identity, sexual orientation, disability, geography, or theological conviction. There is therefore no place in the life of the Church for discrimination against any person.",
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
@@ -62,7 +194,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The water used for Baptism should be from a local source, and may be applied with the hand, by pouring, or through immersion.",
@@ -86,8 +218,14 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We celebrate the gift of communion every week and ALL are welcome to participate",
+            "path": "/worship",
+            "read": "2026-07-11",
+            "basis": "stated"
+          },
           {
             "quote": "All who come to the table are offered the bread and cup, regardless of their age or understanding.",
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
@@ -98,8 +236,14 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We celebrate the gift of communion every week",
+            "path": "/worship",
+            "read": "2026-07-11",
+            "basis": "stated"
+          },
           {
             "quote": "The Lord’s Supper shall be celebrated as a regular part of the Service for the Lord’s Day, preceded by the proclamation of the Word, in the gathering of the people of God.",
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
@@ -110,6 +254,40 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Abbi Heimach-Snipes",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Abbi Heimach-Snipes (she/her",
+            "path": "/our-pastor",
+            "read": "2026-07-11",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "College of Wooster in Women’s, Gender, and Sexuality Studies",
+            "Religious Studies",
+            "Master of Divinity from McCormick Theological Seminary"
+          ],
+          "summary": "Abbi has served as a pastor at Fourth Presbyterian Church in Chicago, IL, St. Christopher's Episcopal Church in Oak Park, IL, and at The First Presbyterian Church of LaPorte, IN. She also has experience as an organizer and trainer for Crossroads Antiracism Organizing and Training."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Abbi has served as a pastor at Fourth Presbyterian Church in Chicago, IL, St. Christopher's Episcopal Church in Oak Park, IL, and at The First Presbyterian Church of LaPorte, IN",
+            "path": "/our-pastor",
+            "read": "2026-07-11",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "presbyterian",
@@ -131,13 +309,64 @@
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Christ alone rules, calls, teaches, and uses the Church as he wills, exercising his authority by the ministry of women and men for the establishment and extension of God’s new creation.",
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "selfDescription": {
+        "value": "An intentionally welcoming faith community to LGBTQIA+ people that provides grounding in a world of chaos and despair.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Are you looking for a faith community that’s intentionally welcoming to LGBTQIA+ people? Are you looking for grounding in a world of chaos and despair",
+            "path": "/",
+            "read": "2026-07-11",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The congregation recently addressed the abuse of power by a former co-founding pastor, cooperating with a Mid-Kentucky Presbytery investigation that concluded in 2024.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In 2023-2024, we focused this work on addressing the abuse of power from a former co-founding pastor of our church",
+            "path": "/about-us",
+            "read": "2026-07-11",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "providing a safe and inclusive space",
+          "strong pastoral boundaries",
+          "accountability",
+          "love",
+          "acceptance",
+          "justice"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our mission and core values include providing a safe and inclusive space … core components of safety must include strong pastoral boundaries and accountability",
+            "path": "/about-us",
+            "read": "2026-07-11",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our vision remains unwavering: to be a beacon of love, acceptance, and justice",
+            "path": "/about-us",
+            "read": "2026-07-11",
+            "basis": "stated"
           }
         ]
       }

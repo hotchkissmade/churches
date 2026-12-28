@@ -27,7 +27,120 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "name": "Adult Church",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:00",
+            "kind": "youth",
+            "name": "NextGen Night",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "18:00",
+            "kind": "bible_study",
+            "name": "Adult Bible Study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Adult Church - Sundays at 10:30 am",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Kids Church - Sundays at 10:30 am",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Adult Church - Sundays at 10:30 am",
+            "path": "/about-us",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Kids Church - Sundays at 10:30 am",
+            "path": "/about-us",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "NextGen Night - Wednesdays at 6 pm",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "NextGen Night - Wednesdays at 6 pm",
+            "path": "/about-us",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Adult Bible Study - Thursdays at 6 pm",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Adult Bible Study - Thursdays at 6 pm",
+            "path": "/about-us",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Adult Bible Study",
+            "ages": {
+              "min": "Adult",
+              "max": "Adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Adult Bible Study - Thursdays at 6 pm",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "sacraments": {
       "baptismMeaning": {
         "value": "ordinance_symbol",
@@ -58,17 +171,157 @@
       }
     },
     "leadership": {
+      "leadPastorBio": {
+        "value": {
+          "summary": "Shane is a pastor, communicator, and leader known for delivering clear, biblically grounded messages that challenge and inspire people to live on purpose. With a passion for spiritual formation and the next generation, he equips individuals and churches to build healthy rhythms, lead with intention, and walk confidently in their calling."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Shane is a pastor, communicator, and leader known for delivering clear, biblically grounded messages that challenge and inspire people to live on purpose",
+            "path": "/staff-leaders",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "executive_pastor"
+          },
+          {
+            "role": "children"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Executive Pastor\n\n[name]",
+            "path": "/staff-leaders",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Children's Pastor\n\n[name]",
+            "path": "/staff-leaders",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Community Resources Director\n\n[name]",
+            "path": "/staff-leaders",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
+          {
+            "quote": "Women are called and empowered for leadership ministry, including preaching in our services",
+            "path": "/about-us",
+            "read": "2026-08-23",
+            "basis": "stated"
+          },
           {
             "quote": "we will intentionally prepare and release men and women across generations and cultures into all positions of leadership and areas of ministry.",
             "path": "https://www.foursquare.org/about/beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Seek the Lost, Make Disciples, Equip the Saints",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Seek the Lost, Make Disciples, Equip the Saints",
+            "path": "/about-us",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We gather in the same place at the same time to glorify God, and have our lives transformed by the power of His Word.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We gather in the same place at the same time to glorify God, and have our lives transformed by the power of His Word",
+            "path": "/",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Foursquare Church"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are a part of the Foursquare Church movement",
+            "path": "/about-us",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Prayer",
+          "Worship",
+          "the Word",
+          "Discipleship",
+          "Benevolence"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Values\n\nPrayer, Worship, the Word, Discipleship, and Benevolence",
+            "path": "/about-us",
+            "read": "2026-08-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We have several sermons unpacking these beliefs in more detail, which you can view on our YouTube channel",
+            "path": "/about-us",
+            "read": "2026-08-23",
+            "basis": "stated"
           }
         ]
       }

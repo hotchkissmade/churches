@@ -31,11 +31,187 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday:\nWorship 9AM",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "721 South Market Street",
+            "city": "Winamac",
+            "state": "IN",
+            "zip": "46996",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Luke Lutheran Church\n721 South Market Street\nWinamac, IN 46996",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "St. Luke Lutheran Church",
+            "address": {
+              "street": "721 South Market Street",
+              "city": "Winamac",
+              "state": "IN",
+              "zip": "46996",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "St. Luke Lutheran Church\n721 South Market Street\nWinamac, IN 46996",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We live-stream our services on Facebook every Sunday at 9:00 AM",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School\n 10:30AM",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "submit a prayer request to St. Luke"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Click the praying hands to submit a prayer request to St. Luke",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St Luke Lutheran Church became a member congregation of the Lutheran Church Missouri Synod Indiana District",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "St Luke Lutheran is a church of the Lutheran Church Missouri Synod",
+            "path": "/our-beliefs",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St Luke Lutheran is a church of the Lutheran Church Missouri Synod",
+            "path": "/our-beliefs",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church follows the Bible-based teachings of Martin Luther, summarized by Grace alone, Faith alone, and Scripture alone.",
+          "path": "Our Beliefs"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The teaching of Luther and the reformers can be summarized in three phrases: Grace alone, Faith alone, Scripture alone",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,13 +223,25 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We believe that we are saved only by God’s grace. The Bible says that this gift of grace comes to us only through faith in Jesus Christ",
+            "path": "/our-beliefs",
+            "read": "2026-06-18",
+            "basis": "stated"
           }
         ]
       },
@@ -64,7 +252,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -100,9 +288,29 @@
           }
         ]
       },
+      "ritesOffered": {
+        "value": [
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Lord gives us His body and His blood",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Click here to read more about our Holy Communion practice",
+            "path": "/our-beliefs",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -114,17 +322,116 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "David Gray",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "He was ordained and installed as pastor of the dual parish of St. Luke Winamac and St. Mark Medaryville on June 14, 2026",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. Luke Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St Luke Lutheran Church",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "The rhythm of our worship is from Him to us, and then back to Him.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The rhythm of our worship is from Him to us, and then back to Him",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "St Luke Lutheran Church became a member congregation of the Lutheran Church Missouri Synod Indiana District on December 31, 1944.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "St Luke Lutheran Church became a member congregation of the Lutheran Church Missouri Synod Indiana District on December 31, 1944",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Lutheran Church Missouri Synod"
+          },
+          {
+            "kind": "district",
+            "name": "Indiana District"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "St Luke Lutheran is a church of the Lutheran Church Missouri Synod",
+            "path": "/our-beliefs",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "St Luke Lutheran Church became a member congregation of the Lutheran Church Missouri Synod Indiana District",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "paypal",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are now set up to accept your offerings and other donations electronically using PayPal",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
           }
         ]
       }

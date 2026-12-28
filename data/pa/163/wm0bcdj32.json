@@ -24,11 +24,131 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "other",
+            "name": "School Time",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "School Time\nSunday-9:00 am",
+            "path": "/",
+            "read": "2026-06-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday-11:00 am",
+            "path": "/",
+            "read": "2026-06-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "156 Cooperstown Road",
+            "city": "Cooperstown",
+            "state": "PA",
+            "zip": "16317",
+            "kind": "physical"
+          },
+          {
+            "street": "PO Box 216",
+            "city": "Cooperstown",
+            "state": "PA",
+            "zip": "16317",
+            "kind": "mailing"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Physical\n156 Cooperstown Road\nCooperstown, PA 16317",
+            "path": "/",
+            "read": "2026-06-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mailing\nPO Box 216\nCooperstown, PA 16317-0216",
+            "path": "/",
+            "read": "2026-06-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Cooperstown U M Church",
+            "address": {
+              "street": "156 Cooperstown Road",
+              "city": "Cooperstown",
+              "state": "PA",
+              "zip": "16317",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Physical\n156 Cooperstown Road\nCooperstown, PA 16317",
+            "path": "/",
+            "read": "2026-06-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "School Time",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "School Time\nSunday-9:00 am",
+            "path": "/",
+            "read": "2026-06-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -40,7 +160,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
@@ -105,7 +225,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
@@ -117,17 +237,64 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "David A McVay",
+          "title": "Senior Pastor",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor(s)\nDavid A McVay\nSenior Pastor",
+            "path": "/",
+            "read": "2026-06-05",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Cooperstown U M Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Cooperstown U M Church",
+            "path": "/",
+            "read": "2026-06-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "district",
+            "name": "Franklin District"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Franklin District",
+            "path": "/",
+            "read": "2026-06-05",
+            "basis": "stated"
           }
         ]
       }

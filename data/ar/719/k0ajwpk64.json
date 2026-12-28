@@ -27,13 +27,176 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Morning Worship at 10:30 AM",
+            "path": "/",
+            "read": "2026-12-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "Morning Worship\n\n10:30 AM",
+            "path": "/events",
+            "read": "2026-12-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bible Study (Wed)6:00 PM",
+            "path": "/about",
+            "read": "2026-12-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Evening Bible Study\n\nEvery Wednesday at 6:00 PM",
+            "path": "/events",
+            "read": "2026-12-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "503 S. Morrow St",
+            "city": "Mena",
+            "state": "AR",
+            "zip": "72634",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "503 S. Morrow St, Mena, AR",
+            "path": "/",
+            "read": "2026-12-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Mena Church of the Nazarene",
+            "address": {
+              "street": "503 S. Morrow St",
+              "city": "Mena",
+              "state": "AR",
+              "zip": "72634",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The church is located across the street from the Mena High School at 503 S. Morrow St",
+            "path": "/",
+            "read": "2026-12-03",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Join us for Sunday School at 9:30 AM",
+            "path": "/",
+            "read": "2026-12-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "/prayer-request",
+          "groups": [
+            {
+              "name": "Prayer Team"
+            }
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our Prayer Team is Here … Every request submitted is … lifted up before the Lord by [name] Pam and our dedicated church prayer team",
+            "path": "/prayer-request",
+            "read": "2026-12-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Weekly Devotionals"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Start your week in God's Word with weekly devotionals and scripture reflections from Pastor Pam Curry",
+            "path": "/weekly-devotion",
+            "read": "2026-12-03",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Holiness",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "emphasis on Holiness and Sanctification, the main doctrine of The Church of the Nazarene",
+            "path": "/",
+            "read": "2026-12-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "spread the message of scriptural holiness across lands",
+            "path": "/about",
+            "read": "2026-12-03",
+            "basis": "stated"
+          }
+        ]
+      },
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Church of the Nazarene is a Protestant Christian church in the Wesleyan-Holiness tradition.",
@@ -45,7 +208,7 @@
       },
       "scriptureView": {
         "value": "infallible",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "given by divine inspiration, inerrantly revealing the will of God concerning us in all things necessary to our salvation",
@@ -57,13 +220,25 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "WE BELIEVE in one God—the Father, Son, and Holy Spirit.",
             "path": "https://nazarene.org/what-we-believe",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "whosoever repents and believes on the Lord Jesus Christ is justified and regenerated and saved from the dominion of sin",
+            "path": "/about",
+            "read": "2026-12-03",
+            "basis": "stated"
           }
         ]
       }
@@ -75,7 +250,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism may be administered by sprinkling, pouring, or immersion.",
@@ -111,13 +286,134 @@
       },
       "communionAccess": {
         "value": "believers",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Those who have faith in Christ and love for the saints are invited by Christ to participate as often as possible.",
             "path": "https://nazarene.org/what-we-believe",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Pam Curry",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Pam Curry has been the pastor of Mena Church of the Nazarene for the past 6 years",
+            "path": "/",
+            "read": "2026-12-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "Led by Pastor Pam Curry, our church is centered on practical scripture teaching",
+            "path": "/about",
+            "read": "2026-12-03",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Mena Church of the Nazarene",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to Mena Church of the Nazarene",
+            "path": "/",
+            "read": "2026-12-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "About Mena Church of the Nazarene",
+            "path": "/about",
+            "read": "2026-12-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "We're passionate about reaching youth, young families, and our Hispanic neighbors in Mena, Arkansas.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We're passionate about reaching youth, young families, and our Hispanic neighbors in Mena, Arkansas",
+            "path": "/",
+            "read": "2026-12-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A small but growing community of believers who love Jesus and love people.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "a small but growing community of believers who love Jesus and love people",
+            "path": "/",
+            "read": "2026-12-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Church of the Nazarene"
+          },
+          {
+            "kind": "conference",
+            "name": "South Arkansas Church of the Nazarene"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "the main doctrine of The Church of the Nazarene",
+            "path": "/",
+            "read": "2026-12-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Church of the Nazarene stands on the historic Christian faith",
+            "path": "/about",
+            "read": "2026-12-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "an Ordained Elder through the South Arkansas Church of the Nazarene",
+            "path": "/",
+            "read": "2026-12-03",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Great Commission",
+          "scriptural holiness"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a Great Commission church",
+            "path": "/about",
+            "read": "2026-12-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "spread the message of scriptural holiness across lands",
+            "path": "/about",
+            "read": "2026-12-03",
+            "basis": "stated"
           }
         ]
       }

@@ -27,10 +27,18 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "other",
+            "name": "Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
           {
             "day": "sunday",
             "time": "11:00",
@@ -42,7 +50,7 @@
             "day": "sunday",
             "time": "18:00",
             "kind": "main_worship",
-            "language": "es",
+            "language": "spa",
             "seasonal": false
           },
           {
@@ -55,6 +63,12 @@
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Sunday School at 10am",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
           {
             "quote": "Sunday Morning Worship at 11am",
             "path": "/",
@@ -118,37 +132,13 @@
             "basis": "stated"
           }
         ]
-      },
-      "officeHours": {
-        "value": [
-          {
-            "days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "time": "08:00",
-            "frequency": "weekly"
-          }
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Mon\n\n08:00 am – 04:00 pm\n\nTue\n\n08:00 am – 04:00 pm\n\nWed\n\n08:00 am – 04:00 pm\n\nThu\n\n08:00 am – 04:00 pm\n\nFri\n\n08:00 am – 04:00 pm",
-            "path": "/",
-            "read": "2026-11-01",
-            "basis": "stated"
-          }
-        ]
       }
     },
     "family": {
       "children": {
         "value": [
           {
-            "name": "Children's classes",
+            "name": "Children's Classes",
             "ages": {
               "min": "0",
               "max": "11"
@@ -177,7 +167,7 @@
       "youth": {
         "value": [
           {
-            "name": "Teenager classes",
+            "name": "Teenager Classes",
             "ages": {
               "min": "12",
               "max": "17"
@@ -204,12 +194,35 @@
         ]
       }
     },
+    "ministries": {
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Food and Clothing Distribution"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We have a weekly food and clothing distribution that is free to everyone",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "community": {
       "outreach": {
         "value": [
           {
+            "kind": "clothing",
+            "name": "Clothing Distribution"
+          },
+          {
             "kind": "food",
-            "name": "food and clothing distribution"
+            "name": "Food Pantry"
           }
         ],
         "badge": "beta",
@@ -230,33 +243,15 @@
       }
     },
     "beliefs": {
-      "tradition": {
-        "value": "Baptist",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Wasco Free Will Baptist Church",
-            "path": "/",
-            "read": "2026-11-01",
-            "basis": "stated"
-          },
-          {
-            "quote": "uphold the King James Only tradition",
-            "path": "/",
-            "read": "2026-11-01",
-            "basis": "stated"
-          }
-        ]
-      },
       "statementOfFaith": {
         "value": {
-          "summary": "A Bible believing and conservative community that believes every soul is worth saving, following King James Only teachings and focusing on the saving knowledge of Jesus Christ.",
+          "summary": "A Bible-believing, conservative community that upholds the King James Only tradition and believes in the saving knowledge of Jesus Christ.",
           "path": "https://wfwbc.org"
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "We are a Bible believing and conservative community that still believes every soul is worth saving! We invite everyone to come to the saving knowledge of our Lord and Savior Jesus Christ through our King James Only teachings",
+            "quote": "We are a Bible believing and conservative community that still believes every soul is worth saving",
             "path": "/",
             "read": "2026-11-01",
             "basis": "stated"
@@ -280,7 +275,7 @@
       "leadPastor": {
         "value": {
           "name": "Paul Hernandez",
-          "title": "Pastor",
+          "title": "Senior Pastor",
           "role": "lead_pastor"
         },
         "badge": "beta",
@@ -311,7 +306,7 @@
       "clergy": {
         "value": [
           {
-            "title": "Pastor",
+            "title": "Spanish Pastor",
             "role": "associate_pastor"
           }
         ],
@@ -319,23 +314,6 @@
         "evidence": [
           {
             "quote": "Pastor [name] Spanish Pastor",
-            "path": "/meet-our-staff",
-            "read": "2026-11-01",
-            "basis": "stated"
-          }
-        ]
-      },
-      "staff": {
-        "value": [
-          {
-            "title": "Sister",
-            "role": "school_principal"
-          }
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Sister [name] Bethany Christian School Administrator",
             "path": "/meet-our-staff",
             "read": "2026-11-01",
             "basis": "stated"

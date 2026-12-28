@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -72,7 +72,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Sunday Mornings\n\n10:00 am",
+            "quote": "Sunday Mornings\n\n10:00 am\n\n\nIn-Person and Virtual Worship",
             "path": "/i-m-new-and-members-update",
             "read": "2026-08-21",
             "basis": "stated"
@@ -97,8 +97,29 @@
           }
         ]
       },
+      "multisite": {
+        "value": {
+          "campusCount": 2
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "at the Covenant Glen Campus and Thursday @ 7:00 pm at the George Memorial Library",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
       "officeHours": {
         "value": [
+          {
+            "days": [
+              "sunday"
+            ],
+            "time": "07:00",
+            "frequency": "weekly"
+          },
           {
             "days": [
               "tuesday",
@@ -108,12 +129,32 @@
             ],
             "time": "09:00",
             "frequency": "weekly"
+          },
+          {
+            "days": [
+              "saturday"
+            ],
+            "time": "09:00",
+            "frequency": "weekly",
+            "note": "Saturdays are for event days only"
           }
         ],
         "badge": "published",
         "evidence": [
           {
+            "quote": "Sundays 7:00 am to 4:00 pm",
+            "path": "/contact",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
             "quote": "Standard Hours : Tuesday-Friday, 9am-5pm",
+            "path": "/contact",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturdays 9:00am to 2:00 pm (event days only",
             "path": "/contact",
             "read": "2026-08-21",
             "basis": "stated"
@@ -142,6 +183,24 @@
           {
             "quote": "A typical service will last about 90 minutes",
             "path": "/i-m-new-and-members-update",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "facebook",
+            "website"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "View worship here on the website or on\nsocial media platforms",
+            "path": "/",
             "read": "2026-08-21",
             "basis": "stated"
           }
@@ -211,35 +270,6 @@
           }
         ]
       },
-      "youth": {
-        "value": [
-          {
-            "name": "Youth Sunday School",
-            "ages": {
-              "min": "6th grade",
-              "max": "12th grade"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "09:00",
-                "frequency": "weekly"
-              }
-            ]
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "9:00 am Sundays - Youth Sunday School",
-            "path": "/youth-ministry",
-            "read": "2026-08-21",
-            "basis": "stated"
-          }
-        ]
-      },
       "marriageFamily": {
         "value": [
           {
@@ -280,20 +310,13 @@
       "adultEducation": {
         "value": [
           {
-            "name": "Wednesday Bible Study",
+            "name": "Fellowship Study",
             "meets": [
               {
                 "days": [
                   "wednesday"
                 ],
                 "time": "12:00",
-                "frequency": "weekly"
-              },
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "time": "19:00",
                 "frequency": "weekly"
               }
             ],
@@ -311,20 +334,12 @@
               }
             ],
             "kind": "bible_study"
-          },
-          {
-            "name": "Journey of a Lifetime: Long Format Study",
-            "kind": "class"
-          },
-          {
-            "name": "New Member Orientation",
-            "kind": "discipleship_course"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Wednesday Bible Study features two extensive group sessions; Fellowship Study at noon and Encounter the Word with [name] at 7:00 pm",
+            "quote": "Wednesday Bible Study features two extensive group sessions; Fellowship Study at noon",
             "path": "/christian-education",
             "read": "2026-08-21",
             "basis": "stated"
@@ -340,36 +355,11 @@
             "path": "/christian-education",
             "read": "2026-08-21",
             "basis": "stated"
-          },
-          {
-            "quote": "Journey of a Lifetime: Long Format Study",
-            "path": "/christian-education",
-            "read": "2026-08-21",
-            "basis": "stated"
-          },
-          {
-            "quote": "New Member Orientation",
-            "path": "/christian-education",
-            "read": "2026-08-21",
-            "basis": "stated"
           }
         ]
       },
       "women": {
         "value": [
-          {
-            "name": "WINGS: Women In God's Service",
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "12:00",
-                "frequency": "weekly",
-                "note": "Meets every second Sunday at noon"
-              }
-            ]
-          },
           {
             "name": "United Women in Faith- CG",
             "meets": [
@@ -392,12 +382,6 @@
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "WINGS meets every second Sunday at noon",
-            "path": "/women",
-            "read": "2026-08-21",
-            "basis": "stated"
-          },
           {
             "quote": "The group meets monthly on the second Thursday, except in June and July",
             "path": "/women",
@@ -743,11 +727,7 @@
           {
             "kind": "other",
             "name": "Back-to-School supply drive",
-            "partner": "community schools and two partnered Apartment Complexes"
-          },
-          {
-            "kind": "food",
-            "name": "Covenant Glen Food Pantry"
+            "partner": "Apartment Complexes through the Liberation Project"
           },
           {
             "kind": "disaster_relief",
@@ -761,14 +741,8 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "fulfill the needs of our congregation, community schools, and our two partnered Apartment Complexes",
+            "quote": "annual Back-to-School supply drive … our two partnered Apartment Complexes through the Liberation Project",
             "path": "/",
-            "read": "2026-08-21",
-            "basis": "stated"
-          },
-          {
-            "quote": "The Food Pantry serves families in the country with emergency food supplies",
-            "path": "/outreach-amp-missions",
             "read": "2026-08-21",
             "basis": "stated"
           },
@@ -780,6 +754,35 @@
           },
           {
             "quote": "The CG mission team travels every other year to the border stocked with dry good food supplies to help our neighbors in need",
+            "path": "/outreach-amp-missions",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
+      "missions": {
+        "value": [
+          {
+            "kind": "short_term_trip",
+            "name": "Haiti Christmas Outreach",
+            "place": "Haiti"
+          },
+          {
+            "kind": "short_term_trip",
+            "name": "Mexico Rice and Beans Mission",
+            "place": "Mexico border"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Covenant Glen sends supplies to Haiti each holiday season",
+            "path": "/outreach-amp-missions",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "The CG mission team travels every other year to the border stocked with dry good food supplies",
             "path": "/outreach-amp-missions",
             "read": "2026-08-21",
             "basis": "stated"
@@ -809,7 +812,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The team distributes supplies on the first and third Saturday of the month. The program will restart in Fall 2026",
+            "quote": "The Food Pantry serves families in the country with emergency food supplies. The team distributes supplies on the first and third Saturday of the month",
             "path": "/outreach-amp-missions",
             "read": "2026-08-21",
             "basis": "stated"
@@ -868,18 +871,6 @@
       }
     },
     "sacraments": {
-      "baptismMeaning": {
-        "value": "means_of_grace",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Baptism is a sacrament administered by the church as an act of God through the grace of\nJesus Christ",
-            "path": "/sacred-ceremonies",
-            "read": "2026-08-21",
-            "basis": "stated"
-          }
-        ]
-      },
       "ritesOffered": {
         "value": [
           "baptism",
@@ -994,18 +985,6 @@
           }
         ]
       },
-      "sizeBand": {
-        "value": "1000_1999",
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "today, Covenant Glen's average weekly worship attendance is approximately 1,200",
-            "path": "/leadership",
-            "read": "2026-08-21",
-            "basis": "stated"
-          }
-        ]
-      },
       "affiliations": {
         "value": [
           {
@@ -1042,6 +1021,9 @@
       },
       "coreValues": {
         "value": [
+          "outreach",
+          "community service",
+          "family empowerment",
           "Liberating",
           "Empowering",
           "worship",
@@ -1050,6 +1032,18 @@
         ],
         "badge": "alpha",
         "evidence": [
+          {
+            "quote": "vision for community outreach, and family empowerment",
+            "path": "/our-story",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
+          {
+            "quote": "continued commitment to outreach and community service",
+            "path": "/our-story",
+            "read": "2026-08-21",
+            "basis": "stated"
+          },
           {
             "quote": "Liberating and Empowering \n\n\nFamilies",
             "path": "/",
@@ -1066,6 +1060,22 @@
       }
     },
     "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "website"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Browse Sermons",
+            "path": "/",
+            "read": "2026-08-21",
+            "basis": "stated"
+          }
+        ]
+      },
       "onlineGiving": {
         "value": {
           "platform": "cash_app",

@@ -31,11 +31,146 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "divine_service",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday morning at 9:00 - in person and on Zoom",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "zoom"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday morning at 9:00 - in person and on Zoom",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "classrooms"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "in Classroom 3",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              },
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Bible Study\n\n> Wednesdays:  10:00 am in Classroom 3\n> Sundays: 10:30 am in Classroom 3",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "teachings of the Lutheran Church—Missouri Synod",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Lutheran Church-Missouri Synod",
+            "path": "/what-we-believe",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Lutheran Church-Missouri Synod",
+            "path": "/what-we-believe",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The congregation joyfully confesses Jesus Christ as Lord and Savior, holding firmly to the truth of Scripture and the teachings of the Lutheran Church—Missouri Synod.",
+          "path": "Our Redeemer we joyfully confess Jesus Christ as Lord and Savior, holding firmly to the truth of Scripture and the teachings of the Lutheran Church—Missouri Synod."
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our Redeemer we joyfully confess Jesus Christ as Lord and Savior, holding firmly to the truth of Scripture and the teachings of the Lutheran Church—Missouri Synod",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,7 +182,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -59,13 +194,24 @@
       },
       "creeds": {
         "value": [
-          "apostles_creed",
-          "nicene_creed",
-          "athanasian_creed",
-          "book_of_concord"
+          "book_of_confessions",
+          "book_of_concord",
+          "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "The Three Ecumenical Creeds … The Augsburg Confession",
+            "path": "/what-we-believe",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "Book of Concord",
+            "path": "/what-we-believe",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -93,6 +239,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "We confess that the Sacraments- Baptism, Confession, and the Lord’s Supper, are God’s tangible word and means of grace",
+            "path": "/what-we-believe",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
             "quote": "Baptism is a Sacrament, a physical means established by Christ to give salvation.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
@@ -100,10 +252,31 @@
           }
         ]
       },
-      "communionAccess": {
-        "value": "closed",
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "the Sacraments- Baptism, Confession, and the Lord’s Supper",
+            "path": "/what-we-believe",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "communionAccess": {
+        "value": "closed",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "any who are not yet instructed, in doubt, or hold a confession differing from that of this congregation and The Lutheran Church-Missouri Synod … should refrain from taking communion",
+            "path": "/what-we-believe",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
@@ -114,17 +287,265 @@
       }
     },
     "leadership": {
-      "womenInLeadership": {
+      "leadPastor": {
         "value": {
-          "stance": "male_only_clergy"
+          "name": "Dallas D. Dubke",
+          "role": "lead_pastor"
         },
         "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Dallas D. Dubke, Interim Pastor",
+            "path": "/about-us",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "business_finance"
+          },
+          {
+            "role": "business_finance"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name], Director of Music",
+            "path": "/about-us",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Administrative Assistant",
+            "path": "/about-us",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Treasurer",
+            "path": "/about-us",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "Treasurer: [name]",
+            "path": "/about-5",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Financial Secretary",
+            "path": "/about-us",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "President: [name]",
+            "path": "/about-5",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "Vice President: [name]",
+            "path": "/about-5",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "Secretary: [name]",
+            "path": "/about-5",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "Board of Spiritual Life: [name]",
+            "path": "/about-5",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "Board of Community Life: [name]",
+            "path": "/about-5",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "Board of Finance Management: [name]",
+            "path": "/about-5",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "Board of Property Management: [name]",
+            "path": "/about-5",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "stance": "male_only_clergy",
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Our Redeemer Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our Redeemer Lutheran Church",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "Welcome to Our Redeemer Lutheran Church",
+            "path": "/about-us",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Rooted in Christ, Guided by the Word, Serving in Love.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Rooted in Christ, Guided by the Word, Serving in Love",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A beacon of hope and love in the heart of Manoa Valley.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our Redeemer Lutheran Church is a beacon of hope and love in the heart of Manoa Valley",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Our Redeemer began in 1942 with Rev. Virtus Gloe ministering to the military. The church was incorporated on June 3, 1946, and dedicated on its University Ave location on September 3, 1950.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Redeemer had its beginnings in 1942",
+            "path": "/about-us",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "The new church was dedicated on September 3, 1950",
+            "path": "/about-us",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Lutheran Church—Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "the teachings of the Lutheran Church—Missouri Synod",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Lutheran Church-Missouri Synod",
+            "path": "/what-we-believe",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Rooted in Christ",
+          "Guided by the Word",
+          "Serving in Love"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Rooted in Christ, Guided by the Word, Serving in Love",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "other",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Conveniently make your contributions online through our secure giving platform",
+            "path": "/give",
+            "read": "2026-08-08",
+            "basis": "stated"
           }
         ]
       }

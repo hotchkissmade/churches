@@ -31,42 +31,8 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
-      "serviceSchedule": {
-        "value": [
-          {
-            "day": "sunday",
-            "time": "09:00",
-            "kind": "other",
-            "name": "Sunday School",
-            "language": "en",
-            "seasonal": false
-          },
-          {
-            "day": "sunday",
-            "time": "10:15",
-            "kind": "main_worship",
-            "language": "en",
-            "seasonal": false
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Sunday School: 9:00am",
-            "path": "/visitors-info",
-            "read": "2026-10-28",
-            "basis": "stated"
-          },
-          {
-            "quote": "Worship Service: 10:15am",
-            "path": "/visitors-info",
-            "read": "2026-10-28",
-            "basis": "stated"
-          }
-        ]
-      },
       "locations": {
         "value": [
           {
@@ -149,7 +115,7 @@
             "name": "Sunday School",
             "ages": {
               "min": "3",
-              "max": "5th Grade"
+              "max": "7th Grade"
             },
             "meets": [
               {
@@ -235,45 +201,90 @@
       "adultEducation": {
         "value": [
           {
-            "name": "The Doctrine of God",
+            "name": "Sunday School",
             "ages": {
-              "min": "adult",
-              "max": "adult"
+              "min": "9th",
+              "max": "Adult"
             },
             "meets": [
               {
                 "days": [
                   "sunday"
                 ],
+                "time": "09:00",
                 "frequency": "weekly"
               }
             ],
             "kind": "sunday_school"
           },
           {
+            "name": "Women’s Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "Men’s Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "06:00",
+                "frequency": "weekly"
+              },
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "08:00",
+                "frequency": "weekly"
+              }
+            ],
             "kind": "bible_study"
           },
           {
             "name": "Catechism",
             "kind": "catechesis"
+          },
+          {
+            "name": "The Doctrine of God",
+            "ages": {
+              "min": "9th",
+              "max": "Adult"
+            },
+            "kind": "class"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "9th-Adult: The Doctrine of God, Robbins Hall at Dove Creek",
+            "quote": "9th-Adult: The Doctrine of God",
             "path": "/discipleship",
             "read": "2026-10-28",
             "basis": "stated"
           },
           {
-            "quote": "Sunday School takes place at 9:00am before our Sunday Lord’s Day service",
+            "quote": "Tuesday Night: Women’s Bible Study, 6 pm at the Chapel in Santa Margarita",
             "path": "/discipleship",
             "read": "2026-10-28",
             "basis": "stated"
           },
           {
-            "quote": "Men’s and women’s bible studies meet weekly to dig deeply into the Word of God",
+            "quote": "Thursday Morning: Women’s Bible Study, 9:30 am at the Chapel in Santa Margarita",
+            "path": "/discipleship",
+            "read": "2026-10-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Thursday Morning: Men’s Bible Study, 6 am … Thursday Morning: Men’s Bible Study, 8 am",
             "path": "/discipleship",
             "read": "2026-10-28",
             "basis": "stated"
@@ -281,6 +292,12 @@
           {
             "quote": "this simple Catechism (doctrinal learning in question and answer format) helps us to do that together",
             "path": "/connect-with-us",
+            "read": "2026-10-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "9th-Adult: The Doctrine of God, Robbins Hall at Dove Creek",
+            "path": "/discipleship",
             "read": "2026-10-28",
             "basis": "stated"
           }
@@ -309,6 +326,10 @@
           {
             "kind": "community_events",
             "name": "Fourth of July parade and celebration"
+          },
+          {
+            "kind": "community_events",
+            "name": "God’s Good Creation summer camp"
           },
           {
             "kind": "community_events",
@@ -348,6 +369,12 @@
             "basis": "stated"
           },
           {
+            "quote": "our “God’s Good Creation” summer camp seeks to teach kids the wonder of creation",
+            "path": "/outreach",
+            "read": "2026-10-28",
+            "basis": "stated"
+          },
+          {
             "quote": "At our Thanksgiving dinner, we host a large meal for our community",
             "path": "/outreach",
             "read": "2026-10-28",
@@ -374,19 +401,12 @@
       },
       "socialJustice": {
         "value": [
-          "poverty_hunger",
-          "criminal_justice"
+          "poverty_hunger"
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "compassion toward the poor",
-            "path": "/what-we-believe",
-            "read": "2026-10-28",
-            "basis": "stated"
-          },
-          {
-            "quote": "justice for the oppressed",
+            "quote": "compassion toward the poor and justice for the oppressed",
             "path": "/what-we-believe",
             "read": "2026-10-28",
             "basis": "stated"
@@ -475,6 +495,27 @@
           }
         ]
       },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Lord Jesus mandated two ordinances, baptism and the Lord’s Supper",
+            "path": "/what-we-believe",
+            "read": "2026-10-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Lord Jesus mandated two ordinances, baptism and the Lord’s Supper, which visibly and tangibly express the gospel.",
+            "path": "https://www.efca.org/resources/document/efca-statement-faith",
+            "read": "2026-10-28",
+            "basis": "denomination_default"
+          }
+        ]
+      },
       "communionFrequency": {
         "value": "weekly",
         "badge": "published",
@@ -535,7 +576,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The Evangelical Free Church of America is an association of autonomous churches",
+            "quote": "Santa Margarita Community Church formally holds to the EFCA Statement of Faith",
             "path": "/what-we-believe",
             "read": "2026-10-28",
             "basis": "stated"

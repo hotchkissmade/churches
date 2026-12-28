@@ -27,17 +27,209 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "creeds": {
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
         "value": [
-          "book_of_common_prayer"
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "11:30",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": false
+          }
         ],
         "badge": "beta",
         "evidence": [
           {
+            "quote": "Sundays - 10:00 am",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Thursdays - 11:30 am",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. James is a liturgical church",
+            "path": "/worship",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our Sunday services are live streamed on our Facebook page",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "parish_hall"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our parish hall is named after St. Nicholas",
+            "path": "/about-us",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "supportRecovery": {
+        "value": [
+          {
+            "name": "12-Step Meetings",
+            "kind": "other"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Check our Calendar for Other Events and 12-Step Meetings",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "food",
+            "name": "Pet Food Pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pet Food Pantry - 4:00 pm\n\nSecond and Fourth Wednesday of Each Month",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "Pet Food Pantry",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "16:00",
+                "frequency": "biweekly",
+                "note": "Second and fourth Wednesday of each month"
+              }
+            ],
+            "kind": "food_pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "4:00-5:30 pm on the second and fourth Wednesday of each month",
+            "path": "/pet-pantry",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Anglican",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our Anglican Beliefs",
+            "path": "/about-us",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "An inclusive Christian community rooted in tradition, nurtured by the Holy Spirit and growing in God’s unconditional love through worship, prayer, and outreach.",
+          "path": "/"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are an inclusive Christian community rooted in tradition, nurtured by the Holy Spirit and growing in God’s unconditional love through worship, prayer, and outreach",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "book_of_common_prayer"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
             "quote": "A catechism is a set of questions and answers that teach the foundational truths of a church’s faith. The catechism of The Episcopal Church is contained in the Book of Common Prayer.",
             "path": "https://www.episcopalchurch.org/who-we-are/what-we-believe/",
+            "read": "2026-10-28",
+            "basis": "denomination_default"
+          }
+        ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "affirming"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "LGBTQ Inclusion\n\nYou are a child of God and living into who you know yourself to be is a sacred journey",
+            "path": "/about-us",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "services for marking a new name and blessing same-sex relationships",
+            "path": "https://www.episcopalchurch.org/who-we-are/ministries/gender-justice/lgbtq-in-the-church/liturgical-resources/",
             "read": "2026-10-28",
             "basis": "denomination_default"
           }
@@ -50,7 +242,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "we believe that baptism—through immersion or the pouring of water—marks a formal entrance into the body of Christ, the church.",
@@ -89,6 +281,95 @@
             "path": "https://www.episcopalchurch.org/who-we-are/what-we-believe/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Meghan Carlson",
+          "title": "The Rev.",
+          "role": "priest"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Meet our Priest, The Rev. Meghan Carlson",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. James Episcopal Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome\nto St. James\nEpiscopal Church",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Inviting in, Reaching out...",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Inviting in, Reaching out",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "an inclusive Christian community rooted in tradition, nurtured by the Holy Spirit and growing in God’s unconditional love through worship, prayer, and outreach.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are an inclusive Christian community rooted in tradition, nurtured by the Holy Spirit and growing in God’s unconditional love through worship, prayer, and outreach",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "network",
+            "name": "Anglican Communion"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Episcopal Church is part of the worldwide Anglican Communion",
+            "path": "/about-us",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "human reason",
+          "open inquiry",
+          "diverse viewpoints"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe in human reason, open inquiry, and diverse viewpoints",
+            "path": "/visit",
+            "read": "2026-06-15",
+            "basis": "stated"
           }
         ]
       }

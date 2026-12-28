@@ -23,7 +23,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -31,20 +31,27 @@
             "day": "sunday",
             "time": "07:30",
             "kind": "main_worship",
-            "language": "en",
+            "language": "ko",
             "seasonal": false
           },
           {
             "day": "sunday",
             "time": "09:30",
             "kind": "main_worship",
-            "language": "en",
+            "language": "ko",
             "seasonal": false
           },
           {
             "day": "sunday",
             "time": "11:30",
-            "kind": "main_worship",
+            "kind": "youth",
+            "language": "ko",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:30",
+            "kind": "other",
             "language": "en",
             "seasonal": false
           },
@@ -60,7 +67,7 @@
             "day": "sunday",
             "time": "14:00",
             "kind": "youth",
-            "language": "en",
+            "language": "ko",
             "seasonal": false
           }
         ],
@@ -85,13 +92,19 @@
             "basis": "stated"
           },
           {
-            "quote": "7:30 AM (1부) | 9:30 AM (2부) | 11:30 AM (3부) | 2:00 PM (4부-청년",
+            "quote": "교육부 (Children/Youth)  9:30 AM | 11:30 AM",
             "path": "/",
             "read": "2026-08-06",
             "basis": "stated"
           },
           {
-            "quote": "교육부 (Children/Youth)  9:30 AM | 11:30 AM",
+            "quote": "11:30 AM (3부",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bridge (E.M./College) 11:30 AM",
             "path": "/",
             "read": "2026-08-06",
             "basis": "stated"
@@ -110,8 +123,28 @@
           }
         ]
       },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "Visit the New Family Information Desk located at the entrance of the Vision Center",
+            "Fill out a Registration Card",
+            "Receive a gift and a parking card",
+            "Receive guidance to the worship location"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "새가족 안내데스크(비전센터 입구에 위치)에 오셔서 간단한 ‘등록 카드’(Registration Card)를 작성해주십시오. 카드를 작성하신 후, 교회에서 준비한 선물과 주차카드를 드리고 예배장소를 안내해드립니다",
+            "path": "/about",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
       "languages": {
         "value": [
+          "en",
           "ko"
         ],
         "badge": "beta",
@@ -119,6 +152,12 @@
           {
             "quote": "새생명비전교회에 오신 여러분을 환영합니다",
             "path": "/about",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "English Ministry",
+            "path": "/",
             "read": "2026-08-06",
             "basis": "stated"
           }
@@ -142,33 +181,12 @@
         ]
       },
       "parking": {
-        "value": "Parking cards are provided to new visitors at the information desk.",
+        "value": "Parking cards are provided to new families after registration.",
         "badge": "published",
         "evidence": [
           {
             "quote": "카드를 작성하신 후, 교회에서 준비한 선물과 주차카드를 드리고",
             "path": "/about",
-            "read": "2026-08-06",
-            "basis": "stated"
-          }
-        ]
-      },
-      "buildings": {
-        "value": [
-          "sanctuary",
-          "bookstore"
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "장소 : 본당",
-            "path": "/",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "Little Seed (Book Store",
-            "path": "/children",
             "read": "2026-08-06",
             "basis": "stated"
           }
@@ -184,6 +202,9 @@
               "min": "Kinder",
               "max": "2nd grade"
             }
+          },
+          {
+            "name": "Children's Ministry"
           },
           {
             "name": "Corner Stone",
@@ -216,6 +237,12 @@
             "basis": "stated"
           },
           {
+            "quote": "우리 교회는 어린이들을 사랑으로 양육해서 천국 인재로 키우기를 소원합니다",
+            "path": "/about",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
             "quote": "Corner Stone (3rd gr.- 5th gr",
             "path": "/children",
             "read": "2026-08-06",
@@ -240,34 +267,41 @@
       "smallGroups": {
         "value": [
           {
-            "name": "셀 사역단",
+            "name": "Doulos Community",
             "kind": "community_group"
           },
           {
-            "name": "셀목장",
+            "name": "Dream Community",
+            "kind": "community_group"
+          },
+          {
+            "name": "Grace Community",
+            "kind": "community_group"
+          },
+          {
+            "name": "Immanuel Community",
+            "kind": "community_group"
+          },
+          {
             "kind": "life_group"
           },
           {
-            "name": "장년 공동체",
+            "name": "Logos Community",
+            "kind": "community_group"
+          },
+          {
+            "name": "Shalom Community",
+            "kind": "community_group"
+          },
+          {
+            "name": "셀 사역단",
             "kind": "community_group"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "저희 교회는 대예배를 중심으로 하는 큰 교회 공동체와 셀목장을 중심으로 하는 작은 교회 공동체의 균형을 추구합니다",
-            "path": "/department",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "셀 사역을 통해 함께 성장하길 소원합니다",
-            "path": "/about",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "저희 교회 셀목장은 위로와 치유가 있는 확장된 가족 공동체, 나눔이 있는 코이노니아 공동체",
+            "quote": "현재 저희 교회는 6개의 장년 공동체가 있습니다. 그레이스공동체, 둘로스공동체, 드림공동체, 로고스공동체,\n\n샬롬공동체, 임마누엘공동체등 6개 공동체로 이루어져 있습니다",
             "path": "/cellgroup",
             "read": "2026-08-06",
             "basis": "stated"
@@ -277,14 +311,53 @@
             "path": "/cellgroup",
             "read": "2026-08-06",
             "basis": "stated"
+          },
+          {
+            "quote": "현재 저희 교회는 6개의 장년 공동체가 있습니다. 그레이스공동체, 둘로스공동체, 드림공동체, 로고스공동체,\n\n샬롬공동체, 임마누엘공동체등 6개 공동체로 이루어져 있습니다",
+            "path": "/cellgroup",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "현재 저희 교회는 6개의 장년 공동체가 있습니다. 그레이스공동체, 둘로스공동체, 드림공동체, 로고스공동체,\n\n샬롬공동체, 임마누엘공동체등 6개 공동체로 이루어져 있습니다",
+            "path": "/cellgroup",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "새생명반을 수료하신 분은 셀목장에 연결해드립니다",
+            "path": "/about",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "현재 저희 교회는 6개의 장년 공동체가 있습니다. 그레이스공동체, 둘로스공동체, 드림공동체, 로고스공동체,\n\n샬롬공동체, 임마누엘공동체등 6개 공동체로 이루어져 있습니다",
+            "path": "/cellgroup",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "현재 저희 교회는 6개의 장년 공동체가 있습니다. 그레이스공동체, 둘로스공동체, 드림공동체, 로고스공동체,\n\n샬롬공동체, 임마누엘공동체등 6개 공동체로 이루어져 있습니다",
+            "path": "/cellgroup",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "저희 교회는 대예배를 중심으로 하는 큰 교회 공동체와 셀목장을 중심으로 하는 작은 교회 공동체의 균형을 추구합니다",
+            "path": "/department",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "복음 안에서 교제하는 소그룹을 갈망합니다. 우리 교회는 셀 사역을 통해 함께 성장하길 소원합니다",
+            "path": "/about",
+            "read": "2026-08-06",
+            "basis": "stated"
           }
         ]
       },
       "adultEducation": {
         "value": [
-          {
-            "kind": "class"
-          },
           {
             "name": "장년교육 사역",
             "kind": "discipleship_course"
@@ -293,20 +366,8 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "제직과정 - 청지기사명을완수하기위한 심화된섬김훈련과정",
-            "path": "/education",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "장년교육 사역의 목적은 성경에 기초한 양육과 훈련을 통해",
+            "quote": "장년교육 사역의 목적은 성경에 기초한 양육과 훈련을 통해 그리스도의 제자가 되어",
             "path": "/department",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "전체목자교육, 공동체 목자교육",
-            "path": "/cellgroup",
             "read": "2026-08-06",
             "basis": "stated"
           },
@@ -321,11 +382,24 @@
             "path": "/education",
             "read": "2026-08-06",
             "basis": "stated"
+          },
+          {
+            "quote": "제직과정 - 청지기사명을완수하기위한 심화된섬김훈련과정",
+            "path": "/education",
+            "read": "2026-08-06",
+            "basis": "stated"
           }
         ]
       },
       "youngAdults": {
         "value": [
+          {
+            "name": "젊은이 사역",
+            "ages": {
+              "min": "young adult",
+              "max": "young adult"
+            }
+          },
           {
             "name": "청년부"
           }
@@ -333,7 +407,13 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "청년부",
+            "quote": "NLVC 젊은이 사역단은 하나님의 임재가 충만한 예배",
+            "path": "/department",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "최원우 목사\n\n중보기도 /  청년부",
             "path": "/copy-of-1",
             "read": "2026-08-06",
             "basis": "stated"
@@ -349,7 +429,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "시니어대학 (로고스",
+            "quote": "최기혁 목사\n\n목양실 / 새가족부 /\n\n시니어대학 (로고스",
             "path": "/copy-of-1",
             "read": "2026-08-06",
             "basis": "stated"
@@ -372,27 +452,11 @@
           }
         ]
       },
-      "prayer": {
-        "value": {
-          "requestPath": "LEARN MORE",
-          "groups": [
-            {
-              "name": "중보기도"
-            }
-          ]
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "중보기도\n\n너희가 내게 부르짖으며 내게 와서 기도하면 내가 너희들의 기도를 들을 것이요",
-            "path": "/department",
-            "read": "2026-08-06",
-            "basis": "stated"
-          }
-        ]
-      },
       "musicArts": {
         "value": [
+          {
+            "kind": "media_tech"
+          },
           {
             "name": "예배 사역단",
             "kind": "band"
@@ -405,26 +469,32 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "신영재 목사\n\n예배부 / 음악부 /\n\n미디어 (임마누엘",
+            "path": "/copy-of-1",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
             "quote": "예배 사역단",
             "path": "/department",
             "read": "2026-08-06",
             "basis": "stated"
           },
           {
-            "quote": "음악부",
-            "path": "/copy-of-1",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "찬양",
-            "path": "/copy-of-1",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
             "quote": "음악 사역단",
             "path": "/department",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "신영재 목사\n\n예배부 / 음악부 /\n\n미디어 (임마누엘",
+            "path": "/copy-of-1",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "김동환 목사\n\n선교부 / 찬양",
+            "path": "/copy-of-1",
             "read": "2026-08-06",
             "basis": "stated"
           }
@@ -443,22 +513,6 @@
           {
             "quote": "이슬비편지는 … 매주 정성어린 편지를 통해서 복음을 전하는 전도사역입니다",
             "path": "/",
-            "read": "2026-08-06",
-            "basis": "stated"
-          }
-        ]
-      },
-      "mediaTech": {
-        "value": [
-          {
-            "name": "미디어 (임마누엘)"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "미디어 (임마누엘",
-            "path": "/copy-of-1",
             "read": "2026-08-06",
             "basis": "stated"
           }
@@ -506,6 +560,9 @@
             "role": "associate_pastor"
           },
           {
+            "role": "associate_pastor"
+          },
+          {
             "role": "children"
           },
           {
@@ -515,16 +572,10 @@
             "role": "education_discipleship"
           },
           {
+            "role": "care_visitation"
+          },
+          {
             "role": "administration"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
           },
           {
             "role": "other"
@@ -533,67 +584,49 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "[name] 목사",
+            "quote": "[name] 목사\n\nBridge Lead",
             "path": "/copy-of-1",
             "read": "2026-08-06",
             "basis": "stated"
           },
           {
-            "quote": "석희정 목사",
+            "quote": "[name] 목사\n\nBridge Associate",
             "path": "/copy-of-1",
             "read": "2026-08-06",
             "basis": "stated"
           },
           {
-            "quote": "신영재 목사",
+            "quote": "석희정 목사\n\n교육부 Kids Rock /\n\n한글학교 (샬롬",
             "path": "/copy-of-1",
             "read": "2026-08-06",
             "basis": "stated"
           },
           {
-            "quote": "윤은희 목사",
+            "quote": "신영재 목사\n\n예배부 / 음악부 /\n\n미디어 (임마누엘",
             "path": "/copy-of-1",
             "read": "2026-08-06",
             "basis": "stated"
           },
           {
-            "quote": "김민석 목사",
+            "quote": "윤은희 목사\n\n장년교육부 /\n\n드리머스센터\n\n(그레이스",
             "path": "/copy-of-1",
             "read": "2026-08-06",
             "basis": "stated"
           },
           {
-            "quote": "김민석 목사",
-            "path": "/morning",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name] 목사",
+            "quote": "최기혁 목사\n\n목양실 / 새가족부 /\n\n시니어대학 (로고스",
             "path": "/copy-of-1",
             "read": "2026-08-06",
             "basis": "stated"
           },
           {
-            "quote": "최기혁 목사",
+            "quote": "김민석 목사\n\n행정 / 선교부",
             "path": "/copy-of-1",
             "read": "2026-08-06",
             "basis": "stated"
           },
           {
-            "quote": "최원우 목사",
-            "path": "/copy-of-1",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "최원우 목사",
-            "path": "/morning",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name] 목사",
+            "quote": "최원우 목사\n\n중보기도 /  청년부\n\n봉사부",
             "path": "/copy-of-1",
             "read": "2026-08-06",
             "basis": "stated"
@@ -624,37 +657,37 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "[name] 전도사",
+            "quote": "[name] 전도사\n\n중고등부",
             "path": "/copy-of-1",
             "read": "2026-08-06",
             "basis": "stated"
           },
           {
-            "quote": "박윤진 전도사",
+            "quote": "박윤진 전도사\n\n중고등부",
             "path": "/copy-of-1",
             "read": "2026-08-06",
             "basis": "stated"
           },
           {
-            "quote": "박조이 전도사",
+            "quote": "박조이 전도사\n\nKids Rock (유년부",
             "path": "/copy-of-1",
             "read": "2026-08-06",
             "basis": "stated"
           },
           {
-            "quote": "심진이 전도사",
+            "quote": "심진이 전도사\n\nKids Rock (영아부",
             "path": "/copy-of-1",
             "read": "2026-08-06",
             "basis": "stated"
           },
           {
-            "quote": "강재필 전도사",
+            "quote": "강재필 전도사\n\nKids Rock (초등부",
             "path": "/copy-of-1",
             "read": "2026-08-06",
             "basis": "stated"
           },
           {
-            "quote": "김혜리 전도사",
+            "quote": "김혜리 전도사\n\nKids Rock",
             "path": "/copy-of-1",
             "read": "2026-08-06",
             "basis": "stated"
@@ -682,48 +715,6 @@
           {
             "quote": "새 생명 비전교회는 하나님의 심장을 품고 잃어버린 영혼을 구원하는 일에 우선순위를 두는 교회입니다",
             "path": "/",
-            "read": "2026-08-06",
-            "basis": "stated"
-          }
-        ]
-      },
-      "selfDescription": {
-        "value": "예배의 감격이 있는 교회, 청년들을 깨우는 교회, 가정을 치유하고 회복하는 교회, 날마다 말씀을 묵상하는 교회, 그리스도의 문화를 발전시키는 교회, 지역사회를 섬기는 교회, 사람을 키우는 교회, 셀 사역을 통해 변화와 성숙을 경험하는 교회",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "새 생명 비전교회는 예배의 감격이 있는 교회",
-            "path": "/about",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "청년들을 깨우는 교회",
-            "path": "/about",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "가정을 치유하고 회복하는 교회",
-            "path": "/about",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "날마다 말씀을 묵상하는 교회",
-            "path": "/about",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "그리스도의 문화를 발전시키는 교회",
-            "path": "/about",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "지역사회를 섬기는 교회",
-            "path": "/about",
             "read": "2026-08-06",
             "basis": "stated"
           }

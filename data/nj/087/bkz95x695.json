@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -186,42 +186,38 @@
           }
         ]
       },
-      "locations": {
+      "officeHours": {
         "value": [
           {
-            "name": "Church",
-            "address": {
-              "street": "1100 Grand Central Avenue (Route 35N)",
-              "city": "Lavallette",
-              "state": "NJ",
-              "zip": "08735",
-              "kind": "physical"
-            },
-            "kind": "main"
-          },
-          {
-            "name": "Chapel",
-            "address": {
-              "street": "1206 Grand Central Avenue (Route 35N)",
-              "city": "Lavallette",
-              "state": "NJ",
-              "zip": "08735",
-              "kind": "physical"
-            },
-            "kind": "chapel"
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday"
+            ],
+            "time": "09:00",
+            "frequency": "weekly"
           }
         ],
-        "badge": "alpha",
+        "badge": "published",
         "evidence": [
           {
-            "quote": "Church Address:  1100 Grand Central Avenue (Route 35N), Lavallette",
+            "quote": "Our office hours are Monday -Thursday 9am-2pm",
             "path": "/contact-us",
             "read": "2026-05-30",
             "basis": "stated"
-          },
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "chapel"
+        ],
+        "badge": "published",
+        "evidence": [
           {
-            "quote": "Chapel Address:  1206 Grand Central Avenue (Route 35N), Lavallette",
-            "path": "/contact-us",
+            "quote": "St. Bonaventure Chapel, reopening after renovation, February 4, 2025",
+            "path": "/",
             "read": "2026-05-30",
             "basis": "stated"
           }
@@ -229,30 +225,6 @@
       }
     },
     "ministries": {
-      "women": {
-        "value": [
-          {
-            "name": "Saint Pio Rosary Altar Society",
-            "meets": [
-              {
-                "days": [
-                  "monday"
-                ],
-                "frequency": "monthly"
-              }
-            ]
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Every first Monday of the month, in the Chapel, gathering as one, we recite the Joyful Mysteries of the Rosary",
-            "path": "/rosary-altar-society",
-            "read": "2026-05-30",
-            "basis": "stated"
-          }
-        ]
-      },
       "recurringEvents": {
         "value": [
           {
@@ -262,10 +234,6 @@
           {
             "kind": "holiday",
             "name": "Christmas Party"
-          },
-          {
-            "kind": "retreat",
-            "name": "Holy Name Society retreats"
           },
           {
             "kind": "community",
@@ -288,12 +256,6 @@
           {
             "quote": "We have an annual Christmas Party for all the members of Sacred Heart and Saint Pio Churches",
             "path": "/rosary-altar-society",
-            "read": "2026-05-30",
-            "basis": "stated"
-          },
-          {
-            "quote": "The Holy Name Society promotes various retreats for its members and members of the parish",
-            "path": "/holy-name-society",
             "read": "2026-05-30",
             "basis": "stated"
           },
@@ -459,18 +421,14 @@
         "value": [
           "baptism",
           "communion",
+          "confirmation",
+          "reconciliation",
           "anointing_of_sick",
           "marriage",
-          "funeral"
+          "holy_orders"
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "Sacrament of Baptism … Sacrament of Holy Communion … Sacrament of Marriage … Sacrament of the Sick … Funeral Preparation",
-            "path": "/sacrament-information",
-            "read": "2026-05-30",
-            "basis": "stated"
-          },
           {
             "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
             "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",

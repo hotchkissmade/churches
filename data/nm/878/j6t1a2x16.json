@@ -31,23 +31,145 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "scriptureView": {
-        "value": "inerrant",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "It has God for its author, salvation for its end, and truth, without any mixture of error, for its matter.",
-            "path": "https://bfm.sbc.net/bfm2000/",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "Bible Study is at 9:30 AM each Sunday",
+            "path": "/",
+            "read": "2026-06-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship Service is at 11AM each Sunday",
+            "path": "/",
+            "read": "2026-06-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Bible Study is at 9:30 AM each Sunday",
+            "path": "/",
+            "read": "2026-06-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Bible Study"
+          },
+          {
+            "kind": "dinner",
+            "name": "The Lord's Supper followed by a shared meal",
+            "when": "the first Sunday of every month"
+          },
+          {
+            "kind": "community",
+            "name": "Worship"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Bible Study is every Sunday at 9:30 AM",
+            "path": "/news",
+            "read": "2026-06-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Lord's Supper followed by a shared meal is the first Sunday of every month",
+            "path": "/",
+            "read": "2026-06-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship is at 11 AM",
+            "path": "/news",
+            "read": "2026-06-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "other",
+            "name": "meet physical, emotional and spiritual needs of community members"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We work to meet physical, emotional and spiritual needs of community members",
+            "path": "/",
+            "read": "2026-06-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "Devoted to teaching and living by the Word of God, the Bible.",
+          "path": "https://pietownbaptistchurch.net"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "devoted to teaching and living by the  Word of God, the Bible",
+            "path": "/",
+            "read": "2026-06-07",
+            "basis": "stated"
           }
         ]
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The eternal triune God reveals Himself to us as Father, Son, and Holy Spirit, with distinct personal attributes, but without division of nature, essence, or being.",
@@ -89,19 +211,7 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Christian baptism is the immersion of a believer in water in the name of the Father, the Son, and the Holy Spirit.",
-            "path": "https://bfm.sbc.net/bfm2000/",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
-      "baptismSubjects": {
-        "value": "believers_only",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christian baptism is the immersion of a believer in water in the name of the Father, the Son, and the Holy Spirit.",
@@ -125,11 +235,16 @@
       },
       "ritesOffered": {
         "value": [
-          "baptism",
-          "communion"
+          "baptism"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "That baptism is in obedience to the command of Christ and is by immersion after salvation",
+            "path": "/what-is-a-baptist",
+            "read": "2026-06-07",
+            "basis": "stated"
+          },
           {
             "quote": "Being a church ordinance, it is prerequisite to the privileges of church membership and to the Lord’s Supper. The Lord’s Supper is a symbolic act of obedience whereby members of the church",
             "path": "https://bfm.sbc.net/bfm2000/",
@@ -140,7 +255,7 @@
       },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Being a church ordinance, it is prerequisite to the privileges of church membership and to the Lord’s Supper.",
@@ -149,9 +264,36 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "communionFrequency": {
+        "value": "monthly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Lord's Supper followed by a shared meal is the first Sunday of every month",
+            "path": "/",
+            "read": "2026-06-07",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "John Goldshot",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Join us and meet our new Pastor, John Goldshot",
+            "path": "/",
+            "read": "2026-06-07",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "congregational"
@@ -163,6 +305,56 @@
             "path": "https://bfm.sbc.net/bfm2000/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Pie Town Baptist Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Pie Town Baptist Church",
+            "path": "/",
+            "read": "2026-06-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "We believe we are here to encourage and help all of God's people in whatever way is most helpful and needed. We work to meet physical, emotional and spiritual needs of community members.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe we are here to encourage and help all of God's people in whatever way is most helpful and needed",
+            "path": "/",
+            "read": "2026-06-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a small and caring congregation devoted to teaching and living by the Word of God, the Bible.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a small and caring congregation devoted to teaching and living by the  Word of God, the Bible",
+            "path": "/",
+            "read": "2026-06-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The church has been an integral part of the Pie Town community for nearly 100 years.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We have been an integral part of the Pie Town community for nearly 100 years",
+            "path": "/",
+            "read": "2026-06-07",
+            "basis": "stated"
           }
         ]
       }

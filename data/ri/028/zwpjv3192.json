@@ -27,12 +27,151 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "scriptureView": {
-        "value": "inspired_authoritative",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "friday",
+            "time": "19:00",
+            "kind": "vespers",
+            "name": "Vespers (Prayer)",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "09:45",
+            "kind": "bible_study",
+            "name": "Sabbath School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Fridays 7pm - Vespers (Prayer",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturdays 9:45am - Sabbath School (Bible Studies",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturdays 11am - Sabbath Worship",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sabbath School",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "time": "09:45",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Saturdays 9:45am - Sabbath School (Bible Studies",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "",
+          "groups": [
+            {
+              "name": "Vespers (Prayer)",
+              "meets": [
+                {
+                  "days": [
+                    "friday"
+                  ],
+                  "time": "19:00",
+                  "frequency": "weekly"
+                }
+              ]
+            }
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Fridays 7pm - Vespers (Prayer",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Baptist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Seventh Day Baptist Church",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "Christians who emphasize individual freedom of conscience and thoughtful study of Scripture under the guidance of the Holy Spirit. They affirm faith in one God—Father, Son, and Holy Spirit—uphold the Bible as final authority, and observe the seventh-day Sabbath.",
+          "path": "Home"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are Christians who emphasize individual freedom of conscience and thoughtful study of Scripture under the guidance of the Holy Spirit.\n\n \n\nWe affirm faith in one God—Father, Son, and Holy Spirit—and uphold the Bible as our final authority",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inspired_authoritative",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe that the Bible is the inspired Word of God and is our final authority in matters of faith and practice",
+            "path": "/Beliefs",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
           {
             "quote": "We believe that the Bible is the inspired Word of God and is our final authority in matters of faith and practice.",
             "path": "https://seventhdaybaptist.org/statement-of-belief/",
@@ -43,13 +182,31 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "exists eternally in three persons—Father, Son, and Holy Spirit",
+            "path": "/Beliefs",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
           {
             "quote": "who exists eternally in three persons—Father, Son, and Holy Spirit",
             "path": "https://seventhdaybaptist.org/statement-of-belief/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "salvation from sin and death is the gift of God … received only by repentance and faith in Him",
+            "path": "/Beliefs",
+            "read": "2026-10-31",
+            "basis": "stated"
           }
         ]
       }
@@ -59,8 +216,14 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe in baptism by immersion as a symbol of death to sin",
+            "path": "/Beliefs",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
           {
             "quote": "We believe in baptism by immersion as a symbol of death to sin, a pledge to a new life in Him.",
             "path": "https://seventhdaybaptist.org/statement-of-belief/",
@@ -74,6 +237,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "baptism of believers in obedience to Christ’s command",
+            "path": "/Beliefs",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
             "quote": "We believe that baptism of believers in obedience to Christ’s command is a witness to the acceptance of Jesus Christ as Savior and Lord.",
             "path": "https://seventhdaybaptist.org/statement-of-belief/",
             "read": "2026-10-28",
@@ -86,15 +255,52 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "is a witness to the acceptance of Jesus Christ as Savior and Lord. We believe in baptism by immersion as a symbol of death to sin",
+            "path": "/Beliefs",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
             "quote": "We believe in baptism by immersion as a symbol of death to sin, a pledge to a new life in Him.",
             "path": "https://seventhdaybaptist.org/statement-of-belief/",
             "read": "2026-10-28",
             "basis": "denomination_default"
           }
         ]
+      },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "VII. Baptism … VIII. The Lord’s Supper",
+            "path": "/Beliefs",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Gabriel Graffius",
+          "title": "Reverend",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Reverend Gabriel Graffius",
+            "path": "/Leadership",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "congregational"
@@ -103,9 +309,69 @@
         "evidence": [
           {
             "quote": "We believe in the priesthood of all believers and practice the autonomy of the local congregation",
+            "path": "/Beliefs",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "We believe in the priesthood of all believers and practice the autonomy of the local congregation",
             "path": "https://seventhdaybaptist.org/statement-of-belief/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "First Hopkinton Seventh Day Baptist Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "First Hopkinton\n\n\n\nSeventh Day Baptist Church",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "seek to share Christ’s message of salvation through personal witness and service.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "seek to share Christ’s message of salvation through personal witness and service",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are Christians who emphasize individual freedom of conscience and thoughtful study of Scripture under the guidance of the Holy Spirit.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are Christians who emphasize individual freedom of conscience and thoughtful study of Scripture under the guidance of the Holy Spirit",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "individual freedom of conscience",
+          "thoughtful study of Scripture",
+          "guidance of the Holy Spirit"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "emphasize individual freedom of conscience and thoughtful study of Scripture under the guidance of the Holy Spirit",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
           }
         ]
       }

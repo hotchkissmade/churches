@@ -31,17 +31,120 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "creeds": {
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
         "value": [
-          "apostles_creed",
-          "nicene_creed",
-          "westminster_standards",
-          "book_of_confessions"
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": true
+          }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "We worship on Sunday morning at 10am in a traditional Sanctuary during the months of September - May",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "In the summer months (June-August) worship service takes place in the fellowship room",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We worship on Sunday morning at 10am in a traditional Sanctuary",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We also offer Sunday School for adults and children before service",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Wabash Presbyterian Church",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church affirms the Apostle's Creed, the Trinity, and the uniqueness of Jesus Christ. They believe salvation comes through God's grace by faith in Jesus alone and hold the authority of the inspired Scriptures.",
+          "path": "/about-us"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "As a congregation, we affirm what the church in all ages and places has proclaimed as a foundation of the Christian faith -- The Apostle's Creed",
+            "path": "/about-us",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "apostles_creed"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "we affirm what the church in all ages and places has proclaimed as a foundation of the Christian faith -- The Apostle's Creed",
+            "path": "/about-us",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
           {
             "quote": "The Book of Confessions contains the Nicene Creed, the Apostles’ Creed, the Scots Confession, the Heidelberg Catechism, the Second Helvetic Confession, the Westminster Confession of Faith, the Shorter Catechism, the Larger Catechism",
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
@@ -58,7 +161,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The water used for Baptism should be from a local source, and may be applied with the hand, by pouring, or through immersion.",
@@ -82,7 +185,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "All who come to the table are offered the bread and cup, regardless of their age or understanding.",
@@ -94,7 +197,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lord’s Supper shall be celebrated as a regular part of the Service for the Lord’s Day, preceded by the proclamation of the Word, in the gathering of the people of God.",
@@ -106,15 +209,38 @@
       }
     },
     "leadership": {
+      "staff": {
+        "value": [
+          {
+            "role": "preschool_director"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Head of Montessori School",
+            "path": "/about-us",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "presbyterian",
           "bodies": [
+            "elders",
             "session"
           ]
         },
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "The Wabash Presbyterian Church is governed by an elected body of elders we refer to as the Session",
+            "path": "/about-us",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
           {
             "quote": "These councils are called the session, the presbytery, the synod, and the General Assembly.",
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
@@ -125,15 +251,88 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "all_offices_open"
+          "stance": "all_offices_open",
+          "femaleLeadPastor": true,
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Christ alone rules, calls, teaches, and uses the Church as he wills, exercising his authority by the ministry of women and men for the establishment and extension of God’s new creation.",
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          },
+          {
+            "quote": "Addie Neher\n\nInterim Pastor",
+            "path": "/about-us",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Wabash Presbyterian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Wabash Presbyterian Church",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Wabash Presbyterian Church",
+            "path": "/about-us",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "The church is the Body of Christ on Earth to spread His Kingdom, and embody His love for the world.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The church is the Body of Christ on Earth to spread His Kingdom, and embody His love for the world",
+            "path": "/about-us",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Our church community comes from different backgrounds and we gather in our shared calling to love and serve the Lord.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our church community comes from different backgrounds and we gather in our shared calling to love and serve the Lord",
+            "path": "/",
+            "read": "2026-06-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "vanco",
+          "methods": [
+            "online",
+            "bank_transfer"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Use our secure site (VANCO) to set up your own profile/account for recurring gifts (like pledges), or use for one-time gifts … Direct transfer from a checking or savings account or use a credit card",
+            "path": "/give",
+            "read": "2026-06-15",
+            "basis": "stated"
           }
         ]
       }

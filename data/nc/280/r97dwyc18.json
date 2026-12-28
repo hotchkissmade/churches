@@ -31,11 +31,186 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "18:00",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We gather for worship Sundays at 10:30 a.m",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "SUNDAYS AT 10:30 AM and THURSDAYS AT 6 PM",
+            "path": "/services",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "and Thursdays at 6 p.m",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "THURSDAYS AT 6 PM",
+            "path": "/services",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Traditional worship Sundays at 10:30 a.m",
+            "path": "/services",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "9 AM SUNDAY SCHOOL",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "contact the church office",
+          "groups": []
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Please feel free to contact the church office if you have a prayer request",
+            "path": "/ministries-1",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "dinner",
+            "name": "Setting God's Table: Dinner Church at Midway"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "SETTING GOD'S TABLE: DINNER CHURCH AT MIDWAY 6 PM",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "service_projects",
+            "name": "Community Service",
+            "partner": "Cooperative Christian Ministry"
+          },
+          {
+            "kind": "service_projects",
+            "name": "Opportunity House",
+            "partner": "Midway"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The people of Midway are dedicated to serving the community, often working with partners like Cooperative Christian Ministry",
+            "path": "/ministries-1",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Opportunity House is an outreach ministry that works to provide those in need with meals, clothing, work programs and devotionals",
+            "path": "/ministries-1",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Methodist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Midway United Methodist",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "From its roots as a Sunday School sponsored by the Methodist Episcopal Church",
+            "path": "/about-us",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "ordained as an elder in The United Methodist Church",
+            "path": "/meet-our-staff-1",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -47,7 +222,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
@@ -95,24 +270,9 @@
           }
         ]
       },
-      "ritesOffered": {
-        "value": [
-          "baptism",
-          "communion"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "There are two Sacraments ordained of Christ our Lord in the Gospel; that is to say, Baptism and the Supper of the Lord.",
-            "path": "https://www.umc.org/en/content/articles-of-religion",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
@@ -124,17 +284,214 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Craig Allen",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Craig Allen\n\nSenior Pastor",
+            "path": "/meet-our-staff-1",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "Master of Divinity degree at Hood Theological Seminary"
+          ],
+          "summary": "Pastor Craig worked as a journalist for many years before he was ordained as an elder in The United Methodist Church."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Craig worked as a journalist for many years before he was ordained as an elder in The United Methodist Church.  He earned his Master of Divinity degree at Hood Theological Seminary in Salisbury",
+            "path": "/meet-our-staff-1",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "organist_pianist"
+          },
+          {
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\nMinister of Music",
+            "path": "/meet-our-staff-1",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nPianist",
+            "path": "/meet-our-staff-1",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nAdministrative Assistant",
+            "path": "/meet-our-staff-1",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "A MOVEMENT OF GOD'S LOVE IN THE WORLD",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "A MOVEMENT OF GOD'S LOVE IN THE WORLD",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Midway United Methodist welcomes you to join us as we worship together in Christian love. ... Come as you are to worship with us every Sunday and find your home at Midway.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Midway United Methodist welcomes you to join us as we worship together in Christian love … Come as you are to worship with us every Sunday",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Chartered in 1919, Midway began as a Sunday School sponsored by the Methodist Episcopal Church and has since evolved into a dynamic church.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Since its charter in 1919, Midway has worked to grow disciples and share the love of Christ. From its roots as a Sunday School sponsored by the Methodist Episcopal Church",
+            "path": "/about-us",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1919,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Since its charter in 1919",
+            "path": "/about-us",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "grow disciples",
+          "share the love of Christ",
+          "glorify Jesus Christ",
+          "share that love with all whom we come in contact"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Midway has worked to grow disciples and share the love of Christ",
+            "path": "/about-us",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "We come together in Christian love to glorify Jesus Christ and share that love with all whom we come in contact",
+            "path": "/about-us",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube",
+            "facebook"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "You can view all sermons on our website, Facebook page or Youtube Channel",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "All sermons are available on our Facebook page as well as our YouTube Channel",
+            "path": "/sermons",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "app": {
+        "value": {
+          "provider": "other",
+          "name": "Tithe.ly"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Tith.ly app is also available to use for tithing at Midway",
+            "path": "/give",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "onlineGiving": {
+        "value": {
+          "platform": "tithely",
+          "methods": [
+            "online",
+            "app"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Simply click \"Give\" below and you will open a form to submit your offering through Tithe.ly, the giving platform we use",
+            "path": "/give",
+            "read": "2026-07-19",
+            "basis": "stated"
           }
         ]
       }

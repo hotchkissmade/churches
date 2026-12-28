@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -48,6 +48,13 @@
             "kind": "midweek",
             "language": "en",
             "seasonal": false
+          },
+          {
+            "day": "friday",
+            "time": "19:30",
+            "kind": "other",
+            "language": "en",
+            "seasonal": false
           }
         ],
         "badge": "beta",
@@ -59,7 +66,7 @@
             "basis": "stated"
           },
           {
-            "quote": "one service on Sundays at 11:00am",
+            "quote": "Join us for our Sunday services … You are invited to join us in our weekly worship time @ 11AM",
             "path": "/i-m-new",
             "read": "2026-10-31",
             "basis": "stated"
@@ -75,33 +82,9 @@
             "path": "/i-m-new",
             "read": "2026-10-31",
             "basis": "stated"
-          }
-        ]
-      },
-      "worshipStyle": {
-        "value": [
-          "traditional",
-          "contemporary"
-        ],
-        "badge": "published",
-        "evidence": [
+          },
           {
-            "quote": "Our service is considered contemporary with a traditional mix",
-            "path": "/i-m-new",
-            "read": "2026-10-31",
-            "basis": "stated"
-          }
-        ]
-      },
-      "musicStyle": {
-        "value": [
-          "contemporary_band",
-          "praise_team"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "The praise team leads the services accompanied by our church band",
+            "quote": "Come fellowship with us on Friday\nnights at 7:30pm",
             "path": "/i-m-new",
             "read": "2026-10-31",
             "basis": "stated"
@@ -119,7 +102,6 @@
                 "days": [
                   "sunday"
                 ],
-                "time": "10:00",
                 "frequency": "weekly"
               }
             ]
@@ -128,7 +110,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "The Sunday School department has seen growth",
+            "quote": "The Sunday School department has seen growth … Sunday School Director- [name]",
             "path": "/children",
             "read": "2026-10-31",
             "basis": "stated"
@@ -143,49 +125,70 @@
       }
     },
     "ministries": {
-      "men": {
+      "volunteer": {
         "value": [
-          {
-            "name": "Bethel Kingdom Men",
-            "meets": [
-              {
-                "days": [
-                  "saturday"
-                ],
-                "time": "06:30",
-                "frequency": "weekly",
-                "note": "Saturday Morning Coffee"
-              }
-            ]
-          }
+          "hospitality",
+          "kids",
+          "music",
+          "tech",
+          "administration"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
-            "quote": "Bethel Kingdom Men",
-            "path": "/men",
+            "quote": "Hospitality Team",
+            "path": "/volunteer-signup",
             "read": "2026-10-31",
             "basis": "stated"
           },
           {
-            "quote": "Saturday Morning Coffee",
-            "path": "/men",
+            "quote": "Kids Ministry",
+            "path": "/volunteer-signup",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Music Team",
+            "path": "/volunteer-signup",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Administration",
+            "path": "/volunteer-signup",
             "read": "2026-10-31",
             "basis": "stated"
           }
         ]
       },
-      "musicArts": {
+      "recurringEvents": {
         "value": [
           {
-            "kind": "band"
+            "kind": "holiday",
+            "name": "90 Days in the Word: Daily Bible Reading Challenge"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "[name]\n\n\nMinister/Music Director",
-            "path": "/leadership",
+            "quote": "90 Days in the Word: Daily Bible Reading Challenge",
+            "path": "/blog",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mediaTech": {
+        "value": [
+          {
+            "name": "Production Team"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Production Team",
+            "path": "/volunteer-signup",
             "read": "2026-10-31",
             "basis": "stated"
           }
@@ -213,14 +216,26 @@
     "beliefs": {
       "statementOfFaith": {
         "value": {
-          "summary": "The church believes in creating a space for authentic encounters with Christ, meeting Jesus, and engaging in life-giving community.",
-          "path": "https://betheltempleofpraise.org"
+          "summary": "The church focuses on reaching the unsaved through the Gospel, making disciples through teaching the Word of God, and adhering to Biblical Doctrines.",
+          "path": "mission_and_vision"
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "We believe in creating a space where people can have authentic encounters with Christ, discover their gifts and use them for God's glory",
-            "path": "/",
+            "quote": "The mission of Bethel Temple of Praise is to reach the unsaved through the proclamation of the Gospel",
+            "path": "/mission-and-vision",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inspired_authoritative",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe that the Holy Bible, Old and New Testaments, is the Word of God; that it contains the only true way to our salvation",
+            "path": "/what-we-believe",
             "read": "2026-10-31",
             "basis": "stated"
           }
@@ -266,6 +281,20 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "weddings": {
+        "value": {
+          "prepRequired": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Pre-Marital Application … Please fill in the information exactly as it appears on your wedding license and legal document, this form must be returned before the ceremony",
+            "path": "/wedding-application",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
@@ -287,9 +316,6 @@
       "staff": {
         "value": [
           {
-            "role": "youth"
-          },
-          {
             "role": "children"
           },
           {
@@ -302,7 +328,7 @@
             "role": "business_finance"
           },
           {
-            "role": "business_finance"
+            "role": "other"
           },
           {
             "role": "other"
@@ -329,12 +355,6 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "[name]\n\nDirector of Youth & Young Adult Ministry",
-            "path": "/leadership",
-            "read": "2026-10-31",
-            "basis": "stated"
-          },
-          {
             "quote": "[name]\n\nSunday School Director",
             "path": "/leadership",
             "read": "2026-10-31",
@@ -359,12 +379,6 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nTreasuer",
-            "path": "/leadership",
-            "read": "2026-10-31",
-            "basis": "stated"
-          },
-          {
             "quote": "[name]\n\nChairperson",
             "path": "/leadership",
             "read": "2026-10-31",
@@ -378,6 +392,12 @@
           },
           {
             "quote": "[name]\n\nAsst.Director of Women's Ministry",
+            "path": "/leadership",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nDirector of Youth & Young Adult Ministry",
             "path": "/leadership",
             "read": "2026-10-31",
             "basis": "stated"
@@ -410,20 +430,20 @@
       }
     },
     "about": {
-      "name": {
-        "value": "Bethel Temple of Praise - Yonkers",
-        "badge": "published",
+      "mission": {
+        "value": "The mission of Bethel Temple of Praise is to reach the unsaved through the proclamation of the Gospel. We desire to make disciples through the teaching of the Word of God, and to foster fellowship by strict adherence to Biblical Doctrines and Ministries.",
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "Bethel Temple of Praise - Yonkers is a place where people can meet Jesus",
-            "path": "/",
+            "quote": "The mission of Bethel Temple of Praise is to reach the unsaved through the proclamation of the Gospel",
+            "path": "/mission-and-vision",
             "read": "2026-10-31",
             "basis": "stated"
           }
         ]
       },
       "selfDescription": {
-        "value": "a place where people can meet Jesus, engage in life-giving community, and everyone is welcome. We believe in creating a space where people can have authentic encounters with Christ, discover their gifts and use them for God's glory.",
+        "value": "a place where people can meet Jesus, engage in life-giving community, and everyone is welcome.",
         "badge": "published",
         "evidence": [
           {
@@ -435,11 +455,11 @@
         ]
       },
       "history": {
-        "value": "Founded as a church plant in 2004, the congregation grew from a core group of four families and joined the United Brethren in Christ USA Denomination in 2006.",
+        "value": "Founded in 2004 as a church plant, the congregation grew from four families and joined the United Brethren in Christ USA Denomination in 2006. The church has moved locations in Yonkers, eventually purchasing its current location in 2017.",
         "badge": "beta",
         "evidence": [
           {
-            "quote": "We began as a church plant in 2004 … we joined the United Brethren in Christ USA Denomination in 2006",
+            "quote": "We began as a church plant in 2004 … we joined the United Brethren in Christ USA Denomination in 2006 … We purchased our current location, 191 North Broadway, Yonkers NY in 2017",
             "path": "/our-story",
             "read": "2026-10-31",
             "basis": "stated"
@@ -481,9 +501,11 @@
           "protect the family",
           "esteem each other",
           "link with the larger Church",
-          "authentic encounters with Christ",
-          "discovering gifts",
-          "using gifts for God's glory"
+          "Worship",
+          "Family",
+          "Friendship",
+          "Service",
+          "Learning"
         ],
         "badge": "alpha",
         "evidence": [
@@ -494,7 +516,7 @@
             "basis": "stated"
           },
           {
-            "quote": "We believe in creating a space where people can have authentic encounters with Christ, discover their gifts and use them for God's glory",
+            "quote": "BETHEL IS A PLACE OF WORSHIP, BETHEL IS A PLACE FOR YOUR KIDS, BETHEL IS A PLACE OF FRIENDSHIP, BETHEL IS A PLACE OF SERVICE & LEARNING",
             "path": "/i-m-new",
             "read": "2026-10-31",
             "basis": "stated"
