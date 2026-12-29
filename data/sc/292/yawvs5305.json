@@ -31,26 +31,142 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "scriptureView": {
-        "value": "inerrant",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:30",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "It has God for its author, salvation for its end, and truth, without any mixture of error, for its matter.",
-            "path": "https://bfm.sbc.net/bfm2000/",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "We will also be live for our 10am Sunday morning worship service on Facebook and YouTube live",
+            "path": "/streaming-live",
+            "read": "2026-07-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "join us on YouTube and  Facebook live at 6:30pm for our Wednesday night bible study",
+            "path": "/streaming-live",
+            "read": "2026-07-04",
+            "basis": "stated"
           }
         ]
       },
-      "trinity": {
-        "value": "trinitarian",
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube",
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Streaming Live on YouTube and Facebook",
+            "path": "/streaming-live",
+            "read": "2026-07-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Bible study",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Each Wednesday, the church comes together for a special time of prayer and Bible study",
+            "path": "/ministries",
+            "read": "2026-07-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Mighty Men Ministry"
+          }
+        ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The eternal triune God reveals Himself to us as Father, Son, and Holy Spirit, with distinct personal attributes, but without division of nature, essence, or being.",
+            "quote": "Men’s Ministry",
+            "path": "/mighty-men-ministry",
+            "read": "2026-07-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "volunteer": {
+        "value": [
+          "music",
+          "tech",
+          "outreach"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Many church members get involved in our music and drama ministry",
+            "path": "/ministries",
+            "read": "2026-07-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mediaTech": {
+        "value": [
+          {
+            "name": "Media & Technology"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Using media to spread the gospel is a privilege of this church",
+            "path": "/ministries",
+            "read": "2026-07-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "scriptureView": {
+        "value": "inerrant",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "It has God for its author, salvation for its end, and truth, without any mixture of error, for its matter.",
             "path": "https://bfm.sbc.net/bfm2000/",
             "read": "2026-10-28",
             "basis": "denomination_default"
@@ -89,7 +205,7 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christian baptism is the immersion of a believer in water in the name of the Father, the Son, and the Holy Spirit.",
@@ -140,7 +256,7 @@
       },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Being a church ordinance, it is prerequisite to the privileges of church membership and to the Lord’s Supper.",
@@ -152,6 +268,41 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Dane D. D. Harris",
+          "title": "Senior Pastor",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Senior Pastor: Dane D. D. Harris",
+            "path": "/leadership",
+            "read": "2026-07-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "Benedict College",
+            "Interdenominational Theological Center (ITC)",
+            "Morehouse School of Religion"
+          ],
+          "summary": "A native of Andrews, SC, and former Pastor of Piney Grove Missionary Baptist Church. He is a retired US Army Reserves member with a Master’s of Divinity."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Harris is a graduate of Andrews High School and Benedict College. He also graduated from Interdenominational Theological Center (ITC) and Morehouse School of Religion",
+            "path": "/leadership",
+            "read": "2026-07-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "congregational"
@@ -163,6 +314,50 @@
             "path": "https://bfm.sbc.net/bfm2000/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "THE BODY OF CHRIST CHURCH AND MINISTRIES",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "THE BODY OF CHRIST CHURCH AND MINISTRIES",
+            "path": "/about-us",
+            "read": "2026-07-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are an impact church! Where lives are changing!",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are an impact church! Where lives are changing",
+            "path": "/about-us",
+            "read": "2026-07-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Seeking",
+          "Bringing",
+          "Reaching",
+          "Building",
+          "Sending"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are: Seeking, Bringing, Reaching, Building and Sending",
+            "path": "/about-us",
+            "read": "2026-07-04",
+            "basis": "stated"
           }
         ]
       }

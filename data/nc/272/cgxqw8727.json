@@ -27,13 +27,407 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "name": "Early Worship Service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "other",
+            "name": "Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:45",
+            "kind": "main_worship",
+            "name": "Worship service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "17:30",
+            "kind": "youth",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Early Worship Service 9:00am",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Early Worship Service 9:00am",
+            "path": "/i-m-new",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School 10:00am",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School 10:00am",
+            "path": "/i-m-new",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship service 10:45am",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship service 10:45am",
+            "path": "/i-m-new",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Evenings Youth\n\n5:30pm",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Evenings Youth\n\n5:30pm",
+            "path": "/i-m-new",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 60,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A typical service will last about 60 minutes",
+            "path": "/i-m-new",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "classrooms"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Crestview built a new sanctuary to accommodate an expanding congregation, complete with a full basement for Sunday School classes",
+            "path": "/our-story",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "The children's program takes place in the designated classrooms located in the basement of the Worship Center",
+            "path": "/children",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "You will see the Sanctuary doors as you approach",
+            "path": "/i-m-new",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Crestview Church offers an amazing program for children from newborns to 3rd graders",
+            "path": "/children",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Also, there are 2 nurseries upstairs",
+            "path": "/children",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Children's church",
+            "ages": {
+              "min": "newborn",
+              "max": "3rd grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:45",
+                "frequency": "weekly",
+                "note": "Runs concurrently with the 10:45am worship service."
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Crestview Church offers an amazing program for children from newborns to 3rd graders",
+            "path": "/children",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Upper Room Youth Group",
+            "ages": {
+              "min": "middle school",
+              "max": "high school"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "17:30",
+                "frequency": "weekly",
+                "note": "Sunday evening"
+              }
+            ]
+          },
+          {
+            "name": "Youth",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "17:30",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Upper Room Y0uth Group … Middle School and High School students meet every Sunday evening from 5:30 pm - 8 pm.  For more information, please contact [name]",
+            "path": "/youth",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Evenings Youth\n\n5:30pm",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School 10:00am",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youngAdults": {
+        "value": [
+          {
+            "name": "Young adults group"
+          },
+          {
+            "name": "Youth and Young Adults Ministry",
+            "ages": {
+              "min": "youth",
+              "max": "young adults"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our young adults group does all of this and more, with a touch of fun, plenty of laughter, and lots of quality time spent together over food",
+            "path": "/young-adults",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]  is the youth and young adults pastor at Crestview Church",
+            "path": "/leadership",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "care": {
+        "value": [
+          {
+            "name": "GriefShare ministry"
+          },
+          {
+            "name": "Prayer Ministry"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "in August of 2024 will be leading the GriefShare ministry to help those who have lost loved ones",
+            "path": "/leadership",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Pastor [name] is leading the prayer ministry at Crestview",
+            "path": "/leadership",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "name": "Worship Team",
+            "kind": "band"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "minister to others with such an awesome worship team",
+            "path": "/leadership",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "volunteer": {
+        "value": [
+          "hospitality",
+          "kids",
+          "music",
+          "tech",
+          "care",
+          "facilities",
+          "administration"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Children",
+            "path": "/volunteer-signup",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Media Team (Audio/Visual",
+            "path": "/volunteer-signup",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Hospitality Ministry",
+            "path": "/volunteer-signup",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mediaTech": {
+        "value": [
+          {
+            "name": "Media Team (Audio/Visual)"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Media Team (Audio/Visual",
+            "path": "/volunteer-signup",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "missions": {
+        "value": [
+          {
+            "kind": "short_term_trip",
+            "name": "Orphanage support",
+            "place": "Dominican Republic"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Currently he has been traveling several times a year to our orphanage in the Dominican Republic",
+            "path": "/leadership",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "This prepares for the crisis of entire sanctification which is wrought instantaneously when believers present themselves as living sacrifices",
@@ -45,7 +439,7 @@
       },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "They are the inspired and infallibly written Word of God, fully inerrant in their original manuscripts and superior to all human authority",
@@ -57,7 +451,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Within this unity there are three persons of one essential nature, power and eternity — the Father, the Son and the Holy Spirit.",
@@ -107,6 +501,167 @@
             "path": "https://www.wesleyan.org/about/articles-of-religion",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Jam Patterson",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Jam Patterson\n\n\nLead Pastor",
+            "path": "/leadership",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "summary": "Jam was the associate pastor at Foster Street before the merger with Crestview Church. He has a strong passion for the Asheboro and the Southwest community."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Jam was the associate pastor at Foster Street before the merger with Crestview Church",
+            "path": "/leadership",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "executive_pastor"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\n\nExecutive Pastor",
+            "path": "/leadership",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Pastor [name] is a retired Wesleyan Pastor",
+            "path": "/leadership",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "youth"
+          },
+          {
+            "role": "children"
+          },
+          {
+            "role": "worship_music"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]  is the youth and young adults pastor",
+            "path": "/leadership",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n\nChildren's Director",
+            "path": "/leadership",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n\nWorship Leader",
+            "path": "/leadership",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The mission of Crestview Wesleyan Church is the same mission Jesus gave his followers: Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit",
+            "path": "/mission-and-vision",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a place where people can meet Jesus, engage in life-giving community, and everyone is welcome.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Crestview Wesleyan Church is a place where people can meet Jesus,  engage in life-giving community, and everyone is welcome",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1952,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Crestview Church was organized on January 1, 1952",
+            "path": "/our-story",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "network",
+            "name": "Wesleyan Denomination"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Crestview remains part of the Wesleyan Denomination",
+            "path": "/our-story",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "meet Jesus",
+          "engage in life-giving community",
+          "everyone is welcome"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Crestview Wesleyan Church is a place where people can meet Jesus,  engage in life-giving community, and everyone is welcome",
+            "path": "/i-m-new",
+            "read": "2026-08-06",
+            "basis": "stated"
           }
         ]
       }

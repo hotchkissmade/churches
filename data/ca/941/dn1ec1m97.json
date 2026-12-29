@@ -31,17 +31,225 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "name": "Holy Eucharist with Music",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "monday",
+            "time": "11:00",
+            "kind": "bible_study",
+            "name": "Adult Christian Study Group",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "11:30",
+            "kind": "bible_study",
+            "name": "Lectionary Study & Lunch",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "13:00",
+            "kind": "midweek",
+            "name": "Midweek Eucharist",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Holy Eucharist with Music\nSundays· 10:00 AM – 11:15 AM",
+            "path": "/",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sundays· 10:00 AM – 11:15 AM",
+            "path": "/worship",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mondays · 11:00 AM – 12:00 PM",
+            "path": "/worship",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Tuesdays · 11:30 AM – 12:45 PM",
+            "path": "/worship",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Midweek Eucharist\nTuesdays · 1:00 PM – 2:00 PM",
+            "path": "/",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Tuesdays · 1:00 PM – 2:00 PM",
+            "path": "/worship",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "1750 29th Avenue",
+            "city": "San Francisco",
+            "state": "CA",
+            "zip": "94122-4223",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "1750 29th Avenue\nSan Francisco, CA 94122-4223",
+            "path": "/",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "1750 29th Avenue\nSan Francisco, CA 94122-4223",
+            "path": "/contact",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Episcopal Church of the Incarnation",
+            "address": {
+              "street": "1750 29th Avenue",
+              "city": "San Francisco",
+              "state": "CA",
+              "zip": "94122-4223",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "1750 29th Avenue\nSan Francisco, CA 94122-4223",
+            "path": "/",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "reflecting the congregation's investment in the beauty of liturgy",
+            "path": "/about",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "languages": {
+        "value": [
+          "en",
+          "zh"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "worship services are normally offered in both English and Chinese",
+            "path": "/about",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Lectionary Study & Lunch",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "11:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Lectionary Study & Lunch\nTuesdays · 11:30 AM – 12:45 PM",
+            "path": "/",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "creeds": {
         "value": [
           "book_of_common_prayer"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "A catechism is a set of questions and answers that teach the foundational truths of a church’s faith. The catechism of The Episcopal Church is contained in the Book of Common Prayer.",
             "path": "https://www.episcopalchurch.org/who-we-are/what-we-believe/",
+            "read": "2026-10-28",
+            "basis": "denomination_default"
+          }
+        ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "affirming"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We commit ourselves to affirming lesbian, gay, bisexual, and transgender people and welcoming them into this Christian community",
+            "path": "/about",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "services for marking a new name and blessing same-sex relationships",
+            "path": "https://www.episcopalchurch.org/who-we-are/ministries/gender-justice/lgbtq-in-the-church/liturgical-resources/",
             "read": "2026-10-28",
             "basis": "denomination_default"
           }
@@ -54,7 +262,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "we believe that baptism—through immersion or the pouring of water—marks a formal entrance into the body of Christ, the church.",
@@ -79,20 +287,173 @@
       "ritesOffered": {
         "value": [
           "baptism",
-          "communion",
-          "confirmation",
-          "reconciliation",
-          "anointing_of_sick",
-          "marriage",
-          "holy_orders"
+          "marriage"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "For details and requirements for baptism and memorial services contact the office",
+            "path": "/weddings",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
           {
             "quote": "We recognize baptism and Eucharist as the two sacraments Christ gave the church. Our journey of faith and worship also commonly includes these sacramental markers: confirmation, confession, marriage, ordination, and anointing with oil those who are sick or dying.",
             "path": "https://www.episcopalchurch.org/who-we-are/what-we-believe/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "weddings": {
+        "value": {
+          "forNonMembers": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "You need not be a member of the congregation",
+            "path": "/weddings",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Thomas Fregoso",
+          "title": "Priest in Charge",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Rev. Thomas Fregoso - Priest in Charge",
+            "path": "/about",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "organist_pianist"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Currently, she serves as an organist at Episcopal Church of Incarnation",
+            "path": "/about",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Episcopal Church of the Incarnation",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Episcopal Church of the Incarnation",
+            "path": "/",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "Copyright © 2026 Episcopal Church of the Incarnation",
+            "path": "/contact",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "We live and share the Good News of Jesus Christ through worship, education, fellowship, pastoral care, and service to the world.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We live and share the Good News of Jesus Christ through worship, education, fellowship, pastoral care, and service to the world",
+            "path": "/",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "We live and share the Good News of Jesus Christ through worship, education, fellowship, pastoral care, and service to the world",
+            "path": "/about",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a welcoming, inclusive community where people come to be fed from the riches of God's love and grace.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Episcopal Church of the Incarnation, San Francisco, is a welcoming, inclusive community where people come to be fed from the riches of God's love and grace",
+            "path": "/",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "a welcoming, inclusive community where people come to be fed from the riches of God's love and grace",
+            "path": "/about",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1904,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The story begins in 1904, when the parish was founded as a Mission of Trinity Church on Irving Street",
+            "path": "/about",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "culturalIdentity": {
+        "value": [
+          "chinese"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "offering a Chinese-language service, responding to the growing Chinese and Chinese American population",
+            "path": "/about",
+            "read": "2026-08-14",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "welcoming",
+          "inclusive",
+          "affirming lesbian, gay, bisexual, and transgender people"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Episcopal Church of the Incarnation, San Francisco, is a welcoming, inclusive community",
+            "path": "/about",
+            "read": "2026-08-14",
+            "basis": "stated"
+          },
+          {
+            "quote": "We commit ourselves to affirming lesbian, gay, bisexual, and transgender people",
+            "path": "/about",
+            "read": "2026-08-14",
+            "basis": "stated"
           }
         ]
       }

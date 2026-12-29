@@ -31,11 +31,155 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "17:00",
+            "kind": "divine_service",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday 9 a.m",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday 5 p.m",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "You can watch the other people and stand and sit when they do, or simply sit through the service.",
+            "Our pastor gives directions on when to sit and stand.",
+            "Most of our members follow the service in books which are provided in the pews."
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "You can watch the other people and stand and sit when they do … our pastor gives directions on when to sit and stand",
+            "path": "/faq",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical",
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Pastor John Gutz holds a traditional church service lasting about an hour",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our church is a liturgical church",
+            "path": "/faq",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "mixed",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our regular members wear everything from jeans and T-shirts to office casual",
+            "path": "/faq",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Bible study",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:15",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Bible study is typically held between 10:15 – 11:15 following the 9 a.m. Sunday service",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "theologicalTradition": {
+        "value": [
+          "lutheran",
+          "conservative"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Missouri Synod is a conservative denomination of Lutherans",
+            "path": "/faq",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "Humans are sinful beings saved by God's grace and mercy through the death and resurrection of Jesus Christ, by grace alone, through faith alone, in Christ alone, as proclaimed in Scripture alone.",
+          "path": "What we believe"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are by nature sinful beings, saved only by the grace and mercy of God through the death and resurrection of His Son Jesus",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,7 +191,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -64,7 +208,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -102,13 +246,25 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The gifts of the Lord’s Supper are received at both Saturday and Sunday Divine Services",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
           }
         ]
       }
@@ -118,13 +274,46 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "selfDescription": {
+        "value": "Pastor John Gutz holds a traditional church service lasting about an hour.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Pastor John Gutz holds a traditional church service lasting about an hour",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "website"
+          ],
+          "path": "Hear the Word"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Previous sermons can be found under the “Hear the Word” tab",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
           }
         ]
       }

@@ -31,11 +31,175 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "divine_service",
+            "name": "The Divine Service with Holy Communion",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "10AM Sunday, The Divine Service with Holy Communion",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "7PM Wednesday (during Advent and Lent only",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "759 Newman Lane",
+            "city": "Billings",
+            "state": "MT",
+            "zip": "59101",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "759 Newman Lane\nBillings, MT 59101",
+            "path": "/contact",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Christ The King Lutheran Church",
+            "address": {
+              "street": "759 Newman Lane",
+              "city": "Billings",
+              "state": "MT",
+              "zip": "59101",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Christ The King Lutheran Church\n759 Newman Lane\nBillings, MT 59101",
+            "path": "/contact",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a confessional, liturgical, friendly congregation",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are live streaming services to YouTube currently",
+            "path": "/videos",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "member congregation of the Montana District of the Lutheran Church – Missouri Synod",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Christ the King Evangelical Lutheran Church",
+            "path": "/pastor",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Montana District of the Lutheran Church – Missouri Synod",
+            "path": "/pastor",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "A confessional, liturgical congregation that preaches Jesus Christ crucified to save sinners and believes in the physical presence of Christ's body and blood in the Lord's Supper.",
+          "path": "/"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "preaches Jesus Christ crucified to save sinners",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "we believe that Christ's body and blood are physically present in the Lord's Supper",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,7 +211,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -64,7 +228,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -100,9 +264,23 @@
           }
         ]
       },
+      "ritesOffered": {
+        "value": [
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We offer the common cup and practice closed communion",
+            "path": "/communion-information",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -111,20 +289,181 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "10AM Sunday, The Divine Service with Holy Communion",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Matthias Wollberg",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Matthias Wollberg\n\nSenior Pastor of Christ the King Evangelical Lutheran Church",
+            "path": "/pastor",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2025,
+          "education": [
+            "Concordia University, Nebraska",
+            "Concordia Theological Seminary, Fort Wayne"
+          ],
+          "summary": "He graduated from Concordia University, Nebraska in 2015 and attended Concordia Theological Seminary, Fort Wayne."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Reverend Matthias Wollberg was installed Nov 15, 2025 at Christ the King Lutheran Church in Billings, Montana",
+            "path": "/pastor",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "associate_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Associate Pastor of Christ the King Evangelical Lutheran Church, Billings MT",
+            "path": "/pastor",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Christ the King Evangelical Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Christ the King Evangelical Lutheran Church",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Christ the King Evangelical Lutheran Church",
+            "path": "/pastor",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are a confessional, liturgical, friendly congregation that preaches Jesus Christ crucified to save sinners, and we love to sing.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a confessional, liturgical, friendly congregation that preaches Jesus Christ crucified to save sinners, and we love to sing",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Christ the King Evangelical Lutheran Church was founded in 1966 and recently completed construction on a new facility.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "founded in 1966 … We recently completed construction on our new facility",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1966,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "founded in 1966",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Lutheran Church – Missouri Synod"
+          },
+          {
+            "kind": "district",
+            "name": "Montana District of the Lutheran Church – Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "member congregation of the Montana District of the Lutheran Church – Missouri Synod",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "member congregation of the Montana District of the Lutheran Church – Missouri Synod",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "confessional",
+          "liturgical",
+          "friendly"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a confessional, liturgical, friendly congregation",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
           }
         ]
       }

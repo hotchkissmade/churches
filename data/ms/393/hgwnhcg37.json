@@ -31,11 +31,523 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "other",
+            "name": "Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "17:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "18:00",
+            "kind": "youth",
+            "name": "Youth",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday School begins at 9:30 AM",
+            "path": "/visit",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "morning worship begins at 10:30 AM",
+            "path": "/visit",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Morning worship 10:30 AM",
+            "path": "/watch",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Evening worship meets at 5:00 PM except on fifth Sundays",
+            "path": "/visit",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Evening worship 5:00 PM",
+            "path": "/watch",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Youth meet Sunday evenings at 6:00 PM",
+            "path": "/visit",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "874 S Columbus Ave",
+            "city": "Louisville",
+            "state": "MS",
+            "zip": "39339",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "874 S Columbus Ave\nLouisville, MS 39339",
+            "path": "/",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "First Presbyterian Church",
+            "address": {
+              "street": "874 S Columbus Ave",
+              "city": "Louisville",
+              "state": "MS",
+              "zip": "39339",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "874 S Columbus Ave in Louisville",
+            "path": "/",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "Greeters and ushers can help you find the sanctuary, nursery, Sunday School classes, and restrooms."
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Greeters and ushers can help you find the sanctuary, nursery, Sunday School classes, and restrooms",
+            "path": "/visit",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube",
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Services are available on YouTube and Facebook",
+            "path": "/watch",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "classrooms"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Greeters and ushers can help you find the sanctuary",
+            "path": "/visit",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Nursery care is available for Sunday School, Sunday morning worship, and Wednesday night Midweek",
+            "path": "/ministries",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Nursery care is available for Sunday School, Sunday morning worship, and the Wednesday night Midweek gathering",
+            "path": "/kids",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Youth",
+            "ages": {
+              "min": "7th grade",
+              "max": "12th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly",
+                "note": "Sunday School"
+              },
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly",
+                "note": "Dinner, fellowship, and a devotional"
+              },
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "17:45",
+                "frequency": "weekly",
+                "note": "Midweek"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "7th-12th grade students meet Sunday mornings at 9:30 for Sunday School, Sunday evenings at 6:00 for dinner, fellowship, and a devotional, and Wednesday nights during the school year at 5:45 during Midweek",
+            "path": "/ministries",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "safeguarding": {
+        "value": {
+          "program": "ministry_safe",
+          "backgroundChecks": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Childcare volunteers have been screened and trained through MinistrySafe",
+            "path": "/kids",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "women": {
+        "value": [
+          {
+            "name": "Women’s Ministry",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Women gather for Bible study, prayer, fellowship, and service throughout the year",
+            "path": "/ministries",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men’s Ministry",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "06:00",
+                "frequency": "weekly",
+                "note": "Bible Study"
+              },
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "07:00",
+                "frequency": "weekly",
+                "note": "Prayer breakfast"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Ministries\n\nSunday School, Midweek, youth, women, men, fellowship, and care",
+            "path": "/",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Men’s Bible Study meets Wednesdays at 6:00 AM during the school year. Men also gather Tuesdays at 7:00 AM for prayer breakfast",
+            "path": "/ministries",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "care": {
+        "value": [
+          {
+            "name": "Fellowship and Service"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Members serve one another through meals, prayer, encouragement, hospitality, and practical care",
+            "path": "/ministries",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "other",
+            "name": "Mission Partners"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "See missionaries and ministries FPC supports locally and around the world",
+            "path": "/",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "missions": {
+        "value": [
+          {
+            "kind": "missionary",
+            "name": "Anne Michal Carter"
+          },
+          {
+            "kind": "missionary",
+            "name": "Ash and Betsy Aeschliman"
+          },
+          {
+            "kind": "missionary",
+            "name": "Brett & Valerie McAlpin"
+          },
+          {
+            "kind": "missionary",
+            "name": "Franky and Alaina Garcia"
+          },
+          {
+            "kind": "missionary",
+            "name": "Graham & Sarah Purcell"
+          },
+          {
+            "kind": "missionary",
+            "name": "Ian and Hanna Hammond"
+          },
+          {
+            "kind": "missionary",
+            "name": "John & Kathryn Boogaard"
+          },
+          {
+            "kind": "missionary",
+            "name": "Kiel Higginbotham"
+          },
+          {
+            "kind": "missionary",
+            "name": "Marc and Aline Mailloux"
+          },
+          {
+            "kind": "missionary",
+            "name": "Nate and Nikki Bonham"
+          },
+          {
+            "kind": "missionary",
+            "name": "Ray and Michele Call"
+          },
+          {
+            "kind": "missionary",
+            "name": "Wes Baker"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Anne Michal Carter\n\nReformed University Fellowship",
+            "path": "/missions",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Ash and Betsy Aeschliman\n\nMission to the World-Medical",
+            "path": "/missions",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Brett & Valerie McAlpin\n\nMission to the World",
+            "path": "/missions",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Franky and Alaina Garcia\n\nMissions to North America",
+            "path": "/missions",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Graham & Sarah Purcell\n\nMission to the World",
+            "path": "/missions",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Ian and Hanna Hammond\n\nRUF-International ministry",
+            "path": "/missions",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "John & Kathryn Boogaard\n\nMission Aviation Fellowship",
+            "path": "/missions",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Kiel Higginbotham\n\nFellowship of Christian Athletes",
+            "path": "/missions",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Marc and Aline Mailloux\n\nMission to the World",
+            "path": "/missions",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Nate and Nikki Bonham\n\nMission to the World",
+            "path": "/missions",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Ray and Michele Call\n\nMission to the World",
+            "path": "/missions",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wes Baker\n\nPERU Missions",
+            "path": "/missions",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Presbyterian Church in America",
+            "path": "/",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "First Presbyterian Church is a congregation of the Presbyterian Church in America",
+            "path": "/about",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church follows the Reformed faith and the gospel as taught by the PCA.",
+          "path": "https://fpclouisville.org"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Read about the gospel, the Reformed faith, and the PCA",
+            "path": "/",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "subordinate to the Scriptures of the Old and New Testaments, the inerrant Word Of God",
@@ -45,12 +557,45 @@
           }
         ]
       },
-      "creeds": {
-        "value": [
-          "westminster_standards"
-        ],
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "There is one God, eternally existent in three persons: Father, Son, and Holy Spirit",
+            "path": "/about",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Salvation is by God alone, based on His grace, and not on human merit or foreseen faith",
+            "path": "/about",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "apostles_creed",
+          "nicene_creed",
+          "athanasian_creed",
+          "westminster_standards"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We join the church universal in confessing the Apostles’ Creed, the Athanasian Creed, and the Nicene Creed … our beliefs are most clearly summarized in the Westminster Confession of Faith",
+            "path": "/about",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
           {
             "quote": "consists of its doctrinal standards set forth in the Westminster Confession of Faith, together with the Larger and Shorter Catechisms, and the Book of Church Order",
             "path": "https://pcanet.org/beliefs/",
@@ -66,7 +611,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "he is to baptize the child with water, by pouring or sprinkling it on the head of the child, without adding any other ceremony",
@@ -90,7 +635,7 @@
       },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "may either invite all those who profess the true religion, and are communicants in good standing in any evangelical church, to participate in the ordinance",
@@ -102,6 +647,132 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Heath Cross",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Heath serves as Senior Pastor",
+            "path": "/",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Rev. Heath Cross – Senior Pastor",
+            "path": "/about",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2023,
+          "education": [
+            "Mississippi State University",
+            "Reformed Theological Seminary in Jackson, Mississippi"
+          ],
+          "summary": "Heath is a graduate of Mississippi State University and Reformed Theological Seminary in Jackson, Mississippi. Before being called to FPC in the spring of 2023, he served as a senior pastor in Edwards, Mississippi and assistant pastor in Nashville, Tennessee."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Heath is a graduate of Mississippi State University and Reformed Theological Seminary in Jackson, Mississippi. Before being called to FPC in the spring of 2023, he served as a senior pastor in Edwards, Mississippi and assistant pastor in Nashville, Tennessee",
+            "path": "/about",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "associate_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Rev. [name] – Associate Pastor",
+            "path": "/about",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "children"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "organist_pianist"
+          },
+          {
+            "role": "organist_pianist"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "facilities"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] – Nursery",
+            "path": "/about",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] – Director of Music",
+            "path": "/about",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] – Organist",
+            "path": "/about",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] – Pianist",
+            "path": "/about",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] – Secretary",
+            "path": "/about",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] – Custodian",
+            "path": "/about",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] – Kitchen Director",
+            "path": "/about",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "presbyterian",
@@ -123,13 +794,154 @@
         "value": {
           "stance": "male_clergy_and_elders"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "In accord with Scripture, these offices are open to men only.",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "First Presbyterian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "First Presbyterian Church",
+            "path": "/",
+            "read": "2026-07-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "First Presbyterian Church is a congregation of the Presbyterian Church in America",
+            "path": "/about",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "gathering to worship Christ, grow in grace, and serve Winston County and beyond.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "gathering to worship Christ, grow in grace, and serve Winston County and beyond",
+            "path": "/",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Simple, reverent worship centered on Scripture, prayer, singing, and preaching.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Simple, reverent worship centered on Scripture, prayer, singing, and preaching",
+            "path": "/",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "A historic congregation in Louisville, Mississippi.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "A historic congregation in Louisville, Mississippi",
+            "path": "/",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1839,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The First Presbyterian Church of Louisville was organized March 23, 1839",
+            "path": "/about",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Presbyterian Church in America"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "First Presbyterian Church is a congregation of the Presbyterian Church in America",
+            "path": "/about",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Scripture",
+          "prayer",
+          "singing",
+          "the sacraments",
+          "the preaching of God’s Word"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our worship is simple, reverent, and centered on Scripture, prayer, singing, the sacraments, and the preaching of God’s Word",
+            "path": "/visit",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube",
+            "facebook"
+          ],
+          "path": "Sermons page"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "For audio sermons and the full preaching archive, use the Sermons page",
+            "path": "/watch",
+            "read": "2026-07-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "onlineGiving": {
+        "value": {
+          "platform": "other",
+          "methods": [
+            "online",
+            "bank_transfer"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Online giving is handled through CloverGive … You can give by ACH (Bank Transfer) as a one-time gift or setup a recurring payment",
+            "path": "/give",
+            "read": "2026-07-27",
+            "basis": "stated"
           }
         ]
       }

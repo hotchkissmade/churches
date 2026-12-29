@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -41,6 +41,13 @@
           {
             "day": "sunday",
             "time": "10:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "monday",
+            "time": "08:00",
             "kind": "mass",
             "language": "en",
             "seasonal": false
@@ -71,6 +78,12 @@
             "path": "/parish-calendar",
             "read": "2026-10-29",
             "basis": "stated"
+          },
+          {
+            "quote": "8am Daily Mass",
+            "path": "/parish-calendar",
+            "read": "2026-10-29",
+            "basis": "stated"
           }
         ]
       },
@@ -89,12 +102,6 @@
           {
             "quote": "1523 Washington St.\n\nWest Newton, MA 02465",
             "path": "/",
-            "read": "2026-10-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "1523 Washington Street\n\nWest Newton, MA 02465",
-            "path": "/annual-report",
             "read": "2026-10-29",
             "basis": "stated"
           },
@@ -177,7 +184,7 @@
             ],
             "time": "09:00",
             "frequency": "weekly",
-            "note": "9:00am - 3:30pm"
+            "note": "Office hours are 9:00am - 3:30pm"
           },
           {
             "days": [
@@ -185,14 +192,14 @@
             ],
             "time": "09:00",
             "frequency": "weekly",
-            "note": "9:00am - 12:00pm"
+            "note": "Office hours are 9:00am - 12:00pm"
           }
         ],
         "badge": "published",
         "evidence": [
           {
             "quote": "Monday - Thursday | 9:00am - 3:30pm",
-            "path": "/",
+            "path": "/staff",
             "read": "2026-10-29",
             "basis": "stated"
           },
@@ -222,13 +229,7 @@
           },
           {
             "quote": "Monday - Thursday | 9:00am - 3:30pm",
-            "path": "/poinsettia-festival",
-            "read": "2026-10-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "Friday | 9:00am - 12:00pm",
-            "path": "/",
+            "path": "/parish-calendar",
             "read": "2026-10-29",
             "basis": "stated"
           },
@@ -267,33 +268,6 @@
             "path": "/parish-calendar",
             "read": "2026-10-29",
             "basis": "stated"
-          },
-          {
-            "quote": "Friday | 9:00am - 12:00pm",
-            "path": "/poinsettia-festival",
-            "read": "2026-10-29",
-            "basis": "stated"
-          }
-        ]
-      },
-      "languages": {
-        "value": [
-          "en",
-          "es"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "English en\n\nEspañol es",
-            "path": "/liturgical-ministries",
-            "read": "2026-10-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "English en\n\nEspañol es",
-            "path": "/parish-life",
-            "read": "2026-10-29",
-            "basis": "stated"
           }
         ]
       },
@@ -317,6 +291,22 @@
       "children": {
         "value": [
           {
+            "name": "Faith Formation Grades K-7",
+            "ages": {
+              "min": "kindergarten",
+              "max": "7th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
             "name": "Altar Servers"
           },
           {
@@ -329,6 +319,12 @@
         ],
         "badge": "alpha",
         "evidence": [
+          {
+            "quote": "Faith Formation Sessions for Grades K - 7 take place on Sundays at 9:00 AM in the Parish Hall",
+            "path": "/faith-formation",
+            "read": "2026-10-29",
+            "basis": "stated"
+          },
           {
             "quote": "Children in grades 3 and up are invited to serve at Masses",
             "path": "/liturgical-ministries",
@@ -371,7 +367,51 @@
             "basis": "stated"
           },
           {
-            "quote": "The Children's Choir comes together several times throughout the year for Christmas, Easter and First Eucharist celebrations as well",
+            "quote": "The Children's Choir comes together several times throughout the year",
+            "path": "/liturgical-ministries",
+            "read": "2026-10-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "volunteer": {
+        "value": [
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Liturgical Ministries",
+            "path": "/liturgical-ministries",
+            "read": "2026-10-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "Altar Servers assist with the Eucharistic celebrations each weekend",
+            "path": "/liturgical-ministries",
+            "read": "2026-10-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "Eucharistic Ministers prayerfully serve the people … by distributing the Body and Blood of Christ",
+            "path": "/liturgical-ministries",
+            "read": "2026-10-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mass and Sacristy Coordinators are responsible for preparing the sanctuary and church",
+            "path": "/liturgical-ministries",
+            "read": "2026-10-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "Ushers and Greeters … we need volunteers to seat parishioners",
+            "path": "/liturgical-ministries",
+            "read": "2026-10-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our funeral team offers consolation to families",
             "path": "/liturgical-ministries",
             "read": "2026-10-29",
             "basis": "stated"
@@ -383,7 +423,7 @@
           {
             "kind": "festival",
             "name": "Guild Dinner",
-            "when": "Annually"
+            "when": "April"
           },
           {
             "kind": "community",
@@ -393,7 +433,7 @@
           {
             "kind": "festival",
             "name": "Pancake Breakfast",
-            "when": "Annually"
+            "when": "February"
           },
           {
             "kind": "festival",
@@ -403,7 +443,7 @@
           {
             "kind": "dinner",
             "name": "Spaghetti Supper",
-            "when": "Annually"
+            "when": "Announced annually"
           }
         ],
         "badge": "beta",
@@ -421,7 +461,7 @@
             "basis": "stated"
           },
           {
-            "quote": "The 2026 Annual Parish Pancake Breakfast",
+            "quote": "The 2026 Annual Parish Pancake Breakfast will be held on Sunday, February 8th",
             "path": "/parish-events",
             "read": "2026-10-29",
             "basis": "stated"
@@ -433,7 +473,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Second Annual Spaghetti Supper",
+            "quote": "join us for the Second Annual Spaghetti Supper",
             "path": "/parish-events",
             "read": "2026-10-29",
             "basis": "stated"
@@ -466,13 +506,13 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Corpus Christi-St. Bernard Parish is a Catholic Faith Community",
+            "quote": "Corpus Christi - St. Bernard Parish (a Roman Catholic faith community",
             "path": "/",
             "read": "2026-10-29",
             "basis": "stated"
           },
           {
-            "quote": "CORPUS CHRISTI-ST. BERNARD PARISH IS A CATHOLIC FAITH COMMUNITY CENTERED IN THE EUCHARISTIC CELEBRATION",
+            "quote": "CORPUS CHRISTI-ST. BERNARD PARISH IS A CATHOLIC FAITH COMMUNITY",
             "path": "/a-history-of-the-parish",
             "read": "2026-10-29",
             "basis": "stated"
@@ -512,12 +552,6 @@
           {
             "quote": "Corpus Christi-St. Bernard Parish is a Catholic faith community",
             "path": "/annual-report",
-            "read": "2026-10-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "Corpus Christi-St. Bernard Parish is a Catholic faith community",
-            "path": "/staff",
             "read": "2026-10-29",
             "basis": "stated"
           },
@@ -641,6 +675,24 @@
           }
         ]
       },
+      "baptismSubjects": {
+        "value": "infants_and_believers",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "If you have a child that you would like to have Baptized, please call the parish",
+            "path": "/liturgical-life",
+            "read": "2026-10-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "Born with a fallen human nature and tainted by original sin, children also have need of the new birth in Baptism",
+            "path": "https://www.vatican.va/archive/ENG0015/__P3K.HTM",
+            "read": "2026-10-28",
+            "basis": "denomination_default"
+          }
+        ]
+      },
       "baptismMeaning": {
         "value": "regenerative",
         "badge": "beta",
@@ -663,13 +715,38 @@
           "anointing_of_sick",
           "marriage",
           "holy_orders",
+          "funeral",
           "ocia"
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Grade 2 has a comprehensive program focused on Sacramental preparation for First Reconciliation and First Eucharist",
-            "path": "/faith-formation",
+            "quote": "Reconciliation",
+            "path": "/sacraments",
+            "read": "2026-10-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "First Communion … Confirmation",
+            "path": "/sacraments",
+            "read": "2026-10-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "Anointing of the Sick",
+            "path": "/sacraments",
+            "read": "2026-10-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "Holy Matrimony",
+            "path": "/sacraments",
+            "read": "2026-10-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "Holy Orders",
+            "path": "/sacraments",
             "read": "2026-10-29",
             "basis": "stated"
           },
@@ -680,8 +757,14 @@
             "basis": "stated"
           },
           {
-            "quote": "When you were baptized … For the Sacrament of Confirmation",
-            "path": "/confirmation-saint-name",
+            "quote": "This two year program is designed to help students see Confirmation not as a graduation",
+            "path": "/faith-formation",
+            "read": "2026-10-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "Grade 2 has a comprehensive program focused on Sacramental preparation for First Reconciliation and First Eucharist",
+            "path": "/faith-formation",
             "read": "2026-10-29",
             "basis": "stated"
           },
@@ -716,7 +799,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "The Mass's daily and Sunday celebrations provide an oasis of grace and faith",
+            "quote": "The Mass's daily and Sunday celebrations provide an oasis of grace",
             "path": "/",
             "read": "2026-10-29",
             "basis": "stated"
@@ -753,20 +836,29 @@
     "leadership": {
       "leadPastor": {
         "value": {
-          "name": "Dan O'Connell",
-          "role": "priest"
+          "name": "Fr. Dan O'Connell",
+          "title": "Pastor",
+          "role": "lead_pastor"
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Fr. Dan O'Connell\n\nPastor",
-            "path": "/annual-report",
+            "quote": "Blessings,\n\nFr. Dan O'Connell\n\nPastor",
+            "path": "/",
             "read": "2026-10-29",
             "basis": "stated"
-          },
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2012
+        },
+        "badge": "beta",
+        "evidence": [
           {
-            "quote": "Fr. Dan O'Connell\n\npastor",
-            "path": "/staff",
+            "quote": "In December 2012, Fr. Dan O’Connell became the pastor",
+            "path": "/a-history-of-the-parish",
             "read": "2026-10-29",
             "basis": "stated"
           }
@@ -781,6 +873,7 @@
             "role": "administration"
           },
           {
+            "title": "Finance Director",
             "role": "business_finance"
           },
           {
@@ -824,7 +917,7 @@
             "basis": "stated"
           },
           {
-            "quote": "please contact [name], our Pastoral Associate at [phone] or email [email]",
+            "quote": "contact Sr. [name] Fondini, our Pastoral Associate",
             "path": "/liturgical-ministries",
             "read": "2026-10-29",
             "basis": "stated"
@@ -857,6 +950,12 @@
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          },
+          {
+            "quote": "Ann Cornaro (Vice-Chair",
+            "path": "/council-members",
+            "read": "2026-10-29",
+            "basis": "stated"
           }
         ]
       }
@@ -899,7 +998,7 @@
         ]
       },
       "selfDescription": {
-        "value": "A Catholic faith community centered in the Eucharistic celebration.",
+        "value": "A Catholic faith community centered in the Eucharistic celebration. We give witness to our baptismal promises and commit ourselves to learn, love, and live the message of Jesus Christ.",
         "badge": "published",
         "evidence": [
           {
@@ -909,20 +1008,20 @@
             "basis": "stated"
           },
           {
-            "quote": "Corpus Christi-St. Bernard Parish is a Catholic faith community centered in the Eucharistic celebration",
+            "quote": "Corpus Christi-St. Bernard Parish is a Catholic faith community centered in the Eucharistic celebration. We give witness to our baptismal promises and commit ourselves to learn, love, and live the message of Jesus Christ",
             "path": "/-commissions-and-councils",
             "read": "2026-10-29",
             "basis": "stated"
           }
         ]
       },
-      "foundedYear": {
-        "value": 1922,
-        "badge": "published",
+      "history": {
+        "value": "The parish has been serving the people of Newton for over 240 years.",
+        "badge": "beta",
         "evidence": [
           {
-            "quote": "Corpus Christi Church began in 1922",
-            "path": "/a-history-of-the-parish",
+            "quote": "Proudly serving the people of Newton for over 240 years",
+            "path": "/",
             "read": "2026-10-29",
             "basis": "stated"
           }
@@ -930,30 +1029,18 @@
       },
       "coreValues": {
         "value": [
-          "Learn",
-          "Love",
+          "learn",
+          "love",
+          "live the message of Jesus Christ",
           "Live",
-          "Live the message of Jesus Christ",
           "faith",
           "hope"
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "commit ourselves to Learn, Love, and Live the message of Jesus Christ",
-            "path": "/",
-            "read": "2026-10-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "WE GIVE WITNESS TO OUR BAPTISMAL PROMISES AND COMMIT OURSELVES TO LEARN, LOVE, AND LIVE THE MESSAGE OF JESUS CHRIST",
+            "quote": "COMMIT OURSELVES TO LEARN, LOVE, AND LIVE THE MESSAGE OF JESUS CHRIST",
             "path": "/a-history-of-the-parish",
-            "read": "2026-10-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "it was an invitation into a community of faith, hope, and love",
-            "path": "/annual-report",
             "read": "2026-10-29",
             "basis": "stated"
           },
@@ -962,23 +1049,16 @@
             "path": "/annual-report",
             "read": "2026-10-29",
             "basis": "stated"
-          }
-        ]
-      }
-    },
-    "online": {
-      "onlineGiving": {
-        "value": {
-          "platform": "other",
-          "methods": [
-            "online"
-          ]
-        },
-        "badge": "published",
-        "evidence": [
+          },
           {
-            "quote": "Our Parish Online Giving portal can be accessed through this link",
+            "quote": "commit ourselves to Learn, Love, and Live the message of Jesus Christ",
             "path": "/",
+            "read": "2026-10-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "it was an invitation into a community of faith, hope, and love",
+            "path": "/annual-report",
             "read": "2026-10-29",
             "basis": "stated"
           }

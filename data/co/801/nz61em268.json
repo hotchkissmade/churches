@@ -31,11 +31,174 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday Worship\n11:00AM",
+            "path": "/visit",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "4300 S Lincoln Street",
+            "city": "Englewood",
+            "state": "CO",
+            "zip": "80113",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "4300 S Lincoln Street\nEnglewood, CO 80113",
+            "path": "/visit",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "People might want to say hi to you or ask your name or make sure you feel welcome."
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "People might want to say hi to you or ask your name or make sure you feel welcome",
+            "path": "/visit",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 75,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The whole church service lasts about an hour and fifteen minutes",
+            "path": "/visit",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "casual",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Whatever you want. For real, we are very casual, Just like the rest of Colorado",
+            "path": "/visit",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "0",
+            "max": "3"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "If they’re under 3, we have a nursery available at any point during the service",
+            "path": "/visit",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "community_events",
+            "name": "Taco Tuesday Summer Nights"
+          },
+          {
+            "kind": "community_events",
+            "name": "Watson's house food and fellowship"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "TACO TUESDAY SUMMER NIGHTS\n\n5:30pm | Weekly throughout the Summer",
+            "path": "/community-life",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Join at the Watson’s house for food and fellowship in the front yard. Meat and tortillas are provided",
+            "path": "/community-life",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "missions": {
+        "value": [
+          {
+            "kind": "church_plant",
+            "name": "Christ Presbyterian Church Englewood"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "feeling called to help with church planting efforts in Englewood",
+            "path": "/meet-the-team",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church holds to reformed doctrines and a historical church tradition that prioritizes scripture, connection, and accountability, existing to share the good news of the life, death, and resurrection of Jesus.",
+          "path": "https://christpresenglewood.org"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We hold to reformed doctrines and belong to a historical church tradition that prioritizes scripture, connection, and accountability",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "subordinate to the Scriptures of the Old and New Testaments, the inerrant Word Of God",
@@ -47,10 +210,30 @@
       },
       "creeds": {
         "value": [
+          "apostles_creed",
+          "nicene_creed",
           "westminster_standards"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "Apostles’ Creed",
+            "path": "/presbyterian",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Nicene Creed",
+            "path": "/presbyterian",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Westminster Standards",
+            "path": "/presbyterian",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
           {
             "quote": "consists of its doctrinal standards set forth in the Westminster Confession of Faith, together with the Larger and Shorter Catechisms, and the Book of Church Order",
             "path": "https://pcanet.org/beliefs/",
@@ -66,7 +249,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "he is to baptize the child with water, by pouring or sprinkling it on the head of the child, without adding any other ceremony",
@@ -90,7 +273,7 @@
       },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "may either invite all those who profess the true religion, and are communicants in good standing in any evangelical church, to participate in the ordinance",
@@ -102,6 +285,55 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "JonPaul Watson",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "JonPaul Watson | Pastor",
+            "path": "/meet-the-team",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] | Director of Worship",
+            "path": "/meet-the-team",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] | Director of Operations",
+            "path": "/meet-the-team",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] | Ministry Coordinator",
+            "path": "/meet-the-team",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "presbyterian",
@@ -112,6 +344,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "Right now, our church is led by what’s called a provisional session",
+            "path": "/meet-the-team",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
             "quote": "These courts are church Sessions, Presbyteries, and the General Assembly.",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
             "read": "2026-10-28",
@@ -121,15 +359,104 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "male_clergy_and_elders"
+          "stance": "male_clergy_and_elders",
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "In accord with Scripture, these offices are open to men only.",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          },
+          {
+            "quote": "Julia Bakker | Ministry Coordinator",
+            "path": "/meet-the-team",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "to share the good news of the life, death, and resurrection of Jesus and invite people to receive his mercy toward us.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "exists to share the good news of the life, death, and resurrection of Jesus and invite people to receive his mercy toward us",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A new church in Englewood that exists to share the good news of the life, death, and resurrection of Jesus.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a new church in Englewood that exists to share the good news of the life, death, and resurrection of Jesus",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Christ Presbyterian Church Englewood is a church plant started in partnership with a regional network.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are a church plant started in partnership with a regional network",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 2023,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "In January of 2023, our core group met and officially decided to form Christ Presbyterian Church Englewood",
+            "path": "/our-story",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "network",
+            "name": "regional network"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "started in partnership with a regional network",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "preach the message of Jesus",
+          "participate in his work in our city"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We want to preach the message of Jesus and participate in his work in our city",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
           }
         ]
       }

@@ -27,13 +27,195 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "08:45",
+            "kind": "other",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:30",
+            "kind": "other",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "10:30 AM Servicio General",
+            "path": "/inicio",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:30am -General Service",
+            "path": "/home",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "8:45 AM Cafe con Pan",
+            "path": "/inicio",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "7:30 PM Hogares de Crecimiento",
+            "path": "/inicio",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "3525 Lawler Road",
+            "city": "Garland",
+            "state": "TX",
+            "zip": "75042",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "3525 Lawler Road, Garland, Texas 75042, United States",
+            "path": "/contactanos",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Iglesia Cristiana Bethel",
+            "address": {
+              "street": "3525 Lawler Road",
+              "city": "Garland",
+              "state": "TX",
+              "zip": "75042",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "3525 Lawler Road, Garland, Texas 75042, United States",
+            "path": "/contactanos",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Ministerio de ninos",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "11:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Clases para niños:\n\n   Domingos 11:00 AM",
+            "path": "/ni%C3%B1os",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "19:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "community_group"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "7:30 PM Hogares de Crecimiento",
+            "path": "/inicio",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School\n\n9:30am-10:30am\n\n\nSunday",
+            "path": "/home",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "sacraments": {
       "baptismMode": {
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Those who founded the Disciples movement taught baptism by immersion as the accepted form.",
@@ -57,7 +239,7 @@
       },
       "communionAccess": {
         "value": "believers",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lord’s Supper or Communion is celebrated in weekly worship. It is open to all who are followers of Jesus Christ.",
@@ -69,13 +251,131 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Most congregations do this by celebrating communion every Sunday.",
             "path": "https://disciples.org/our-identity/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Los Pastores Estrada",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Actualmente son pastores de la Iglesia Bethel en Garland",
+            "path": "/pastores",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "summary": "Originally from Guatemala, the Estrada pastors have lived in Garland, Texas for 25 years. They are speakers, teachers, and counselors."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Los Pastores Estrada son originarios de Guatemala y residen en Garland, Texas desde hace 25 años",
+            "path": "/pastores",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Iglesia Cristiana Bethel",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Copyright © 2024 Iglesia Cristiana Bethel",
+            "path": "/inicio",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Actualmente son pastores de la Iglesia Bethel en Garland",
+            "path": "/pastores",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Iglesia Cristiana Bethel",
+            "path": "/contactanos",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "1. Alcanzar: Casas de paz 2. Establecer: Discipulado 3. Capacitar: Instrucción Bíblica y vision de la iglesia 4. Servir: Colaborar",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "1. Alcanzar: Casas de paz\n\n2. Establecer: Discipulado\n\n3. Capacitar: Instrucción Bíblica y vision de la iglesia\n\n4. Servir: Colaborar",
+            "path": "/inicio",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Recognized for carrying a message of power and truth that challenges and transforms lives.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Son reconocidos por llevar un mensaje de poder y de verdad al pueblo de Dios que reta y transforma vidas",
+            "path": "/pastores",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Alcanzar: Casas de paz",
+          "Establecer: Discipulado",
+          "Capacitar: Instrucción Bíblica y vision de la iglesia",
+          "Servir: Colaborar"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "1. Alcanzar: Casas de paz\n\n2. Establecer: Discipulado\n\n3. Capacitar: Instrucción Bíblica y vision de la iglesia\n\n4. Servir: Colaborar",
+            "path": "/inicio",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "zelle",
+          "methods": [
+            "online"
+          ],
+          "path": "[email]"
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "You can send your donations/tithes/offerings through the Zelle App using our email\n\n[email]",
+            "path": "/home",
+            "read": "2026-10-30",
+            "basis": "stated"
           }
         ]
       }

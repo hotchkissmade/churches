@@ -31,13 +31,90 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "12:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "SUNDAY\n\n\nWorship\n\nThe Holy Eucharist\n\n10:30 AM",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "Brown-Bag Bible Study\n\nWednesdays at Noon in the Parish Hall",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "parish_hall"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "we will have a potluck luncheon in the Parish Hall after the annual meeting",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Brown-Bag Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "12:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Brown-Bag Bible Study\n\nWednesdays at Noon in the Parish Hall",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "creeds": {
         "value": [
           "book_of_common_prayer"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "A catechism is a set of questions and answers that teach the foundational truths of a church’s faith. The catechism of The Episcopal Church is contained in the Book of Common Prayer.",
@@ -54,7 +131,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "we believe that baptism—through immersion or the pouring of water—marks a formal entrance into the body of Christ, the church.",
@@ -76,23 +153,126 @@
           }
         ]
       },
-      "ritesOffered": {
-        "value": [
-          "baptism",
-          "communion",
-          "confirmation",
-          "reconciliation",
-          "anointing_of_sick",
-          "marriage",
-          "holy_orders"
-        ],
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Every Sunday we sing, read Scripture, and receive Holy Communion",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Stephen Crawford",
+          "title": "Fr.",
+          "role": "priest"
+        },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "We recognize baptism and Eucharist as the two sacraments Christ gave the church. Our journey of faith and worship also commonly includes these sacramental markers: confirmation, confession, marriage, ordination, and anointing with oil those who are sick or dying.",
-            "path": "https://www.episcopalchurch.org/who-we-are/what-we-believe/",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "Fr. Stephen Crawford, Rector",
+            "path": "/clergy",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2015,
+          "education": [
+            "philosophy at LSU",
+            "Duke Divinity School"
+          ],
+          "summary": "Originally from Zachary, Louisiana, Fr. Stephen came to be the rector of St. Mary's Church in 2015. He attended Duke Divinity School in Durham, North Carolina."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Fr. Stephen came to be the rector of St. Mary's Church in 2015 … He attended Duke Divinity School in Durham, North Carolina",
+            "path": "/clergy",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. Mary's Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Mary's Church",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "rector of St. Mary's Church in 2015",
+            "path": "/clergy",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "An Episcopal Congregation in Franklin, Louisiana",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "An Episcopal Congregation in Franklin, Louisiana",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Organized in 1846, the church saw its original building destroyed by fire in 1870. The current Gothic Revival structure was completed in 1872 and features a bell salvaged from the Civil War gunboat Diana.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "formally organized in 1846 … The original church was destroyed by fire in 1870, but the current Gothic Revival structure—completed in 1872—still stands",
+            "path": "/our-history",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1846,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "formally organized in 1846",
+            "path": "/our-history",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "website"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The recordings from our conference led by Fr. Russ Parker are uploaded on our website and available",
+            "path": "/",
+            "read": "2026-08-02",
+            "basis": "stated"
           }
         ]
       }
