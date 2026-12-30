@@ -27,11 +27,168 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "divine_service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:00",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Divine Service with Holy Communion begins at 9:00 a.m. for the summer months",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "6:00 p.m. Wednesday Evening Devotions with Holy Communion",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "325 E. Mazon Ave.",
+            "city": "Dwight",
+            "state": "IL",
+            "zip": "60420",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "325 E. Mazon Ave.\n\nDwight, IL 60420",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Emmanuel Lutheran Church",
+            "address": {
+              "street": "325 E. Mazon Ave.",
+              "city": "Dwight",
+              "state": "IL",
+              "zip": "60420",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Emmanuel Lutheran Church\n\n325 E. Mazon Ave.\n\nDwight, IL 60420",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "vbsCamps": {
+        "value": [
+          {
+            "name": "Vacation Bible School",
+            "ages": {
+              "min": "4",
+              "max": "8th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "monday",
+                  "tuesday",
+                  "wednesday",
+                  "thursday",
+                  "friday"
+                ],
+                "time": "09:00",
+                "frequency": "seasonal"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Vacation Bible School\n\n\"Tropical Trek-Jesus Comes to Seek and Save\"\n\nJuly 27, 2026-July 31, 2026",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Adult Bible Class",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "seasonal"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Adult Bible Class and Sunday School have now ended for the summer",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Emmanuel is a congregation of The Lutheran Church-Missouri Synod",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -43,7 +200,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -60,7 +217,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -98,7 +255,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -110,17 +267,83 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "John F. Mueller",
+          "title": "Rev.",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Emmanuel's Pastor:\n\nRev. John F. Mueller",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Emmanuel Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Emmanuel Lutheran Church",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "The Lutheran Church-Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Emmanuel is a congregation of The Lutheran Church-Missouri Synod",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "socialMedia": {
+        "value": [
+          {
+            "platform": "facebook",
+            "url": "http://www.facebook.com/emmanuellutherandwight"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Facebook:www.facebook.com/emmanuellutherandwight",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
           }
         ]
       }

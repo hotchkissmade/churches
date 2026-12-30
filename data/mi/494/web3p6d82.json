@@ -31,11 +31,476 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "09:00",
+            "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "06:30",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays at 9:30 am",
+            "path": "/sundays",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Morning Worship \n   \n   9:30 AM – 10:30 AM",
+            "path": "/calendar",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Weekly Prayer Time \n   \n   9:00 AM – 10:00 AM",
+            "path": "/calendar",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Men's Life Bible Study \n   \n   6:30 AM – 7:30 AM",
+            "path": "/calendar",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "Enter the building from either the south or the west",
+            "Follow signs to the bathrooms, nursery, library, and worship center",
+            "Ask friendly people for help"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "You can enter the building from either the south or the west … there are signs pointing the way … there are always lots of friendly people to help you",
+            "path": "/what-to-expect",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "blended"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our worship style is blended",
+            "path": "/sundays",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We sing a variety of psalms, hymns, and contemporary worship songs",
+            "path": "/sundays",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "mixed",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Some dress more casually; others dress more formally",
+            "path": "/what-to-expect",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "gym",
+          "library"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The building committee presented the unique design for the Sanctuary … a large addition was built consisting of a gymnasium, offices, restrooms, and nurseries",
+            "path": "/history",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "signs pointing the way to the bathrooms, nursery, library, and worship center",
+            "path": "/what-to-expect",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "0",
+            "max": "3"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Nursery services are available during both morning & evening services for children from birth to age 3",
+            "path": "/what-to-expect",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Children's Worship",
+            "ages": {
+              "min": "3 years old",
+              "max": "4 years old"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly",
+                "note": "Excluding summer months"
+              }
+            ]
+          },
+          {
+            "name": "praise Days: School year edition",
+            "ages": {
+              "min": "kindergarten",
+              "max": "5th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "frequency": "seasonal"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "During morning services children ages 3-4 are invited to attend Children's Worship",
+            "path": "/what-to-expect",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Children's Worship is available for 3 - 4 year old children during part of the morning worship (excluding the summer months",
+            "path": "/children",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "is for Kindergarten through 5th grade students who gather about five Wednesdays each semester to create projects out of wood",
+            "path": "/children",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "marriageFamily": {
+        "value": [
+          {
+            "name": "Nursery and Story Time",
+            "ages": {
+              "min": "infant",
+              "max": "kindergarten"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly",
+                "note": "Nursery provided for infants to age 2, with story time for children age 3 through kindergarten during Women's Ministry."
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Nursery is provided for infants to age 2, with a story time provided for children age 3 through kindergarten",
+            "path": "/adults",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "2.42 Groups",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "17:00",
+                "frequency": "biweekly"
+              }
+            ],
+            "kind": "life_group"
+          },
+          {
+            "name": "Women's Ministry Morning Group",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "womens"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Groups typically meet on the 2nd and 4th Sunday of each month starting at around 5:00pm",
+            "path": "/242-groups",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Women's Ministry Morning Group \n   \n   9:30 AM – 11:00 AM",
+            "path": "/calendar",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "women": {
+        "value": [
+          {
+            "name": "Ladies Guild",
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "frequency": "monthly"
+              }
+            ]
+          },
+          {
+            "name": "Women's Ministry",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Ladies Guild Bible Study meets on the first and third Tuesdays of each month at 1:30pm",
+            "path": "/adults",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Women of all ages are invited to a Bible-based study and discussion on Wednesday mornings from 9:30-11:00am",
+            "path": "/adults",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Women's Ministry Morning Group",
+            "path": "/calendar",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men's Life",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "06:30",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Men's Life Bible Study"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Bible study for men meets on Thursdays at 6:30am",
+            "path": "/adults",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Men's Life Bible Study",
+            "path": "/calendar",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "sportsRecreation": {
+        "value": [
+          {
+            "name": "Open Pickleball"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Open Pickleball \n   \n   6:30 PM – 8:00 PM",
+            "path": "/calendar",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "other",
+            "name": "Grace Space"
+          },
+          {
+            "kind": "other",
+            "name": "local agencies"
+          },
+          {
+            "kind": "community_events",
+            "name": "Maplewood Neighborhood Food & Fun Fest"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Grace Space is a ministry taking place at Maranatha CRC. Grace Space is aimed at empowering individuals and families that are in financial need",
+            "path": "/grace-space",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "some members actively partner with local agencies that focus on serving the Holland area",
+            "path": "/missions-outreach",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Maranatha is excited to host this Maplewood Neighborhood event on Saturday, September 12 from 4:30-7:00pm",
+            "path": "/maplewood-neighborhood-community",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Reformed",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "As Reformed Christians, we believe in the authority of the Bible",
+            "path": "/who-we-are",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "reformed"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "As Reformed Christians, we believe in the authority of the Bible",
+            "path": "/who-we-are",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "Maranatha CRC believes in the authority of the Bible as a guide for life, holds to central Christian teachings found in the Apostles' Creed and Heidelberg Catechism, and finds comfort in belonging to Jesus Christ.",
+          "path": "/who-we-are"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "As Reformed Christians, we believe in the authority of the Bible … We hold to the central Christian teachings … encapsulated in such documents as the Apostles' Creed and the Heidelberg Catechism",
+            "path": "/who-we-are",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "infallible",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We believe that the Old and New Testaments are the inspired Word of God, the only infallible rule for faith and life.",
@@ -47,18 +512,176 @@
       },
       "creeds": {
         "value": [
-          "apostles_creed",
-          "nicene_creed",
-          "athanasian_creed",
-          "three_forms_of_unity"
+          "apostles_creed"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "encapsulated in such documents as the Apostles' Creed and the Heidelberg Catechism",
+            "path": "/who-we-are",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
           {
             "quote": "We affirm three creeds—the Apostles’ Creed, the Nicene Creed, and the Athanasian Creed—as ecumenical expressions of the Christian faith. We also affirm three confessions—the Belgic Confession, the Heidelberg Catechism, and the Canons of Dort",
             "path": "https://www.crcna.org/welcome/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "sacraments": {
+      "ritesOffered": {
+        "value": [
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "It is our privilege to celebrate the Lord’s Supper several times a year",
+            "path": "/communion",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Matthew J. Stob",
+          "title": "Pastor Matt",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our current pastor, Matthew J. Stob (Pastor Matt), came to Maranatha in November of 2009",
+            "path": "/history",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2009
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our current pastor, Matthew J. Stob (Pastor Matt), came to Maranatha in November of 2009",
+            "path": "/history",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "To be a community of people committed to being genuine disciples of Jesus Christ, who obey His commands, imitate the way He lived, and love Him and others unconditionally.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "To be a community of people committed to being genuine disciples of Jesus Christ, who obey His commands, imitate the way He lived, and love Him and others unconditionally",
+            "path": "/values",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Maranatha began in 1957 as a Christian Reformed Church in southern Holland. After meeting in various locations, the church building was dedicated in 1962 and expanded in 1993 to include a gymnasium and other facilities.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our church began in 1957 when a group of people felt the need for a new Christian Reformed Church … The building was dedicated on September 9, 1962",
+            "path": "/history",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1957,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our church began in 1957",
+            "path": "/history",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "culturalIdentity": {
+        "value": [
+          "multiethnic"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Maranatha welcomes people of all ages and ethnic backgrounds",
+            "path": "/who-we-are",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Christian Reformed Church"
+          },
+          {
+            "kind": "association",
+            "name": "Classis Holland"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are a part of a denomination called the Christian Reformed Church",
+            "path": "/denomination",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Maranatha thus belongs to Classis Holland",
+            "path": "/denomination",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "authority of the Bible",
+          "community church",
+          "joyful expression of Christ's love"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "As Reformed Christians, we believe in the authority of the Bible",
+            "path": "/who-we-are",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are a \"community church\" in that we seek not only to reach out to our immediate community",
+            "path": "/who-we-are",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "be a group of people who live together as a joyful expression of Christ's love",
+            "path": "/who-we-are",
+            "read": "2026-12-27",
+            "basis": "stated"
           }
         ]
       }

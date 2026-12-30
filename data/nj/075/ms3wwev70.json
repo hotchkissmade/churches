@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -130,6 +130,7 @@
         "value": {
           "steps": [
             "Look for our main entrance",
+            "Parking is available in any of our three lots and on the street",
             "Greeters will be happy to direct you",
             "You may be asked to stand and introduce yourself (optional)"
           ]
@@ -137,7 +138,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "When you arrive, look for our main entrance … Our greeters will be happy to direct you … You may be asked to stand and introduce yourself, but you do not have to",
+            "quote": "When you arrive, look for our main entrance. Parking is available in any of our three lots and on the street. Our greeters will be happy to direct you",
             "path": "/plan-your-visit",
             "read": "2026-07-18",
             "basis": "stated"
@@ -169,7 +170,7 @@
         ]
       },
       "parking": {
-        "value": "Three lots and on the street.",
+        "value": "Parking is available in any of our three lots and on the street.",
         "badge": "published",
         "evidence": [
           {
@@ -211,6 +212,9 @@
           },
           {
             "name": "Pathfinders"
+          },
+          {
+            "name": "Sabbath School Lower Division"
           }
         ],
         "badge": "alpha",
@@ -222,7 +226,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Adventurers",
+            "quote": "Adventurers\n\nHead: [name]",
             "path": "/ministries",
             "read": "2026-07-18",
             "basis": "stated"
@@ -234,13 +238,19 @@
             "basis": "stated"
           },
           {
-            "quote": "Children’s Ministry",
+            "quote": "Children’s Ministry\n\nHead: [name]",
             "path": "/ministries",
             "read": "2026-07-18",
             "basis": "stated"
           },
           {
-            "quote": "Pathfinders",
+            "quote": "Pathfinders\n\nHead: [name] Jr",
+            "path": "/ministries",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sabbath School Lower Division\n\n \n\nHead: [name]",
             "path": "/ministries",
             "read": "2026-07-18",
             "basis": "stated"
@@ -256,7 +266,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Adventist Youth Society (AYS",
+            "quote": "Adventist Youth Society (AYS)\n\nHead: [name]",
             "path": "/ministries",
             "read": "2026-07-18",
             "basis": "stated"
@@ -267,29 +277,25 @@
         "value": [
           {
             "name": "Family Life Ministries",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            }
+            "meets": []
           },
           {
             "name": "Mom Support Group"
           },
           {
             "name": "Relationship/Family Life Ministry"
-          },
-          {
-            "name": "Singles Ministry",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            }
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "At First SDA Church, Relationship Ministries is the umbrella department overseeing Singles Ministry and Family Life Ministries",
+            "quote": "The objective of family ministries is to strengthen marriage [name] the family",
+            "path": "/ministries/relationship-ministry",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Head: [name]",
             "path": "/ministries/relationship-ministry",
             "read": "2026-07-18",
             "basis": "stated"
@@ -303,18 +309,6 @@
           {
             "quote": "Relationship/Family Life Ministry",
             "path": "/ministries",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name] (Singles Ministry",
-            "path": "/ministries",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "At First SDA Church, Relationship Ministries is the umbrella department overseeing Singles Ministry and Family Life Ministries",
-            "path": "/ministries/relationship-ministry",
             "read": "2026-07-18",
             "basis": "stated"
           }
@@ -333,22 +327,6 @@
           {
             "quote": "Women’s Ministry",
             "path": "/ministries/education",
-            "read": "2026-07-18",
-            "basis": "stated"
-          }
-        ]
-      },
-      "adultEducation": {
-        "value": [
-          {
-            "kind": "bible_study"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Bible Class\n\n3:30 PM Deep dive into Scripture",
-            "path": "/",
             "read": "2026-07-18",
             "basis": "stated"
           }
@@ -395,18 +373,44 @@
           }
         ]
       },
+      "seniors": {
+        "value": [
+          {
+            "name": "Fifty Plus"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Fifty Plus",
+            "path": "/ministries",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "supportRecovery": {
         "value": [
           {
             "name": "Caring in Community",
+            "kind": "other"
+          },
+          {
+            "name": "Family Counselors",
             "kind": "other"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Caring in Community",
+            "quote": "Caring in Community\n\nAdler [name] (Chairman)\n\nCallister [name] (Financial Literacy))\n\n[name] (Health)\n\n\n\n[name]  (Education)\n\n\n\n\n\nSandra Dee Goulding (Mentorship Asst.)\n\n\n\n[name] (Counseling, Addiction Support)\n\n[name] Pierre (Education)\n\nSophia Rose (Counseling, Addiction Support)\n\nEvadney Browne  (Education",
             "path": "/ministries",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Family Counselors",
+            "path": "/ministries/relationship-ministry",
             "read": "2026-07-18",
             "basis": "stated"
           }
@@ -430,14 +434,27 @@
           }
         ]
       },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Community Food Pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Community Food Pantry\n\nOur food pantry is open to serve our neighbors in Paterson",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "mediaTech": {
         "value": [
           {
-            "name": "Communication Department",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            }
+            "name": "Communication Department"
           },
           {
             "name": "Communications Department"
@@ -449,7 +466,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "The communication department promotes the use of a sound program of public relations and all contemporary communication techniques, sustainable technologies, and media",
+            "quote": "Welcome to our Communication Department",
             "path": "/communication",
             "read": "2026-07-18",
             "basis": "stated"
@@ -473,35 +490,15 @@
       "outreach": {
         "value": [
           {
-            "kind": "other",
-            "name": "Caring in Community"
-          },
-          {
             "kind": "food",
             "name": "Community Food Pantry"
-          },
-          {
-            "kind": "food",
-            "name": "Pantry"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Caring in Community",
-            "path": "/ministries",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
             "quote": "Community Food Pantry\n\nOur food pantry is open to serve our neighbors in Paterson",
             "path": "/",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "Pantry",
-            "path": "/ministries",
             "read": "2026-07-18",
             "basis": "stated"
           }
@@ -688,12 +685,6 @@
       "clergy": {
         "value": [
           {
-            "role": "deacon"
-          },
-          {
-            "role": "deacon"
-          },
-          {
             "title": "Eld.",
             "role": "elder"
           },
@@ -752,18 +743,6 @@
         ],
         "badge": "published",
         "evidence": [
-          {
-            "quote": "Head Deacon: [name]",
-            "path": "/ministries/deacons",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "Asst: [name]",
-            "path": "/ministries/deacons",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
           {
             "quote": "Eld. [name]",
             "path": "/ministries/elders",
@@ -853,6 +832,14 @@
       "staff": {
         "value": [
           {
+            "title": "Head Deacon",
+            "role": "deacon"
+          },
+          {
+            "title": "Asst Deacon",
+            "role": "deacon"
+          },
+          {
             "role": "deacon"
           },
           {
@@ -913,19 +900,48 @@
             "role": "elder"
           },
           {
-            "role": "elder"
-          },
-          {
             "role": "administration"
           },
           {
             "role": "administration"
           },
           {
+            "role": "administration"
+          },
+          {
+            "title": "Co-Director",
             "role": "communications"
           },
           {
+            "title": "Co-Director",
             "role": "communications"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
           },
           {
             "role": "volunteer_leader"
@@ -946,16 +962,7 @@
             "role": "volunteer_leader"
           },
           {
-            "role": "volunteer_leader"
-          },
-          {
             "title": "Head",
-            "role": "volunteer_leader"
-          },
-          {
-            "role": "volunteer_leader"
-          },
-          {
             "role": "volunteer_leader"
           },
           {
@@ -969,6 +976,18 @@
         ],
         "badge": "published",
         "evidence": [
+          {
+            "quote": "Head Deacon: [name]",
+            "path": "/ministries/deacons",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Asst: [name]",
+            "path": "/ministries/deacons",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
           {
             "quote": "Deacon Team:\n\n[name]",
             "path": "/ministries/deacons",
@@ -1060,7 +1079,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Junior Deacons\n\n[name]",
+            "quote": "[name]",
             "path": "/ministries/deacons",
             "read": "2026-07-18",
             "basis": "stated"
@@ -1096,13 +1115,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Asst: Eld. [name]",
-            "path": "/ministries",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "Head: [name]",
+            "quote": "Head: [name]\n\n[name] – [email]",
             "path": "/ministries/church-clerk",
             "read": "2026-07-18",
             "basis": "stated"
@@ -1114,14 +1127,20 @@
             "basis": "stated"
           },
           {
+            "quote": "Asst: [name] – Baby Blessings",
+            "path": "/ministries/church-clerk",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
             "quote": "Co- Director: [name]",
             "path": "/ministries",
             "read": "2026-07-18",
             "basis": "stated"
           },
           {
-            "quote": "[name] (Singles Ministry",
-            "path": "/ministries/relationship-ministry",
+            "quote": "[name]\n\nCo-Director",
+            "path": "/communication",
             "read": "2026-07-18",
             "basis": "stated"
           },
@@ -1132,8 +1151,74 @@
             "basis": "stated"
           },
           {
-            "quote": "Asst: [name] – Baby Blessings",
-            "path": "/ministries/church-clerk",
+            "quote": "[name]\n\nCo-Director",
+            "path": "/communication",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Adventist Youth Society (AYS)\n\nHead: [name]",
+            "path": "/ministries",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Adventurers\n\nHead: [name]",
+            "path": "/ministries",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Head: [name]",
+            "path": "/ministries/publishing-department",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Children’s Ministry\n\nHead: [name]",
+            "path": "/ministries",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Media Department\n\nHead: [name]",
+            "path": "/ministries",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Men’s Ministry\n\nHead: [name]",
+            "path": "/ministries",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Music Ministry\n\nHead: [name]",
+            "path": "/ministries",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Pantry\n\nHead: [name]",
+            "path": "/ministries",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Performing Arts Ministry (PAM)\n\nHead: [name]",
+            "path": "/ministries",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Prayer Ministry\n\nHead: [name]",
+            "path": "/ministries",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Women’s Ministry\n\nHead: [name]",
+            "path": "/ministries",
             "read": "2026-07-18",
             "basis": "stated"
           },
@@ -1144,7 +1229,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Head: [name] and [name]",
+            "quote": "Head: [name]",
             "path": "/ministries/relationship-ministry",
             "read": "2026-07-18",
             "basis": "stated"
@@ -1162,31 +1247,13 @@
             "basis": "stated"
           },
           {
-            "quote": "Head: [name]",
-            "path": "/ministries/publishing-department",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
             "quote": "Asst: [name]",
             "path": "/ministries/publishing-department",
             "read": "2026-07-18",
             "basis": "stated"
           },
           {
-            "quote": "Head: [name] and [name]",
-            "path": "/ministries/relationship-ministry",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "Members:\n\n[name] and [name]",
-            "path": "/ministries/relationship-ministry",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "Members:\n\n[name] and [name]",
+            "quote": "Head: [name]",
             "path": "/ministries/relationship-ministry",
             "read": "2026-07-18",
             "basis": "stated"
@@ -1208,11 +1275,11 @@
     },
     "about": {
       "selfDescription": {
-        "value": "A friendly Seventh-day Adventist congregation in Paterson, NJ where visitors are welcomed to feel comfortable.",
+        "value": "A friendly Seventh-day Adventist congregation in Paterson, NJ.",
         "badge": "published",
         "evidence": [
           {
-            "quote": "We are a friendly Seventh-day Adventist congregation in Paterson, NJ.\n\nWhether you are looking for a new church home or just visiting, we want you to feel comfortable and welcomed",
+            "quote": "We are a friendly Seventh-day Adventist congregation in Paterson, NJ",
             "path": "/",
             "read": "2026-07-18",
             "basis": "stated"

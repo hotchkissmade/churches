@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -236,6 +236,27 @@
           }
         ]
       },
+      "musicStyle": {
+        "value": [
+          "choir",
+          "orchestra"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Mims Choir: 6:30 PM",
+            "path": "/service-times",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mims Orchestra: 6:30 PM",
+            "path": "/service-times",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "dressCode": {
         "value": "mixed",
         "badge": "alpha",
@@ -252,6 +273,21 @@
     "family": {
       "children": {
         "value": [
+          {
+            "name": "Children's Church",
+            "ages": {
+              "min": "birth",
+              "max": "6th Grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          },
           {
             "name": "Kid's Church",
             "ages": {
@@ -278,6 +314,12 @@
         ],
         "badge": "alpha",
         "evidence": [
+          {
+            "quote": "We have a nursery, preschool, and a Children's Church (Birth - 6th Grade",
+            "path": "/visit",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
           {
             "quote": "Kid’s Church is available for all children in kindergarten-6th grade",
             "path": "/kids",
@@ -437,55 +479,12 @@
                 "frequency": "monthly"
               }
             ]
-          },
-          {
-            "name": "Ladies Ministry",
-            "meets": [
-              {
-                "days": [
-                  "tuesday"
-                ],
-                "time": "09:00",
-                "frequency": "seasonal"
-              }
-            ]
-          },
-          {
-            "name": "Ladies Midweek Bible Study",
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "time": "09:00",
-                "frequency": "weekly"
-              },
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "time": "18:45",
-                "frequency": "weekly"
-              }
-            ]
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Our group meets on the third Tuesday of every month at 9:30 AM",
-            "path": "/ladies",
-            "read": "2026-08-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "Ladies summer series … every Tuesday morning this Summer",
-            "path": "/ladies",
-            "read": "2026-08-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "Join us for our Fall Ladies' Midweek Bible Study … we'll offer the same study at 9 AM and 6:45 PM",
+            "quote": "Come join our quilting ministry … Our group meets on the third Tuesday of every month",
             "path": "/ladies",
             "read": "2026-08-04",
             "basis": "stated"
@@ -600,7 +599,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Serving in Mims Kids is an opportunity to share the love of Jesus, build meaningful relationships with children and families",
+            "quote": "Looking for ways to serve in kids?\n\n\nCome & serve with us on wednesdays & Sundays",
             "path": "/kids",
             "read": "2026-08-04",
             "basis": "stated"
@@ -647,7 +646,7 @@
       "statementOfFaith": {
         "value": {
           "summary": "Salvation is achieved through admitting sin, believing in the death and resurrection of Jesus Christ, and confessing Him as Lord and Savior.",
-          "path": "Step 1: Know God's love; Step 2: Admit sin, believe in Christ's death/resurrection, and confess Him as Lord; Step 3: Pray to accept Him."
+          "path": "Step 1: Know God's love; Step 2: Admit sin, believe in Christ's death and resurrection, and confess Him as Lord; Step 3: Pray to accept Him."
         },
         "badge": "alpha",
         "evidence": [
@@ -832,15 +831,30 @@
     "leadership": {
       "leadPastor": {
         "value": {
-          "name": "Jerry Chaddick",
-          "title": "Dr.",
+          "name": "Dr. Jerry Chaddick",
           "role": "lead_pastor"
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Dr. Jerry Chaddick",
-            "path": "/meet-our-pastor",
+            "quote": "Dr. Jerry Chaddick - Senior Pastor",
+            "path": "/our-staff",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "worship_music"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] - Worship [name]",
+            "path": "/our-staff",
             "read": "2026-08-04",
             "basis": "stated"
           }
@@ -850,6 +864,12 @@
         "value": [
           {
             "role": "assistant_pastor"
+          },
+          {
+            "role": "assistant_pastor"
+          },
+          {
+            "role": "youth"
           },
           {
             "role": "children"
@@ -895,15 +915,24 @@
           },
           {
             "role": "other"
-          },
-          {
-            "role": "other"
           }
         ],
         "badge": "published",
         "evidence": [
           {
             "quote": "[name] - Assistant to Ministries [name]",
+            "path": "/our-staff",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] - Assistant to Worship [name]",
+            "path": "/our-staff",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] - Student Director",
             "path": "/our-staff",
             "read": "2026-08-04",
             "basis": "stated"
@@ -993,12 +1022,6 @@
             "basis": "stated"
           },
           {
-            "quote": "[name] - Student Director",
-            "path": "/our-staff",
-            "read": "2026-08-04",
-            "basis": "stated"
-          },
-          {
             "quote": "[name] - Worship Associate",
             "path": "/our-staff",
             "read": "2026-08-04",
@@ -1029,6 +1052,18 @@
           {
             "quote": "Mims exists to build Biblically balanced believers by Reaching, Teaching, Ministering, and Serving",
             "path": "/who-we-are",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "an exciting and growing fellowship where people are met by smiling faces and a loving church family",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "When you visit Mims, you will be met by smiling faces and a loving church family",
+            "path": "/",
             "read": "2026-08-04",
             "basis": "stated"
           }

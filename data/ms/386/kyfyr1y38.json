@@ -31,11 +31,156 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "WORSHIP – SUNDAYS 10:30AM",
+            "path": "/",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "preachingStyle": {
+        "value": "expository",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We preach running commentary (expository) sermons from the Bible",
+            "path": "/plan-a-visit",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 60,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The worship service usually lasts one hour",
+            "path": "/plan-a-visit",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "You may also use the box in the back of the sanctuary",
+            "path": "/plan-a-visit",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "marriageFamily": {
+        "value": [
+          {
+            "name": "Children's Ministry",
+            "ages": {
+              "min": "nursery",
+              "max": "5th grade"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "coordinating our ministry to children, nursery – 5th grade",
+            "path": "/staff",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "youngAdults": {
+        "value": [
+          {
+            "name": "Young Adults Ministry Team"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Young Adults Ministry Team\nLed by [name]",
+            "path": "/ministry-teams",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "Request Prayer"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Request Prayer",
+            "path": "/",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "kind": "band"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "[name], Interim Music Director",
+            "path": "/staff",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church is committed to the Word of God, which holds final authority in all matters of faith and practice.",
+          "path": "Truth"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are equally committed to the Word of God. It holds final authority in all matters of faith and practice",
+            "path": "/",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "subordinate to the Scriptures of the Old and New Testaments, the inerrant Word Of God",
@@ -47,10 +192,24 @@
       },
       "creeds": {
         "value": [
+          "apostles_creed",
+          "nicene_creed",
           "westminster_standards"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "WCF 1.1 – Scripture",
+            "path": "/theology-notes",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "We adhere to some of the most ancient creeds of the faith, including the Apostle’s Creed and the Nicene Creed … Our pastor, elders, and deacons agree with the doctrines of the Westminster Confession of Faith",
+            "path": "/grace-and-truth",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
           {
             "quote": "consists of its doctrinal standards set forth in the Westminster Confession of Faith, together with the Larger and Shorter Catechisms, and the Book of Church Order",
             "path": "https://pcanet.org/beliefs/",
@@ -66,7 +225,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "he is to baptize the child with water, by pouring or sprinkling it on the head of the child, without adding any other ceremony",
@@ -88,9 +247,30 @@
           }
         ]
       },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "WCF 28 – Baptism",
+            "path": "/theology-notes",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "WCF 29 – The Lord’s Supper",
+            "path": "/theology-notes",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "may either invite all those who profess the true religion, and are communicants in good standing in any evangelical church, to participate in the ordinance",
@@ -99,9 +279,133 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "communionFrequency": {
+        "value": "monthly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We take communion together once a month, usually on the first Sunday of the month",
+            "path": "/plan-a-visit",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Mike Winebrenner",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Mike Winebrenner, Pastor",
+            "path": "/staff",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "Ole Miss",
+            "Reformed Theological Seminary"
+          ],
+          "summary": "Mike is a life-long Mississippian, a graduate of Ole Miss and Reformed Theological Seminary, and the founding pastor of Christ Fellowship. He was ordained in 2008."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Mike is a life-long Mississippian, a graduate of Ole Miss and Reformed Theological Seminary, and the founding pastor of Christ Fellowship. He was ordained in 2008",
+            "path": "/staff",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "youth"
+          },
+          {
+            "role": "children"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Student Ministry Team\nLed by [name]",
+            "path": "/ministry-teams",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Young Adults Ministry Team\nLed by [name]",
+            "path": "/ministry-teams",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Children’s Coordinator",
+            "path": "/staff",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Children’s Ministry Team\nLed by [name]",
+            "path": "/ministry-teams",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Interim Music Director",
+            "path": "/staff",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Accounting",
+            "path": "/staff",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Women’s Coordinator",
+            "path": "/staff",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Women’s Ministry Team\nLed by [name]",
+            "path": "/ministry-teams",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Men’s Ministry Team\nLed by [name]",
+            "path": "/ministry-teams",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "presbyterian",
@@ -121,15 +425,113 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "male_clergy_and_elders"
+          "stance": "male_clergy_and_elders",
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "In accord with Scripture, these offices are open to men only.",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Christ Fellowship",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "facilitate ministry at Christ Fellowship",
+            "path": "/serve-teams",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "to glorify God by making disciples of Jesus Christ",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "our purpose is to glorify God by making disciples of Jesus Christ",
+            "path": "/grace-and-truth",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We’re a family, but we’re always adopting!",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We’re a family, but we’re always adopting",
+            "path": "/",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "culturalIdentity": {
+        "value": [
+          "multiethnic"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "All are welcome to participate in the fellowship of our church, regardless of ethnicity, class, language, or other worldly distinctions",
+            "path": "/grace-and-truth",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "membershipProcess": {
+        "value": {
+          "steps": [
+            "class"
+          ],
+          "className": "Adoption Class"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Step One – Attend a one-hour Adoption Class",
+            "path": "/get-adopted",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "GRACE",
+          "TRUTH",
+          "Unity"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "These values help guide us as we become the kind of church family and the kind of disciples that glorify God:\n\n\nGRACE",
+            "path": "/grace-and-truth",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "TRUTH",
+            "path": "/grace-and-truth",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Grace … Truth … Unity",
+            "path": "/",
+            "read": "2026-08-13",
+            "basis": "stated"
           }
         ]
       }

@@ -27,20 +27,13 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
           {
             "day": "sunday",
             "time": "07:00",
-            "kind": "main_worship",
-            "language": "en",
-            "seasonal": false
-          },
-          {
-            "day": "sunday",
-            "time": "09:00",
             "kind": "main_worship",
             "language": "en",
             "seasonal": false
@@ -55,13 +48,6 @@
           {
             "day": "wednesday",
             "time": "12:00",
-            "kind": "bible_study",
-            "language": "en",
-            "seasonal": false
-          },
-          {
-            "day": "wednesday",
-            "time": "19:00",
             "kind": "bible_study",
             "language": "en",
             "seasonal": false
@@ -97,18 +83,6 @@
             "basis": "stated"
           },
           {
-            "quote": "9:00 a.m",
-            "path": "/services",
-            "read": "2026-08-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "11:00 a.m",
-            "path": "/services",
-            "read": "2026-08-17",
-            "basis": "stated"
-          },
-          {
             "quote": "11:00 a.m",
             "path": "/plan-your-visit",
             "read": "2026-08-17",
@@ -123,12 +97,6 @@
           {
             "quote": "Wednesday Bible Study\n12:00 p.m",
             "path": "/plan-your-visit",
-            "read": "2026-08-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "7:00 p.m",
-            "path": "/services",
             "read": "2026-08-17",
             "basis": "stated"
           },
@@ -146,6 +114,26 @@
           },
           {
             "quote": "Senior Adult Service\nSaturday, 10:00 a.m",
+            "path": "/plan-your-visit",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "12660 Sandpiper Drive",
+            "city": "Houston",
+            "state": "TX",
+            "zip": "77035",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We’re located at 12660 Sandpiper Drive, Houston, TX 77035",
             "path": "/plan-your-visit",
             "read": "2026-08-17",
             "basis": "stated"
@@ -170,18 +158,6 @@
         "evidence": [
           {
             "quote": "We’re located at 12660 Sandpiper Drive, Houston, TX 77035",
-            "path": "/plan-your-visit",
-            "read": "2026-08-17",
-            "basis": "stated"
-          }
-        ]
-      },
-      "dressCode": {
-        "value": "mixed",
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Our dress culture is typically traditional but as the church culture evolves we welcome more casual attire. Jeans, t-shirts and regular shoes are acceptable",
             "path": "/plan-your-visit",
             "read": "2026-08-17",
             "basis": "stated"
@@ -217,6 +193,24 @@
       }
     },
     "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "0",
+            "max": "11"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Childcare (Birth to 11 Years Old",
+            "path": "/plan-your-visit",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "children": {
         "value": [
           {
@@ -279,6 +273,24 @@
           }
         ]
       },
+      "school": {
+        "value": {
+          "name": "Bethel’s Family Christian Academy",
+          "grades": [
+            "preschool",
+            "elementary"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Bethel’s Family Christian Academy launched their first school year in August for children ages 1-4",
+            "path": "/our-history",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "safeguarding": {
         "value": {
           "program": "other",
@@ -301,11 +313,10 @@
             "name": "Born2Belong"
           },
           {
-            "name": "Marriage Enrichment",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            }
+            "name": "Children [name] Youth Ministry"
+          },
+          {
+            "name": "Marriage Enrichment"
           },
           {
             "name": "Military Kids Team",
@@ -315,17 +326,19 @@
             }
           },
           {
-            "name": "Parenting",
-            "ages": {
-              "min": "child",
-              "max": "adult"
-            }
+            "name": "Parenting"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
             "quote": "[name]\n\nWomen’s Ministry  & Born2Belong Director",
+            "path": "/our-leadership",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nChildren [name] Youth Ministry Directors",
             "path": "/our-leadership",
             "read": "2026-08-17",
             "basis": "stated"
@@ -352,8 +365,38 @@
       }
     },
     "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Women's Ministry",
+            "kind": "womens"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Women’s Ministry",
+            "path": "/",
+            "read": "2026-08-17",
+            "basis": "stated"
+          }
+        ]
+      },
       "adultEducation": {
         "value": [
+          {
+            "name": "Alliance Theological Seminary",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "08:45",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "class"
+          },
           {
             "name": "Widow’s Ministry",
             "meets": [
@@ -363,6 +406,19 @@
                 ],
                 "time": "08:45",
                 "frequency": "monthly"
+              }
+            ],
+            "kind": "class"
+          },
+          {
+            "name": "Hannah’s Baby",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:45",
+                "frequency": "weekly"
               }
             ],
             "kind": "class"
@@ -392,12 +448,28 @@
               }
             ],
             "kind": "class"
+          },
+          {
+            "name": "Master's Classes",
+            "kind": "sunday_school"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Widow’s Ministry (3rd Sun.) “\n\nFacilitator: Bro. Sis. & Sheldon Williams\n\nSunday in Room 200 – (BPEC) at 8:45 a.m",
+            "quote": "Alliance Theological Seminary “\n\nFacilitator: [name]\n\nSunday in Room 207 – (BPEC) at 8:45 a.m",
+            "path": "/life-university",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Widow’s Ministry (3rd Sun.) “\n\nFacilitator: Bro. [name]. & Sheldon Williams\n\nSunday in Room 200 – (BPEC) at 8:45 a.m",
+            "path": "/life-university",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "Hannah’s Baby“\n\nFacilitator: [name]\n\nSunday in Room 100 – (BPEC) at 9:45 a.m",
             "path": "/life-university",
             "read": "2026-08-17",
             "basis": "stated"
@@ -410,6 +482,12 @@
           },
           {
             "quote": "Singles Ministry (Lazy Love)”\n\nFacilitator: [name] Terry Stroud\n\n1st & 3rd Sunday in Room 124 – (BPEC) at 10:45 a.m",
+            "path": "/life-university",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Master’s Classes, traditionally known as Sunday School, is responsible for adult christian education classes at Bethel’s Family",
             "path": "/life-university",
             "read": "2026-08-17",
             "basis": "stated"
@@ -443,6 +521,12 @@
           {
             "quote": "Men’s Ministry",
             "path": "/",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Men’s Ministry is dedicated to glorifying God by reaching men in the community",
+            "path": "/mens-ministry",
             "read": "2026-08-17",
             "basis": "stated"
           }
@@ -496,14 +580,8 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Rev. [name] [name] Sis. [name]\n\nSenior Adult Ministry Director",
+            "quote": "[name]\n\nSenior Adult Ministry Director",
             "path": "/our-leadership",
-            "read": "2026-08-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name] [name]\nSenior Adult Ministry Directors",
-            "path": "/senior-adult-ministry",
             "read": "2026-08-17",
             "basis": "stated"
           },
@@ -518,33 +596,29 @@
       "supportRecovery": {
         "value": [
           {
-            "name": "Kid Talk",
-            "ages": {
-              "min": "6",
-              "max": "12"
-            },
-            "meets": [
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "11:00",
-                "frequency": "weekly"
-              }
-            ],
             "kind": "griefshare"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Kid Talk is a Christian based ministry designed especially for kids ages 6-12. This ministry is designed to promote understanding [name]  healing as participants navigate their grief journey",
+            "quote": "Working in partnership with GriefShare, we meet you where you are, without judgement",
             "path": "/counseling",
             "read": "2026-08-17",
             "basis": "stated"
-          },
+          }
+        ]
+      },
+      "mentalHealth": {
+        "value": [
           {
-            "quote": "Working in partnership with GriefShare, we meet you where you are, without judgement",
+            "name": "Youth Counseling"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our heart for the youth at The Church at Bethel’s Family is to know Christ [name] His Word",
             "path": "/counseling",
             "read": "2026-08-17",
             "basis": "stated"
@@ -561,6 +635,9 @@
           },
           {
             "name": "Pastoral Care Ministry"
+          },
+          {
+            "name": "Pastoral Care team"
           },
           {
             "name": "Watch Care/Senior Care Connection",
@@ -591,6 +668,12 @@
             "basis": "stated"
           },
           {
+            "quote": "The Pastoral Care team of Bethel’s Family provides physical, emotional [name] spiritual support to our church family",
+            "path": "/care-prayer/pastoral-care",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
             "quote": "The Pastoral Care team has initiated the Watch Care/Senior Care Connection",
             "path": "/care-prayer/pastoral-care",
             "read": "2026-08-17",
@@ -616,12 +699,21 @@
         "value": [
           {
             "kind": "media_tech"
+          },
+          {
+            "kind": "visual_arts"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Steve Miller\n\nMedial Ministry Director",
+            "quote": "[name]\n\nMedial Ministry Director",
+            "path": "/our-leadership",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nCreative Arts Director",
             "path": "/our-leadership",
             "read": "2026-08-17",
             "basis": "stated"
@@ -650,7 +742,11 @@
           },
           {
             "kind": "community",
-            "name": "men’s fellowship breakfasts, Monday Night Football, tailgate parties and other sports fellowships"
+            "name": "men’s fellowship breakfasts"
+          },
+          {
+            "kind": "community",
+            "name": "Monday Night Football"
           },
           {
             "kind": "festival",
@@ -659,6 +755,10 @@
           {
             "kind": "festival",
             "name": "Praise Fest Musical"
+          },
+          {
+            "kind": "community",
+            "name": "tailgate parties"
           },
           {
             "kind": "retreat",
@@ -681,6 +781,12 @@
             "basis": "stated"
           },
           {
+            "quote": "hosting men’s fellowship breakfasts, Monday Night Football, tailgate parties and other sports fellowships",
+            "path": "/mens-ministry",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
             "quote": "our annual Parade of Salads",
             "path": "/senior-adult-ministry",
             "read": "2026-08-17",
@@ -689,6 +795,12 @@
           {
             "quote": "Annual Praise Fest Musical—November",
             "path": "/senior-adult-ministry",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "hosting men’s fellowship breakfasts, Monday Night Football, tailgate parties and other sports fellowships",
+            "path": "/mens-ministry",
             "read": "2026-08-17",
             "basis": "stated"
           },
@@ -709,7 +821,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Steve Miller\n\nMedial Ministry Director",
+            "quote": "[name]\n\nMedial Ministry Director",
             "path": "/our-leadership",
             "read": "2026-08-17",
             "basis": "stated"
@@ -721,15 +833,30 @@
       "outreach": {
         "value": [
           {
-            "kind": "food"
+            "kind": "clothing",
+            "name": "clothing ministry"
           },
           {
-            "kind": "other",
-            "name": "Local and Global Missions"
+            "kind": "food",
+            "name": "food pantry"
+          },
+          {
+            "kind": "prison",
+            "name": "prison ministry"
+          },
+          {
+            "kind": "housing_homeless",
+            "name": "shelter support"
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "clothing the poor",
+            "path": "/",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
           {
             "quote": "Pounds of food distributed through our food pantry",
             "path": "/",
@@ -737,7 +864,13 @@
             "basis": "stated"
           },
           {
-            "quote": "Local and Global Missions",
+            "quote": "ministering to the elderly, widows, orphans, and prisoners",
+            "path": "/",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
+            "quote": "meeting the basic human need for food, clothing, and shelter",
             "path": "/",
             "read": "2026-08-17",
             "basis": "stated"
@@ -820,35 +953,14 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Walter August Jr",
+            "quote": "About the Senior Pastor",
             "path": "/pastor-walter-august-jr",
             "read": "2026-08-17",
             "basis": "stated"
-          }
-        ]
-      },
-      "clergy": {
-        "value": [
-          {
-            "title": "[name]",
-            "role": "associate_pastor"
           },
           {
-            "title": "[name]",
-            "role": "associate_pastor"
-          }
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "[name]\n\nPastoral Care Ministry & Born2Belong Director",
-            "path": "/our-leadership",
-            "read": "2026-08-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nHeavenly Hands Ministry Director",
-            "path": "/our-leadership",
+            "quote": "Walter August Jr",
+            "path": "/pastor-walter-august-jr",
             "read": "2026-08-17",
             "basis": "stated"
           }
@@ -857,23 +969,18 @@
       "staff": {
         "value": [
           {
-            "title": "Director",
             "role": "children"
           },
           {
-            "title": "Director",
-            "role": "children"
-          },
-          {
-            "title": "Worship Director",
             "role": "worship_music"
           },
           {
-            "title": "Executive Assistant",
             "role": "administration"
           },
           {
-            "title": "Dea.",
+            "role": "administration"
+          },
+          {
             "role": "facilities"
           },
           {
@@ -881,52 +988,28 @@
             "role": "preschool_director"
           },
           {
-            "title": "Director",
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
             "role": "other"
           },
           {
-            "title": "Director",
-            "role": "other"
-          },
-          {
-            "title": "Director",
-            "role": "other"
-          },
-          {
-            "title": "Dr.",
-            "role": "other"
-          },
-          {
-            "title": "Dea.",
-            "role": "other"
-          },
-          {
-            "title": "Sis",
-            "role": "other"
-          },
-          {
-            "title": "Rev.",
-            "role": "other"
-          },
-          {
-            "title": "Sis.",
-            "role": "other"
-          },
-          {
-            "title": "Director",
             "role": "other"
           }
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "[name] & [name]\n\nChildren [name] Youth Ministry Directors",
-            "path": "/our-leadership",
-            "read": "2026-08-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name] & [name]\n\nChildren [name] Youth Ministry Directors",
+            "quote": "[name]\n\nChildren [name] Youth Ministry Directors",
             "path": "/our-leadership",
             "read": "2026-08-17",
             "basis": "stated"
@@ -938,13 +1021,19 @@
             "basis": "stated"
           },
           {
+            "quote": "[name]\n\nBusiness Compliance Officer",
+            "path": "/our-leadership",
+            "read": "2026-08-17",
+            "basis": "stated"
+          },
+          {
             "quote": "[name]\n\nExecutive Assistant",
             "path": "/our-leadership",
             "read": "2026-08-17",
             "basis": "stated"
           },
           {
-            "quote": "Dea. [name]\n\nFacility Director",
+            "quote": "[name]\n\nFacility Director",
             "path": "/our-leadership",
             "read": "2026-08-17",
             "basis": "stated"
@@ -962,12 +1051,6 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nFirst Lady [name] Executive Director of Bethel’s Christian Academy",
-            "path": "/our-leadership",
-            "read": "2026-08-17",
-            "basis": "stated"
-          },
-          {
             "quote": "[name]\n\nWomen’s Ministry  & Born2Belong Director",
             "path": "/our-leadership",
             "read": "2026-08-17",
@@ -980,37 +1063,19 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nYoung Adult Ministry Directors",
+            "quote": "[name]\n\nMarriage Ministry Directors",
             "path": "/our-leadership",
             "read": "2026-08-17",
             "basis": "stated"
           },
           {
-            "quote": "Dr. [name]\n\nSpecial Projects Director",
+            "quote": "[name]\n\nSenior Adult Ministry Director",
             "path": "/our-leadership",
             "read": "2026-08-17",
             "basis": "stated"
           },
           {
-            "quote": "Dea. [name] & Sis [name]\n\nMarriage Ministry Directors",
-            "path": "/our-leadership",
-            "read": "2026-08-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Dea. [name] & Sis [name]\n\nMarriage Ministry Directors",
-            "path": "/our-leadership",
-            "read": "2026-08-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Rev. [name] [name] Sis. [name]\n\nSenior Adult Ministry Director",
-            "path": "/our-leadership",
-            "read": "2026-08-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "Rev. [name] [name] Sis. [name]\n\nSenior Adult Ministry Director",
+            "quote": "[name]\n\nSpecial Projects Director",
             "path": "/our-leadership",
             "read": "2026-08-17",
             "basis": "stated"
@@ -1068,12 +1133,12 @@
         ]
       },
       "history": {
-        "value": "Bethel’s Family Baptist Church was organized on January 21, 1994, at Walter and Ruby August’s home. The church has grown from 13 people to thousands of members, expanding through various ministries, church plants, and community development centers.",
+        "value": "Pastor Walter August Jr. organized and founded Bethel’s Family Baptist Church in 1994. The church has grown to minister to over 13,000 people and has launched several churches and ministries.",
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Bethel’s Family Baptist Church was organized on January 21, 1994, at Walter and Ruby August’s home with 13 people in attendance",
-            "path": "/our-history",
+            "quote": "In 1994, Pastor August organized and founded Bethel’s Family Baptist Church … Today, the church presently ministers to over 13,000 people",
+            "path": "/pastor-walter-august-jr",
             "read": "2026-08-17",
             "basis": "stated"
           }
@@ -1092,12 +1157,6 @@
           {
             "quote": "In 1994, Pastor August organized and founded Bethel’s Family Baptist Church",
             "path": "/pastor-walter-august-jr",
-            "read": "2026-08-17",
-            "basis": "stated"
-          },
-          {
-            "quote": "In 1994, she and Pastor August started Bethel’s Family Baptist Church",
-            "path": "/firstlady",
             "read": "2026-08-17",
             "basis": "stated"
           }

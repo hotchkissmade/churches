@@ -31,13 +31,208 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays 10:00 am",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sundays 10:00 am",
+            "path": "/visit",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "join us for our Sunday Worship Service at 10:00 am",
+            "path": "/events1",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "178 Clinton Street",
+            "city": "Redwood City",
+            "state": "CA",
+            "zip": "94062",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "178 Clinton Street\n\n\nRedwood City, CA 94062",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "St. Peter's Episcopal Church",
+            "address": {
+              "street": "178 Clinton Street",
+              "city": "Redwood City",
+              "state": "CA",
+              "zip": "94063",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Address\n\n\n178 Clinton Street\n\n\nRedwood City, CA 94063",
+            "path": "/visit",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday"
+            ],
+            "time": "09:00",
+            "frequency": "weekly",
+            "note": "Ends at 1 pm"
+          },
+          {
+            "days": [
+              "thursday"
+            ],
+            "time": "11:00",
+            "frequency": "weekly",
+            "note": "Ends at 2 pm"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Monday - Wednesday 9 am to 1 pm",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Thursdays 11 am to 2 pm",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "zoom"
+          ],
+          "url": "https://us02web.zoom.us/j/85236275594",
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "you may participate via Zoom",
+            "path": "/worship",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "classrooms",
+          "parish_hall"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The present sanctuary was built next to the parish hall in 1952, and as the postwar Baby Boom reached its peak, classrooms and offices were added",
+            "path": "/our-history",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "mediaTech": {
+        "value": [
+          {
+            "name": "Tech Verger",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "[name] now works at St. Peter's Episcopal Church as the new Tech Verger … [name] works the audio and cameras including for the Sunday Church Service at 10am",
+            "path": "/leadership",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "missions": {
+        "value": [
+          {
+            "kind": "sister_church",
+            "name": "El Buen Pastor",
+            "place": "Redwood City, CA"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "El Buen Pastor, a Spanish-speaking specialized mission congregation of the Diocese of California … The congregation of El Buen Pastor now worships in the chapel at St. Peter's",
+            "path": "/leadership",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "creeds": {
         "value": [
           "book_of_common_prayer"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "A catechism is a set of questions and answers that teach the foundational truths of a church’s faith. The catechism of The Episcopal Church is contained in the Book of Common Prayer.",
@@ -54,7 +249,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "we believe that baptism—through immersion or the pouring of water—marks a formal entrance into the body of Christ, the church.",
@@ -93,6 +288,209 @@
             "path": "https://www.episcopalchurch.org/who-we-are/what-we-believe/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Pamela J. Stevens",
+          "title": "Rev. Dr.",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Dr. Pamela J. Stevens, Ph.D",
+            "path": "/leadership",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2024,
+          "education": [
+            "B.A. in Economics from the University of California at San Diego",
+            "Master of Divinity (M.Div.) from Yale University",
+            "Certificate in Anglican Studies from the Berkeley Divinity School at Yale",
+            "Ph.D. in Theological Studies from the Graduate Theological Union in Berkeley"
+          ],
+          "summary": "A native Californian who served in property management and renewable energy before entering the ministry. She has taught church history and writes on multiculturality in Anglicanism."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Dr. Stevens, whom we address as \"Reverend Pamela,\" was called to St. Peter's in May of 2024",
+            "path": "/leadership",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Bookkeeper",
+            "role": "administration"
+          },
+          {
+            "title": "Property Management Coordinator",
+            "role": "administration"
+          },
+          {
+            "title": "Sr. Warden",
+            "role": "volunteer_leader"
+          },
+          {
+            "title": "Jr. Warden",
+            "role": "volunteer_leader"
+          },
+          {
+            "title": "Tech Verger",
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] … bookkeeper",
+            "path": "/leadership",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] … Property Management Coordinator",
+            "path": "/leadership",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Senior Warden",
+            "path": "/leadership",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Junior Warden",
+            "path": "/leadership",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] now works at St. Peter's Episcopal Church as the new Tech Verger",
+            "path": "/leadership",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. Peter's Episcopal Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to St. Peter's Episcopal Church",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. Peter's Episcopal Church",
+            "path": "/leadership",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "We gather in the love of God to ground our lives in through worship and service to our neighbors and wider world.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We gather in the love of God to ground our lives in through worship and service to our neighbors and wider world",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A unique expression of the Beloved Community, welcoming people across the spectrum of races, genders, sexualities, ethnic and economic backgrounds.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a unique expression of the Beloved Community … We strive to embrace people across the spectrum of races, genders, sexualities, ethnic and economic backgrounds",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Founded in 1864, St. Peter's has evolved from its origins in a courthouse to its current location, having built a 'Little Red Church' in 1867 and a present sanctuary in 1952.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "St. Peter’s Church began its spiritual journey in September, 1864",
+            "path": "/our-history",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "The present sanctuary was built next to the parish hall in 1952",
+            "path": "/our-history",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1864,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Peter’s Church began its spiritual journey in September, 1864",
+            "path": "/our-history",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "welcome everyone"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We seek to welcome everyone",
+            "path": "/what-to-expect",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "breeze",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "we use Breeze Church Management Software to manage contact information and giving for St. Peter's",
+            "path": "/visit",
+            "read": "2026-08-20",
+            "basis": "stated"
           }
         ]
       }

@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -109,17 +109,6 @@
           {
             "name": "Trinity Episcopal Church",
             "address": {
-              "street": "650 Rahway Ave.",
-              "city": "Woodbridge",
-              "state": "NJ",
-              "zip": "07095",
-              "kind": "physical"
-            },
-            "kind": "main"
-          },
-          {
-            "name": "Trinity Episcopal Church",
-            "address": {
               "street": "650 Rahway Ave. at Trinity Lane",
               "city": "Woodbridge",
               "state": "NJ",
@@ -131,12 +120,6 @@
         ],
         "badge": "alpha",
         "evidence": [
-          {
-            "quote": "Use 650 Rahway Ave., Woodbridge, NJ, as the church address to program GPS systems and mobile-device maps",
-            "path": "/location",
-            "read": "2026-10-29",
-            "basis": "stated"
-          },
           {
             "quote": "Trinity Episcopal Church\n650 Rahway Ave. at Trinity Lane\nWoodbridge, NJ 07095-3530",
             "path": "/contactus",
@@ -159,24 +142,10 @@
           }
         ]
       },
-      "musicStyle": {
-        "value": [
-          "hymns",
-          "organ"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Hymns at all services are also pre-recorded, featuring organist Facundo Lopez",
-            "path": "/worship",
-            "read": "2026-10-29",
-            "basis": "stated"
-          }
-        ]
-      },
       "buildings": {
         "value": [
-          "chapel"
+          "chapel",
+          "parish_hall"
         ],
         "badge": "published",
         "evidence": [
@@ -214,6 +183,24 @@
             "basis": "stated"
           }
         ]
+      },
+      "supportRecovery": {
+        "value": [
+          {
+            "name": "support groups",
+            "meets": [],
+            "kind": "other"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "and hosts support groups",
+            "path": "/",
+            "read": "2026-10-29",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "community": {
@@ -221,7 +208,12 @@
         "value": [
           {
             "kind": "other",
-            "name": "diaper bank"
+            "name": "Alcoholics Anonymous"
+          },
+          {
+            "kind": "other",
+            "name": "Diaper Bank",
+            "partner": "Community FoodBank of New Jersey"
           },
           {
             "kind": "food",
@@ -234,14 +226,16 @@
           {
             "kind": "food",
             "name": "soup kitchen"
-          },
-          {
-            "kind": "other",
-            "name": "Support Groups"
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Trinity hosts two Alcoholics Anonymous sessions weekly",
+            "path": "/outreach",
+            "read": "2026-10-29",
+            "basis": "stated"
+          },
           {
             "quote": "diaper bank",
             "path": "/",
@@ -249,7 +243,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Our Diaper Bank is designed to help families with young children meet their basic needs",
+            "quote": "Our Diaper Bank is designed to help families with young children meet their basic needs … This ministry operates through a partnership with the Community FoodBank of New Jersey",
             "path": "/outreach",
             "read": "2026-10-29",
             "basis": "stated"
@@ -277,12 +271,6 @@
             "path": "/",
             "read": "2026-10-29",
             "basis": "stated"
-          },
-          {
-            "quote": "Trinity hosts two Alcoholics Anonymous sessions weekly",
-            "path": "/outreach",
-            "read": "2026-10-29",
-            "basis": "stated"
           }
         ]
       },
@@ -295,15 +283,13 @@
                 "days": [
                   "saturday"
                 ],
-                "frequency": "monthly",
-                "note": "First Saturday of each month"
+                "frequency": "monthly"
               },
               {
                 "days": [
                   "thursday"
                 ],
-                "frequency": "weekly",
-                "note": "Thursdays the rest of the month"
+                "frequency": "weekly"
               }
             ],
             "kind": "food_pantry"
@@ -326,7 +312,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Food is distributed on the first Saturday of each month and on Thursdays the rest of the month",
+            "quote": "Food is distributed on the first Saturday of each month and on Thursdays the rest of the month, starting at 10 a.m",
             "path": "/outreach",
             "read": "2026-10-29",
             "basis": "stated"
@@ -488,12 +474,12 @@
     },
     "about": {
       "history": {
-        "value": "The church has a long history including early ministers like Edward Portlock in 1698 and the construction of a second building during Thomas Bradbury Chandler's tenure.",
+        "value": "Trinity Church has served its members and the local community for more than three centuries.",
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The Rev. Edward Portlock was the first minister to conduct services in Woodbridge. He served in 1698-1699",
-            "path": "/history/stainedglass",
+            "quote": "Many acts of generosity have enabled Trinity Church to serve the needs of its members and the local community for more than three centuries",
+            "path": "/history/valentinesociety",
             "read": "2026-10-29",
             "basis": "stated"
           }
@@ -504,23 +490,13 @@
           {
             "kind": "diocese",
             "name": "Diocese of New Jersey"
-          },
-          {
-            "kind": "network",
-            "name": "The Episcopal Church"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "supports the Episcopal Church’s work in the Diocese of New Jersey and worldwide",
+            "quote": "Ministers assigned to the Diocese of New Jersey’s “vacant parishes” conducted services on occasion",
             "path": "/history/congregation",
-            "read": "2026-10-29",
-            "basis": "stated"
-          },
-          {
-            "quote": "the Episcopal Church designated Trinity as a Jubilee Ministry Center",
-            "path": "/outreach",
             "read": "2026-10-29",
             "basis": "stated"
           }

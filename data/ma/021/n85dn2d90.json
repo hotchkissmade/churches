@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -129,49 +129,14 @@
       "adultEducation": {
         "value": [
           {
-            "name": "Wednesday Bible Study",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "time": "19:30",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "bible_study"
-          },
-          {
-            "name": "Baptism Class",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
-            "meets": [],
             "kind": "class"
           },
           {
-            "name": "New Believers' Class",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
-            "meets": [],
-            "kind": "class"
+            "kind": "discipleship_course"
           }
         ],
         "badge": "alpha",
         "evidence": [
-          {
-            "quote": "Wednesday Bible Study\n\n7:30 PM - 9:30 PM",
-            "path": "/",
-            "read": "2026-10-30",
-            "basis": "stated"
-          },
           {
             "quote": "Join our baptism class today",
             "path": "/",
@@ -188,18 +153,28 @@
       },
       "prayer": {
         "value": {
-          "requestPath": "Submit a Prayer Request"
+          "groups": [
+            {
+              "name": "Weekly Prayer",
+              "meets": [
+                {
+                  "days": [
+                    "tuesday",
+                    "wednesday",
+                    "thursday"
+                  ],
+                  "time": "07:00",
+                  "frequency": "weekly",
+                  "note": "Join Us on Zoom"
+                }
+              ]
+            }
+          ]
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Share your prayer requests with us, and let’s seek God’s guidance and peace together.\n\nSubmit a Prayer Request",
-            "path": "/",
-            "read": "2026-10-30",
-            "basis": "stated"
-          },
-          {
-            "quote": "Please share your request with us below.\n\nSubmit",
+            "quote": "Tuesday - Thursday\n\n7:00 AM \n\nJoin Us on Zoom",
             "path": "/prayer",
             "read": "2026-10-30",
             "basis": "stated"
@@ -208,6 +183,21 @@
       }
     },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church is a community of believers focused on living out the teachings of Jesus Christ, spreading God's grace and love, and studying God's Word for transformation.",
+          "path": "Who We Are"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "All Grace Harvest Church is a community of believers committed to living out the teachings of Jesus Christ in every aspect of our lives",
+            "path": "/about",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
         "badge": "published",
@@ -306,6 +296,20 @@
           "role": "lead_pastor"
         },
         "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Margaret Dela-Seshie has been leading All Grace Harvest Church for 12 years",
+            "path": "/about",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "femaleLeadPastor": true
+        },
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Pastor Margaret Dela-Seshie has been leading All Grace Harvest Church for 12 years",

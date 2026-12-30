@@ -23,14 +23,167 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "10:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays 9 and 11 am",
+            "path": "/visit",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sundays 9 and 11 am",
+            "path": "/visit",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bible Study\n   Tuesday Mornings at 10 am",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "20261 Lynchburg Hwy",
+            "city": "Lynchburg",
+            "state": "VA",
+            "zip": "24502",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "20261 Lynchburg Hwy\nLynchburg, VA 24502",
+            "path": "/visit",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Timberlake Christian Church",
+            "address": {
+              "street": "20261 Lynchburg Hwy",
+              "city": "Lynchburg",
+              "state": "VA",
+              "zip": "24502",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Address\n20261 Lynchburg Hwy\nLynchburg, VA 24502",
+            "path": "/visit",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "library"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "TCC Library",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Bible Study\n   Tuesday Mornings at 10 am",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Christian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a part of the Christian Church (Disciples of Christ",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "sacraments": {
       "baptismMode": {
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "we practice baptism by immersion",
+            "path": "/visit",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
           {
             "quote": "Those who founded the Disciples movement taught baptism by immersion as the accepted form.",
             "path": "https://disciples.org/our-identity/communion-and-baptism/",
@@ -53,7 +206,7 @@
       },
       "communionAccess": {
         "value": "believers",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lord’s Supper or Communion is celebrated in weekly worship. It is open to all who are followers of Jesus Christ.",
@@ -65,13 +218,138 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Most congregations do this by celebrating communion every Sunday.",
             "path": "https://disciples.org/our-identity/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Jack Thomas",
+          "title": "Interim Minister",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Jack Thomas\n\nInterim Minister",
+            "path": "/leadership",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "summary": "Pastor Jack has served in ministry for more than 37 years, faithfully leading as a senior pastor, missions pastor, and interim pastor for multiple churches. He also served as a missionary in Kiev, Ukraine, from 1989–1992 and as a nurse during Desert Shield and Desert Storm."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Jack has served in ministry for more than 37 years … including serving as a missionary in Kiev, Ukraine … He also served as a nurse during Desert Shield and Desert Storm",
+            "path": "/leadership",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Youth Director and Communications Coordinator",
+            "role": "communications"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nYouth Director and Communications Coordinator",
+            "path": "/leadership",
+            "read": "2026-07-23",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nYouth Director and Communications Coordinator",
+            "path": "/leadership",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Brooke Barlow\n\nYouth Director and Communications Coordinator",
+            "path": "/leadership",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Timberlake Christian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "WELCOME TO TIMBERLAKE CHRISTIAN CHURCH",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "We are a movement for wholeness in a fragmented world.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a movement for wholeness in a fragmented world",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We are a movement for wholeness in a fragmented world. As part of the one Body of Christ, we welcome all to the Lord’s Table as God has welcomed us.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a movement for wholeness in a fragmented world. As part of the one Body of Christ, we welcome all to the Lord’s Table as God has welcomed us",
+            "path": "/",
+            "read": "2026-07-23",
+            "basis": "stated"
+          }
+        ]
+      },
+      "membershipProcess": {
+        "value": {
+          "steps": [
+            "profession_of_faith",
+            "baptism"
+          ],
+          "className": "Membership @ TCC"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "If you are professing faith in Jesus for the first time we practice baptism by immersion. We recognize all forms of baptism for those who are transferring membership",
+            "path": "/visit",
+            "read": "2026-07-23",
+            "basis": "stated"
           }
         ]
       }

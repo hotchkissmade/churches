@@ -27,11 +27,184 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "divine_service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "19:00",
+            "kind": "divine_service",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We celebrate the Divine Service of our Lord on Sunday morning at 10:30 am",
+            "path": "/services",
+            "read": "2026-06-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "During the Advent and Lenten seasons, additional worship opportunities are available on Thursday at 7:00 p.m",
+            "path": "/services",
+            "read": "2026-06-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "151 University Drive",
+            "city": "Chillicothe",
+            "state": "OH",
+            "zip": "45601",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "151 University Drive, Chillicothe, Ohio 45601, United States",
+            "path": "/contact-us",
+            "read": "2026-06-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Our Savior Lutheran Church",
+            "address": {
+              "street": "151 University Drive",
+              "city": "Chillicothe",
+              "state": "OH",
+              "zip": "45601",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our Savior Lutheran Church\n\n151 University Drive, Chillicothe, Ohio 45601, United States",
+            "path": "/contact-us",
+            "read": "2026-06-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We broadcast the 'Service of the Word' live on Facebook on Sunday morning",
+            "path": "/services",
+            "read": "2026-06-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "classrooms"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "converted into a sanctuary, pastor's study, and Sunday School rooms",
+            "path": "/mission-milestones",
+            "read": "2026-06-10",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "musicArts": {
+        "value": [
+          {
+            "name": "choir",
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Extracurricular opportunities include: Chapel, guitar lessons, choir, and religious education",
+            "path": "/portraits-of-our-pastors",
+            "read": "2026-06-10",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "service_projects",
+            "name": "Christ in Chillicothe Servant Event"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Since 2001, we have been hosting the Christ in Chillicothe Servant Event.  Youth and adult participants engage in acts of service in Ross County",
+            "path": "/",
+            "read": "2026-06-10",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to Our Savior Lutheran Church",
+            "path": "/",
+            "read": "2026-06-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our Savior Lutheran Church, Missouri Synod",
+            "path": "/mission-milestones",
+            "read": "2026-06-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our Savior Lutheran Church",
+            "path": "/portraits-of-our-pastors",
+            "read": "2026-06-10",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -43,7 +216,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -60,7 +233,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -98,7 +271,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -114,13 +287,132 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Our Savior Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to Our Savior Lutheran Church",
+            "path": "/",
+            "read": "2026-06-10",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our Savior Lutheran Church",
+            "path": "/contact-us",
+            "read": "2026-06-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "We are dedicated to improving the lives of those in our community.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are dedicated to improving the lives of those in our community",
+            "path": "/",
+            "read": "2026-06-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a spiritual home for people of all ages and stations in life",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "we strive to serve the Lord by being a spiritual home for people of all ages and stations in life",
+            "path": "/mission-milestones",
+            "read": "2026-06-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Founded in 1953 as the first Lutheran Church-Missouri Synod congregation in Ross County, the church grew from small meetings in homes and rented rooms to a dedicated campus on University Drive.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Savior Lutheran Church of Chillicothe, Ohio was founded in 1953 as the first Lutheran Church-Missouri Synod congregation in Ross County",
+            "path": "/mission-milestones",
+            "read": "2026-06-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1953,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our Savior Lutheran Church of Chillicothe, Ohio was founded in 1953",
+            "path": "/mission-milestones",
+            "read": "2026-06-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Lutheran Church-Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Savior Lutheran Church, Missouri Synod",
+            "path": "/mission-milestones",
+            "read": "2026-06-10",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "preaching and teaching the Word of God",
+          "administration of the sacraments"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We center our mission around preaching and teaching the Word of God and the administration of the sacraments",
+            "path": "/mission-milestones",
+            "read": "2026-06-10",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "website"
+          ],
+          "path": "/sermon-text"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sermon Text",
+            "path": "/sermon-text",
+            "read": "2026-06-10",
+            "basis": "stated"
           }
         ]
       }
