@@ -27,10 +27,24 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "monday",
+            "time": "12:00",
+            "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          },
           {
             "day": "tuesday",
             "time": "19:30",
@@ -39,7 +53,7 @@
             "seasonal": false
           },
           {
-            "day": "tuesday",
+            "day": "thursday",
             "time": "21:00",
             "kind": "prayer",
             "language": "en",
@@ -49,24 +63,116 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Join Us Tuesday Every Week For Bible Study",
-            "path": "/events",
-            "read": "2026-05-19",
+            "quote": "Sundays · 11:00 AM",
+            "path": "/",
+            "read": "2026-12-28",
             "basis": "stated"
           },
           {
-            "quote": "Prayer Room on Zoom @ 9:00 pm",
-            "path": "/events",
-            "read": "2026-05-19",
+            "quote": "Noon-Day Prayer\n   \n   Mondays · 12:00 PM · Zoom",
+            "path": "/",
+            "read": "2026-12-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bible Study\n   \n   Tuesdays · 7:30 PM · Zoom",
+            "path": "/",
+            "read": "2026-12-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Prayer Room\n   \n   Thursdays · 9:00 PM · Zoom",
+            "path": "/",
+            "read": "2026-12-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "536 South Franklin St",
+            "city": "Hempstead",
+            "state": "NY",
+            "zip": "11550",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "536 South Franklin St, Hempstead, NY 11550",
+            "path": "/",
+            "read": "2026-12-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Destiny Cathedral",
+            "address": {
+              "street": "536 South Franklin St",
+              "city": "Hempstead",
+              "state": "NY",
+              "zip": "11550",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "536 South Franklin St, Hempstead, NY 11550",
+            "path": "/",
+            "read": "2026-12-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Watch online ↗Facebook",
+            "path": "/",
+            "read": "2026-12-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Sundays · 11:00 AM · Sancutary",
+            "path": "/",
+            "read": "2026-12-28",
             "basis": "stated"
           }
         ]
       }
     },
     "ministries": {
-      "smallGroups": {
+      "adultEducation": {
         "value": [
           {
+            "name": "Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
             "meets": [
               {
                 "days": [
@@ -79,28 +185,60 @@
             "kind": "bible_study"
           }
         ],
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "Join Us Tuesday Every Week For Bible Study",
-            "path": "/events",
-            "read": "2026-05-19",
+            "quote": "Bible Study\n   \n   Tuesdays · 7:30 PM · Zoom",
+            "path": "/",
+            "read": "2026-12-28",
             "basis": "stated"
           }
         ]
       }
     },
-    "sacraments": {
-      "ritesOffered": {
+    "community": {
+      "outreach": {
         "value": [
-          "baptism"
+          {
+            "kind": "other",
+            "name": "Outreach Ministry"
+          }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "I desire to be Water Baptized",
-            "path": "/membership-or-water-baptism",
-            "read": "2026-05-19",
+            "quote": "Outreach Ministry",
+            "path": "/",
+            "read": "2026-12-28",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Nondenominational",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a non-denominational church",
+            "path": "/",
+            "read": "2026-12-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "Destiny Cathedral is a non-denominational church committed to teaching the whole counsel of God's Word, aiming to equip, empower, and develop believers.",
+          "path": "https://destinycathedral.com"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a non-denominational church, committed to teaching the whole counsel of God’s Word. Our heart is to equip, empower, and develop believers",
+            "path": "/",
+            "read": "2026-12-28",
             "basis": "stated"
           }
         ]
@@ -109,200 +247,82 @@
     "leadership": {
       "leadPastor": {
         "value": {
-          "name": "Paul Patrick",
-          "title": "Rev. Dr.",
+          "name": "Rev. Dr. Paul Patrick",
           "role": "lead_pastor"
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Rev. Dr. Paul Patrick\n\nSenior Pastor",
-            "path": "/people-profiles",
-            "read": "2026-05-19",
-            "basis": "stated"
-          }
-        ]
-      },
-      "leadPastorBio": {
-        "value": {
-          "summary": "Rev. Dr. Paul Patrick experienced the saving grace of the Lord at age 18 years old in Barbados the country of his birth in 1975."
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Rev. Dr. Paul Patrick experienced the saving grace of the Lord at age 18 years old in Barbados the country of his birth in 1975",
-            "path": "/people-profiles",
-            "read": "2026-05-19",
-            "basis": "stated"
-          }
-        ]
-      },
-      "clergy": {
-        "value": [
-          {
-            "title": "DEACON",
-            "role": "deacon"
-          },
-          {
-            "title": "Deaconess",
-            "role": "deacon"
-          },
-          {
-            "title": "Deacon",
-            "role": "deacon"
-          },
-          {
-            "title": "Deaconess-In-training",
-            "role": "deacon"
-          },
-          {
-            "title": "Deacon-In-training",
-            "role": "deacon"
-          },
-          {
-            "title": "Deaconess-In-training",
-            "role": "deacon"
-          },
-          {
-            "title": "Deaconess-In-training",
-            "role": "deacon"
-          },
-          {
-            "title": "elder",
-            "role": "elder"
-          },
-          {
-            "title": "evangelist",
-            "role": "other"
-          }
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "[name] \n\nBoard Member & DEACON",
-            "path": "/people-profiles",
-            "read": "2026-05-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nDeaconess",
-            "path": "/people-profiles",
-            "read": "2026-05-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nDeacon",
-            "path": "/people-profiles",
-            "read": "2026-05-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nDeaconess-In-training",
-            "path": "/people-profiles",
-            "read": "2026-05-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nDeacon-In-training",
-            "path": "/people-profiles",
-            "read": "2026-05-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nDeaconess-In-training",
-            "path": "/people-profiles",
-            "read": "2026-05-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nDeaconess-In-training",
-            "path": "/people-profiles",
-            "read": "2026-05-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nelder",
-            "path": "/people-profiles",
-            "read": "2026-05-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nevangelist",
-            "path": "/people-profiles",
-            "read": "2026-05-19",
-            "basis": "stated"
-          }
-        ]
-      },
-      "staff": {
-        "value": [
-          {
-            "title": "Executive Pastor",
-            "role": "executive_pastor"
-          },
-          {
-            "title": "head of security",
-            "role": "facilities"
-          },
-          {
-            "title": "Board Member",
-            "role": "other"
-          },
-          {
-            "title": "Board Member",
-            "role": "other"
-          }
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "[name]\n\nExecutive Pastor",
-            "path": "/people-profiles",
-            "read": "2026-05-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nhead of security",
-            "path": "/people-profiles",
-            "read": "2026-05-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name] \n\nBoard Member & DEACON",
-            "path": "/people-profiles",
-            "read": "2026-05-19",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nBoard Member",
-            "path": "/people-profiles",
-            "read": "2026-05-19",
+            "quote": "Rev. Dr. Paul Patrick\n\nFounder - Senior Pastor",
+            "path": "/",
+            "read": "2026-12-28",
             "basis": "stated"
           }
         ]
       }
     },
     "about": {
-      "name": {
-        "value": "Destiny Cathedral",
-        "badge": "published",
+      "mission": {
+        "value": "to equip, empower, and develop believers.",
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "Destiny Cathedral is privileged to have a leadership group",
-            "path": "/people-profiles",
-            "read": "2026-05-19",
+            "quote": "Our heart is to equip, empower, and develop believers",
+            "path": "/",
+            "read": "2026-12-28",
             "basis": "stated"
           }
         ]
       },
-      "selfDescription": {
-        "value": "Destiny Cathedral is privileged to have a leadership group that aims to uplift its membership.",
+      "affiliations": {
+        "value": [
+          {
+            "kind": "network",
+            "name": "non-denominational"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We are a non-denominational church",
+            "path": "/",
+            "read": "2026-12-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Grow in Faith",
+          "Find Your Community",
+          "Discover Your Purpose",
+          "Worship Anywhere"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Find Your Community … Discover Your Purpose … Worship Anywhere",
+            "path": "/",
+            "read": "2026-12-28",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "zelle",
+          "methods": [
+            "online"
+          ]
+        },
         "badge": "published",
         "evidence": [
           {
-            "quote": "Destiny Cathedral is privileged to have a leadership group that aims to uplift its membership",
-            "path": "/people-profiles",
-            "read": "2026-05-19",
+            "quote": "Give with Zelle",
+            "path": "/",
+            "read": "2026-12-28",
             "basis": "stated"
           }
         ]

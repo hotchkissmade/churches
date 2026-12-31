@@ -27,19 +27,487 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "divine_liturgy",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "18:00",
+            "kind": "vespers",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:00",
+            "kind": "divine_service",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Divine Liturgy:  Sundays at about 9:30am",
+            "path": "/",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Vespers: Saturdays at about 6:00pm",
+            "path": "/",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Presanctified Liturgy: Wednesdays (during Lent) at about 6:00 pm",
+            "path": "/",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "St. Andrew Orthodox Church",
+            "address": {
+              "street": "1216 Greencrest Avenue",
+              "city": "East Lansing",
+              "state": "MI",
+              "zip": "48823",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Address: St. Andrew Orthodox Church, 1216 Greencrest Avenue, East Lansing, MI, 48823",
+            "path": "/visitors.html",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "chant"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "you'll likely hear the chanting and singing of the liturgy",
+            "path": "/visitors.html",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 90,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A normal Liturgy usually lasts about one and a half hours",
+            "path": "/welcome.html",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "languages": {
+        "value": [
+          "en"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "our liturgies and services are celebrated in English",
+            "path": "/welcome.html",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Live streaming of Sunday morning services is provided via youtube",
+            "path": "/",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "parking": {
+        "value": "Parking is across the street (Greencrest Ave) from the church.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Parking is across the street (Greencrest Ave) from the church",
+            "path": "/visitors.html",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "accessibility": {
+        "value": [
+          "elevator"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "There is an elevator which provides access directly to the nave, to the basement, and directly to the outside",
+            "path": "/visitors.html",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Regular study sessions of Holy Scripture are held throughout the year",
+            "path": "/programs.html",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Practical Orthodoxy Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:45",
+                "frequency": "seasonal"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "Bible Study Groups",
+            "kind": "bible_study"
+          },
+          {
+            "name": "Catechism",
+            "kind": "catechesis"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Practical Orthodoxy Bible Study: Oct and Nov Wed evenings at 6:45 pm",
+            "path": "/",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Regular study sessions of Holy Scripture are held throughout the year",
+            "path": "/programs.html",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Catechism",
+            "path": "/programs.html",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "other",
+            "name": "The Bethlehem Fund",
+            "partner": "local clergy in Bethlehem"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Bethlehem Fund was created to work with local clergy in Bethlehem to support those struggling in the West Bank",
+            "path": "/",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Orthodox",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A Parish of the Moscow Patriarchate",
+            "path": "/",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. Andrew Orthodox Church",
+            "path": "/ourclergy.html",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. Andrew Orthodox Church",
+            "path": "/parishcouncil.html",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
       "theologicalTradition": {
         "value": [
           "orthodox"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "In short, we are Orthodox Christians",
+            "path": "/welcome.html",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. Andrew Orthodox Church",
+            "path": "/visitors.html",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
           {
             "quote": "The Assembly of Bishops preserves and contributes to the unity of the Orthodox Church in the United States of America",
             "path": "https://www.assemblyofbishops.org/about/overview",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "A Christ-centered community that follows the teachings and faith handed down from the Apostles of the Early Church, belonging to the same Church as the Apostles through the grace of God.",
+          "path": "/welcome.html"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a Christ-centered community of believers.  As Christians, we strive to proclaim Christ through our worship, words and actions following the teachings and faith handed down to us from the Apostles of the Early Church",
+            "path": "/welcome.html",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "sacraments": {
+      "communionAccess": {
+        "value": "closed",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "one must be Orthodox to receive",
+            "path": "/visitors.html",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "saturday"
+            ],
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Vespers: Saturdays at about 6:00pm\nfollowed by Confession",
+            "path": "/",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Basil Gross",
+          "title": "Rev. Father",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Father Basil Gross\nRector",
+            "path": "/ourclergy.html",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "Fr. Deacon",
+            "role": "deacon"
+          },
+          {
+            "role": "deacon"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Fr. Deacon [name]",
+            "path": "/ourclergy.html",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]",
+            "path": "/parishcouncil.html",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Catherine Hattrem\n\nFran Johnson \n\nMaria Daly\n\nBarb Pierpont",
+            "path": "/parishcouncil.html",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. Andrew Orthodox Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Andrew Orthodox Church",
+            "path": "/",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. Andrew Orthodox Church",
+            "path": "/ourclergy.html",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. Andrew Orthodox Church",
+            "path": "/parishcouncil.html",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "diocese",
+            "name": "Moscow Patriarchate"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "A Parish of the Moscow Patriarchate",
+            "path": "/",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Christ-centered"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a Christ-centered community of believers",
+            "path": "/welcome.html",
+            "read": "2026-12-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "paypal",
+          "methods": [
+            "online"
+          ],
+          "path": "Click to give to St. Andrew via Paypal."
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Click to give to St. Andrew via Paypal",
+            "path": "/welcome.html",
+            "read": "2026-12-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "Click to give to St. Andrew via Paypal",
+            "path": "/visitors.html",
+            "read": "2026-12-27",
+            "basis": "stated"
           }
         ]
       }

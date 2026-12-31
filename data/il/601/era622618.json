@@ -31,11 +31,256 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "18:00",
+            "kind": "youth",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:00",
+            "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays at 9:30 am",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Mornings\n\n9:30 am",
+            "path": "/i-m-new",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Youth Group Sunday evenings: 6pm",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Prayer Meeting Last Wednesday of Every Month: 6pm",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Last Wednesday of Month\n\n6:00 pm",
+            "path": "/i-m-new",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 90,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A typical service will last about 90 minutes",
+            "path": "/i-m-new",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "baby",
+            "max": "toddler"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We offer Nursery for babies and toddlers, for the duration of the service",
+            "path": "/pathfinder-kids",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Nursery",
+            "ages": {
+              "min": "birth",
+              "max": "PreK"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Children's Church",
+            "ages": {
+              "min": "4",
+              "max": "5th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Elementary group",
+            "ages": {
+              "min": "reading age",
+              "max": "5th grade"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Nursery - 9:30 am",
+            "path": "/pathfinder-kids",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Children's Church - 10:00 am\n\nWe have children's church for kids from age 4 until 5th grade",
+            "path": "/pathfinder-kids",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "a children's church service for kids 4 to 5th grade",
+            "path": "/i-m-new",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "As your children gain beginning reading and writing skills, they join our Elementary group",
+            "path": "/pathfinder-kids",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Youth Group",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Youth Group Sunday evenings: 6pm",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "prayer": {
+        "value": {
+          "requestPath": "https://pathwaycommunity-elmhurst.org/prayer",
+          "groups": [
+            {
+              "name": "Prayer Meeting",
+              "meets": [
+                {
+                  "days": [
+                    "wednesday"
+                  ],
+                  "time": "18:00",
+                  "frequency": "monthly"
+                }
+              ]
+            },
+            {
+              "name": "Lent Online Prayer",
+              "meets": [
+                {
+                  "days": [
+                    "tuesday",
+                    "thursday"
+                  ],
+                  "time": "05:30",
+                  "frequency": "seasonal"
+                }
+              ]
+            }
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "At Pathway our prayer meeting is held on the last Wednesday of the month at the church from 6pm-7pm",
+            "path": "/prayer",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes the Bible is God's Word with the power to change lives and values biblical teaching based on the Bible alone.",
+          "path": "We believe that the Bible is God's Word, and that it has the power to encourage, challenge, and change us."
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe that the Bible is God's Word, and that it has the power to encourage, challenge, and change us",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We believe that the Bible is the Word of God, fully inspired and without error in the original manuscripts",
@@ -47,7 +292,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We believe that there is one living and true God, eternally existing in three persons",
@@ -63,7 +308,7 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We believe that Christian baptism is the immersion of a believer in water into the name of the triune God.",
@@ -97,6 +342,109 @@
             "path": "https://converge.org/who-we-are/vision-mission-and-beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Sam Speck",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sam Speck\n\n\nPastor",
+            "path": "/leadership",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "role": "elder"
+          },
+          {
+            "role": "elder"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\n\nElder",
+            "path": "/leadership",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n\nElder",
+            "path": "/leadership",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Pathway Community Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Pathway Community Church - is a place where we believe the mission is the same",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Reach the Lost, Restore the Wayward, Ready the Church.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Reach the Lost, Restore the Wayward, Ready the Church",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a place where we believe the mission is the same as it was 2,000 years ago, TO MAKE DISCIPLES. Our desire is to see lives changed by the love of Jesus.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Pathway Community Church - is a place where we believe the mission is the same as it was 2,000 years ago, TO MAKE DISCIPLES",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "weekly biblical teaching",
+          "Reach the Lost",
+          "Restore the Wayward",
+          "Ready the Church"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "This is why we value weekly biblical teaching, with its foundation in the Bible alone",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Reach the Lost, Restore the Wayward, Ready the Church",
+            "path": "/mission-and-vision",
+            "read": "2026-07-19",
+            "basis": "stated"
           }
         ]
       }

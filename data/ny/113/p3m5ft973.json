@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -35,6 +35,7 @@
             "day": "sunday",
             "time": "10:00",
             "kind": "main_worship",
+            "name": "English Service",
             "language": "en",
             "seasonal": false
           },
@@ -42,6 +43,7 @@
             "day": "sunday",
             "time": "11:30",
             "kind": "main_worship",
+            "name": "中文堂主日祟拜",
             "language": "zh",
             "seasonal": false
           }
@@ -76,18 +78,36 @@
             "basis": "stated"
           }
         ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "url": "https://www.youtube.com/@chineseevangelmissionchurc4036/streams",
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Live Stream 直播連結",
+            "path": "/",
+            "read": "2026-10-29",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "ministries": {
       "prayer": {
         "value": {
-          "requestPath": "Fill out the form below and let us know."
+          "requestPath": "/english/need-prayer"
         },
         "badge": "alpha",
         "evidence": [
           {
             "quote": "Fill out the form below and let us know",
-            "path": "/",
+            "path": "/english/need-prayer",
             "read": "2026-10-29",
             "basis": "stated"
           }
@@ -100,9 +120,6 @@
           {
             "kind": "other",
             "name": "Evangelism and sharing the gospel"
-          },
-          {
-            "kind": "immigrant_refugee"
           }
         ],
         "badge": "beta",
@@ -112,40 +129,17 @@
             "path": "/about/missions",
             "read": "2026-10-29",
             "basis": "stated"
-          },
-          {
-            "quote": "as an outreach ministry to NYC's Chinese immigrant population",
-            "path": "/",
-            "read": "2026-10-29",
-            "basis": "stated"
-          }
-        ]
-      },
-      "missions": {
-        "value": [
-          {
-            "kind": "missionary",
-            "name": "Local, national & international missions"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "We value evangelism/missions i.e. local, national & international",
-            "path": "/about/missions",
-            "read": "2026-10-29",
-            "basis": "stated"
           }
         ]
       }
     },
     "beliefs": {
       "scriptureView": {
-        "value": "inerrant",
+        "value": "inspired_authoritative",
         "badge": "published",
         "evidence": [
           {
-            "quote": "The Bible, consisting of sixty-six books, is the inspired and unerring word of God",
+            "quote": "The Bible, consisting of sixty-six books, is the inspired and unerring word of God. It is man’s authoritative and sufficient guide",
             "path": "/about/beliefs",
             "read": "2026-10-29",
             "basis": "stated"
@@ -221,34 +215,18 @@
       }
     },
     "leadership": {
-      "leadPastor": {
-        "value": {
-          "name": "Lennon Yu",
-          "title": "Rev.",
-          "role": "lead_pastor"
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Rev. Lennon Yu(余智麟牧師 … pastor of the Chinese congregation at Chinese Evangelical Mission Church of Queens",
-            "path": "/about/staff",
-            "read": "2026-10-29",
-            "basis": "stated"
-          }
-        ]
-      },
       "leadPastorBio": {
         "value": {
           "education": [
             "BA in Psychology",
             "theology program jointly offered by Redeemer City to City and Reformed Theological Seminary"
           ],
-          "summary": "Born in Hong Kong, immigrated to NY in 2001. Completed theology training equivalent to a Master of Divinity in 2021 and was formally ordained in 2023."
+          "summary": "Rev. Lennon Yu obtained a BA in Psychology and completed training equivalent to a Master of Divinity through a joint program with Redeemer City to City and Reformed Theological Seminary."
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "He obtained a BA in Psychology in 2017 and later pursued a theology program … completing training equivalent to a Master of Divinity in 2021",
+            "quote": "He obtained a BA in Psychology in 2017 and later pursued a theology program jointly offered by Redeemer City to City and Reformed Theological Seminary",
             "path": "/about/staff",
             "read": "2026-10-29",
             "basis": "stated"
@@ -259,6 +237,9 @@
         "value": [
           {
             "role": "assistant_pastor"
+          },
+          {
+            "role": "other"
           }
         ],
         "badge": "published",
@@ -266,6 +247,12 @@
           {
             "quote": "following God's leading to serve in his current role as an Assistant Pastor with CEMCQ",
             "path": "/about/staff",
+            "read": "2026-10-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "Chinese Pastor: Rev. [name]",
+            "path": "/about/history",
             "read": "2026-10-29",
             "basis": "stated"
           }
@@ -301,18 +288,6 @@
           }
         ]
       },
-      "selfDescription": {
-        "value": "a community of people located in Queens, NYC who desire to make Christ known to all nations.",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "We're a community of people located in Queens, NYC who desire to make Christ known to all nations",
-            "path": "/",
-            "read": "2026-10-29",
-            "basis": "stated"
-          }
-        ]
-      },
       "history": {
         "value": "The original church was founded in March 1944 in Chinatown as an outreach ministry to NYC's Chinese immigrant population.",
         "badge": "beta",
@@ -330,7 +305,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "founded in March 1944",
+            "quote": "The original church was founded in March 1944",
             "path": "/",
             "read": "2026-10-29",
             "basis": "stated"
@@ -346,6 +321,27 @@
           {
             "quote": "We at CEMCQ believe in the power of prayer",
             "path": "/",
+            "read": "2026-10-29",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "tithely",
+          "methods": [
+            "online",
+            "mail",
+            "in_person"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The easiest way to give is by clicking the button below. You will be directed through Tithe.ly how to securely donate online. You can also give by way of mail or drop-off",
+            "path": "/give",
             "read": "2026-10-29",
             "basis": "stated"
           }

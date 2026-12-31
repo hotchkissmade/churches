@@ -27,11 +27,121 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "divine_service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:45",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "13:00",
+            "kind": "divine_service",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Church Services Sunday: Divine service at 9:30 a.m",
+            "path": "/news-events",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School & Bible Study 10:45 a.m",
+            "path": "/news-events",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "The first Wednesday of every month :  Divine service with communion 1:00 p.m",
+            "path": "/news-events",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "preschool": {
+        "value": {
+          "name": "Zion Lutheran Preschool",
+          "ages": {
+            "min": "3",
+            "max": "5"
+          },
+          "hours": "Tues/Thur morning 8:30-11:00"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Zion Lutheran Preschool offers a loving and Christ-centered atmosphere … Tues/Thur morning 8:30-11:00 ages 3-5",
+            "path": "/zion-lutheran-preschool",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Zion Lutheran Church is a member of The Lutheran Church—Missouri Synod",
+            "path": "/statement-of-belief",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Zion Lutheran Church is a member of The Lutheran Church—Missouri Synod",
+            "path": "/statement-of-belief",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church teaches the love of the Triune God, the sufficiency of Scripture, and the doctrines of Grace alone, Faith alone, and Scripture alone.",
+          "path": "doctrine"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The doctrine of this church teaches and responds to the love of the Triune God … Grace alone, Faith alone, Scripture alone",
+            "path": "/statement-of-belief",
+            "read": "2026-06-28",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -43,13 +153,31 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "The three persons of the Trinity are coequal and coeternal, one God",
+            "path": "/statement-of-belief",
+            "read": "2026-06-28",
+            "basis": "stated"
+          },
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The teaching of Luther and the reformers can be summarized in three phrases: Grace alone, Faith alone, Scripture alone",
+            "path": "/statement-of-belief",
+            "read": "2026-06-28",
+            "basis": "stated"
           }
         ]
       },
@@ -60,7 +188,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -98,7 +226,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -114,13 +242,32 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "The Lutheran Church—Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Zion Lutheran Church is a member of The Lutheran Church—Missouri Synod",
+            "path": "/statement-of-belief",
+            "read": "2026-06-28",
+            "basis": "stated"
           }
         ]
       }

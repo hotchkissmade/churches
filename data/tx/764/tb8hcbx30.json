@@ -24,14 +24,166 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Morning Worship 11:00 am",
+            "path": "/",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "PO Box 2316",
+            "city": "Albany",
+            "state": "TX",
+            "zip": "76430",
+            "kind": "mailing"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Mailing Address:\n   PO Box 2316\n   Albany, TX 76430",
+            "path": "/",
+            "read": "2026-12-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Mailing Address:\n   PO Box 2316\n   Albany, TX 76430",
+            "path": "/about-the-christian-church",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "First Christian Church",
+            "address": {
+              "street": "Second & Walnut",
+              "city": "Albany",
+              "state": "TX",
+              "zip": "76430",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Located At:\n   Second & Walnut\n   Albany, Texas",
+            "path": "/",
+            "read": "2026-12-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "First Christian Church\n   \n   \n   \n   \n   \n   Located At:\n   Second & Walnut\n   Albany, Texas",
+            "path": "/about-the-christian-church",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday"
+            ],
+            "time": "10:00",
+            "frequency": "weekly",
+            "note": "The office is open from 10:00 am through 2:00 pm."
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The church office is open from 10:00 am through 2:00 pm Monday through Thursday",
+            "path": "/staff/secretary",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School 10:00 am",
+            "path": "/",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Christian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Christian Church (Disciples of Christ",
+            "path": "/",
+            "read": "2026-12-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "In the Christian Church",
+            "path": "/about-the-christian-church",
+            "read": "2026-12-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Christian Church (Disciples of Christ",
+            "path": "/staff",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "sacraments": {
       "baptismMode": {
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We affirm Baptism by Immersion",
+            "path": "/about-the-christian-church",
+            "read": "2026-12-19",
+            "basis": "stated"
+          },
           {
             "quote": "Those who founded the Disciples movement taught baptism by immersion as the accepted form.",
             "path": "https://disciples.org/our-identity/communion-and-baptism/",
@@ -52,10 +204,31 @@
           }
         ]
       },
-      "communionAccess": {
-        "value": "believers",
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "We affirm Baptism by Immersion … We affirm open Communion",
+            "path": "/about-the-christian-church",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "communionAccess": {
+        "value": "believers",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "It is open to all who believe in Jesus Christ",
+            "path": "/about-the-christian-church",
+            "read": "2026-12-19",
+            "basis": "stated"
+          },
           {
             "quote": "The Lord’s Supper or Communion is celebrated in weekly worship. It is open to all who are followers of Jesus Christ.",
             "path": "https://disciples.org/our-identity/communion-and-baptism/",
@@ -66,13 +239,133 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "The Lord’s Supper or Communion is celebrated in weekly worship",
+            "path": "/about-the-christian-church",
+            "read": "2026-12-19",
+            "basis": "stated"
+          },
           {
             "quote": "Most congregations do this by celebrating communion every Sunday.",
             "path": "https://disciples.org/our-identity/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Brad McBee",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Minister: Pastor Brad McBee",
+            "path": "/staff",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "children"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "organist_pianist"
+          },
+          {
+            "title": "Church Secretary",
+            "role": "administration"
+          },
+          {
+            "role": "facilities"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Nursery Attendant: [name]",
+            "path": "/staff",
+            "read": "2026-12-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Choir Director: [name]",
+            "path": "/staff",
+            "read": "2026-12-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Organist: [name]",
+            "path": "/staff",
+            "read": "2026-12-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Secretary: [name]",
+            "path": "/staff",
+            "read": "2026-12-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Secretary\n\n\n[name]",
+            "path": "/staff/secretary",
+            "read": "2026-12-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Property Manager : [name]",
+            "path": "/staff",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "First Christian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "First Christian Church",
+            "path": "/about-the-christian-church",
+            "read": "2026-12-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "First Christian Church",
+            "path": "/staff",
+            "read": "2026-12-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "First Christian Church",
+            "path": "/staff/secretary",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Seeking the Ways of Our Lord Jesus While Striving to Serve Others",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Seeking the Ways of Our Lord Jesus\nWhile Striving to Serve Others",
+            "path": "/",
+            "read": "2026-12-19",
+            "basis": "stated"
           }
         ]
       }

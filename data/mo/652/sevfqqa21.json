@@ -27,14 +27,224 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "other",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:15",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Do you have Sunday School Classes?\n\nYes, They begin at 9:00 a.m",
+            "path": "/faq",
+            "read": "2026-06-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our Sunday Morning Worship service begins at 10:15 a.m",
+            "path": "/faq",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "choir"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "This service includes special music by the choir",
+            "path": "/faq",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 60,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our Sunday Morning Worship service begins at 10:15 a.m … This service is over at 11:15 a.m",
+            "path": "/faq",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "mixed",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Some do wear their “Sunday best” but you’re also likely to find others in slacks and a casual shirt, or jeans and a t-shirt",
+            "path": "/faq",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "classrooms"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We have 1 class for the children (ages3-9) in the upstairs of the Multipurpose Building",
+            "path": "/faq",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "infant",
+            "max": "toddler"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Nursery care is provided for both infants and toddlers until the conclusion of the service each week",
+            "path": "/faq",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "3",
+              "max": "5th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "On Sunday mornings, Sunday School classes for children (age 3 through the 5th grade) begin at 9:00 a.m",
+            "path": "/faq",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "musicArts": {
+        "value": [
+          {
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Choir Director\n\n\n[name]",
+            "path": "/staff",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Christian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our congregation is affiliated with the Christian Church (Disciples of Christ",
+            "path": "/christian_church",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "mainline"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a mainline Protestant denomination",
+            "path": "/christian_church",
+            "read": "2026-06-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are a mainline Protestant denomination",
+            "path": "/faq",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church affirms that Jesus is the Christ, Son of the Living God, and emphasizes living out faith through compassion and justice rather than formal creeds.",
+          "path": "Jesus is the Christ, Son of the Living God"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We simply affirm Jesus is the Christ, Son of the Living God",
+            "path": "/christian_church",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "sacraments": {
       "baptismMode": {
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We practice baptism by immersion",
+            "path": "/christian_church",
+            "read": "2026-06-29",
+            "basis": "stated"
+          },
           {
             "quote": "Those who founded the Disciples movement taught baptism by immersion as the accepted form.",
             "path": "https://disciples.org/our-identity/communion-and-baptism/",
@@ -56,26 +266,134 @@
         ]
       },
       "communionAccess": {
-        "value": "believers",
-        "badge": "beta",
+        "value": "open_to_all",
+        "badge": "published",
         "evidence": [
           {
-            "quote": "The Lord’s Supper or Communion is celebrated in weekly worship. It is open to all who are followers of Jesus Christ.",
-            "path": "https://disciples.org/our-identity/communion-and-baptism/",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "We practice open Communion, which means everyone is invited to Christ's table and welcome to share in partaking of Communion",
+            "path": "/christian_church",
+            "read": "2026-06-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "We believe in open communion – that means that anyone who believes in Jesus Christ is welcome to take communion, whether they are a church member or not",
+            "path": "/faq",
+            "read": "2026-06-29",
+            "basis": "stated"
           }
         ]
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Most congregations do this by celebrating communion every Sunday.",
             "path": "https://disciples.org/our-identity/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "staff": {
+        "value": [
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "organist_pianist"
+          },
+          {
+            "title": "Administrative Assistant",
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Choir Director\n\n\n[name]",
+            "path": "/staff",
+            "read": "2026-06-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "Organist\n\n\n[name]",
+            "path": "/staff",
+            "read": "2026-06-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "she has been the Office/Financial Secretary since 2004",
+            "path": "/staff",
+            "read": "2026-06-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "Administrative Assistant\n\n\n[name]",
+            "path": "/lori_strodtman",
+            "read": "2026-06-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "she has been the Office/Financial Secretary since 2004",
+            "path": "/lori_strodtman",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Lori has been a member of Fayette First Christian Church since 1993 and she has been the Office/Financial Secretary since 2004",
+            "path": "/staff",
+            "read": "2026-06-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "Administrative Assistant\n\n\nLori Strodtman",
+            "path": "/lori_strodtman",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "sizeBand": {
+        "value": "50_99",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We currently average around 65 in attendance on Sunday mornings",
+            "path": "/faq",
+            "read": "2026-06-29",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "paypal",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "PayPal is one of the most trusted online transition processing services available",
+            "path": "/donate",
+            "read": "2026-06-29",
+            "basis": "stated"
           }
         ]
       }

@@ -27,7 +27,142 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Worship on Sunday mornings begins at 10:00 am",
+            "path": "/welcome",
+            "read": "2026-07-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Worship Service starts every Sunday morning at 10:00 am",
+            "path": "/sunday-worship",
+            "read": "2026-07-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "choir",
+          "handbells"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Chancel Choir enriches the experience of worship.  The Hand Bell Choir frequently contributes",
+            "path": "/welcome",
+            "read": "2026-07-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Chancel Choir enriches the experience of worship.  The Hand Bell Choir frequently contributes",
+            "path": "/sunday-worship",
+            "read": "2026-07-13",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "women": {
+        "value": [
+          {
+            "name": "Presbyterian Women (PW) of FPCA",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "14:00",
+                "frequency": "monthly",
+                "note": "Priscilla Circle"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Priscilla Circle\nMeets at the church at 2:00 pm on the 3rd Wednesday of the month",
+            "path": "/womenmens-group",
+            "read": "2026-07-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "The book club meets on the 1st Tuesday of each month at 1:00 PM",
+            "path": "/womenmens-group",
+            "read": "2026-07-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "FPCA’s Men’s Breakfast",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "time": "08:30",
+                "frequency": "monthly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The FPCA’s Men’s Breakfast is held on the 1st Saturday of each month at 8:30 AM",
+            "path": "/womenmens-group",
+            "read": "2026-07-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "name": "Chancel Choir",
+            "kind": "choir"
+          },
+          {
+            "name": "Hand Bell Choir",
+            "kind": "handbells"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Chancel Choir is directed by our wonderful new Organist and Music Director, Michele Bair",
+            "path": "/music-2",
+            "read": "2026-07-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Hand Bell Choir is directed by Dr. Betty Clark",
+            "path": "/music-2",
+            "read": "2026-07-13",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "creeds": {
         "value": [
@@ -36,7 +171,7 @@
           "westminster_standards",
           "book_of_confessions"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Confessions contains the Nicene Creed, the Apostles’ Creed, the Scots Confession, the Heidelberg Catechism, the Second Helvetic Confession, the Westminster Confession of Faith, the Shorter Catechism, the Larger Catechism",
@@ -54,7 +189,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The water used for Baptism should be from a local source, and may be applied with the hand, by pouring, or through immersion.",
@@ -78,7 +213,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "All who come to the table are offered the bread and cup, regardless of their age or understanding.",
@@ -89,14 +224,20 @@
         ]
       },
       "communionFrequency": {
-        "value": "weekly",
-        "badge": "beta",
+        "value": "monthly",
+        "badge": "published",
         "evidence": [
           {
-            "quote": "The Lord’s Supper shall be celebrated as a regular part of the Service for the Lord’s Day, preceded by the proclamation of the Word, in the gathering of the people of God.",
-            "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "We celebrate the sacrament of the Lord’s Supper on the first Sunday of each month",
+            "path": "/welcome",
+            "read": "2026-07-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "We celebrate the sacrament of the Lord’s Supper on the first Sunday of each month",
+            "path": "/sunday-worship",
+            "read": "2026-07-13",
+            "basis": "stated"
           }
         ]
       }
@@ -123,13 +264,32 @@
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Christ alone rules, calls, teaches, and uses the Church as he wills, exercising his authority by the ministry of women and men for the establishment and extension of God’s new creation.",
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "coreValues": {
+        "value": [
+          "trust",
+          "mutuality",
+          "accommodation",
+          "freedom"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "In all we do here we find such miracles as trust, mutuality, accommodation, and freedom to be ourselves",
+            "path": "/welcome",
+            "read": "2026-07-13",
+            "basis": "stated"
           }
         ]
       }

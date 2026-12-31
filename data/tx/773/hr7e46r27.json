@@ -27,23 +27,28 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
           {
             "day": "sunday",
-            "time": "08:00",
-            "kind": "bible_study",
-            "name": "Seniors Bible Study",
+            "time": "09:00",
+            "kind": "main_worship",
             "language": "en",
             "seasonal": false
           },
           {
             "day": "sunday",
-            "time": "18:00",
-            "kind": "youth",
-            "name": "Forge - Youth Hangout",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
             "language": "en",
             "seasonal": false
           },
@@ -53,44 +58,31 @@
             "kind": "bible_study",
             "language": "en",
             "seasonal": false
-          },
-          {
-            "day": "wednesday",
-            "time": "19:30",
-            "kind": "other",
-            "language": "en",
-            "seasonal": false
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Seniors With A Purpose. Bible study, fellowship, and community for our wiser generation.\n\nMeeting Times: Every Sun @ 8 am",
-            "path": "/events",
+            "quote": "Services\nSunday: 9:00 AM & 11:00 AM",
+            "path": "/visit",
             "read": "2026-08-03",
             "basis": "stated"
           },
           {
-            "quote": "Students 7th - 12th grade hangout, dig into scripture, and grow in their faith together.\n\nMeeting Times: Every Sun @ 6-7 pm",
-            "path": "/events",
+            "quote": "SUNDAY SERVICE\n10am CTS",
+            "path": "/live",
             "read": "2026-08-03",
             "basis": "stated"
           },
           {
-            "quote": "Students 5th - 6th grade meet up to connect and grow in their faith.\n\nMeeting Times: Every Other Sun @ 6-7 pm",
-            "path": "/events",
+            "quote": "Services\nSunday: 9:00 AM & 11:00 AM",
+            "path": "/visit",
             "read": "2026-08-03",
             "basis": "stated"
           },
           {
             "quote": "Join us for Dinner Bible Study every Tuesday evening",
             "path": "/events",
-            "read": "2026-08-03",
-            "basis": "stated"
-          },
-          {
-            "quote": "1st Wednesday: 7:30 PM",
-            "path": "/visit",
             "read": "2026-08-03",
             "basis": "stated"
           }
@@ -116,12 +108,29 @@
           }
         ]
       },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "follow the dirt road through our beautiful 110 acres of Camp Holy Wild",
+            "Greeters will offer a warm handshake and point you in the right direction to our main sanctuary",
+            "fill out a brief guest card"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "When you arrive at TLCC you'll follow the dirt road … Our helpful team of Greeters will offer a warm handshake … We’ll ask you to fill out a brief guest card",
+            "path": "/visit",
+            "read": "2026-08-03",
+            "basis": "stated"
+          }
+        ]
+      },
       "livestream": {
         "value": {
           "platforms": [
             "youtube"
           ],
-          "url": "https://www.youtube.com/channel/UCQ1nFfnelbXSHtuFGC4Ehpw",
           "live": true
         },
         "badge": "alpha",
@@ -131,11 +140,17 @@
             "path": "/",
             "read": "2026-08-03",
             "basis": "stated"
+          },
+          {
+            "quote": "YOUTUBE\n@liveholywild",
+            "path": "/live",
+            "read": "2026-08-03",
+            "basis": "stated"
           }
         ]
       },
       "parking": {
-        "value": "You’ll park on the lawn",
+        "value": "You'll park on the lawn",
         "badge": "published",
         "evidence": [
           {
@@ -148,6 +163,24 @@
       }
     },
     "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "0",
+            "max": "3"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Nursery is for babies under 3 years, or not yet potty trained",
+            "path": "/ministries",
+            "read": "2026-08-03",
+            "basis": "stated"
+          }
+        ]
+      },
       "children": {
         "value": [
           {
@@ -217,47 +250,117 @@
             "basis": "stated"
           }
         ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Forge",
+            "ages": {
+              "min": "7th grade",
+              "max": "12th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Student Ministry",
+            "ages": {
+              "min": "middle school",
+              "max": "high school"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Chase after God's heart and go deeper into the Word with 7th through 12th graders",
+            "path": "/ministries",
+            "read": "2026-08-03",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nStudent [name]",
+            "path": "/about",
+            "read": "2026-08-03",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "ministries": {
       "smallGroups": {
         "value": [
           {
-            "name": "Seniors With A Purpose",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "08:00",
+                "frequency": "weekly"
+              }
+            ],
             "kind": "seniors"
           },
           {
+            "name": "Sermon Discussion",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "monday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
             "name": "The Pursuit",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ],
             "kind": "bible_study"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Seniors With A Purpose. Bible study, fellowship, and community for our wiser generation",
+            "quote": "Seniors With A Purpose. Bible study, fellowship, and community for our wiser generation.\n\nMeeting Times: Every Sun @ 8 am",
             "path": "/events",
             "read": "2026-08-03",
             "basis": "stated"
           },
           {
-            "quote": "Join us for Dinner Bible Study every Tuesday evening",
-            "path": "/events",
+            "quote": "Virtual Meetup\nSermon Discussion … Log on from wherever you are to dig a little deeper and unpack the weekly message",
+            "path": "/ministries",
             "read": "2026-08-03",
             "basis": "stated"
-          }
-        ]
-      },
-      "men": {
-        "value": [
+          },
           {
-            "name": "Men’s Roundtable"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Men’s Roundtable\n\nMen, join us for deep conversation and biblical instruction",
-            "path": "/events",
+            "quote": "In-Person | Weekly | Tuesdays at 6:30pm\n\nDiscipleship Ministry\nThe Pursuit",
+            "path": "/ministries",
             "read": "2026-08-03",
             "basis": "stated"
           }
@@ -273,42 +376,6 @@
         "evidence": [
           {
             "quote": "Family Care + Hospital Ministry\n   \n   \n   H.U.G.S. - Helping Uplift God’s Saints … Be the hands and feet of Jesus by visiting the sick",
-            "path": "/ministries",
-            "read": "2026-08-03",
-            "basis": "stated"
-          }
-        ]
-      },
-      "prayer": {
-        "value": {
-          "requestPath": "Stand in the gap for your fellow misfits by offering personal prayer and encouragement at the altar during our services.",
-          "groups": [
-            {
-              "name": "Prayer Team"
-            }
-          ]
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Prayer Team … Stand in the gap for your fellow misfits by offering personal prayer and encouragement at the altar during our services",
-            "path": "/ministries",
-            "read": "2026-08-03",
-            "basis": "stated"
-          }
-        ]
-      },
-      "musicArts": {
-        "value": [
-          {
-            "name": "Worship Team",
-            "kind": "band"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Worship Team … Use your musical gifts to lead the congregation into the presence of God",
             "path": "/ministries",
             "read": "2026-08-03",
             "basis": "stated"
@@ -354,10 +421,6 @@
       "outreach": {
         "value": [
           {
-            "kind": "service_projects",
-            "name": "Service Groups"
-          },
-          {
             "kind": "clothing",
             "name": "TLCC Clothing Ministry"
           },
@@ -368,12 +431,6 @@
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "make an impact with Service Groups",
-            "path": "/",
-            "read": "2026-08-03",
-            "basis": "stated"
-          },
           {
             "quote": "TLCC Clothing Ministry … Provide warmth and dignity to those in need by sorting and distributing free clothing",
             "path": "/ministries",
@@ -515,17 +572,31 @@
           }
         ]
       },
+      "leadPastorBio": {
+        "value": {
+          "summary": "With 40 years of full-time ministry under his belt, we’re proud to call him our fearless leader."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "With 40 years of full-time ministry under his belt",
+            "path": "/about",
+            "read": "2026-08-03",
+            "basis": "stated"
+          }
+        ]
+      },
       "clergy": {
         "value": [
           {
-            "title": "Student Pastor",
+            "title": "Student [name]",
             "role": "youth"
           }
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "PASTOR [name]\n\nStudent Pastor",
+            "quote": "[name]\n\nStudent [name]",
             "path": "/about",
             "read": "2026-08-03",
             "basis": "stated"
@@ -534,10 +605,6 @@
       },
       "staff": {
         "value": [
-          {
-            "title": "Executive Pastor",
-            "role": "executive_pastor"
-          },
           {
             "title": "Worship Team Leader",
             "role": "worship_music"
@@ -557,12 +624,6 @@
         ],
         "badge": "published",
         "evidence": [
-          {
-            "quote": "Pastor [name]\n\nExecutive Pastor",
-            "path": "/about",
-            "read": "2026-08-03",
-            "basis": "stated"
-          },
           {
             "quote": "[name]\n\nWorship Team Leader",
             "path": "/about",

@@ -24,11 +24,174 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "monday",
+            "time": "17:30",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "tuesday",
+            "time": "17:30",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "17:30",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "17:30",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "17:00",
+            "kind": "vigil_mass",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday - 10:00 am",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Daily Mass: 5:30 pm",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Daily Mass: 5:30 pm",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Daily Mass: 5:30 pm",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Daily Mass: 5:30 pm",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday - 5:00 pm (vigil",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "chapel"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "in the Convent Chapel",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "11:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Bible Study\nSundays, at 11 am",
+            "path": "/ministries",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "supportRecovery": {
+        "value": [
+          {
+            "name": "AA meeting",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "aa"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "AA meeting\n\nTuesdays at 6 pm\n\nin the Prayer Chapel",
+            "path": "/ministries",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -40,7 +203,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -64,7 +227,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -107,7 +270,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
@@ -141,29 +304,9 @@
           }
         ]
       },
-      "ritesOffered": {
-        "value": [
-          "baptism",
-          "communion",
-          "confirmation",
-          "reconciliation",
-          "anointing_of_sick",
-          "marriage",
-          "holy_orders"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
-            "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -175,13 +318,72 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
             "path": "https://www.vatican.va/archive/ENG0015/__P7O.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "sunday"
+            ],
+            "time": "09:00",
+            "frequency": "weekly"
+          },
+          {
+            "days": [
+              "saturday"
+            ],
+            "time": "16:00",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sundays during Adoration from 9 am - 10 am",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sundays from 9-10 am",
+            "path": "/sacraments",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturdays, 4-5 pm",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday 4:00-4:50 pm",
+            "path": "/sacraments",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "weddings": {
+        "value": {
+          "prepRequired": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Engaged couples must initiate contact with the pastor at least nine months prior to the planned wedding date",
+            "path": "/sacraments",
+            "read": "2026-07-31",
+            "basis": "stated"
           }
         ]
       }
@@ -205,13 +407,82 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. Michaels Mission",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Michaels Mission",
+            "path": "/about",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Walking with the Lord through the sacraments in holiness of life.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Walking with the Lord through the sacraments in holiness of life",
+            "path": "/",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1936,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our Mission Church was dedicated October 28, 1936",
+            "path": "/about",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "culturalIdentity": {
+        "value": [
+          "native_american"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "continue to serve in the Evangelization of the Navajo community",
+            "path": "/about",
+            "read": "2026-07-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "diocese",
+            "name": "Diocese of Gallup"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "handed the Mission's Pastoral service of St. Michaels/Window Rock to the Diocese of Gallup",
+            "path": "/about",
+            "read": "2026-07-31",
+            "basis": "stated"
           }
         ]
       }

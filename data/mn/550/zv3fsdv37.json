@@ -27,11 +27,501 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "other",
+            "name": "Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:00",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday School at 9am",
+            "path": "/sunday",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Join us for worship on Sundays at 10am",
+            "path": "/new",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship at 10am",
+            "path": "/sunday",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "6pm — Worship",
+            "path": "/wednesday-connection",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "20700 Kenrick Ave",
+            "city": "Lakeville",
+            "state": "MN",
+            "zip": "55044",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our address is 20700 Kenrick Ave, Lakeville, MN 55044",
+            "path": "/new",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "Members of our welcome team will greet you at the doors",
+            "Someone at the Welcome Desk inside the front entrance to answer your questions",
+            "Help you check your kids into nursery",
+            "An usher will be available to help you locate a seat"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Members of our welcome team will greet you at the doors as you enter the building. There will also be someone at the Welcome Desk",
+            "path": "/new",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "blended"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The music at South Cities is a blend of traditional and contemporary styles",
+            "path": "/new",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "preachingStyle": {
+        "value": "topical",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Topical Sermons",
+            "path": "/sermons",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "kitchen",
+          "classrooms",
+          "cafe"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "corporate worship in the Sanctuary",
+            "path": "/nextgeneration",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "just beyond the Cafe area",
+            "path": "/nextgeneration",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "near the Kitchen",
+            "path": "/nextgeneration",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "0",
+            "max": "3"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We welcome children ages birth–3 years to be cared for during worship services",
+            "path": "/nextgeneration",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "preschool",
+              "max": "5th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Wednesday Night",
+            "ages": {
+              "min": "PreK",
+              "max": "5th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:15",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "If you would like to join us for Sunday School at 9am, we have nursery available and classes for children of all ages",
+            "path": "/new",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Children in Preschool–Grade 5 are invited to participate in Sunday School classes at 9am",
+            "path": "/nextgeneration",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Students ages PreK through Grade 5 will gather to hear a devotional, pray together, and have games/activities with their peers",
+            "path": "/nextgeneration",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "marriageFamily": {
+        "value": [
+          {
+            "name": "Children & Nurseries",
+            "ages": {
+              "min": "infant",
+              "max": "child"
+            }
+          },
+          {
+            "name": "Men's Ministry"
+          },
+          {
+            "name": "MOMS — Making Our Mothering Significant"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "[name]\nDirector for Children & Nurseries",
+            "path": "/staff",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "we plan gatherings for men to be personally enriched and to strengthen the home, marriage, and family",
+            "path": "/adults",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "MOMS — Making Our Mothering Significant",
+            "path": "/adults",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "women": {
+        "value": [
+          {
+            "name": "Women's Bible Study: John",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "frequency": "seasonal"
+              }
+            ]
+          },
+          {
+            "name": "Women's Ministry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Women's Bible Study: John\n\nWednesdays, September 16 – May 12",
+            "path": "/wednesday-connection",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Women’s Ministry",
+            "path": "/adults",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men's Bible Study: John",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "frequency": "seasonal"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Men's Bible Study: John\n\nWednesdays, September 16 – May 12",
+            "path": "/wednesday-connection",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "specialNeeds": {
+        "value": [
+          {
+            "name": "Disability & Special Needs"
+          },
+          {
+            "name": "Disability Ministry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Disability & Special Needs",
+            "path": "/new",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "team leaders, teachers, small group leaders, Disability Ministry buddies/mentors, and substitutes help children learn and grow",
+            "path": "/nextgeneration",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "care": {
+        "value": [
+          {
+            "name": "Care & Counseling"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "[name]\nDirector for Care & Counseling",
+            "path": "/staff",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "dinner",
+            "name": "Breakfasts"
+          },
+          {
+            "kind": "dinner",
+            "name": "Connection Dinner",
+            "when": "Wednesdays, September 16 – May 12"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We seek to do this through … Breakfasts",
+            "path": "/men",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "5pm — Connection Dinner",
+            "path": "/wednesday-connection",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mediaTech": {
+        "value": [
+          {
+            "name": "Technical Ministries"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "[name]\nCoordinator for Technical Ministries",
+            "path": "/staff",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "food",
+            "name": "A Table for All",
+            "partner": "360 Communities"
+          },
+          {
+            "kind": "other",
+            "name": "Amnion"
+          },
+          {
+            "kind": "food",
+            "partner": "360 Communities"
+          },
+          {
+            "kind": "housing_homeless",
+            "partner": "360 Communities"
+          },
+          {
+            "kind": "immigrant_refugee",
+            "partner": "Arrive"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We’ll donate to local organizations such as 360 Communities and Open Door Pantry",
+            "path": "/atableforall",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "We’ll donate to local organizations such as 360 Communities and Open Door Pantry",
+            "path": "/atableforall",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Amnion seeks to provide caring support for mothers, fathers, families, and especially the unborn before and after birth",
+            "path": "/outreach",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "360 Communities — Our local food shelf and resource center for the homeless and poor",
+            "path": "/outreach",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "360 Communities — Our local food shelf and resource center for the homeless and poor",
+            "path": "/outreach",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Arrive works with the U.S. government to resettle refugees in Minnesota",
+            "path": "/outreach",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "socialJustice": {
+        "value": [
+          "immigration_refugees",
+          "poverty_hunger",
+          "pro_life_advocacy"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "360 Communities — Our local food shelf and resource center for the homeless and poor … Amnion seeks to provide caring support for mothers, fathers, families, and especially the unborn … Arrive works with the U.S. government to resettle refugees in Minnesota",
+            "path": "/outreach",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "As the verbally inspired Word of God, the Bible is without error in the original writings",
@@ -43,7 +533,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "eternally existing in a loving unity of three equally divine Persons: the Father, the Son and the Holy Spirit.",
@@ -57,6 +547,12 @@
         "value": "grace_through_faith",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "if we put our faith in Christ alone for the forgiveness of our sins (Ephesians 2:1–9",
+            "path": "/about",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
           {
             "quote": "We believe that the true church comprises all who have been justified by God's grace through faith alone in Christ alone.",
             "path": "https://www.efca.org/resources/document/efca-statement-faith",
@@ -81,16 +577,310 @@
       },
       "ritesOffered": {
         "value": [
-          "baptism",
-          "communion"
+          "baptism"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "We baptize them",
+            "path": "/about",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
           {
             "quote": "The Lord Jesus mandated two ordinances, baptism and the Lord’s Supper, which visibly and tangibly express the gospel.",
             "path": "https://www.efca.org/resources/document/efca-statement-faith",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "clergy": {
+        "value": [
+          {
+            "role": "associate_pastor"
+          },
+          {
+            "role": "associate_pastor"
+          },
+          {
+            "role": "associate_pastor"
+          },
+          {
+            "role": "associate_pastor"
+          },
+          {
+            "role": "elder"
+          },
+          {
+            "role": "elder"
+          },
+          {
+            "role": "elder"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\nPastor for Worship & Education",
+            "path": "/staff",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nPastor for Youth",
+            "path": "/staff",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nPastor for Membership & Mobilization",
+            "path": "/staff",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nMinister for Women",
+            "path": "/staff",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Elder",
+            "path": "/sermons",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Elder",
+            "path": "/sermons",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Elder",
+            "path": "/sermons",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "children"
+          },
+          {
+            "role": "children"
+          },
+          {
+            "role": "children"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "facilities"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\nDirector for Children & Nurseries",
+            "path": "/staff",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nAssistant Coordinator for Nurseries",
+            "path": "/staff",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nAssistant Coordinator for Nurseries",
+            "path": "/staff",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nAdministrative Director",
+            "path": "/staff",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nDirector for Facilities",
+            "path": "/staff",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nDirector for Care & Counseling",
+            "path": "/staff",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nCoordinator for Technical Ministries",
+            "path": "/staff",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "South Cities",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to South Cities",
+            "path": "/",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Loving God. Loving Neighbors. Making Disciples.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Loving God. Loving Neighbors. Making Disciples",
+            "path": "/",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A blood-bought family of heavenly citizens whose identities are rooted in our union with Jesus.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a blood-bought family of heavenly citizens whose identities are rooted in our union with Jesus",
+            "path": "/about",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "South Cities Church was planted in 2022 as the South Campus of Bethlehem Baptist Church, which has roots dating back to 1871.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "On December 1, 2022, Bethlehem’s South Campus was planted as South Cities Church",
+            "path": "/history",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 2022,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "While South Cities Church was planted in 2022",
+            "path": "/history",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "membershipProcess": {
+        "value": {
+          "steps": [
+            "class"
+          ],
+          "className": "membership classes"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "See when our next baptism or membership classes are here",
+            "path": "/new",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "A Family in Christ",
+          "Loving God",
+          "Loving Our Neighbors",
+          "Making Disciples of All Peoples"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "a family in Christ",
+            "path": "/about",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Loving God",
+            "path": "/about",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Loving Our Neighbors",
+            "path": "/about",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Making Disciples of All Peoples",
+            "path": "/about",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "website"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sermon Video",
+            "path": "/sermons",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "app": {
+        "value": {
+          "provider": "church_center",
+          "name": "Church Center App"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Church Center App",
+            "path": "/app",
+            "read": "2026-08-13",
+            "basis": "stated"
           }
         ]
       }

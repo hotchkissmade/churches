@@ -27,8 +27,54 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday Gatherings (9am & 11am",
+            "path": "/events",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sundays at 10am",
+            "path": "/planavisit",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Gatherings (9am & 11am",
+            "path": "/events",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "address": {
         "value": [
           {
@@ -89,14 +135,14 @@
           }
         ]
       },
-      "worshipStyle": {
+      "musicStyle": {
         "value": [
-          "contemporary"
+          "contemporary_band"
         ],
-        "badge": "published",
+        "badge": "beta",
         "evidence": [
           {
-            "quote": "RLA is casual and contemporary church",
+            "quote": "Our Worship music is of a contemporary style to the likes of Bethel, Elevation, Jesus Culture and Hillsong",
             "path": "/planavisit",
             "read": "2026-07-18",
             "basis": "stated"
@@ -128,26 +174,12 @@
         ]
       },
       "parking": {
-        "value": "Parking lot on the west side of the building (first come first serve) or on Beverly Blvd.",
+        "value": "Parking lot on the west side of the building (first come first serve) or on Beverly Blvd. just north of the church.",
         "badge": "published",
         "evidence": [
           {
             "quote": "Our parking lot is on the west side of our building and is available on a first come first serve basis. Parking on Beverly Blvd. just north of the church is always available",
             "path": "/planavisit",
-            "read": "2026-07-18",
-            "basis": "stated"
-          }
-        ]
-      },
-      "buildings": {
-        "value": [
-          "classrooms"
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "pick up your child from the upstairs class room area",
-            "path": "/rlakids",
             "read": "2026-07-18",
             "basis": "stated"
           }
@@ -176,13 +208,6 @@
       "children": {
         "value": [
           {
-            "name": "Rise Up Youth",
-            "ages": {
-              "min": "12",
-              "max": "18"
-            }
-          },
-          {
             "name": "RLA Kids",
             "ages": {
               "min": "5",
@@ -192,12 +217,6 @@
         ],
         "badge": "alpha",
         "evidence": [
-          {
-            "quote": "Rise Up Youth (ages 12 - 18",
-            "path": "/planavisit",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
           {
             "quote": "Children Ages 5-11 … RLA children’s Ministry partners with families",
             "path": "/rlakids",
@@ -209,7 +228,7 @@
       "vbsCamps": {
         "value": [
           {
-            "name": "VBS: KingdomMania ‘26!",
+            "name": "KingdomMania ‘26",
             "ages": {
               "min": "5",
               "max": "11"
@@ -217,13 +236,13 @@
             "meets": [
               {
                 "days": [
+                  "monday",
                   "tuesday",
-                  "wednesday",
-                  "thursday"
+                  "wednesday"
                 ],
                 "time": "17:00",
                 "frequency": "seasonal",
-                "note": "The event is listed for July 15-17."
+                "note": "VBS occurs from July 15-17"
               }
             ]
           }
@@ -243,138 +262,14 @@
       "smallGroups": {
         "value": [
           {
-            "name": "Pasadena Home Group",
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "time": "18:30",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "life_group"
-          },
-          {
-            "name": "Pico Rivera Home Group",
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "time": "19:00",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "life_group"
-          },
-          {
-            "name": "Rowland Heights Home Group",
-            "meets": [
-              {
-                "days": [
-                  "friday"
-                ],
-                "time": "18:30",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "life_group"
-          },
-          {
-            "name": "East LA Home Group",
-            "meets": [
-              {
-                "days": [
-                  "friday"
-                ],
-                "time": "19:00",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "life_group"
-          },
-          {
-            "name": "Inglewood Home Group",
-            "meets": [
-              {
-                "days": [
-                  "friday"
-                ],
-                "time": "19:00",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "life_group"
-          },
-          {
-            "name": "Upland Home Group",
-            "meets": [
-              {
-                "days": [
-                  "friday"
-                ],
-                "time": "19:00",
-                "frequency": "biweekly"
-              }
-            ],
-            "kind": "life_group"
-          },
-          {
-            "name": "West Whittier Home Group",
-            "meets": [
-              {
-                "days": [
-                  "friday"
-                ],
-                "time": "19:00",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "life_group"
+            "kind": "young_adults"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "[name]\n\nPasadena\n\njoin group\n\nWednesdays @ 6:30pm",
-            "path": "/homegroups",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nPico Rivera\n\nJoin Group\n\nWednesdays @ 7pm",
-            "path": "/homegroups",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nRowland Heights\n\njoin group\n\nFridays @ 6:30pm",
-            "path": "/homegroups",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nEast LA\n\nJoin Group\n\nFridays @ 7pm",
-            "path": "/homegroups",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nInglewood\n\njoin group\n\nFridays @ 7pm",
-            "path": "/homegroups",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nUpland\n\njoin group\n\n1st [name] 3rd Fridays @ 7pm",
-            "path": "/homegroups",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nWest Whittier\n\njoin group\n\nFridays @ 7pm",
-            "path": "/homegroups",
+            "quote": "Young Adults - (Ages 18-26ish",
+            "path": "/events",
             "read": "2026-07-18",
             "basis": "stated"
           }
@@ -383,13 +278,22 @@
       "women": {
         "value": [
           {
-            "name": "Women's Ministry"
+            "name": "Restoration LA Women's Conference"
+          },
+          {
+            "name": "Women's Gathering"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Women's Gathering",
+            "quote": "Restoration LA Women's Conference 2026",
+            "path": "/womensconference",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Women's Gathering with Chanelle Rossouw",
             "path": "/events",
             "read": "2026-07-18",
             "basis": "stated"
@@ -399,31 +303,14 @@
       "men": {
         "value": [
           {
-            "name": "Men's Ministry"
+            "name": "Men's Gathering"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Men’s Monthly Gathering",
+            "quote": "Men’s Monthly Gathering: Discipleship, Fellowship & Accountability",
             "path": "/events",
-            "read": "2026-07-18",
-            "basis": "stated"
-          }
-        ]
-      }
-    },
-    "beliefs": {
-      "statementOfFaith": {
-        "value": {
-          "summary": "The church focuses on Jesus as the head of the family and the central theme of all they do, with a passion for salvation, discipleship, and advancing the Kingdom of God.",
-          "path": "/about"
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Jesus is the head of this family, and He will continue to be the central theme and focus of all we are and all we do",
-            "path": "/about",
             "read": "2026-07-18",
             "basis": "stated"
           }
@@ -511,12 +398,6 @@
           },
           {
             "role": "deacon"
-          },
-          {
-            "role": "worship_music"
-          },
-          {
-            "role": "worship_music"
           }
         ],
         "badge": "published",
@@ -553,18 +434,6 @@
           },
           {
             "quote": "Deacons\n[name] & [name]",
-            "path": "/about",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "Worship Staff\n[name] & [name]",
-            "path": "/about",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "Worship Staff\n[name] & [name]",
             "path": "/about",
             "read": "2026-07-18",
             "basis": "stated"
@@ -656,7 +525,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "We are committed to remain biblically rooted, Holy Spirit empowered, and relationally driven",
+            "quote": "We are committed to remain biblically rooted, Holy Spirit empowered, and relationally driven, as Jesus brings restoration to and through our community",
             "path": "/about",
             "read": "2026-07-18",
             "basis": "stated"

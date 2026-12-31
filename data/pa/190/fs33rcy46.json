@@ -31,11 +31,131 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "10:00 am Worship",
+            "path": "/home",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "zoom"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Join Zoom Meeting",
+            "path": "/home",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "fellowship_hall",
+          "kitchen"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Fellowship Hall … offers a commercial kitchen",
+            "path": "/about-3",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "service_projects",
+            "name": "Pack Breakfast Bags for The Breathing Room"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "After Service: Pack Breakfast Bags for The Breathing Room",
+            "path": "/copy-of-activities",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. John's Lutheran Church",
+            "path": "/home",
+            "read": "2026-12-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. John's is a member of the ELCA, a Lutheran Denomination based in North America",
+            "path": "/who-we-are",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. John's is a member of the ELCA, a Lutheran Denomination based in North America",
+            "path": "/who-we-are",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church is committed to sharing the Good News of Christ through words and acts of love, affirming all people regardless of identity.",
+          "path": "Who We Are"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "our commitment to sharing the Good News of Christ by words and acts of love",
+            "path": "/copy-of-about-us",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christians know God as the Holy Trinity: Father, Son and Holy Spirit.",
@@ -49,6 +169,12 @@
         "value": "grace_through_faith",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "We believe that God's gift of grace is free, not because of anything we have done, but because of what God has done and is doing",
+            "path": "/who-we-are",
+            "read": "2026-12-29",
+            "basis": "stated"
+          },
           {
             "quote": "sinners are justified by grace through faith, not works.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/theology",
@@ -65,7 +191,7 @@
           "book_of_concord",
           "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Concord gathers the ecumenical creeds and Lutheran confessions, including the Augsburg Confession and Small and Large Catechisms. The ELCA affirms these teachings in its constitution",
@@ -74,20 +200,187 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "affirming",
+          "networks": [
+            "reconciling_in_christ_elca"
+          ]
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In order to cement that commitment, in 2021 St. John's became a Reconciling in Christ congregation",
+            "path": "/copy-of-about-us",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "staff": {
+        "value": [
+          {
+            "role": "organist_pianist"
+          },
+          {
+            "role": "administration"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] \n\nOrganist",
+            "path": "/copy-of-about-us",
+            "read": "2026-12-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nAdministrative Assistant",
+            "path": "/copy-of-about-us",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
-          "stance": "all_offices_open"
+          "stance": "all_offices_open",
+          "femaleLeadPastor": true,
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The first female presiding bishop of the ELCA, Eaton was reelected to a second six-year term in 2019.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/elca-lutherans",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. John's Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. John's Lutheran Church",
+            "path": "/home",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "sharing the Good News of Christ by words and acts of love",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "our commitment to sharing the Good News of Christ by words and acts of love",
+            "path": "/copy-of-about-us",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We welcome and affirm all people because God welcomes and affirms all people. We welcome and affirm all without regard to race, culture, sexual orientation, gender identity, gender expression or relationship status.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "At St. John’s Lutheran Church, we welcome and affirm all people because God welcomes and affirms all people",
+            "path": "/home",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The church has been celebrating for 125 years.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Celebrating 125 Years",
+            "path": "/home",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1902,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. John's was established in 1902",
+            "path": "/copy-of-about-us",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "ELCA"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "ELCA: God's Work, Our Hands",
+            "path": "/copy-of-about-us",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "sharing the Good News of Christ by words and acts of love",
+          "serving others",
+          "revealing God's love",
+          "creating a space where others feel safe, welcomed, and loved",
+          "love",
+          "serve others",
+          "strive for peace and justice"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "our commitment to sharing the Good News of Christ by words and acts of love. \n\nSt. John's is dedicated to serving others and revealing God's love",
+            "path": "/copy-of-about-us",
+            "read": "2026-12-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are simply called to love and to serve others. We are called to strive for peace and justice in al the world",
+            "path": "/who-we-are",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "website"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Find a copy of the sermon from our most recent services by clicking the links below",
+            "path": "/home",
+            "read": "2026-12-29",
+            "basis": "stated"
           }
         ]
       }
