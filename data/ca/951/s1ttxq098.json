@@ -27,13 +27,114 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "ko",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "매주 일요일 오전 11시에 예배가 있습니다",
+            "path": "/",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Join us for worship every Sunday at 11 AM",
+            "path": "/",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "635 Calero Ave",
+            "city": "San Jose",
+            "state": "CA",
+            "zip": "95123",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "635 Calero Ave, San Jose, CA 95123",
+            "path": "/",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "San Jose Valley Church",
+            "address": {
+              "street": "635 Calero Ave",
+              "city": "San Jose",
+              "state": "CA",
+              "zip": "95123",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "635 Calero Ave, San Jose, CA 95123",
+            "path": "/",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "seniors": {
+        "value": [
+          {
+            "name": "Senior Ministry",
+            "ages": {
+              "min": "senior",
+              "max": "senior"
+            }
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Senior Ministry (시니어 사역)\n\n\n[name] 목사",
+            "path": "/pastors",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "theologicalTradition": {
         "value": [
           "wesleyan_arminian"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Church of the Nazarene is a Protestant Christian church in the Wesleyan-Holiness tradition.",
@@ -43,9 +144,24 @@
           }
         ]
       },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church emphasizes the necessity of being born again to see the kingdom of God, citing John 3:3.",
+          "path": "https://thesanjosechurch.org/"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Jesus replied, “Very truly I tell you, no one can see the kingdom of God unless they are born again",
+            "path": "/",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "infallible",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "given by divine inspiration, inerrantly revealing the will of God concerning us in all things necessary to our salvation",
@@ -57,7 +173,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "WE BELIEVE in one God—the Father, Son, and Holy Spirit.",
@@ -75,7 +191,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism may be administered by sprinkling, pouring, or immersion.",
@@ -111,13 +227,205 @@
       },
       "communionAccess": {
         "value": "believers",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Those who have faith in Christ and love for the saints are invited by Christ to participate as often as possible.",
             "path": "https://nazarene.org/what-we-believe",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Changhyon Vac",
+          "title": "Rev.",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "박창현 담임 목사\n(Rev. Changhyon Vac",
+            "path": "/pastors",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "Pastor",
+            "role": "youth"
+          },
+          {
+            "title": "Pastor Emeritus",
+            "role": "other"
+          },
+          {
+            "title": "Missions Pastor",
+            "role": "other"
+          },
+          {
+            "title": "Pastor",
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "김대위 목사\n[name]\nYouth Group & Young Adult Pastor",
+            "path": "/pastors",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "윤상희 원로 목사\n[name]\nPastor Emeritus",
+            "path": "/pastors",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "길민화 선교 목사\n[name]\nMissions Pastor",
+            "path": "/pastors",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] 목사",
+            "path": "/pastors",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Elder",
+            "role": "other"
+          },
+          {
+            "title": "Elder",
+            "role": "other"
+          },
+          {
+            "title": "Board Member",
+            "role": "other"
+          },
+          {
+            "title": "Board Member",
+            "role": "other"
+          },
+          {
+            "title": "Elder",
+            "role": "other"
+          },
+          {
+            "title": "Honorary Elder",
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "이윤표 장로\n[name]",
+            "path": "/pastors",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "윤대현 장로\n[name]",
+            "path": "/pastors",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]",
+            "path": "/pastors",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]",
+            "path": "/pastors",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "이성욱 원로장로\n[name]",
+            "path": "/pastors",
+            "read": "2026-08-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "서재삼 명예장로\n[name]",
+            "path": "/pastors",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "산호세 밸리교회",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "산호세 밸리교회",
+            "path": "/about",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "We serve the Kingdom of God as a community, through the power of the Holy Spirit, with love, compassion, hope, grace, mercy, peace, and obedience to reach the next generation through the light and life of Christ.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We serve the Kingdom of God as a community, through the power of the Holy Spirit, with love, compassion, hope, grace, mercy, peace, and obedience to reach the next generation through the light and life of Christ",
+            "path": "/about",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "culturalIdentity": {
+        "value": [
+          "korean"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "알마덴 한국 학교는 지역 한인 사회를 섬기기 위한 산호세 밸리 교회의 후원으로 출발하여",
+            "path": "/about",
+            "read": "2026-08-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "love",
+          "compassion",
+          "hope",
+          "grace",
+          "mercy",
+          "peace",
+          "obedience"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "with love, compassion, hope, grace, mercy, peace, and obedience to reach the next generation",
+            "path": "/about",
+            "read": "2026-08-12",
+            "basis": "stated"
           }
         ]
       }

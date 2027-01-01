@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -66,9 +66,8 @@
       "firstVisit": {
         "value": {
           "steps": [
-            "Greeters in the church lobby",
-            "Trained team members guide you through checking in your child",
-            "Receive an ID sticker with a claim tag and unique code"
+            "Greeters meet you in the church lobby",
+            "Trained team members guide you through the process of checking in your child and finding the classroom"
           ]
         },
         "badge": "published",
@@ -81,11 +80,11 @@
           }
         ]
       },
-      "musicStyle": {
+      "worshipStyle": {
         "value": [
-          "hymns"
+          "contemporary"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Our worship style includes both contemporary songs and traditional hymns",
@@ -112,14 +111,76 @@
             "basis": "stated"
           }
         ]
-      },
-      "parking": {
-        "value": "Free parking available at 1845 Commonwealth Ave, Brighton, MA 02135 and numerous spots for free street parking.",
-        "badge": "published",
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "CoaH Kids",
+            "ages": {
+              "min": "3 months",
+              "max": "Kindergarten"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Elementary",
+            "ages": {
+              "min": "Kindergarten",
+              "max": "2nd Grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "There is free parking available at 1845 Commonwealth Ave, Brighton, MA 02135 as well as numerous spots for free street parking",
-            "path": "/sunday-gatherings-directions",
+            "quote": "Our CoaH Kids ministry is provided for your children during our Sunday Morning gathering",
+            "path": "/coah-kids",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Elementary (Kindergarten – 2nd Grade",
+            "path": "/coah-kids",
+            "read": "2026-08-13",
+            "basis": "stated"
+          },
+          {
+            "quote": "Elementary (3rd – 5th Grade … will be invited to join our worship gathering",
+            "path": "/coah-kids",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "marriageFamily": {
+        "value": [
+          {
+            "name": "kids ministry",
+            "meets": []
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "organizes the kids ministry",
+            "path": "/leadership-staff",
             "read": "2026-08-13",
             "basis": "stated"
           }
@@ -130,15 +191,14 @@
       "adultEducation": {
         "value": [
           {
-            "name": "Exploring Christianity",
-            "kind": "class"
+            "kind": "bible_study"
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Exploring Christianity is a 6 week course that City on a Hill Brighton offers to help people discover the good news",
-            "path": "/exploring-christianity",
+            "quote": "During these times, we also explore the bible together based on the message taught at the previous Sunday’s Worship Gathering",
+            "path": "/community-groups",
             "read": "2026-08-13",
             "basis": "stated"
           }
@@ -147,7 +207,7 @@
       "women": {
         "value": [
           {
-            "name": "Summer Women's Book Club: Ruth"
+            "name": "Summer Women's Book Club"
           }
         ],
         "badge": "beta",
@@ -163,30 +223,31 @@
       "youngAdults": {
         "value": [
           {
-            "name": "CoaH College",
-            "ages": {
-              "min": "college students",
-              "max": "college students"
-            }
-          },
-          {
-            "name": "college discipleship ministries",
-            "ages": {
-              "min": "college age",
-              "max": "college age"
-            }
+            "name": "college discipleship",
+            "meets": []
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "We do this through our college ministry “CoaH College",
-            "path": "/coah-college",
+            "quote": "creates opportunities for college students to grow and explore the Christian faith",
+            "path": "/leadership-staff",
             "read": "2026-08-13",
             "basis": "stated"
-          },
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
           {
-            "quote": "[name] coordinates the college, kids, and women’s discipleship ministries",
+            "name": "praise music",
+            "kind": "band"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "responsible for not only the praise music that happens on Sunday",
             "path": "/leadership-staff",
             "read": "2026-08-13",
             "basis": "stated"
@@ -233,12 +294,6 @@
           },
           {
             "quote": "Our Connections team welcomes guests and members each Sunday by caring for others in a way that reflects the gospel’s invitation",
-            "path": "/serve",
-            "read": "2026-08-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "They serve as greeters and parking lot attendees",
             "path": "/serve",
             "read": "2026-08-13",
             "basis": "stated"
@@ -305,7 +360,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Jesus died in our place canceling our entire record of sins. In power, Jesus rose from the dead three days later to extend love, forgiveness",
+            "quote": "Jesus died in our place canceling our entire record of sins. In power, Jesus rose from the dead three days later to extend love, forgiveness and his own life’s record of righteousness",
             "path": "/who-we-are",
             "read": "2026-08-13",
             "basis": "stated"
@@ -335,16 +390,32 @@
           }
         ]
       },
+      "clergy": {
+        "value": [
+          {
+            "role": "associate_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name], pastor",
+            "path": "/leadership-staff",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
       "staff": {
         "value": [
           {
             "role": "worship_music"
           },
           {
-            "role": "education_discipleship"
+            "role": "administration"
           },
           {
-            "role": "administration"
+            "role": "other"
           }
         ],
         "badge": "published",
@@ -356,13 +427,31 @@
             "basis": "stated"
           },
           {
-            "quote": "[name], ministry associate",
+            "quote": "[name], director of operations",
             "path": "/leadership-staff",
             "read": "2026-08-13",
             "basis": "stated"
           },
           {
-            "quote": "[name], director of operations",
+            "quote": "[name], ministry associate",
+            "path": "/leadership-staff",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "polity": {
+        "value": {
+          "polity": "elder_led",
+          "bodies": [
+            "elders",
+            "deacons"
+          ]
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "First, we are led by what we call elders or pastors. Second, we also have deacons who function in a lead servant role",
             "path": "/leadership-staff",
             "read": "2026-08-13",
             "basis": "stated"
@@ -372,12 +461,12 @@
     },
     "about": {
       "name": {
-        "value": "CoaH Brighton",
+        "value": "City on a Hill Church in Brighton",
         "badge": "published",
         "evidence": [
           {
-            "quote": "Aaron is the lead Pastor for CoaH Brighton",
-            "path": "/leadership-staff",
+            "quote": "City on a Hill Church in Brighton is the 3rd congregation within the City on a Hill Network",
+            "path": "/who-we-are",
             "read": "2026-08-13",
             "basis": "stated"
           }
@@ -402,7 +491,7 @@
         ]
       },
       "selfDescription": {
-        "value": "a church, where it’s safe to explore life’s most challenging questions about God, life and meaning in relationships with others who care.",
+        "value": "A church where it’s safe to explore life’s most challenging questions about God, life and meaning in relationships with others who care.",
         "badge": "published",
         "evidence": [
           {
@@ -414,11 +503,11 @@
         ]
       },
       "history": {
-        "value": "Launched on September 8, 2019, as the third congregation in the City on a Hill Network. The planting effort began in 2017 with Aaron and Emily Peters and grew from a core team of 22 to over 40 people before the grand opening.",
+        "value": "The church was planted in Brighton by Aaron and Emily Peters, following the growth of the City on a Hill Network which began in 2009. The Brighton congregation officially had its grand opening on September 8, 2019.",
         "badge": "beta",
         "evidence": [
           {
-            "quote": "in 2017 Aaron and Emily Peters, moved to Brighton to begin the work of planting another City on a Hill Congregation",
+            "quote": "we had the grand opening of City on a Hill Church in Brighton September 8th 2019",
             "path": "/who-we-are",
             "read": "2026-08-13",
             "basis": "stated"
@@ -430,13 +519,13 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "We are a new church that launched on September 8, 2019",
+            "quote": "we had the grand opening of City on a Hill Church in Brighton September 8th 2019",
             "path": "/who-we-are",
             "read": "2026-08-13",
             "basis": "stated"
           },
           {
-            "quote": "CoaH Brighton, which launched in 2019",
+            "quote": "which launched in 2019",
             "path": "/leadership-staff",
             "read": "2026-08-13",
             "basis": "stated"
@@ -449,6 +538,20 @@
         "evidence": [
           {
             "quote": "Our church of 100+ people, now gathers every with 6 community groups meeting throughout the week",
+            "path": "/who-we-are",
+            "read": "2026-08-13",
+            "basis": "stated"
+          }
+        ]
+      },
+      "culturalIdentity": {
+        "value": [
+          "multiethnic"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Radically diverse with an uncommon unity",
             "path": "/who-we-are",
             "read": "2026-08-13",
             "basis": "stated"
@@ -476,26 +579,13 @@
         "value": [
           "Gospel",
           "Community",
-          "Mission",
-          "Planting Community Groups & Churches",
-          "Leadership Development",
-          "Adoption & Foster Care",
-          "Neighborhood Investment",
-          "Taking Aid & Action to the Sick, Poor and Oppressed",
-          "Evangelism",
-          "Discipleship"
+          "Mission"
         ],
         "badge": "alpha",
         "evidence": [
           {
             "quote": "our 3 core values of gospel, community and mission",
             "path": "/who-we-are",
-            "read": "2026-08-13",
-            "basis": "stated"
-          },
-          {
-            "quote": "P - Planting Community Groups & Churches\n> \n> \n> L - Leadership Development\n> \n> \n> A - Adoption & Foster Care\n> \n> \n> N - Neighborhood Investment\n> \n> \n> T - Taking Aid & Action to the Sick, Poor and Oppressed\n> \n> \n> E - Evangelism\n> \n> \n> D - Discipleship",
-            "path": "/the-mission-planted",
             "read": "2026-08-13",
             "basis": "stated"
           }
@@ -507,7 +597,9 @@
         "value": {
           "platform": "church_center",
           "methods": [
-            "online"
+            "online",
+            "mail",
+            "in_person"
           ],
           "path": "Planning Center Giving"
         },

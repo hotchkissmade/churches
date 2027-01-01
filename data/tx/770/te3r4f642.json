@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -39,6 +39,13 @@
             "day": "sunday",
             "time": "10:00",
             "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:30",
+            "kind": "other",
             "language": "en",
             "seasonal": false
           }
@@ -50,39 +57,9 @@
             "path": "/aboutus",
             "read": "2026-08-19",
             "basis": "stated"
-          }
-        ]
-      },
-      "locations": {
-        "value": [
+          },
           {
-            "name": "Ebenezer AG",
-            "address": {
-              "street": "3350 Fuqua St.",
-              "city": "Houston",
-              "state": "TX",
-              "zip": "77084",
-              "kind": "physical"
-            },
-            "kind": "main"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Ebenezer AG is located at 3350 Fuqua St. Houston, TX",
-            "path": "/aboutus",
-            "read": "2026-08-19",
-            "basis": "stated"
-          }
-        ]
-      },
-      "serviceDuration": {
-        "value": 150,
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Sunday Worship: 10:00 – 12:30",
+            "quote": "Our “Little Disciples” program is held every Sunday from 11:30 – 12:30",
             "path": "/aboutus",
             "read": "2026-08-19",
             "basis": "stated"
@@ -105,10 +82,37 @@
         ]
       }
     },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Little Disciples",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "11:30",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our “Little Disciples” program is held every Sunday from 11:30 – 12:30 and is taught by our [name]",
+            "path": "/aboutus",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "ministries": {
       "prayer": {
         "value": {
-          "requestPath": "https://ebenezeraghouston.org/need-prayer",
+          "requestPath": "/need-prayer",
           "groups": [
             {
               "name": "Prayer Team"
@@ -278,6 +282,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "All who repent and believe on Christ as Savior and Lord are to be baptized",
+            "path": "/our-beliefs",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
             "quote": "All who repent and believe on Christ as Saviour and Lord are to be baptized.",
             "path": "https://ag.org/Beliefs/Statement-of-Fundamental-Truths",
             "read": "2026-10-28",
@@ -351,23 +361,11 @@
         ]
       },
       "selfDescription": {
-        "value": "provides a combined English and Malayalam service",
+        "value": "The church values breaking down barriers to draw people closer to Jesus and respects people regardless of social status, cultural background or way of life.",
         "badge": "published",
         "evidence": [
           {
-            "quote": "Ebenezer AG provides a combined English and Malayalam service",
-            "path": "/aboutus",
-            "read": "2026-08-19",
-            "basis": "stated"
-          }
-        ]
-      },
-      "history": {
-        "value": "In 1988, Pastor B.I. Jancy Samuel began a ministry journey from Southern India to Gujarat, eventually leading to the establishment of the Ebenezer AG ministry.",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "In 1988, Pastor B.I., Jancy Samuel received the calling from God to move their young family from … Southern India to … Gujarat",
+            "quote": "The Samuels' believe in breaking down barriers to draw us closer to Jesus … they believe in respecting people regardless of their social status",
             "path": "/our-pastor",
             "read": "2026-08-19",
             "basis": "stated"
@@ -377,7 +375,7 @@
       "affiliations": {
         "value": [
           {
-            "kind": "convention",
+            "kind": "association",
             "name": "Assemblies of God"
           }
         ],

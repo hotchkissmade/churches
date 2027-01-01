@@ -31,11 +31,133 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:45",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "SUNDAY MORNING WORSHIP SERVICES at 9:45am",
+            "path": "/events-1",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The typical Sunday involves tradition worship with a fellowship hour following the service",
+            "path": "/about",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "fellowship_hall"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are having breakfast church that morning in the fellowship hall",
+            "path": "/",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Bible Study on Tuesday nights from Sept 23 through Oct 28! We meet downstairs in our fellowship hall on Tuesday nights at 7pm for bible study",
+            "path": "/events-1",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Pub Theology"
+          },
+          {
+            "kind": "dinner",
+            "name": "Wednesday Night Dinners"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pub Theology: 7pm at Tapia's on Main in Middletown every fourth Thursday",
+            "path": "/events-1",
+            "read": "2026-07-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Second and Fourth Wednesday Night Dinners in September: Come join us on the Second and Fourth Wednesday of each month at 5:30pm",
+            "path": "/events-1",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to Bethany\nLutheran Church",
+            "path": "/",
+            "read": "2026-07-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bethany Lutheran Church is an ELCA congregation in Brunswick, MD",
+            "path": "/about",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christians know God as the Holy Trinity: Father, Son and Holy Spirit.",
@@ -65,7 +187,7 @@
           "book_of_concord",
           "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Concord gathers the ecumenical creeds and Lutheran confessions, including the Augsburg Confession and Small and Large Catechisms. The ELCA affirms these teachings in its constitution",
@@ -77,17 +199,115 @@
       }
     },
     "leadership": {
-      "womenInLeadership": {
+      "leadPastor": {
         "value": {
-          "stance": "all_offices_open"
+          "name": "Charlie Frekot",
+          "role": "lead_pastor"
         },
         "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Charlie Frekot has been with Bethany Lutheran Church since September 2022",
+            "path": "/about",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2022,
+          "education": [
+            "Susquehanna University",
+            "United Lutheran Seminary"
+          ],
+          "summary": "Pastor Charlie Frekot has been with Bethany Lutheran Church since September 2022. He graduated from Susquehanna University and went to seminary at United Lutheran Seminary."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Charlie Frekot has been with Bethany Lutheran Church since September 2022 … He graduated from Susquehanna University and went to seminary at United Lutheran Seminary",
+            "path": "/about",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "stance": "all_offices_open",
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The first female presiding bishop of the ELCA, Eaton was reelected to a second six-year term in 2019.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/elca-lutherans",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Bethany Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to Bethany\nLutheran Church",
+            "path": "/",
+            "read": "2026-07-16",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bethany Lutheran Church is an ELCA congregation in Brunswick, MD",
+            "path": "/about",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "dedicated to serving the local community by sharing the love of Christ in numerous ways",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are dedicated to serving the local community by sharing the love of Christ in numerous ways",
+            "path": "/about",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "ELCA"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Bethany Lutheran Church is an ELCA congregation",
+            "path": "/about",
+            "read": "2026-07-16",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "serving the local community by sharing the love of Christ"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are dedicated to serving the local community by sharing the love of Christ in numerous ways",
+            "path": "/about",
+            "read": "2026-07-16",
+            "basis": "stated"
           }
         ]
       }

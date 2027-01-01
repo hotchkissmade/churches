@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -59,12 +59,6 @@
           {
             "quote": "Join us for Sunday School at 9 a.m",
             "path": "/visit",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "join us for worship, every Sunday at 10 a.m",
-            "path": "/",
             "read": "2026-07-18",
             "basis": "stated"
           },
@@ -165,16 +159,94 @@
         ]
       }
     },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School\n9:00 a.m",
+            "path": "/about-pscc",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Wednesday Bible Study\n7:00 p.m. (Sept.-May",
+            "path": "/about-pscc",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "adultEducation": {
         "value": [
           {
-            "name": "New Disciples Orientation",
-            "kind": "discipleship_course"
+            "name": "Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
           },
           {
-            "name": "Sunday School",
-            "kind": "sunday_school"
+            "name": "Wednesday Night Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly",
+                "note": "Sept.-May"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "New Disciples Orientation",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "kind": "discipleship_course"
           },
           {
             "name": "Wednesday Bible Study",
@@ -184,20 +256,44 @@
         "badge": "alpha",
         "evidence": [
           {
+            "quote": "Sunday School",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School\n9:00 a.m",
+            "path": "/our_ministries",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School\n9:00 a.m",
+            "path": "/bible-study",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Bible Study\n7:00 p.m. (Sept.-May",
+            "path": "/our_ministries",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
             "quote": "Our Christian education ministry includes Sunday School, Wednesday Night Bible Study, and New Disciples Orientation",
             "path": "/our_ministries",
             "read": "2026-07-18",
             "basis": "stated"
           },
           {
-            "quote": "Our Sunday School program offers many options for the whole family",
+            "quote": "Wednesday Bible Study\n7:00 p.m. (Sept.-May",
             "path": "/",
             "read": "2026-07-18",
             "basis": "stated"
           },
           {
-            "quote": "Wednesday Bible Study\n7:00 p.m. (Sept.-May",
-            "path": "/",
+            "quote": "The Adult and Youth Bible Study classes are held every Wednesday night at 7:00 p.m. from September – May",
+            "path": "/bible-study",
             "read": "2026-07-18",
             "basis": "stated"
           }
@@ -207,17 +303,11 @@
         "value": [
           {
             "kind": "community",
-            "name": "Men’s Ministry"
+            "name": "Men’s ministry"
           }
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "The Men’s Ministry meets weekly on Tuesdays at 7:00 pm at the Poplar House",
-            "path": "/week-of-july-12-2026",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
           {
             "quote": "The Men’s ministry meets weekly on Tuesdays, 7:00 pm at the Poplar House",
             "path": "/week-of-june-21-2026",
@@ -237,7 +327,6 @@
       "leadPastor": {
         "value": {
           "name": "Charles W. Brooks",
-          "title": "Reverend",
           "role": "lead_pastor"
         },
         "badge": "beta",
@@ -250,28 +339,9 @@
           }
         ]
       },
-      "leadPastorBio": {
-        "value": {
-          "education": [
-            "B.A. degree in History and Government from Saint Augustine’s College",
-            "Masters of Divinity degree from The School of Theology at Virginia Union University"
-          ],
-          "summary": "Pastor Brooks has served as a pastor since 1979, previously leading Pleasant Union United Church of Christ and Children’s Chapel United Church of Christ before joining Poplar Springs in 1990."
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "In 1990 Charles accepted the challenge to lead a great congregation in Raleigh, the Poplar Springs United Church of Christ",
-            "path": "/pastor-charles-brooks",
-            "read": "2026-07-18",
-            "basis": "stated"
-          }
-        ]
-      },
       "clergy": {
         "value": [
           {
-            "title": "Rev.",
             "role": "assistant_pastor"
           }
         ],
@@ -327,7 +397,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "[name]",
+            "quote": "Our Deacons\n\n\n[name]",
             "path": "/about-pscc",
             "read": "2026-07-18",
             "basis": "stated"
@@ -427,11 +497,11 @@
         ]
       },
       "history": {
-        "value": "The congregation began in 1871 in a tent called Brush Harbor. They later moved to a wooden frame church near a poplar tree and spring, and by 1928 began building a brick edifice that now serves as the Fellowship Hall.",
+        "value": "The congregation began in 1871 in a tent called Brush Harbor. They later moved to a wooden frame church and eventually built a brick edifice in 1928.",
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Lets revisit 1871, a tent called Brush Harbor our first place of worship … By 1928, the congregation had outgrown the wooden church and work began to build a beautiful brick edifice",
+            "quote": "Lets revisit 1871, a tent called Brush Harbor our first place of worship",
             "path": "/about-pscc",
             "read": "2026-07-18",
             "basis": "stated"
@@ -494,7 +564,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Tithe.ly\n\nGive securely online using your credit card, debit card or bank account. You can also give with the Tithe.ly mobile app",
+            "quote": "You can also give with the Tithe.ly mobile app",
             "path": "/giving",
             "read": "2026-07-18",
             "basis": "stated"

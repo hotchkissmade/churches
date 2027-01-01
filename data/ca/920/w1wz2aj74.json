@@ -27,20 +27,13 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
           {
             "day": "sunday",
             "time": "10:00",
-            "kind": "main_worship",
-            "language": "en",
-            "seasonal": false
-          },
-          {
-            "day": "sunday",
-            "time": "17:00",
             "kind": "main_worship",
             "language": "en",
             "seasonal": false
@@ -56,6 +49,13 @@
             "day": "sunday",
             "time": "12:00",
             "kind": "main_worship",
+            "language": "en",
+            "seasonal": true
+          },
+          {
+            "day": "sunday",
+            "time": "17:00",
+            "kind": "vespers",
             "language": "en",
             "seasonal": true
           },
@@ -109,32 +109,20 @@
             "basis": "stated"
           },
           {
-            "quote": "5:00 pm | Evening Worship",
+            "quote": "9:30 am – Prayer for God’s blessing on His Word",
+            "path": "/sunday-schedule",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "12:00 noon | Sunday School",
             "path": "/",
             "read": "2026-08-06",
             "basis": "stated"
           },
           {
-            "quote": "Sundays at 10:00 am & 5:00 pm (September–May",
-            "path": "/welcome-to-ourc",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "5:00 pm – Evening Worship (Service of Evening Prayer",
-            "path": "/sunday-schedule",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "Evening worship is at 5pm September–May",
-            "path": "/liturgy",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "9:30 am – Prayer for God’s blessing on His Word",
-            "path": "/sunday-schedule",
+            "quote": "12:00 noon | Afternoon Worship\n\n\nJune–August",
+            "path": "/",
             "read": "2026-08-06",
             "basis": "stated"
           },
@@ -165,6 +153,18 @@
           {
             "quote": "Sunday, April 5th @ 10am & 12pm",
             "path": "/easter",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "5:00 pm – Evening Worship (Service of Evening Prayer",
+            "path": "/sunday-schedule",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Evening worship is at 5pm September–May",
+            "path": "/liturgy",
             "read": "2026-08-06",
             "basis": "stated"
           },
@@ -249,7 +249,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Meeting Place\n\nThe Chapel of the Army & Navy Academy",
+            "quote": "Meeting Place\n\nThe Chapel of the Army & Navy Academy\n\n2549 Ocean Street\n\nCarlsbad, CA 92008",
             "path": "/find-us",
             "read": "2026-08-06",
             "basis": "stated"
@@ -293,13 +293,13 @@
             "basis": "stated"
           },
           {
-            "quote": "expressed in the Dutch Reformed liturgy as well as elements of The Book of Common Prayer",
+            "quote": "it's in historic continuity with basic patterns of biblical and ancient Christian worship as expressed in the Dutch Reformed liturgy",
             "path": "/liturgy",
             "read": "2026-08-06",
             "basis": "stated"
           },
           {
-            "quote": "given a booklet with our “liturgy” to follow along and participate",
+            "quote": "given a booklet with our “liturgy” to follow along … The pastor dresses like a traditional pastor",
             "path": "/what-to-expect",
             "read": "2026-08-06",
             "basis": "stated"
@@ -319,7 +319,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "sings three thousand year old Psalms, theologically-rich hymns from the Christian tradition, as well as a some contemporary hymns and a few biblical praise songs",
+            "quote": "sings three thousand year old Psalms, theologically-rich hymns from the Christian tradition, as well as a some contemporary hymns",
             "path": "/welcome-to-ourc",
             "read": "2026-08-06",
             "basis": "stated"
@@ -349,7 +349,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "Every Sunday we hear his voice in lively expository and doctrinal preaching of the “gospel” (good news",
+            "quote": "lively expository and doctrinal preaching of the “gospel",
             "path": "/welcome-to-ourc",
             "read": "2026-08-06",
             "basis": "stated"
@@ -361,7 +361,7 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "You’re welcome to wear whatever you’d like. There is no set dress code",
+            "quote": "You’re welcome to wear whatever you’d like. There is no set dress code … the attire is more on the casual side",
             "path": "/what-to-expect",
             "read": "2026-08-06",
             "basis": "stated"
@@ -369,7 +369,7 @@
         ]
       },
       "parking": {
-        "value": "Utilize any of the streets/lots in the vicinity.",
+        "value": "utilize any of the streets/lots in the vicinity",
         "badge": "published",
         "evidence": [
           {
@@ -379,16 +379,42 @@
             "basis": "stated"
           }
         ]
-      },
-      "buildings": {
-        "value": [
-          "chapel"
-        ],
-        "badge": "published",
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": false
+        },
+        "badge": "beta",
         "evidence": [
           {
-            "quote": "since 2001 has gathered for worship in the Chapel of the Army & Navy Academy",
-            "path": "/history",
+            "quote": "We don’t offer any “children’s church” as we believe children are a part of the entire church family",
+            "path": "/what-to-expect",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Sunday school",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "While we’re in class, kids have separate Sunday school classes",
+            "path": "/welcome-to-a-reformed-church-class",
             "read": "2026-08-06",
             "basis": "stated"
           }
@@ -427,7 +453,7 @@
             ]
           },
           {
-            "name": "men's ministry"
+            "name": "men’s ministry"
           }
         ],
         "badge": "beta",
@@ -575,7 +601,7 @@
           },
           {
             "kind": "other",
-            "name": "unplanned pregnancy assistance"
+            "name": "unplanned pregnancy support"
           }
         ],
         "badge": "beta",
@@ -633,8 +659,13 @@
       "missions": {
         "value": [
           {
+            "kind": "missionary",
+            "name": "Dr. Simon Jooste",
+            "place": "Cape Town, South Africa"
+          },
+          {
             "kind": "sister_church",
-            "name": "El Mesias",
+            "name": "El Mesias in Ontario",
             "place": "Ontario"
           },
           {
@@ -645,20 +676,16 @@
             "kind": "missionary",
             "name": "Rev. Mihai Corcea",
             "place": "Bucharest, Romania"
-          },
-          {
-            "kind": "sister_church",
-            "name": "Santa Clarita URC",
-            "place": "Santa Clarita"
-          },
-          {
-            "kind": "sister_church",
-            "name": "Ventura Reformed",
-            "place": "Ventura"
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Reformed Church Southern Suburbs, Cape Town, South Africa (Dr. Simon Jooste",
+            "path": "/missions",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
           {
             "quote": "El Mesias in Ontario (Rev. Daniel Ventura",
             "path": "/missions",
@@ -673,18 +700,6 @@
           },
           {
             "quote": "Bucharest, Romania (Rev. Mihai Corcea",
-            "path": "/missions",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "Santa Clarita URC (Dr. Lee Irons",
-            "path": "/missions",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "Ventura Reformed (Rev. Adam Kaloostian",
             "path": "/missions",
             "read": "2026-08-06",
             "basis": "stated"
@@ -710,7 +725,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Welcome to a Reformed Church",
+            "quote": "Join the next “Welcome to a Reformed Church” class",
             "path": "/who-is-jesus",
             "read": "2026-08-06",
             "basis": "stated"
@@ -736,7 +751,13 @@
             "basis": "stated"
           },
           {
-            "quote": "Welcome to a Reformed Church",
+            "quote": "discover the riches of the historic Protestant and Reformed Christian faith",
+            "path": "/about-dr-danny-hyde",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Join the next “Welcome to a Reformed Church” class",
             "path": "/who-is-jesus",
             "read": "2026-08-06",
             "basis": "stated"
@@ -770,25 +791,13 @@
       "statementOfFaith": {
         "value": {
           "summary": "A confessional congregation that believes theology is taught by God in Scripture and uses creeds and confessions to profess the faith.",
-          "path": "https://oceansideurc.org"
+          "path": "Theology (what we believe) is taught by God in Scripture, teaches of God, and leads to God."
         },
         "badge": "alpha",
         "evidence": [
           {
             "quote": "As a “confessional” congregation we believe having time-tested, written statements of faith are valuable",
             "path": "/",
-            "read": "2026-08-06",
-            "basis": "stated"
-          }
-        ]
-      },
-      "scriptureView": {
-        "value": "inspired_authoritative",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "The Bible is God’s Word and gift to us to show us who He is and what He’s done for us",
-            "path": "/what-to-expect",
             "read": "2026-08-06",
             "basis": "stated"
           }
@@ -846,26 +855,14 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "we wholeheartedly confess the “Three Forms of Unity”—the Belgic Confession, Heidelberg Catechism, and Canons of Dort",
-            "path": "/theology",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
-            "quote": "The Triune God: Belgic Confession, arts. 8–11 … Heidelberg Catechism … Athanasian Creed",
-            "path": "/who-is-jesus",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
-          {
             "quote": "embracing the ancient creeds—Apostles’, Nicene, Athanasian, Definition of Chalcedon",
             "path": "/theology",
             "read": "2026-08-06",
             "basis": "stated"
           },
           {
-            "quote": "Athanasian Creed, line 3 … we worship one God in Trinity and the Trinity in unity",
-            "path": "/who-is-jesus",
+            "quote": "we wholeheartedly confess the “Three Forms of Unity”—the Belgic Confession, Heidelberg Catechism, and Canons of Dort",
+            "path": "/theology",
             "read": "2026-08-06",
             "basis": "stated"
           }
@@ -878,7 +875,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "In short, we baptize:\n\n 1. Converts to Christ (those who profess faith)\n\n 2. Children of Believers (infants and children of at least one believing parent",
+            "quote": "we baptize:\n\n 1. Converts to Christ (those who profess faith)\n\n 2. Children of Believers (infants and children of at least one believing parent",
             "path": "/baptism",
             "read": "2026-08-06",
             "basis": "stated"
@@ -910,7 +907,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "We welcome all Christians who confess their sins and trust that Jesus saves them from their sins, have been baptized in the name of the Triune God, and who belong to another Christian church",
+            "quote": "We welcome all Christians who … have been baptized in the name of the Triune God, and who belong to another Christian church",
             "path": "/what-to-expect",
             "read": "2026-08-06",
             "basis": "stated"
@@ -951,15 +948,31 @@
     "leadership": {
       "leadPastor": {
         "value": {
-          "name": "Daniel R. Hyde",
-          "title": "Rev. Dr.",
+          "name": "Danny",
           "role": "lead_pastor"
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The Rev. Dr. Daniel R. Hyde (“Pastor Danny",
-            "path": "/about-dr-danny-hyde",
+            "quote": "Pastor Danny",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "Westminster Seminary California"
+          ],
+          "summary": "A seminary student at Westminster Seminary California who was ordained to the gospel ministry in July 2000."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "a seminary student at Westminster Seminary California was discerning his calling from the Lord … In July, Danny was ordained to the gospel ministry",
+            "path": "/history",
             "read": "2026-08-06",
             "basis": "stated"
           }
@@ -971,36 +984,37 @@
             "role": "deacon"
           },
           {
+            "role": "deacon"
+          },
+          {
+            "role": "deacon"
+          },
+          {
             "role": "elder"
           }
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "Our Deacons\n\n\n\n[name]",
+            "quote": "[name]",
+            "path": "/polity",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]",
+            "path": "/polity",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]",
             "path": "/polity",
             "read": "2026-08-06",
             "basis": "stated"
           },
           {
             "quote": "[name] has served as a deacon and now elder",
-            "path": "/polity",
-            "read": "2026-08-06",
-            "basis": "stated"
-          }
-        ]
-      },
-      "polity": {
-        "value": {
-          "polity": "presbyterian",
-          "bodies": [
-            "consistory"
-          ]
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "We have a particularly Dutch Reformed version of presbyterian polity in which each local consistory is autonomous",
             "path": "/polity",
             "read": "2026-08-06",
             "basis": "stated"
@@ -1026,7 +1040,7 @@
             "basis": "stated"
           },
           {
-            "quote": "At Oceanside United Reformed Church",
+            "quote": "At Oceanside United Reformed Church, we believe that God gifts his church with leadership",
             "path": "/polity",
             "read": "2026-08-06",
             "basis": "stated"
@@ -1039,18 +1053,6 @@
         "evidence": [
           {
             "quote": "Announcing Good News for a Fallen World",
-            "path": "/",
-            "read": "2026-08-06",
-            "basis": "stated"
-          }
-        ]
-      },
-      "selfDescription": {
-        "value": "a worshipping community that uses timeless liturgies saturated in Scripture",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "As a worshipping community, we believe this is best done using timeless liturgies saturated in Scripture",
             "path": "/",
             "read": "2026-08-06",
             "basis": "stated"
@@ -1090,12 +1092,22 @@
       "affiliations": {
         "value": [
           {
+            "kind": "synod",
+            "name": "Classis Southwest U.S. of the United Reformed Churches in North America"
+          },
+          {
             "kind": "conference",
             "name": "International Conference of Reformed Churches"
           }
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "calling him to be the church planter of OURC within Classis Southwest U.S. of the United Reformed Churches in North America",
+            "path": "/about-dr-danny-hyde",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
           {
             "quote": "We are also connected to the International Conference of Reformed Churches (ICRC",
             "path": "/history",
@@ -1106,9 +1118,6 @@
       },
       "coreValues": {
         "value": [
-          "Christ-centered, Word-saturated worship",
-          "Historic Protestant, Reformed faith",
-          "Serving the North County San Diego region",
           "The Gospel",
           "Hospitality",
           "historic Reformed teaching",
@@ -1117,12 +1126,6 @@
         ],
         "badge": "alpha",
         "evidence": [
-          {
-            "quote": "Our history continues to shape us as our mission remains the same:\n\n\nChrist-centered, Word-saturated worship … Historic Protestant, Reformed faith … serve Carlsbad, Oceanside, and the North County San Diego region",
-            "path": "/history",
-            "read": "2026-08-06",
-            "basis": "stated"
-          },
           {
             "quote": "We are a hospitable church",
             "path": "/welcome-to-ourc",

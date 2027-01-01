@@ -31,11 +31,183 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "other",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday at 8:30 AM",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Mornings at 8:30 AM",
+            "path": "/about.html",
+            "read": "2026-11-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesdays during Advent and Lent\n7:00 PM",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "201 W Cherry St.",
+            "city": "Parkston",
+            "state": "SD",
+            "zip": "57366",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "201 W Cherry St. \nParkston, SD 57366",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Faith Lutheran Church",
+            "address": {
+              "street": "201 W Cherry St.",
+              "city": "Parkston",
+              "state": "SD",
+              "zip": "57366",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Faith Lutheran Church\n201 W Cherry St. \nParkston, SD 57366",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube",
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Youtube\n\n\nFacebook",
+            "path": "/about.html",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Table Talk",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "20:00",
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Table Talk is held every 4th Thursday of the month from 8 to 10 PM",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Table Talk",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "20:00",
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Table Talk is held every 4th Thursday of the month from 8 to 10 PM",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "Faith Lutheran Church confesses the timeless Christian faith, built on the foundation of the Apostles and Prophets with Christ Jesus as the Cornerstone, preaching Christ Crucified.",
+          "path": "/"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Faith Lutheran Church confesses the timeless Christian faith, the faith built on the foundation of the Apostles and Prophets with Christ Jesus Himself as the Cornerstone",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,7 +219,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -64,7 +236,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -88,21 +260,24 @@
           }
         ]
       },
-      "baptismMeaning": {
-        "value": "means_of_grace",
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Baptism is a Sacrament, a physical means established by Christ to give salvation.",
-            "path": "https://www.lcms.org/what-we-believe/beliefs",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "There are two chief Sacraments- Holy Baptism and Holy Communion",
+            "path": "/about.html",
+            "read": "2026-11-01",
+            "basis": "stated"
           }
         ]
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -118,13 +293,68 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Faith lutheran church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Faith lutheran church (LCmS",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "We Preach Christ Crucified",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We Preach Christ Crucified",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A Church of the Unaltered Augsburg Confession",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A Church of the Unaltered Augsburg Confession",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "LCMS"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Faith lutheran church (LCmS",
+            "path": "/",
+            "read": "2026-11-01",
+            "basis": "stated"
           }
         ]
       }

@@ -31,11 +31,225 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:45",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday Worship In-Person and YouTube at 9:45 am",
+            "path": "/",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday Worship In-Person and YouTube at 9:45 am",
+            "path": "/",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Weekly Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "13:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Thursdays at 1 pm bible study is available via Zoom",
+            "path": "/Wordpress/church-activities",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "name": "All Saints choir",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "19:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our All Saints choir sings during the weekly services and practices on Thursday nights at 7 pm",
+            "path": "/Wordpress/church-activities",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "annual autism walk"
+          },
+          {
+            "kind": "dinner",
+            "name": "Second Sunday Meals",
+            "when": "Once a month"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We host an annual autism walk on-site",
+            "path": "/Wordpress/service",
+            "read": "2026-10-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "Once a month we invite people to ‘host’ a Second Sunday Meal",
+            "path": "/Wordpress/service",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mediaTech": {
+        "value": [
+          {
+            "name": "Technology Ministry"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Technology Ministry seeks best opportunities and means to integrate the rapid advances in technology into the life of the congregation",
+            "path": "/Wordpress/ministry-teams",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "service_projects",
+            "name": "Quilting Bees",
+            "partner": "Lutheran World Relief"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "assemble hand-made quilts for Lutheran World Relief",
+            "path": "/Wordpress/church-activities",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "Wednesday Night Church Dinner",
+            "kind": "community_meal"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Wednesday Night Church Dinner\n\nFollowing the example of the early Church, we usual meet over a potluck meal",
+            "path": "/Wordpress/church-activities",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "New to the ELCA Lutheran faith",
+            "path": "/",
+            "read": "2026-10-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "the faith and practice of the Evangelical Lutheran Church in America",
+            "path": "/Wordpress/ministry-teams",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "the faith and practice of the Evangelical Lutheran Church in America",
+            "path": "/Wordpress/ministry-teams",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christians know God as the Holy Trinity: Father, Son and Holy Spirit.",
@@ -65,7 +279,7 @@
           "book_of_concord",
           "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Concord gathers the ecumenical creeds and Lutheran confessions, including the Augsburg Confession and Small and Large Catechisms. The ELCA affirms these teachings in its constitution",
@@ -76,18 +290,103 @@
         ]
       }
     },
+    "sacraments": {
+      "communionFrequency": {
+        "value": "weekly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Holy Communion is served weekly",
+            "path": "/",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Brett Hill",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Contact Pastor Brett Hill\n[email]",
+            "path": "/",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The first female presiding bishop of the ELCA, Eaton was reelected to a second six-year term in 2019.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/elca-lutherans",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "All Saints Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "All Saints Lutheran Church",
+            "path": "/",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "We are an inviting community of faith called by God to share the gospel and make disciples for Christ.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are an inviting community of faith called by God to share the gospel and make disciples for Christ",
+            "path": "/",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "an inviting community of faith called by God to share the gospel and make disciples for Christ. ... we are called by God to love and welcome all who seek God’s love and grace.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are an inviting community of faith called by God to share the gospel and make disciples for Christ",
+            "path": "/",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "inclusion",
+          "justice",
+          "equity",
+          "rights for all LGBTQIA+ people",
+          "rights for people of all races & ethnicities"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are committed to inclusion, justice, equity, and rights for all LGBTQIA+ people and people of all races & ethnicities",
+            "path": "/",
+            "read": "2026-10-05",
+            "basis": "stated"
           }
         ]
       }

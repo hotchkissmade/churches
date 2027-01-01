@@ -27,11 +27,320 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "other",
+            "name": "Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "12:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "18:30",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday School - 9:00 AM",
+            "path": "/visitors",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Morning Worship - 11:00 AM",
+            "path": "/visitors",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesdays 12:00pm and 6:30pm",
+            "path": "/visitors",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesdays 12:00pm and 6:30pm",
+            "path": "/visitors",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "choir"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Musical Selections - Mass Choir, Male Chorus, Youth Choir",
+            "path": "/visitors",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School offers an opportunity for same age individuals to study the Bible and Scripture together",
+            "path": "/visitors",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "prayer": {
+        "value": {
+          "requestPath": "https://stpaulcme-chi.com/prayer-requests",
+          "groups": [
+            {
+              "name": "prayer line",
+              "meets": [
+                {
+                  "days": [
+                    "tuesday"
+                  ],
+                  "time": "18:30",
+                  "frequency": "weekly"
+                }
+              ]
+            }
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Join us on our prayer line every Tuesday at 6:30pm. Participant Code: [phone] Access Code: 278744",
+            "path": "/prayer-requests",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "community_events",
+            "name": "Annual Breakfast with Santa - Christmas Giveaway"
+          },
+          {
+            "kind": "food",
+            "name": "Annual Community Thanksgiving Day Feast"
+          },
+          {
+            "kind": "community_events",
+            "name": "Annual Easter Eggventure"
+          },
+          {
+            "kind": "food",
+            "name": "Annual Thanksgiving Basket Giveaway"
+          },
+          {
+            "kind": "food",
+            "name": "Bread Giveaway",
+            "partner": "Panera Bread"
+          },
+          {
+            "kind": "clothing",
+            "name": "Clothing Pantry"
+          },
+          {
+            "kind": "other",
+            "name": "Financial Planning and Entrepreneur Workshop"
+          },
+          {
+            "kind": "community_events",
+            "name": "March Madness Youth Game Night"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Annual Breakfast with Santa - Christmas Giveaway",
+            "path": "/community-outreach",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Annual Community Thanksgiving Day Feast",
+            "path": "/community-outreach",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Annual Easter Eggventure",
+            "path": "/community-outreach",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Annual Thanksgiving Basket Giveaway",
+            "path": "/community-outreach",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bread Giveaway - A partnership with Panera Bread",
+            "path": "/community-outreach",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "outreach programs such as:\n\n * Clothing Pantry",
+            "path": "/community-outreach",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Financial Planning and Entrepreneur Workshop",
+            "path": "/community-outreach",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "March Madness Youth Game Night",
+            "path": "/community-outreach",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "Annual Community Thanksgiving Day Feast",
+            "kind": "community_meal"
+          },
+          {
+            "name": "Annual Thanksgiving Basket Giveaway",
+            "kind": "food_pantry"
+          },
+          {
+            "name": "Bread Giveaway",
+            "kind": "food_pantry"
+          },
+          {
+            "name": "Clothing Pantry",
+            "kind": "clothing"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Annual Community Thanksgiving Day Feast",
+            "path": "/community-outreach",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Annual Thanksgiving Basket Giveaway",
+            "path": "/community-outreach",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Bread Giveaway - A partnership with Panera Bread",
+            "path": "/community-outreach",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "outreach programs such as:\n\n * Clothing Pantry",
+            "path": "/community-outreach",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Methodist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Paul Christian Methodist Episcopal Church (CME",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saint Paul Christian Methodist Episcopal Church",
+            "path": "/about-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "organize a Methodist Mission, the first Christian Methodist Episcopal church in the city of Chicago",
+            "path": "/church-history",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church aims to be a bible-based teaching and learning center focused on a deepened spiritual relationship with God through worship, prayer, and ministry.",
+          "path": "/about-us"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "To be a bible-based teaching and learning multicultural center for a deepened spiritual and intimate relationship with God",
+            "path": "/about-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -43,7 +352,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons",
@@ -69,7 +378,7 @@
         "value": [
           "articles_of_religion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The foundational doctrines of the Christian Methodist Episcopal Church are found in what is commonly referred to in Wesleyan Methodism as The Articles of Religion.",
@@ -105,6 +414,181 @@
             "path": "https://thecmechurch.org/what-we-believe/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Curlee L. Adams",
+          "title": "Senior Pastor",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Curlee L. Adams\n\nSenior Pastor",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "Dunbar Vocational High School",
+            "Northeastern Illinois University",
+            "Roosevelt University",
+            "Garrett Evangelical Theological Seminary"
+          ],
+          "summary": "Rev. Dr. Curlee L. Adams is a graduate of Dunbar Vocational High School and holds a BA Degree from Northeastern Illinois University and a Paralegal Certification from Roosevelt University. He graduated from Garrett Evangelical Theological Seminary with a Masters of Divinity Degree and a Doctor of Ministry degree."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "He is a graduate of Dunbar Vocational High School and holds a BA Degree from Northeastern Illinois University and a Paralegal Certification from Roosevelt University",
+            "path": "/our-pastor",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. Paul Christian Methodist Episcopal Church (CME)",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to the historic St. Paul Christian Methodist Episcopal Church (CME",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "As we commit ourselves to making justice and inclusion a reality in this congregation and in the world, we strive to serve others, and to love our neighbor as ourselves, as Jesus taught.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "As we commit ourselves to making justice and inclusion a reality in this congregation and in the world, we strive to serve others, and to love our neighbor as ourselves, as Jesus taught",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Everyone, regardless of outward appearance or inward beliefs, matters to God; and you matter to us.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Everyone, regardless of outward appearance or inward beliefs, matters to God; and you matter to us",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "St. Paul is the \"Mother Church\" of the Third Episcopal District (Chicago).",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Welcome to the historic St. Paul Christian Methodist Episcopal Church (CME) the “Mother Church” of the Third Episcopal District (Chicago",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1907,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "In 1907 a group of 15 CME members banded together",
+            "path": "/church-history",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "culturalIdentity": {
+        "value": [
+          "multiethnic"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "To be a bible-based teaching and learning multicultural center",
+            "path": "/about-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "district",
+            "name": "Third Episcopal District"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "the “Mother Church” of the Third Episcopal District (Chicago",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "justice",
+          "inclusion",
+          "Hospitality that is radical",
+          "Evangelism that is community wide",
+          "Love that is Christ like",
+          "Prayer and Praise that is consistent"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "As we commit ourselves to making justice and inclusion a reality in this congregation and in the world",
+            "path": "/",
+            "read": "2026-06-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "committed to Hospitality that is radical, Evangelism that is community wide, Love that is Christ like and Prayer and Praise that is consistent",
+            "path": "/about-us",
+            "read": "2026-06-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "zelle",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Zelle",
+            "path": "/online-giving",
+            "read": "2026-06-18",
+            "basis": "stated"
           }
         ]
       }

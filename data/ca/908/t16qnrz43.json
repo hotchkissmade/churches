@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -63,7 +63,6 @@
             "day": "monday",
             "time": "10:00",
             "kind": "prayer",
-            "name": "Morning Prayer",
             "language": "en",
             "seasonal": false
           },
@@ -71,7 +70,6 @@
             "day": "tuesday",
             "time": "10:00",
             "kind": "prayer",
-            "name": "Morning Prayer",
             "language": "en",
             "seasonal": false
           },
@@ -79,7 +77,6 @@
             "day": "wednesday",
             "time": "10:00",
             "kind": "prayer",
-            "name": "Morning Prayer",
             "language": "en",
             "seasonal": false
           },
@@ -87,7 +84,6 @@
             "day": "thursday",
             "time": "10:00",
             "kind": "prayer",
-            "name": "Morning Prayer",
             "language": "en",
             "seasonal": false
           },
@@ -103,7 +99,6 @@
             "day": "friday",
             "time": "10:00",
             "kind": "prayer",
-            "name": "Morning Prayer",
             "language": "en",
             "seasonal": false
           },
@@ -236,30 +231,6 @@
           }
         ]
       },
-      "locations": {
-        "value": [
-          {
-            "name": "All Saints Anglican Church",
-            "address": {
-              "street": "346 Termino Ave.",
-              "city": "Long Beach",
-              "state": "CA",
-              "zip": "90814",
-              "kind": "physical"
-            },
-            "kind": "main"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "346 Termino Ave., Long Beach, CA 90814",
-            "path": "/",
-            "read": "2026-07-22",
-            "basis": "stated"
-          }
-        ]
-      },
       "worshipStyle": {
         "value": [
           "liturgical"
@@ -302,8 +273,6 @@
       },
       "buildings": {
         "value": [
-          "sanctuary",
-          "chapel",
           "columbarium"
         ],
         "badge": "published",
@@ -311,12 +280,6 @@
           {
             "quote": "additions to the parish structure, such as: a columbarium",
             "path": "/about-us",
-            "read": "2026-07-22",
-            "basis": "stated"
-          },
-          {
-            "quote": "enter our sanctuary. Those requiring a ramp for entrance are welcome to approach from the Colorado St. side of the building through the door to St. Mary’s Chapel",
-            "path": "/youre-invited-to-visit",
             "read": "2026-07-22",
             "basis": "stated"
           }
@@ -345,26 +308,26 @@
       "children": {
         "value": [
           {
-            "name": "Early Childhood Ministry",
+            "name": "Children's Homily",
             "ages": {
-              "min": "Kindergarten",
-              "max": "Kindergarten"
+              "min": "1st Grade",
+              "max": "6th Grade"
             },
             "meets": [
               {
                 "days": [
                   "sunday"
                 ],
-                "time": "10:15",
+                "time": "10:30",
                 "frequency": "weekly"
               }
             ]
           },
           {
-            "name": "Children's Homily",
+            "name": "Early Childhood Ministry",
             "ages": {
-              "min": "1st Grade",
-              "max": "6th Grade"
+              "min": "Kindergarten",
+              "max": "Kindergarten"
             },
             "meets": [
               {
@@ -380,13 +343,13 @@
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "Children in Kindergarten and under are invited to join our Early Childhood Ministry. Drop off for the 10:30am service begins at 10:15am",
+            "quote": "Children in Grades 1 to 6 who wish to participate in the Children's Homily",
             "path": "/youre-invited-to-visit",
             "read": "2026-07-22",
             "basis": "stated"
           },
           {
-            "quote": "Children in Grades 1 to 6 who wish to participate in the Children's Homily will be dismissed from the Sanctuary during the 10:30am service",
+            "quote": "Children in Kindergarten and under are invited to join our Early Childhood Ministry",
             "path": "/youre-invited-to-visit",
             "read": "2026-07-22",
             "basis": "stated"
@@ -415,15 +378,23 @@
       "adultEducation": {
         "value": [
           {
+            "name": "Discipleship Hour",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
             "meets": [
               {
                 "days": [
                   "sunday"
                 ],
                 "time": "09:15",
-                "frequency": "seasonal"
+                "frequency": "weekly"
               }
             ],
+            "kind": "discipleship_course"
+          },
+          {
             "kind": "bible_study"
           },
           {
@@ -432,6 +403,12 @@
         ],
         "badge": "alpha",
         "evidence": [
+          {
+            "quote": "9:15 - Discipleship Hour",
+            "path": "/",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
           {
             "quote": "Topics in these seasonal classes range from the basics of the faith to Bible studies digging into particular books",
             "path": "/discipleship-hour",
@@ -452,12 +429,6 @@
         "value": "Anglican",
         "badge": "published",
         "evidence": [
-          {
-            "quote": "All Saints Anglican Church, Long Beach",
-            "path": "/",
-            "read": "2026-07-22",
-            "basis": "stated"
-          },
           {
             "quote": "All Saints, Long Beach is an Anglican Church",
             "path": "/about-us",
@@ -482,8 +453,8 @@
       },
       "statementOfFaith": {
         "value": {
-          "summary": "The church follows Scripture as their authoritative guide, practices ancient Sacraments, and relies on the Spirit for peace and power.",
-          "path": "We drink deep from one river that has three streams: Scripture (our authoritative guide in faith), Sacraments (our ancient practices and rhythms in faith), and Spirit (our peace and power in faith)."
+          "summary": "The church follows Scripture as an authoritative guide, practices ancient Sacraments, and relies on the Spirit for peace and power.",
+          "path": "Scripture, Sacraments, and Spirit"
         },
         "badge": "alpha",
         "evidence": [
@@ -506,6 +477,12 @@
             "basis": "stated"
           },
           {
+            "quote": "We believe that Holy Scripture is God breathed and the truth",
+            "path": "/about-us",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
+          {
             "quote": "We confess the canonical books of the Old and New Testaments to be the inspired Word of God, containing all things necessary for salvation, and to be the final authority and unchangeable standard for Christian faith and life.",
             "path": "https://anglicanchurch.net/about/",
             "read": "2026-10-28",
@@ -517,14 +494,12 @@
         "value": [
           "apostles_creed",
           "nicene_creed",
-          "athanasian_creed",
-          "thirty_nine_articles",
-          "book_of_common_prayer"
+          "athanasian_creed"
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "the Apostles’ Creed, the Nicene Creed, and the Athanasian Creed … the Thirty-Nine Articles of Faith",
+            "quote": "Anglican worship emphasizes the Historical Christian Creeds (Nicene, Apostles, and Athanasian",
             "path": "/about-us",
             "read": "2026-07-22",
             "basis": "stated"
@@ -558,6 +533,18 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "communionAccess": {
+        "value": "baptized_christians",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "if they've been baptized, join the rest of the congregation at the table for Holy Communion",
+            "path": "/about-us",
+            "read": "2026-07-22",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
@@ -579,12 +566,12 @@
       },
       "leadPastorBio": {
         "value": {
-          "summary": "The Very Rev. Dr. Scott Pedersen brings experience in and a love for discipleship and mission."
+          "summary": "Brings experience in and a love for discipleship and mission."
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Our current rector is the Very Rev. Dr. Scott Pedersen who brings experience in and a love for discipleship and mission",
+            "quote": "Fr. Scott brings experience in and a love for discipleship and mission",
             "path": "/about-us",
             "read": "2026-07-22",
             "basis": "stated"
@@ -595,15 +582,7 @@
         "value": [
           {
             "title": "Executive priest",
-            "role": "priest"
-          },
-          {
-            "title": "Fr.",
-            "role": "priest"
-          },
-          {
-            "title": "Fr.",
-            "role": "priest"
+            "role": "associate_pastor"
           }
         ],
         "badge": "published",
@@ -613,23 +592,19 @@
             "path": "/about-us",
             "read": "2026-07-22",
             "basis": "stated"
-          },
-          {
-            "quote": "Fr. Scott",
-            "path": "/reflections",
-            "read": "2026-07-22",
-            "basis": "stated"
-          },
-          {
-            "quote": "Fr. [name]",
-            "path": "/reflections",
-            "read": "2026-07-22",
-            "basis": "stated"
           }
         ]
       },
       "staff": {
         "value": [
+          {
+            "title": "Director of Musical Worship",
+            "role": "worship_music"
+          },
+          {
+            "title": "Choir Director",
+            "role": "worship_music"
+          },
           {
             "title": "Director of Missions Team",
             "role": "outreach_missions"
@@ -643,19 +618,11 @@
             "role": "business_finance"
           },
           {
-            "title": "Pastor of Family Ministry and COngregational Care",
-            "role": "other"
-          },
-          {
-            "title": "Director of Musical Worship",
-            "role": "other"
-          },
-          {
             "title": "Early Childhood Lead",
-            "role": "other"
+            "role": "preschool_director"
           },
           {
-            "title": "Choir Director",
+            "title": "Pastor of Family Ministry and COngregational Care",
             "role": "other"
           },
           {
@@ -682,6 +649,18 @@
         "badge": "published",
         "evidence": [
           {
+            "quote": "[name] - Director of Musical Worship",
+            "path": "/about-us",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] - Choir Director",
+            "path": "/about-us",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
+          {
             "quote": "[name] - Director of Missions Team",
             "path": "/about-us",
             "read": "2026-07-22",
@@ -700,25 +679,13 @@
             "basis": "stated"
           },
           {
-            "quote": "[name] - Pastor of Family Ministry and COngregational Care",
-            "path": "/about-us",
-            "read": "2026-07-22",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name] - Director of Musical Worship",
-            "path": "/about-us",
-            "read": "2026-07-22",
-            "basis": "stated"
-          },
-          {
             "quote": "[name] - Early Childhood Lead",
             "path": "/about-us",
             "read": "2026-07-22",
             "basis": "stated"
           },
           {
-            "quote": "[name] - Choir Director",
+            "quote": "[name] - Pastor of Family Ministry and COngregational Care",
             "path": "/about-us",
             "read": "2026-07-22",
             "basis": "stated"
@@ -771,7 +738,9 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "local_option"
+          "stance": "local_option",
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
         },
         "badge": "alpha",
         "evidence": [

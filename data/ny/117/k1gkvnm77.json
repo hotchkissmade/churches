@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -46,41 +46,146 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Every Sunday Worship service @ 9:30a.m",
-            "path": "/worship",
-            "read": "2026-05-20",
+            "quote": "Join us for Sunday worship at 9:30am",
+            "path": "/",
+            "read": "2026-12-28",
             "basis": "stated"
           }
         ]
       },
-      "livestream": {
-        "value": {
-          "platforms": [
-            "zoom"
-          ],
-          "live": true
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Also available on Zoom",
-            "path": "/worship",
-            "read": "2026-05-20",
-            "basis": "stated"
-          }
-        ]
-      },
-      "buildings": {
+      "address": {
         "value": [
-          "sanctuary",
-          "classrooms"
+          {
+            "street": "36 East John Street (east of Wellwood Avenue)",
+            "city": "Lindenhurst",
+            "state": "NY",
+            "zip": "11757",
+            "kind": "physical"
+          }
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "Children and their families will meet in the Santuary for the processional and a children's sermon, the children will proceed to Haegert hall and their classrooms",
-            "path": "/sunday-school",
-            "read": "2026-05-20",
+            "quote": "36 East John Street (east of Wellwood Avenue) • Lindenhurst, NY 11757",
+            "path": "/",
+            "read": "2026-12-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "St. John’s Evangelical Lutheran Church",
+            "address": {
+              "street": "36 East John Street (east of Wellwood Avenue)",
+              "city": "Lindenhurst",
+              "state": "NY",
+              "zip": "11757",
+              "kind": "physical"
+            },
+            "kind": "main"
+          },
+          {
+            "name": "St. John’s Evangelical Lutheran Church",
+            "address": {
+              "street": "36 East John Street",
+              "city": "Lindenhurst",
+              "state": "NY",
+              "zip": "11757",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "36 East John Street (east of Wellwood Avenue) • Lindenhurst, NY 11757",
+            "path": "/",
+            "read": "2026-12-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. John’s Evangelical Lutheran Church • 36 East John Street, Lindenhurst, NY 11757",
+            "path": "/contact",
+            "read": "2026-12-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "tuesday",
+              "wednesday",
+              "thursday"
+            ],
+            "time": "08:00",
+            "frequency": "weekly",
+            "note": "The office is open from 8:00am to 1:00pm on Tuesday, Wednesday, and Thursday."
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Office Hours: Tuesday, Wednesday & Thursday, 8:00am – 1:00pm",
+            "path": "/contact",
+            "read": "2026-12-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "liturgical",
+          "traditional"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The worship liturgy is like those experienced at other traditional mainline Christian Houses of Worship",
+            "path": "/worship",
+            "read": "2026-12-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "interwoven with familiar Christian hymns and music performances",
+            "path": "/worship",
+            "read": "2026-12-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 60,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The main Sunday service is typically about an hour",
+            "path": "/worship",
+            "read": "2026-12-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "parking": {
+        "value": "Parking lot on the east side of the property (alongside East John Street) and additional spaces along the Dover Street side, including designated handicapped stalls.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We have a parking lot on the east side of the property, beyond the church building alongside East John Street. There are additional parking spaces along the Dover Street side",
+            "path": "/worship",
+            "read": "2026-12-28",
             "basis": "stated"
           }
         ]
@@ -90,66 +195,114 @@
       "children": {
         "value": [
           {
-            "name": "Sunday School",
+            "name": "Junior Choir",
+            "ages": {
+              "min": "child",
+              "max": "child"
+            },
             "meets": [
               {
                 "days": [
                   "sunday"
                 ],
+                "time": "09:00",
                 "frequency": "weekly"
               }
             ]
+          },
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "3",
+              "max": "12"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:30",
+                "frequency": "weekly",
+                "note": "Begins during the 9:30 AM worship service"
+              }
+            ]
+          },
+          {
+            "name": "Cherub Choir",
+            "ages": {
+              "min": "child",
+              "max": "child"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:45",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "preschool educational program",
+            "meets": []
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "the children will proceed to Haegert hall and their classrooms for their weekly lesson",
-            "path": "/sunday-school",
-            "read": "2026-05-20",
+            "quote": "Junior Choir Practice\n   01/03/2027  9:00 am - 9:30 am",
+            "path": "/",
+            "read": "2026-12-28",
             "basis": "stated"
-          }
-        ]
-      },
-      "youth": {
-        "value": [
+          },
           {
-            "name": "Arts and Crafts club"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
+            "quote": "Sunday School\n   01/03/2027  9:30 am - 10:30 am",
+            "path": "/",
+            "read": "2026-12-28",
+            "basis": "stated"
+          },
           {
-            "quote": "At Arts and Crafts club, we made so many great projects and keepsakes",
-            "path": "/lutheran-youth-org",
-            "read": "2026-05-20",
+            "quote": "[name]\n\nSunday School Director",
+            "path": "/about",
+            "read": "2026-12-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School is available for children ages 3 through 12 and is offered September through June",
+            "path": "/ministries",
+            "read": "2026-12-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Cherub Choir Practice\n   01/03/2027  10:45 am - 11:15 am",
+            "path": "/",
+            "read": "2026-12-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "The church members actively minister to the community through worship, music, a preschool educational program, a food pantry, and a thrift shop",
+            "path": "/about",
+            "read": "2026-12-28",
             "basis": "stated"
           }
         ]
       }
     },
     "ministries": {
-      "smallGroups": {
+      "adultEducation": {
         "value": [
           {
-            "meets": [
-              {
-                "days": [
-                  "monday"
-                ],
-                "time": "10:00",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "bible_study"
+            "name": "Sacrament and Faith Preparation Instruction",
+            "kind": "catechesis"
           }
         ],
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "Held Monday mornings at 10:00 am hosted by [name]",
-            "path": "/bible-study",
-            "read": "2026-05-20",
+            "quote": "We hold instructional classes for Holy Baptism, First Communion, New Members, and Pre-Marital Planning",
+            "path": "/ministries",
+            "read": "2026-12-28",
             "basis": "stated"
           }
         ]
@@ -157,86 +310,131 @@
       "musicArts": {
         "value": [
           {
-            "name": "Cherub Choir",
-            "ages": {
-              "min": "3",
-              "max": "8"
-            },
-            "kind": "choir"
-          },
-          {
-            "name": "Jr. Choir",
-            "ages": {
-              "min": "8",
-              "max": "18"
-            },
-            "kind": "choir"
-          },
-          {
-            "name": "Junior Choir",
-            "kind": "choir"
-          },
-          {
-            "name": "Senior Choir",
-            "kind": "choir"
-          },
-          {
-            "name": "Sr Choir",
+            "name": "Choirs",
             "kind": "choir"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "CHERUB CHOIR DIRECTOR\n\n[name]",
-            "path": "/about-us/staff-and-leaders",
-            "read": "2026-05-20",
+            "quote": "Our choirs make our worshiping experience rewarding. If you enjoy singing, please join one of our choirs",
+            "path": "/ministries",
+            "read": "2026-12-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Food Pantry",
+            "when": "Tuesdays and Thursdays"
+          },
+          {
+            "kind": "fundraiser",
+            "name": "Holiday Craft Fair"
+          },
+          {
+            "kind": "community",
+            "name": "Thrift Shoppe",
+            "when": "Tuesdays and Saturdays"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pantry Hours\n\nTuesdays - 10 - 11:30 am\nThursdays - 6 - 7:30 pm",
+            "path": "/",
+            "read": "2026-12-28",
             "basis": "stated"
           },
           {
-            "quote": "Our angels from ages 3 to 8 our welcome to join the Cherub Choir",
-            "path": "/choirs",
-            "read": "2026-05-20",
+            "quote": "St. John’s annual Holiday Craft Fair is this Saturday, November 14",
+            "path": "/blog",
+            "read": "2026-12-28",
             "basis": "stated"
           },
           {
-            "quote": "Our Jr. Choir welcomes children from ages 8 to 18",
-            "path": "/choirs",
-            "read": "2026-05-20",
+            "quote": "Shoppe Hours\n\nTuesdays & Saturdays 11:00am-2:00pm",
+            "path": "/",
+            "read": "2026-12-28",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "food",
+            "name": "Food Pantry"
+          },
+          {
+            "kind": "community_events",
+            "name": "Thrift Shoppe"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Food Pantry",
+            "path": "/",
+            "read": "2026-12-28",
             "basis": "stated"
           },
           {
-            "quote": "MUSIC DIRECTOR/JUNIOR CHOIR DIRECTOR\n\n[name]",
-            "path": "/about-us/staff-and-leaders",
-            "read": "2026-05-20",
+            "quote": "Thrift Shoppe\n\nopen to the public",
+            "path": "/",
+            "read": "2026-12-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "Community Supper",
+            "kind": "community_meal"
+          },
+          {
+            "name": "Food Pantry",
+            "kind": "food_pantry"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Community Supper prepares and serves to-go meals for the needy in our community every Friday at 5:00 PM",
+            "path": "/ministries",
+            "read": "2026-12-28",
             "basis": "stated"
           },
           {
-            "quote": "ORGANIST/SENIOR CHOIR DIRECTOR\n\n[name] ( Sub",
-            "path": "/about-us/staff-and-leaders",
-            "read": "2026-05-20",
-            "basis": "stated"
-          },
-          {
-            "quote": "The Sr Choir has begun rehearsals immediately following the 9:30 church service",
-            "path": "/choirs",
-            "read": "2026-05-20",
+            "quote": "Our food pantry at the Dover Street western entrance is open Tuesdays and Thursdays, 10:00-11:30am",
+            "path": "/ministries",
+            "read": "2026-12-28",
             "basis": "stated"
           }
         ]
       }
     },
     "beliefs": {
-      "theologicalTradition": {
-        "value": [
-          "lutheran"
-        ],
+      "tradition": {
+        "value": "Lutheran",
         "badge": "published",
         "evidence": [
           {
-            "quote": "As a Lutheran church, we give central place to this gospel message in our ministry",
-            "path": "/about-us/we-are-lutheran",
-            "read": "2026-05-20",
+            "quote": "Saint John’s Evangelical Lutheran Church",
+            "path": "/",
+            "read": "2026-12-28",
+            "basis": "stated"
+          },
+          {
+            "quote": "Lutheran Beliefs & History",
+            "path": "/about",
+            "read": "2026-12-28",
             "basis": "stated"
           }
         ]
@@ -248,18 +446,6 @@
           {
             "quote": "Christians know God as the Holy Trinity: Father, Son and Holy Spirit.",
             "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
-      "salvation": {
-        "value": "grace_through_faith",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "sinners are justified by grace through faith, not works.",
-            "path": "https://www.elca.org/about-the-elca/who-we-are/beliefs/theology",
             "read": "2026-10-28",
             "basis": "denomination_default"
           }
@@ -284,23 +470,52 @@
         ]
       }
     },
+    "sacraments": {
+      "communionAccess": {
+        "value": "open_to_all",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Meal includes Holy Communion in which all believers, regardless of your faith tradition, are welcome to participate fully",
+            "path": "/worship",
+            "read": "2026-12-28",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "leadership": {
-      "leadPastorBio": {
+      "leadPastor": {
         "value": {
-          "education": [
-            "Wagner College",
-            "Yale Divinity School",
-            "Fordham University",
-            "Alfred Adler Institute"
-          ],
-          "summary": "Pastor Sutterlin was born in Torrington, Connecticut and raised in Brooklyn. He served 5 congregations in the Metro N Y Synod before retiring in 2020."
+          "name": "Marc Herbst",
+          "title": "Rev.",
+          "role": "lead_pastor"
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Schooled at Wagner College and Yale Divinity School, he went on for further schooling at Fordham University and the Alfred Adler Institute",
-            "path": "/about-us/our-supply-pastor",
-            "read": "2026-05-20",
+            "quote": "Rev. Marc Herbst, Pastor",
+            "path": "/",
+            "read": "2026-12-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2024,
+          "education": [
+            "doctoral studies in Biblical Preaching",
+            "Master of Divinity degree"
+          ],
+          "summary": "Pastor Marc enjoys leading worship, where he provides sermons that convey the lessons and teachings of the Lord with humor, compassion, and humility."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In January 2024, Saint John’s Evangelical Lutheran Church called the Reverend Marc Herbst to serve as its Pastor",
+            "path": "/about",
+            "read": "2026-12-28",
             "basis": "stated"
           }
         ]
@@ -308,16 +523,15 @@
       "clergy": {
         "value": [
           {
-            "title": "Synodical [name]",
-            "role": "[name]"
+            "role": "deacon"
           }
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "recently “Set Apart” as a Synodical [name]",
-            "path": "/about-us/our-deacon",
-            "read": "2026-05-20",
+            "quote": "[name]\n\nDeacon",
+            "path": "/about",
+            "read": "2026-12-28",
             "basis": "stated"
           }
         ]
@@ -331,108 +545,79 @@
             "role": "worship_music"
           },
           {
-            "role": "organist_pianist"
-          },
-          {
             "role": "education_discipleship"
           },
           {
             "role": "outreach_missions"
           },
           {
-            "role": "administration"
-          },
-          {
             "role": "business_finance"
           },
           {
             "role": "business_finance"
           },
           {
-            "role": "preschool_director"
+            "role": "volunteer_leader"
           },
           {
-            "role": "other"
-          },
-          {
-            "role": "other"
-          },
-          {
-            "role": "other"
+            "title": "Thrift Shoppe Director",
+            "role": "volunteer_leader"
           }
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "MUSIC DIRECTOR/JUNIOR CHOIR DIRECTOR\n\n[name]",
-            "path": "/about-us/staff-and-leaders",
-            "read": "2026-05-20",
+            "quote": "[name]\n\nMusic Director",
+            "path": "/about",
+            "read": "2026-12-28",
             "basis": "stated"
           },
           {
-            "quote": "CHERUB CHOIR DIRECTOR\n\n[name]",
-            "path": "/about-us/staff-and-leaders",
-            "read": "2026-05-20",
+            "quote": "[name]\n\nWorship Director",
+            "path": "/about",
+            "read": "2026-12-28",
             "basis": "stated"
           },
           {
-            "quote": "ORGANIST/SENIOR CHOIR DIRECTOR\n\n[name] ( Sub",
-            "path": "/about-us/staff-and-leaders",
-            "read": "2026-05-20",
+            "quote": "[name]\n\nSunday School Director",
+            "path": "/about",
+            "read": "2026-12-28",
             "basis": "stated"
           },
           {
-            "quote": "SUNDAY SCHOOL DIRECTOR\n\n[name]",
-            "path": "/about-us/staff-and-leaders",
-            "read": "2026-05-20",
+            "quote": "[name], President",
+            "path": "/about",
+            "read": "2026-12-28",
             "basis": "stated"
           },
           {
-            "quote": "SOCIAL SERVICE DIRECTOR\n\n[name]",
-            "path": "/about-us/staff-and-leaders",
-            "read": "2026-05-20",
+            "quote": "[name]\n\nPantry Director",
+            "path": "/about",
+            "read": "2026-12-28",
             "basis": "stated"
           },
           {
-            "quote": "PARISH/COUNCIL SECRETARY\n\n[name]",
-            "path": "/about-us/staff-and-leaders",
-            "read": "2026-05-20",
+            "quote": "[name], Treasurer",
+            "path": "/about",
+            "read": "2026-12-28",
             "basis": "stated"
           },
           {
-            "quote": "TREASURER\n\n[name]",
-            "path": "/about-us/staff-and-leaders",
-            "read": "2026-05-20",
+            "quote": "[name], Financial Secretary",
+            "path": "/about",
+            "read": "2026-12-28",
             "basis": "stated"
           },
           {
-            "quote": "FINANCIAL SECRETARY\n\n[name]",
-            "path": "/about-us/staff-and-leaders",
-            "read": "2026-05-20",
+            "quote": "[name], Vice President",
+            "path": "/about",
+            "read": "2026-12-28",
             "basis": "stated"
           },
           {
-            "quote": "NURSERY SCHOOL DIRECTOR\n\n[name]",
-            "path": "/about-us/staff-and-leaders",
-            "read": "2026-05-20",
-            "basis": "stated"
-          },
-          {
-            "quote": "COUNCIL PRESIDENT\n\n\n[name]",
-            "path": "/about-us/staff-and-leaders",
-            "read": "2026-05-20",
-            "basis": "stated"
-          },
-          {
-            "quote": "SACRISTANS\n\n[name] & [name]",
-            "path": "/about-us/staff-and-leaders",
-            "read": "2026-05-20",
-            "basis": "stated"
-          },
-          {
-            "quote": "SACRISTANS\n\n[name] & [name]",
-            "path": "/about-us/staff-and-leaders",
-            "read": "2026-05-20",
+            "quote": "[name]\n\nThrift Shoppe Director",
+            "path": "/ministries",
+            "read": "2026-12-28",
             "basis": "stated"
           }
         ]
@@ -453,26 +638,50 @@
       }
     },
     "about": {
+      "name": {
+        "value": "Saint John’s Evangelical Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Saint John’s Evangelical Lutheran Church",
+            "path": "/",
+            "read": "2026-12-28",
+            "basis": "stated"
+          }
+        ]
+      },
       "mission": {
-        "value": "we exist by and for the proclamation of this gospel word.",
+        "value": "explore the Word through worship, fellowship, and service",
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "we exist by and for the proclamation of this gospel word",
-            "path": "/about-us/we-are-lutheran",
-            "read": "2026-05-20",
+            "quote": "explore the Word through worship, fellowship, and service",
+            "path": "/",
+            "read": "2026-12-28",
             "basis": "stated"
           }
         ]
       },
       "selfDescription": {
-        "value": "A church that walks by faith, trusting God's promise in the gospel",
+        "value": "where you can explore the Word through worship, fellowship, and service",
         "badge": "published",
         "evidence": [
           {
-            "quote": "We are a church that walks by faith, trusting God's promise in the gospel",
-            "path": "/about-us/we-are-lutheran",
-            "read": "2026-05-20",
+            "quote": "Welcome to St. John’s Evangelical Lutheran Church, where you can explore the Word through worship, fellowship, and service",
+            "path": "/",
+            "read": "2026-12-28",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1876,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "the congregation formally incorporated itself on February 27, 1876",
+            "path": "/about",
+            "read": "2026-12-28",
             "basis": "stated"
           }
         ]
@@ -480,30 +689,26 @@
       "affiliations": {
         "value": [
           {
-            "kind": "synod",
+            "kind": "convention",
             "name": "Evangelical Lutheran Church in America"
+          },
+          {
+            "kind": "synod",
+            "name": "Metropolitan New York Synod"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "We are members of Evangelical Lutheran Church in America",
-            "path": "/about-us/we-are-lutheran",
-            "read": "2026-05-20",
+            "quote": "Evangelical Lutheran Church in America",
+            "path": "/",
+            "read": "2026-12-28",
             "basis": "stated"
-          }
-        ]
-      },
-      "coreValues": {
-        "value": [
-          "proclamation of the gospel"
-        ],
-        "badge": "alpha",
-        "evidence": [
+          },
           {
-            "quote": "we exist by and for the proclamation of this gospel word",
-            "path": "/about-us/we-are-lutheran",
-            "read": "2026-05-20",
+            "quote": "Metropolitan New York Synod",
+            "path": "/",
+            "read": "2026-12-28",
             "basis": "stated"
           }
         ]

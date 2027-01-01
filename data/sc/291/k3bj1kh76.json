@@ -31,11 +31,96 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday Worship at 10:30 am",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Trinity Presbyterian Church",
+            "address": {
+              "street": "975 Willington Drive",
+              "city": "Orangeburg",
+              "state": "SC",
+              "zip": "29115",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "975 Willington Drive, Orangeburg, SC 29115",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Trinity Presbyterian Church",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Trinity Presbyterian Church",
+            "path": "/about-us.html",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Trinity Presbyterian Church is a congregation of the Presbyterian Church in America (PCA",
+            "path": "/what-we-believe.html",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "Belief in the Holy Trinity, the inerrancy and authority of the Bible, salvation by God's grace through Jesus Christ, and the bodily return of Christ.",
+          "path": "What We Believe"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe the Bible is the Word of God … We believe in the Holy Trinity … We believe salvation is by God’s sovereign initiative",
+            "path": "/what-we-believe.html",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "subordinate to the Scriptures of the Old and New Testaments, the inerrant Word Of God",
@@ -45,12 +130,42 @@
           }
         ]
       },
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe in the Holy Trinity. There is one God, who exists eternally in three persons",
+            "path": "/what-we-believe.html",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We believe salvation is by God’s sovereign initiative, based only on His grace and not on human merit",
+            "path": "/what-we-believe.html",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "westminster_standards"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "A detailed description of our beliefs is contained in the Westminster Confession of Faith and the Westminster Shorter and Larger Catechisms",
+            "path": "/what-we-believe.html",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
           {
             "quote": "consists of its doctrinal standards set forth in the Westminster Confession of Faith, together with the Larger and Shorter Catechisms, and the Book of Church Order",
             "path": "https://pcanet.org/beliefs/",
@@ -66,7 +181,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "he is to baptize the child with water, by pouring or sprinkling it on the head of the child, without adding any other ceremony",
@@ -90,7 +205,7 @@
       },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "may either invite all those who profess the true religion, and are communicants in good standing in any evangelical church, to participate in the ordinance",
@@ -102,20 +217,70 @@
       }
     },
     "leadership": {
-      "polity": {
+      "leadPastor": {
         "value": {
-          "polity": "presbyterian",
-          "bodies": [
-            "session"
-          ]
+          "name": "John Mark Patrick",
+          "role": "lead_pastor"
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "These courts are church Sessions, Presbyteries, and the General Assembly.",
-            "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "SENIOR PASTOR\nJohn Mark Patrick",
+            "path": "/staff.html",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "organist_pianist"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "business_finance"
+          },
+          {
+            "role": "other"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "PIANISTS\n[name]",
+            "path": "/staff.html",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "ADMINISTRATIVE ASSISTANT\n[name]",
+            "path": "/staff.html",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "BOOKKEEPER\n[name]",
+            "path": "/staff.html",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "FAMILIES WITH STUDENTS\n[name]",
+            "path": "/staff.html",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "WOMEN'S MINISTRY\n[name]",
+            "path": "/staff.html",
+            "read": "2026-07-19",
+            "basis": "stated"
           }
         ]
       },
@@ -123,13 +288,114 @@
         "value": {
           "stance": "male_clergy_and_elders"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "In accord with Scripture, these offices are open to men only.",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Trinity Presbyterian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Trinity Presbyterian Church",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Trinity Presbyterian Church",
+            "path": "/about-us.html",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Trinity Presbyterian Church",
+            "path": "/staff.html",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Trinity Presbyterian Church",
+            "path": "/contact-us.html",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Building God's Church...blessing our community",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Building God's Church … blessing our community",
+            "path": "/",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Building God's Church … blessing our community",
+            "path": "/about-us.html",
+            "read": "2026-07-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Building God's Church … blessing our community",
+            "path": "/mobile-giving-how-to.html",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Building God's Church...blessing our community",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Building God's Church … blessing our community",
+            "path": "/staff.html",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Building God's Church",
+          "blessing our community"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Building God's Church … blessing our community",
+            "path": "/about-us.html",
+            "read": "2026-07-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "website"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Listen to Sermons Online",
+            "path": "/sermons.html",
+            "read": "2026-07-19",
+            "basis": "stated"
           }
         ]
       }

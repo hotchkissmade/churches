@@ -27,11 +27,157 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "wednesday",
+            "time": "09:30",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "11:15",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "9:30am Daily Mass",
+            "path": "/calendar",
+            "read": "2026-06-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "11:15am Daily Mass",
+            "path": "/calendar",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "9425 Whittaker Road",
+            "city": "Ypsilanti",
+            "state": "MI",
+            "zip": "48197",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "9425 Whittaker Road\nYpsilanti, MI 48197",
+            "path": "/",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "OCIA",
+            "kind": "discipleship_course"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Order of Christian Initiation of Adults, or OCIA, is the process for adults to enter into the Catholic faith",
+            "path": "/join-the-church--ocia",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "women": {
+        "value": [
+          {
+            "name": "Women of Joy",
+            "meets": [
+              {
+                "days": [
+                  "friday"
+                ],
+                "time": "10:00",
+                "frequency": "seasonal"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Women of Joy will meets Friday mornings 10 to 11:30 am",
+            "path": "/women-of-joy",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "volunteer": {
+        "value": [
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "At St. Joseph Catholic Church there are many opportunities for parishioners to become more involved in the celebration of the Mass",
+            "path": "/liturgical-ministries",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Catholic",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Saint Joseph Catholic Church",
+            "path": "/",
+            "read": "2026-06-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "The first St. Joseph Catholic Church is erected",
+            "path": "/history",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church focuses on the proclamation of God's Word in Holy Scripture and the adoration of the Most Holy Eucharist.",
+          "path": "https://sjypsi.com"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Above all, here you will find God's Word proclaimed in Holy Scripture and His Body and Blood offered and adored in the Most Holy Eucharist",
+            "path": "/",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "scripture_and_tradition",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Both Scripture and Tradition must be accepted and honoured with equal sentiments of devotion and reverence.",
@@ -43,7 +189,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The mystery of the Most Holy Trinity is the central mystery of Christian faith and life.",
@@ -67,7 +213,7 @@
       },
       "eschatology": {
         "value": "amillennial",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the Church has rejected even modified forms of this falsification of the kingdom to come under the name of millenarianism",
@@ -110,23 +256,11 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Baptism is performed in the most expressive way by triple immersion in the baptismal water. However, from ancient times it has also been able to be conferred by pouring the water three times over the candidate's head.",
             "path": "https://www.vatican.va/archive/ENG0015/__P3J.HTM",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
-      "baptismSubjects": {
-        "value": "infants_and_believers",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Born with a fallen human nature and tainted by original sin, children also have need of the new birth in Baptism",
-            "path": "https://www.vatican.va/archive/ENG0015/__P3K.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
           }
@@ -149,13 +283,62 @@
           "baptism",
           "communion",
           "confirmation",
+          "first_communion",
           "reconciliation",
-          "anointing_of_sick",
           "marriage",
-          "holy_orders"
+          "holy_orders",
+          "ocia"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "His Body and Blood offered and adored in the Most Holy Eucharist",
+            "path": "/",
+            "read": "2026-06-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "The three sacraments of Baptism, Confirmation, and Holy Orders",
+            "path": "/infant-baptism",
+            "read": "2026-06-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "Baptism, the Eucharist, and the sacrament of Confirmation",
+            "path": "/confirmation",
+            "read": "2026-06-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "The sacrament of reconciliation (confession) is available at St. Joseph on Sunday afternoons between 3:00 and 4:45 PM",
+            "path": "/newpage",
+            "read": "2026-06-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "We look forward to working with you as you prepare for the sacrament of marriage",
+            "path": "/marriage-preparation",
+            "read": "2026-06-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Order of Christian Initiation of Adults, or OCIA, is the process for adults to enter into the Catholic faith",
+            "path": "/join-the-church--ocia",
+            "read": "2026-06-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "First Sacraments (1st Communion and 1st Confession",
+            "path": "/religious-education",
+            "read": "2026-06-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "Confirmation is offered for students 7th to 9th grades",
+            "path": "/religious-education",
+            "read": "2026-06-22",
+            "basis": "stated"
+          },
           {
             "quote": "There are seven sacraments in the Church: Baptism, Confirmation or Chrismation, Eucharist, Penance, Anointing of the Sick, Holy Orders, and Matrimony.",
             "path": "https://www.vatican.va/archive/ENG0015/__P2Z.HTM",
@@ -166,7 +349,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "members of those churches with whom we are not yet fully united are ordinarily not admitted to Holy Communion.",
@@ -178,7 +361,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "On Sundays and other holy days of obligation the faithful are bound to participate in the Mass.",
@@ -187,9 +370,172 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "confessionSchedule": {
+        "value": [
+          {
+            "days": [
+              "sunday"
+            ],
+            "time": "15:00",
+            "frequency": "weekly",
+            "note": "Available between 3:00 and 4:45 PM"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The sacrament of reconciliation (confession) is available at St. Joseph on Sunday afternoons between 3:00 and 4:45 PM",
+            "path": "/newpage",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "weddings": {
+        "value": {
+          "prepRequired": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Contact us early to begin your marriage preparation",
+            "path": "/marriage-preparation",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Pieter vanRooyen",
+          "title": "Father",
+          "role": "priest"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Father Pieter vanRooyen\n\nPastor",
+            "path": "/staff",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2018,
+          "summary": "Assigned as Sacramental Minister in 2017 and Pastor in 2018."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "2017 Father Pieter vanRooyen assigned Sacramental Minister at St Joseph … 2018 Father Pieter vanRooyen assigned Pastor",
+            "path": "/history",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "Deacon",
+            "role": "deacon"
+          },
+          {
+            "title": "Deacon",
+            "role": "deacon"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Deacon [name]",
+            "path": "/staff",
+            "read": "2026-06-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "Deacon [name]",
+            "path": "/staff",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "youth"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "education_discipleship"
+          },
+          {
+            "role": "business_finance"
+          },
+          {
+            "role": "business_finance"
+          },
+          {
+            "role": "facilities"
+          },
+          {
+            "role": "other"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nYouth Discipleship",
+            "path": "/staff",
+            "read": "2026-06-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nDirector of Liturgical Music",
+            "path": "/staff",
+            "read": "2026-06-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nDirector of Religious Education",
+            "path": "/staff",
+            "read": "2026-06-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nBusiness Manager",
+            "path": "/staff",
+            "read": "2026-06-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nBookkeeper",
+            "path": "/staff",
+            "read": "2026-06-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nMaintenance",
+            "path": "/staff",
+            "read": "2026-06-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nParish Life Coordinator",
+            "path": "/staff",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "hierarchical"
@@ -206,15 +552,88 @@
       },
       "womenInLeadership": {
         "value": {
-          "stance": "male_only_clergy"
+          "stance": "male_only_clergy",
+          "femaleLeadersListed": true
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Only a baptized man (vir) validly receives sacred ordination.",
             "path": "https://www.vatican.va/archive/ENG0015/__P4X.HTM",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. Joseph",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to St. Joseph",
+            "path": "/",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "We're glad you're part of the family",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We're glad you're part of the family",
+            "path": "/",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1904,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "1904 … St. Joseph Catholic Church becomes a canonical parish",
+            "path": "/history",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "diocese",
+            "name": "Diocese of Lansing"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "St. Joseph Parish and all Washtenaw County become part of the Diocese of Lansing",
+            "path": "/history",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "membershipProcess": {
+        "value": {
+          "steps": [
+            "parish_registration"
+          ],
+          "className": "Registration Form"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Register as a member of St. Joseph Parish",
+            "path": "/registration-form",
+            "read": "2026-06-22",
+            "basis": "stated"
           }
         ]
       }

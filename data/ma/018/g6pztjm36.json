@@ -27,33 +27,21 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
           {
             "day": "sunday",
-            "time": "09:00",
-            "kind": "divine_service",
-            "language": "en",
-            "seasonal": false
-          },
-          {
-            "day": "sunday",
             "time": "10:00",
             "kind": "divine_liturgy",
+            "name": "Divine Liturgy",
             "language": "en",
             "seasonal": false
           }
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "Morning Service - Առավոտեան Ժամերգություն 9:00 am",
-            "path": "/",
-            "read": "2026-07-22",
-            "basis": "stated"
-          },
           {
             "quote": "Divine Liturgy - Սուրբ Պատարագ\n\n10:00 am",
             "path": "/",
@@ -103,12 +91,6 @@
             "path": "/our-parish",
             "read": "2026-07-22",
             "basis": "stated"
-          },
-          {
-            "quote": "Hye Pointe’s  Choir participates in the Divine Liturgy/ Holy Badarak each Sunday",
-            "path": "/choir",
-            "read": "2026-07-22",
-            "basis": "stated"
           }
         ]
       },
@@ -132,6 +114,10 @@
         "value": [
           {
             "name": "Armenian School",
+            "ages": {
+              "min": "child",
+              "max": "child"
+            },
             "meets": [
               {
                 "days": [
@@ -147,22 +133,6 @@
         "evidence": [
           {
             "quote": "Our Sunday and Armenian Schools start at 10:30 am",
-            "path": "/our-parish",
-            "read": "2026-07-22",
-            "basis": "stated"
-          }
-        ]
-      },
-      "youth": {
-        "value": [
-          {
-            "name": "ACYOA"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "ACYOA and Choir are an important part of our spiritual community",
             "path": "/our-parish",
             "read": "2026-07-22",
             "basis": "stated"
@@ -196,31 +166,6 @@
           }
         ]
       },
-      "men": {
-        "value": [
-          {
-            "name": "Men's Club",
-            "meets": [
-              {
-                "days": [
-                  "monday"
-                ],
-                "frequency": "monthly",
-                "note": "The day of the week is not specified, but the club meets monthly."
-              }
-            ]
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "The Men’s Club meets monthly and holds an annual planning meeting",
-            "path": "/mens-club",
-            "read": "2026-07-22",
-            "basis": "stated"
-          }
-        ]
-      },
       "youngAdults": {
         "value": [
           {
@@ -233,7 +178,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Ervant Kibarian - Advisor & ACYOA liaison",
+            "quote": "[name] - Advisor & ACYOA liaison",
             "path": "/parish-council-1",
             "read": "2026-07-22",
             "basis": "stated"
@@ -249,20 +194,13 @@
       "musicArts": {
         "value": [
           {
-            "name": "Choir",
             "kind": "choir"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "We are currently seeking juniors to join our choir",
-            "path": "/choir",
-            "read": "2026-07-22",
-            "basis": "stated"
-          },
-          {
-            "quote": "Barbara Sarkisian-Arthur - Advisor & Choir liaison",
+            "quote": "[name] - Advisor & Choir liaison",
             "path": "/parish-council-1",
             "read": "2026-07-22",
             "basis": "stated"
@@ -390,6 +328,7 @@
       "leadPastor": {
         "value": {
           "name": "Vart Gyozalyan",
+          "title": "Rev. Fr.",
           "role": "priest"
         },
         "badge": "beta",
@@ -405,27 +344,21 @@
       "clergy": {
         "value": [
           {
-            "title": "Dn.",
             "role": "deacon"
           },
           {
-            "title": "Dn.",
             "role": "deacon"
           },
           {
-            "title": "Dn.",
             "role": "deacon"
           },
           {
-            "title": "Dn.",
             "role": "deacon"
           },
           {
-            "title": "Dn.",
             "role": "deacon"
           },
           {
-            "title": "Sub-Deacon",
             "role": "deacon"
           }
         ],
@@ -472,32 +405,37 @@
       "staff": {
         "value": [
           {
-            "title": "Chair",
-            "role": "other"
+            "role": "volunteer_leader"
           },
           {
-            "title": "Vice-chair",
-            "role": "other"
+            "role": "volunteer_leader"
           },
           {
-            "title": "Treasurer",
-            "role": "other"
+            "role": "volunteer_leader"
           },
           {
-            "title": "Asst. Treasurer",
-            "role": "other"
+            "role": "volunteer_leader"
           },
           {
-            "title": "Secretary",
-            "role": "other"
+            "role": "volunteer_leader"
           },
           {
-            "title": "Sunday School liaison",
-            "role": "other"
+            "role": "volunteer_leader"
           },
           {
-            "title": "Women’s Guild liaison",
-            "role": "other"
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
           }
         ],
         "badge": "published",
@@ -533,6 +471,30 @@
             "basis": "stated"
           },
           {
+            "quote": "[name] - Advisor & Special Projects",
+            "path": "/parish-council-1",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] - Advisor & ACYOA liaison",
+            "path": "/parish-council-1",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] - Advisor & Choir liaison",
+            "path": "/parish-council-1",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] - Advisor & Men’s Club liaison",
+            "path": "/parish-council-1",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
+          {
             "quote": "[name] - Sunday School liaison",
             "path": "/parish-council-1",
             "read": "2026-07-22",
@@ -562,24 +524,12 @@
       }
     },
     "about": {
-      "name": {
-        "value": "Holy Archangels Armenian Church",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "HOLY ARCHANGELS ARMENIAN CHURCH",
-            "path": "/",
-            "read": "2026-07-22",
-            "basis": "stated"
-          }
-        ]
-      },
       "mission": {
         "value": "The Mission of Holy Archangels Armenian Church is to proclaim the Good News of Salvation through the Apostolic Orthodox Christian Faith for the glory of our Triune God - Father, Son and Holy Spirit.",
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "The Mission of Holy Archangels Armenian Church is to proclaim the Good News of Salvation through the Apostolic Orthodox Christian Faith",
+            "quote": "The Mission of Holy Archangels Armenian Church is to proclaim the Good News of Salvation through the Apostolic Orthodox Christian Faith for the glory of our Triune God",
             "path": "/",
             "read": "2026-07-22",
             "basis": "stated"
@@ -598,13 +548,36 @@
           }
         ]
       },
+      "history": {
+        "value": "The church is a merger of Holy Cross Armenian Apostolic Church of Lawrence, MA and St. Gregory the Illuminator Apostolic Church of Haverhill, MA, which merged in 2002.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Armenian Church at Hye Pointe is the merger of Holy Cross Armenian Apostolic Church of Lawrence, MA and St. Gregory the Illuminator Apostolic Church of Haverhill, MA. Holy Cross and St. Gregory merged in 2002",
+            "path": "/our-parish",
+            "read": "2026-07-22",
+            "basis": "stated"
+          }
+        ]
+      },
       "coreValues": {
         "value": [
+          "WORSHIP",
+          "FELLOWSHIP",
+          "EDUCATION/SPIRITUAL GROWTH",
+          "WITNESS",
+          "SERVICE",
           "love God",
           "care for one another"
         ],
         "badge": "alpha",
         "evidence": [
+          {
+            "quote": "through our WORSHIP, FELLOWSHIP, EDUCATION/SPIRITUAL GROWTH,  WITNESS, and SERVICE",
+            "path": "/",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
           {
             "quote": "a church filled with lots of wonderful people who genuinely love God and genuinely care for one another",
             "path": "/our-parish",

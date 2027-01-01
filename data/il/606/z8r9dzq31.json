@@ -28,12 +28,173 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "scriptureView": {
-        "value": "inspired_authoritative",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Our service starts at 10AM on Sundays",
+            "path": "/sundays",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Worship\n\nSunday, August 9, 2026\n10:00AM - 12:00PM",
+            "path": "/events",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "look for one of our leaders after service"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "If this is your first visit, look for one of our leaders after service",
+            "path": "/sundays",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 75,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The service usually lasts an hour and fifteen minutes",
+            "path": "/sundays",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Oak Park South",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "17:30",
+                "frequency": "biweekly"
+              }
+            ],
+            "kind": "community_group"
+          },
+          {
+            "name": "Oak Park North",
+            "meets": [
+              {
+                "days": [
+                  "friday"
+                ],
+                "time": "18:00",
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "community_group"
+          },
+          {
+            "name": "Moms Together",
+            "kind": "community_group"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Oak Park South\nEvery other Sunday, 5:30PM\n[name]",
+            "path": "/city-groups",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Oak Park North\nMonthly on Friday, 6:00PM\n[name]",
+            "path": "/city-groups",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Moms Together\nOn hiatus",
+            "path": "/city-groups",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Anglican",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "As Anglicans, we belong to this great house",
+            "path": "/what-is-anglicanism",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "evangelical",
+          "anglican"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Anglican ethos holds together three streams … Evangelical (Word … Sacramental (Table … Charismatic (Spirit",
+            "path": "/what-is-anglicanism",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in God's invitation to belong to His family through the death and resurrection of Jesus of Nazareth. They seek to follow God's leading through the Holy Spirit to participate in His work of transforming the world.",
+          "path": "/who-we-are"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Through his death and resurrection, Jesus of Nazareth made it possible for us to belong to God’s family",
+            "path": "/who-we-are",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inspired_authoritative",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Emphasizing the Bible as the authoritative Word of God",
+            "path": "/what-is-anglicanism",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
           {
             "quote": "We confess the canonical books of the Old and New Testaments to be the inspired Word of God, containing all things necessary for salvation, and to be the final authority and unchangeable standard for Christian faith and life.",
             "path": "https://anglicanchurch.net/about/",
@@ -50,7 +211,7 @@
           "thirty_nine_articles",
           "book_of_common_prayer"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We confess as proved by most certain warrants of Holy Scripture the historic faith of the undivided church as declared in the three Catholic Creeds: the Apostles’, the Nicene, and the Athanasian. Concerning the seven Councils of the undivided Church, we affirm the teaching of the first four Councils and the Christological clarifications of the fifth, sixth and seventh Councils, in so far as they are agreeable to the Holy Scriptures. We receive The Book of Common Prayer as set forth by the Church of England in 1662, together with the Ordinal attached to the same, as a standard for Anglican doctrine and discipline, and, with the Books which preceded it, as the standard for the Anglican tradition of worship. We receive the Thirty-Nine Articles of Religion of 1571",
@@ -64,11 +225,16 @@
     "sacraments": {
       "ritesOffered": {
         "value": [
-          "baptism",
           "communion"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "receive Holy Communion in the same manner as Christians from around the world",
+            "path": "/what-is-anglicanism",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
           {
             "quote": "We confess Baptism and the Supper of the Lord to be Sacraments ordained by Christ Himself in the Gospel",
             "path": "https://anglicanchurch.net/about/",
@@ -79,6 +245,131 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Kyle Oesch",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Kyle Oesch\n * Rector (Lead Pastor",
+            "path": "/our-leadership",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "Dcn.",
+            "role": "associate_pastor"
+          },
+          {
+            "title": "Dcn.",
+            "role": "associate_pastor"
+          },
+          {
+            "title": "Cn.",
+            "role": "associate_pastor"
+          },
+          {
+            "title": "Dcn.",
+            "role": "deacon"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Dcn. [name]\n * Pastor of Missional Formation",
+            "path": "/our-leadership",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Dcn. [name]\nPastor of Missional Formation",
+            "path": "/podcasts/media",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Dcn. [name]\n * Pastor of Congregational Formation",
+            "path": "/our-leadership",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Dcn. [name]\nPastor of Congregational Formation",
+            "path": "/podcasts/media",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Cn. [name]\nAssociated Clergy",
+            "path": "/podcasts/media",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "Dcn. [name]",
+            "path": "/podcasts/media",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "title": "Director of Children [name] Youth Formation",
+            "role": "children"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "title": "Senior Warden",
+            "role": "volunteer_leader"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n * Director of Children [name] Youth Formation",
+            "path": "/our-leadership",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nDirector of Children [name] Youth Formation",
+            "path": "/podcasts/media",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n * Director of Music [name] Liturgical Arts | Communications Coordinator",
+            "path": "/our-leadership",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n * Parish Administrator",
+            "path": "/our-leadership",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\nSenior Warden",
+            "path": "/podcasts/media",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "episcopal"
@@ -97,13 +388,62 @@
         "value": {
           "stance": "local_option"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The Province shall make no canon abridging the authority of any member dioceses, clusters or networks (whether regional or affinity-based) and those dioceses banded together as jurisdictions with respect to its practice regarding the ordination of women to the diaconate or presbyterate",
             "path": "https://anglicanchurch.net/about/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "We are a family of God on mission together to share God’s love with our city.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our Vision:\n\nWe are a family of God on mission together to share God’s love with our city",
+            "path": "/who-we-are",
+            "read": "2026-08-07",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "We are a family of God",
+          "We are on mission together",
+          "We are called to share God's love",
+          "We seek to bless our city"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a family of God",
+            "path": "/who-we-are",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are on mission together",
+            "path": "/who-we-are",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "We are called to share God's love",
+            "path": "/who-we-are",
+            "read": "2026-08-07",
+            "basis": "stated"
+          },
+          {
+            "quote": "We seek to bless our city",
+            "path": "/who-we-are",
+            "read": "2026-08-07",
+            "basis": "stated"
           }
         ]
       }

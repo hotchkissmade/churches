@@ -31,11 +31,223 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday School starts at 9AM",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our worship services are Sundays 10-11AM",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "We worship on Sundays at 10-11AM at Cane Bay Middle School",
+            "path": "/visit",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 60,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We worship on Sundays at 10-11AM at Cane Bay Middle School",
+            "path": "/visit",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "casual",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We’re a “come as you are” type church which means some might be in jeans or shorts while others dress more formally",
+            "path": "/visit",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Hope Kids Sunday School",
+            "ages": {
+              "min": "6",
+              "max": "12"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "kids programs",
+            "ages": {
+              "min": "infant",
+              "max": "5"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our Hope Kids Sunday School will be at the same time as adult Sunday school—from 9 to 9:45 AM. This class is for ages 6-12 years of age",
+            "path": "/visit",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "we have kids programs (with background checked volunteers) provided for infants through age 5",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Missional Communities",
+            "kind": "community_group"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "What exactly is a Missional Community? It is a combination of a small group, a Bible study, and an outreach group",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School starts at 9AM",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "community_events",
+            "name": "Missional Communities"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "SERVE together in Cane Bay to reach our neighbors and friends with the gospel",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a member of the Presbyterian Church in America (PCA",
+            "path": "/beliefs",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "reformed"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The PCA was formed in 1973 to be a denomination that is “Faithful to the Scriptures, True to the Reformed Faith, and Obedient to the Great Commission",
+            "path": "/beliefs",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "subordinate to the Scriptures of the Old and New Testaments, the inerrant Word Of God",
@@ -49,8 +261,14 @@
         "value": [
           "westminster_standards"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "we subscribe to the Westminster Confession of Faith",
+            "path": "/beliefs",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
           {
             "quote": "consists of its doctrinal standards set forth in the Westminster Confession of Faith, together with the Larger and Shorter Catechisms, and the Book of Church Order",
             "path": "https://pcanet.org/beliefs/",
@@ -66,7 +284,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "he is to baptize the child with water, by pouring or sprinkling it on the head of the child, without adding any other ceremony",
@@ -90,7 +308,7 @@
       },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "may either invite all those who profess the true religion, and are communicants in good standing in any evangelical church, to participate in the ordinance",
@@ -104,13 +322,16 @@
     "leadership": {
       "polity": {
         "value": {
-          "polity": "presbyterian",
-          "bodies": [
-            "session"
-          ]
+          "polity": "presbyterian"
         },
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Presbyterian” refers to the form of church governance",
+            "path": "/beliefs",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
           {
             "quote": "These courts are church Sessions, Presbyteries, and the General Assembly.",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
@@ -123,13 +344,119 @@
         "value": {
           "stance": "male_clergy_and_elders"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "In accord with Scripture, these offices are open to men only.",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Hope Community Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Hope Community\nChurch",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          },
+          {
+            "quote": "Hope Community Church",
+            "path": "/contact",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "CONNECT, GROW & SERVE",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Its aim is to facilitate the 3 parts of our Mission (i.e., CONNECT, GROW & SERVE",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a church in Cane Bay where we can experience real friendships and together get to know God through the Bible in order to worship Him.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a church in Cane Bay where we can experience real friendships and together get to know God through the Bible in order to worship Him",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The Francis family moved to Cane Bay in Fall 2019. In September 2020, they started a Missional Community which grew through several multiplications in 2021 and 2022.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sept 2020, they started a Missional Community which multiplied in June 2021, and again in January 2022",
+            "path": "/our-story",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "CONNECT",
+          "GROW",
+          "SERVE"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Its aim is to facilitate the 3 parts of our Mission (i.e., CONNECT, GROW & SERVE",
+            "path": "/",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "app"
+          ],
+          "path": "Sermon Audio"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "You can listen to them on Sermon Audio from your computer or download Sermon Audio’s Church One app",
+            "path": "/mobile-apps-media",
+            "read": "2026-08-08",
+            "basis": "stated"
+          }
+        ]
+      },
+      "app": {
+        "value": {
+          "provider": "other",
+          "name": "Church One"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "download Sermon Audio’s Church One app to listen anywhere from your phone",
+            "path": "/mobile-apps-media",
+            "read": "2026-08-08",
+            "basis": "stated"
           }
         ]
       }

@@ -31,8 +31,162 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Worship Time: 10:00am for the summer months",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Summer Worship is at 10am",
+            "path": "/about.html",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "317 Logan Avenue",
+            "city": "Terry",
+            "state": "MT",
+            "zip": "59349",
+            "kind": "physical"
+          },
+          {
+            "street": "PO Box 553",
+            "city": "Terry",
+            "state": "MT",
+            "zip": "59349",
+            "kind": "mailing"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "317 Logan Avenue\nTerry, MT 59349",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "PHYSICAL ADDRESS\n\n317 Logan Avenue\nTerry, MT 59349",
+            "path": "/contact-us.html",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "MAILING ADDRESS\nPO Box 553\nTerry, MT 59349",
+            "path": "/contact-us.html",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "zoom"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Click Here to Join Worship on Zoom Sunday Mornings",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "We look forward to meeting in-person with you for worship or via Zoom",
+            "path": "/worship.html",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Adult Education",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "class"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Adult Education: Every Sunday - after worship",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Terry Community Presbyterian Church",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Terry Community Presbyterian Church (PCUSA",
+            "path": "/about.html",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church centers on God's love through the life, death, and resurrection of Jesus, seeking to share God's love, forgiveness, and guidance while being empowered by the Holy Spirit.",
+          "path": "/about.html"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Centering ourselves on God’s love as shown through the life of Jesus, his death and his resurrection, we seek to share the joy of God’s love, forgiveness, and guidance in our lives with all we meet, knowing the Holy Spirit will direct and empower us personally and as Christ’s Body on earth",
+            "path": "/about.html",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "apostles_creed",
@@ -40,7 +194,7 @@
           "westminster_standards",
           "book_of_confessions"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Book of Confessions contains the Nicene Creed, the Apostles’ Creed, the Scots Confession, the Heidelberg Catechism, the Second Helvetic Confession, the Westminster Confession of Faith, the Shorter Catechism, the Larger Catechism",
@@ -58,7 +212,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The water used for Baptism should be from a local source, and may be applied with the hand, by pouring, or through immersion.",
@@ -82,7 +236,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "All who come to the table are offered the bread and cup, regardless of their age or understanding.",
@@ -94,7 +248,7 @@
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lord’s Supper shall be celebrated as a regular part of the Service for the Lord’s Day, preceded by the proclamation of the Word, in the gathering of the people of God.",
@@ -106,34 +260,96 @@
       }
     },
     "leadership": {
-      "polity": {
-        "value": {
-          "polity": "presbyterian",
-          "bodies": [
-            "session"
-          ]
-        },
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "These councils are called the session, the presbytery, the synod, and the General Assembly.",
-            "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
-      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "Christ alone rules, calls, teaches, and uses the Church as he wills, exercising his authority by the ministry of women and men for the establishment and extension of God’s new creation.",
             "path": "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Terry Community Presbyterian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Terry Community Presbyterian Church",
+            "path": "/",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Terry Community Presbyterian Church (PCUSA",
+            "path": "/about.html",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Centering ourselves on God’s love as shown through the life of Jesus, his death and his resurrection, we seek to share the joy of God’s love, forgiveness, and guidance in our lives with all we meet, knowing the Holy Spirit will direct and empower us personally and as Christ’s Body on earth.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Centering ourselves on God’s love as shown through the life of Jesus, his death and his resurrection, we seek to share the joy of God’s love, forgiveness, and guidance in our lives with all we meet",
+            "path": "/about.html",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a worshiping community committed to God's work in the world-both and inside and outside of our service on Sunday.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "a worshiping community committed to God's work in the world-both and inside and outside of our service on Sunday",
+            "path": "/about.html",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "to spiritually uplift those who are presently active in our churches",
+          "to reach out to the unchurched, asking the Spirit to guide them",
+          "to nurture all of God's people through prayer, worship, fellowship, and study",
+          "to have special compassion for the young and the elderly"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "to spiritually uplift those who are presently active in our churches",
+            "path": "/about.html",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "to reach out to the unchurched, asking the Spirit to guide them",
+            "path": "/about.html",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "to nurture all of God's people through prayer, worship, fellowship, and study",
+            "path": "/about.html",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "to have special compassion for the young and the elderly",
+            "path": "/about.html",
+            "read": "2026-08-20",
+            "basis": "stated"
           }
         ]
       }

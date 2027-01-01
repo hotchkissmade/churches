@@ -31,11 +31,357 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "other",
+            "name": "Connect Time",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "name": "Contemporary Worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Connect Time 10:00 am",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Contemporary Worship 10:30 am",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our worship service begins at 10:30 AM every Sunday",
+            "path": "/worship",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "852 West Bath Road",
+            "city": "Cuyahoga Falls",
+            "state": "OH",
+            "zip": "44223",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "852 West Bath Road\nCuyahoga Falls, OH 44223",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "contemporary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Contemporary Worship 10:30 am",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "We gather on Sunday mornings at 10:30 for a contemporary worship service",
+            "path": "/worship",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns",
+          "contemporary_band"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our worship music is contemporary, featuring a blend of styles led by our talented worship team … We sing contemporary songs and hymns",
+            "path": "/worship",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube",
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "A live stream of our Sunday services is offered via YouTube and Facebook",
+            "path": "/worship",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "infant",
+            "max": "preschool"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday morning childcare is located on the 2nd floor in the children’s wing during 10:30 worship service.\n\nAges: Infant through preschool",
+            "path": "/children",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "Kindergarten",
+              "max": "5th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday school is located on the 2nd floor in the children’s wing during 10:30 worship service.\n\nAges: Primary grades Kindergarten – 5th grade",
+            "path": "/children",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "vbsCamps": {
+        "value": [
+          {
+            "name": "Vacation Bible School",
+            "meets": [
+              {
+                "days": [
+                  "monday",
+                  "tuesday",
+                  "wednesday"
+                ],
+                "time": "18:00",
+                "frequency": "seasonal",
+                "note": "VBS will take place July 21–23, 2026, from 6–8 PM."
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Vacation Bible School (VBS) is a summer program for children to learn about Jesus through singing, creating, playing, and learning",
+            "path": "/children",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "Book Club",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "time": "10:00",
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "affinity"
+          },
+          {
+            "name": "History Club",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "time": "10:00",
+                "frequency": "monthly"
+              }
+            ],
+            "kind": "affinity"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We meet the second Saturday of each month at 10 am in the gathering room",
+            "path": "/community-groups",
+            "read": "2026-12-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "The History Club will meet on the last Saturday of the month unless noted at 10am in the Gathering Room",
+            "path": "/community-groups",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "https://numchurch.org/prayer"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Feel free to share your requests here",
+            "path": "/prayer",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "service_projects",
+            "name": "Angel Tree"
+          },
+          {
+            "kind": "clothing",
+            "name": "Bless Our Schools"
+          },
+          {
+            "kind": "other",
+            "name": "Blessings Box"
+          },
+          {
+            "kind": "community_events",
+            "name": "Brews & Beliefs"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Angel Tree sponsored by the church provides Christmas gifts to underprivileged students",
+            "path": "/outreach",
+            "read": "2026-12-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Donate snacks and/or gently used casual clothing … to the Cornerstone Room anytime",
+            "path": "/outreach",
+            "read": "2026-12-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "You can also make a big difference by tutoring our 5th graders in math",
+            "path": "/outreach",
+            "read": "2026-12-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Blessings Box contains items that can be picked up for free by anyone in need",
+            "path": "/outreach",
+            "read": "2026-12-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Currently, we meet at 7pm Tuesdays at Missing Mountain Brewing Co",
+            "path": "/outreach",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "missions": {
+        "value": [
+          {
+            "kind": "partner_organization",
+            "name": "Family Promise"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "As a church in their network, we provide hospitality to these families",
+            "path": "/outreach",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "Blessings Box",
+            "ages": {
+              "min": "any",
+              "max": "any"
+            },
+            "kind": "other"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Blessings Box contains items that can be picked up for free by anyone in need – toiletries, household cleaning supplies, pet food items, paper goods, etc",
+            "path": "/outreach",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -47,7 +393,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
@@ -112,7 +458,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
@@ -121,20 +467,182 @@
             "basis": "denomination_default"
           }
         ]
+      },
+      "communionFrequency": {
+        "value": "monthly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "At Northampton UMC, Communion is offered on the 3rd Sunday of every month",
+            "path": "/worship",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Becky Evanoff",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Becky Evanoff\n\nSenior Pastor",
+            "path": "/about",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "children"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "facilities"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nChildren's Ministry",
+            "path": "/about",
+            "read": "2026-12-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nWorship Leader",
+            "path": "/about",
+            "read": "2026-12-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nBuilding Manager",
+            "path": "/about",
+            "read": "2026-12-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nLeadership Chair",
+            "path": "/about",
+            "read": "2026-12-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nLay Leader and Conference Delegate",
+            "path": "/about",
+            "read": "2026-12-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nStaff Parish Relations Chair",
+            "path": "/about",
+            "read": "2026-12-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nTrustees Chair",
+            "path": "/about",
+            "read": "2026-12-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nFinance Chair",
+            "path": "/about",
+            "read": "2026-12-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nTreasurer",
+            "path": "/about",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "We believe in the transformative power of God’s love and strive to live out our faith through worship, service, and community.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe in the transformative power of God’s love and strive to live out our faith through worship, service, and community",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Come as you are—whether you’re new to church, rediscovering your faith, or looking for a place to grow spiritually—we’re here to walk alongside you on your journey.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Come as you are—whether you’re new to church, rediscovering your faith, or looking for a place to grow spiritually—we’re here to walk alongside you on your journey",
+            "path": "/",
+            "read": "2026-12-18",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "other",
+          "methods": [
+            "online",
+            "bank_transfer"
+          ],
+          "path": "https://numchurch.org/giving"
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We offer the convenience of giving online anytime through our secure link (powered by Aplos … we recommend using a direct bank transfer or a debit card",
+            "path": "/giving",
+            "read": "2026-12-18",
+            "basis": "stated"
           }
         ]
       }

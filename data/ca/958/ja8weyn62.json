@@ -31,11 +31,95 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:15",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We gather for worship at 10:15 a.m. each Sunday",
+            "path": "/worship-1",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional",
+          "contemporary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Traditional worship: 1st, 3rd, and 5th Sundays",
+            "path": "/worship-1",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
+          {
+            "quote": "Modern worship with praise band: 2nd and 4th Sundays",
+            "path": "/worship-1",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "contemporary_band"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Modern worship with praise band: 2nd and 4th Sundays",
+            "path": "/worship-1",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Greenhaven is an LC-MS congregation",
+            "path": "/about",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The congregation rejoices in God's work of salvation through Christ Jesus, emphasizing that salvation is a gift of grace received through faith.",
+          "path": "About Us"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "For by grace you have been saved through Faith. And this is not your own doing; it is the gift of God",
+            "path": "/about",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -47,13 +131,31 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "For this gift, we sing with praise to God - Father, Son, and Holy Spirit",
+            "path": "/about",
+            "read": "2026-08-20",
+            "basis": "stated"
+          },
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "For by grace you have been saved through Faith",
+            "path": "/about",
+            "read": "2026-08-20",
+            "basis": "stated"
           }
         ]
       },
@@ -64,7 +166,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -102,7 +204,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -114,17 +216,79 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Derek Evans",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Derek Evans\n\nPastor",
+            "path": "/about",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "selfDescription": {
+        "value": "an LC-MS congregation who rejoices in God’s work of salvation in and through Christ Jesus our Lord.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Greenhaven is an LC-MS congregation who rejoices in God’s work of salvation in and through Christ Jesus our Lord",
+            "path": "/about",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "LC-MS"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Greenhaven is an LC-MS congregation",
+            "path": "/about",
+            "read": "2026-08-20",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "rejoice",
+          "serve",
+          "proclaim"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We invite you to join us as we rejoice, serve, and proclaim together",
+            "path": "/about",
+            "read": "2026-08-20",
+            "basis": "stated"
           }
         ]
       }

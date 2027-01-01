@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -135,14 +135,52 @@
           }
         ]
       },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "Join the congregation for worship together (no separate nursery)",
+            "Use the cry room at the rear if needed"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "we don’t send children out into a separate “children’s church” or nursery, but we all worship God together … we have a cry room at the rear",
+            "path": "/services",
+            "read": "2026-11-04",
+            "basis": "stated"
+          }
+        ]
+      },
       "worshipStyle": {
         "value": [
-          "liturgical"
+          "liturgical",
+          "traditional"
         ],
         "badge": "published",
         "evidence": [
           {
             "quote": "you’ll find that our service is liturgical",
+            "path": "/services",
+            "read": "2026-11-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "reverent, historic, and confessional worship",
+            "path": "/",
+            "read": "2026-11-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "hymns"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "every week brings different readings, selections from the psalter, prayers, and hymns",
             "path": "/services",
             "read": "2026-11-04",
             "basis": "stated"
@@ -162,6 +200,32 @@
         ]
       }
     },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School",
+            "path": "/about-us",
+            "read": "2026-11-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "ministries": {
       "smallGroups": {
         "value": [
@@ -173,8 +237,7 @@
                   "wednesday"
                 ],
                 "time": "14:30",
-                "frequency": "weekly",
-                "note": "Meets Wednesday afternoons"
+                "frequency": "weekly"
               }
             ],
             "kind": "prayer"
@@ -200,8 +263,7 @@
                   "thursday"
                 ],
                 "time": "18:00",
-                "frequency": "weekly",
-                "note": "Meets Thursday evenings"
+                "frequency": "weekly"
               }
             ],
             "kind": "affinity"
@@ -226,6 +288,12 @@
             "basis": "stated"
           },
           {
+            "quote": "Bible Class",
+            "path": "/about-us",
+            "read": "2026-11-04",
+            "basis": "stated"
+          },
+          {
             "quote": "Thursday evening Book Study … meeting Thursday evenings in the Sunday School rooms from 6:00 – 7:00 pm",
             "path": "/education",
             "read": "2026-11-04",
@@ -236,18 +304,57 @@
             "path": "/connect",
             "read": "2026-11-04",
             "basis": "stated"
+          },
+          {
+            "quote": "Womans Bible Study",
+            "path": "/about-us",
+            "read": "2026-11-04",
+            "basis": "stated"
           }
         ]
       },
       "adultEducation": {
         "value": [
           {
-            "name": "Bible Class",
+            "name": "Sunday Bible School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "seasonal"
+              }
+            ],
+            "kind": "sunday_school"
+          },
+          {
+            "name": "Wednesday Devotion & Prayer Group",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "14:30",
+                "frequency": "weekly"
+              }
+            ],
             "kind": "bible_study"
           },
           {
-            "name": "Bible Studies and Book Studies",
-            "meets": [],
+            "name": "Thursday Book Study",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "18:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "class"
+          },
+          {
+            "name": "Bible Class",
             "kind": "bible_study"
           },
           {
@@ -259,16 +366,30 @@
             "kind": "bible_study"
           },
           {
-            "name": "Sunday Bible School",
-            "kind": "sunday_school"
-          },
-          {
             "name": "Sunday School",
             "kind": "sunday_school"
           }
         ],
         "badge": "alpha",
         "evidence": [
+          {
+            "quote": "The Sunday morning Bible Study takes place after the Sunday Sung Eucharist between Labor Day and Memorial Day",
+            "path": "/education",
+            "read": "2026-11-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Devotion & Prayer Group … with topical studies that change from time to time",
+            "path": "/education",
+            "read": "2026-11-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Thursday evening Book Study reads through various books related to Christian faith and life",
+            "path": "/education",
+            "read": "2026-11-04",
+            "basis": "stated"
+          },
           {
             "quote": "Bible Class",
             "path": "/connect",
@@ -294,12 +415,6 @@
             "basis": "stated"
           },
           {
-            "quote": "Sunday Bible School at Christ the King",
-            "path": "/education",
-            "read": "2026-11-04",
-            "basis": "stated"
-          },
-          {
             "quote": "Sunday School",
             "path": "/connect",
             "read": "2026-11-04",
@@ -317,6 +432,20 @@
         "evidence": [
           {
             "quote": "Womans Bible Study",
+            "path": "/connect",
+            "read": "2026-11-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "volunteer": {
+        "value": [
+          "outreach"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Community Outreach",
             "path": "/connect",
             "read": "2026-11-04",
             "basis": "stated"
@@ -355,7 +484,7 @@
             "basis": "stated"
           },
           {
-            "quote": "We are a Christian congregation in the Lutheran tradition",
+            "quote": "a congregation of the Lutheran Church—Missouri Synod",
             "path": "/about-us",
             "read": "2026-11-04",
             "basis": "stated"
@@ -371,12 +500,6 @@
             "path": "/lcms",
             "read": "2026-11-04",
             "basis": "stated"
-          },
-          {
-            "quote": "Christ the King Lutheran Church",
-            "path": "/staff",
-            "read": "2026-11-04",
-            "basis": "stated"
           }
         ]
       },
@@ -387,7 +510,7 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "congregation of the Lutheran Church—Missouri Synod",
+            "quote": "a congregation of the Lutheran Church—Missouri Synod",
             "path": "/about-us",
             "read": "2026-11-04",
             "basis": "stated"
@@ -397,12 +520,18 @@
             "path": "/lcms",
             "read": "2026-11-04",
             "basis": "stated"
+          },
+          {
+            "quote": "the current hymnal of the Lutheran Church – Missouri Synod",
+            "path": "/staff",
+            "read": "2026-11-04",
+            "basis": "stated"
           }
         ]
       },
       "statementOfFaith": {
         "value": {
-          "summary": "The congregation's faith is founded upon the inspired Holy Scriptures as interpreted in the 1580 Book of Concord, centered on the celebration of the Holy Eucharist.",
+          "summary": "A Christian congregation in the Lutheran tradition whose faith and life are founded upon the inspired Holy Scriptures as interpreted in the 1580 Book of Concord.",
           "path": "/about-us"
         },
         "badge": "alpha",
@@ -510,6 +639,12 @@
             "path": "/",
             "read": "2026-11-04",
             "basis": "stated"
+          },
+          {
+            "quote": "Our life together is centered on the devout and reverent celebration of the Holy Eucharist — or Mass",
+            "path": "/about-us",
+            "read": "2026-11-04",
+            "basis": "stated"
           }
         ]
       },
@@ -569,6 +704,7 @@
       "staff": {
         "value": [
           {
+            "title": "Kantor",
             "role": "other"
           }
         ],
@@ -629,11 +765,11 @@
         ]
       },
       "selfDescription": {
-        "value": "a warm and welcoming congregation gathered around the mercy of God in Christ.",
+        "value": "a Lutheran church in Pawling, NY, serving Pawling, Poughkeepsie, Arlington, Brewster, Fishkill, Wappingers Falls, and the surrounding communities with reverent, historic, and confessional worship.",
         "badge": "published",
         "evidence": [
           {
-            "quote": "visitors will find a warm and welcoming congregation gathered around the mercy of God in Christ",
+            "quote": "The Evangelical Lutheran Church of Christ the King is a Lutheran church in Pawling, NY, serving Pawling, Poughkeepsie, Arlington, Brewster, Fishkill, Wappingers Falls, and the surrounding communities with reverent, historic, and confessional worship",
             "path": "/",
             "read": "2026-11-04",
             "basis": "stated"
@@ -657,12 +793,6 @@
         "badge": "published",
         "evidence": [
           {
-            "quote": "located in the village of Pawling, New York since 1962",
-            "path": "/about-us",
-            "read": "2026-11-04",
-            "basis": "stated"
-          },
-          {
             "quote": "The Evangelical Lutheran Church of Christ the King began as a mission plant by the Atlantic District of the Lutheran Church—Missouri Synod in 1962",
             "path": "/history",
             "read": "2026-11-04",
@@ -675,10 +805,6 @@
           {
             "kind": "synod",
             "name": "Lutheran Church—Missouri Synod"
-          },
-          {
-            "kind": "district",
-            "name": "Atlantic District of the Lutheran Church—Missouri Synod"
           }
         ],
         "badge": "beta",
@@ -696,20 +822,8 @@
             "basis": "stated"
           },
           {
-            "quote": "The Evangelical Lutheran Church of Christ the King began as a mission plant by the Atlantic District of the Lutheran Church—Missouri Synod in 1962",
-            "path": "/history",
-            "read": "2026-11-04",
-            "basis": "stated"
-          },
-          {
             "quote": "The Evangelical Lutheran Church of Christ the King is a parish of the Lutheran Church—Missouri Synod",
             "path": "/lcms",
-            "read": "2026-11-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "The Evangelical Lutheran Church of Christ the King began as a mission plant by the Atlantic District of the Lutheran Church—Missouri Synod in 1962",
-            "path": "/history",
             "read": "2026-11-04",
             "basis": "stated"
           }

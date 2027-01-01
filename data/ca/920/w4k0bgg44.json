@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -67,14 +67,6 @@
             "day": "sunday",
             "time": "10:30",
             "kind": "main_worship",
-            "language": "en",
-            "seasonal": false
-          },
-          {
-            "day": "sunday",
-            "time": "10:45",
-            "kind": "other",
-            "name": "Children's Church",
             "language": "en",
             "seasonal": false
           },
@@ -128,7 +120,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Servicio en Español\n\nEvery Sunday, 9:00 am",
+            "quote": "Domingos\n\n9:00 am | Servicio de la iglesia",
             "path": "/",
             "read": "2026-10-30",
             "basis": "stated"
@@ -136,12 +128,6 @@
           {
             "quote": "Domingo\n\n9:00 am | Servicio de la iglesia",
             "path": "/plan-a-visit",
-            "read": "2026-10-30",
-            "basis": "stated"
-          },
-          {
-            "quote": "Our 9am Spanish service, Young Adult and Youth Sunday Schools, go for about an hour",
-            "path": "/frequently-asked-questions",
             "read": "2026-10-30",
             "basis": "stated"
           },
@@ -172,12 +158,6 @@
           {
             "quote": "English Service\n\nEvery Sunday, 10:30 am - 11:30 am",
             "path": "/events",
-            "read": "2026-10-30",
-            "basis": "stated"
-          },
-          {
-            "quote": "10:45 am | Children's Church",
-            "path": "/",
             "read": "2026-10-30",
             "basis": "stated"
           },
@@ -325,23 +305,11 @@
         ]
       },
       "serviceDuration": {
-        "value": 60,
+        "value": 75,
         "badge": "published",
         "evidence": [
           {
-            "quote": "Our 9am Spanish service, Young Adult and Youth Sunday Schools, go for about an hour",
-            "path": "/frequently-asked-questions",
-            "read": "2026-10-30",
-            "basis": "stated"
-          }
-        ]
-      },
-      "dressCode": {
-        "value": "casual",
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Come as you are. You will see a wide variety, from some in jeans and t-shirts to others who are more dressed up",
+            "quote": "Our English Service at 10:30am goes for about an hour and fifteen minutes",
             "path": "/frequently-asked-questions",
             "read": "2026-10-30",
             "basis": "stated"
@@ -351,14 +319,19 @@
       "languages": {
         "value": [
           "en",
-          "spa",
-          "es"
+          "spa"
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "ENGLISH SERVICES\n * SERVICIOS EN ESPAÑOL",
-            "path": "/",
+            "quote": "English Services",
+            "path": "/plan-a-visit",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Servicios en Español",
+            "path": "/plan-a-visit",
             "read": "2026-10-30",
             "basis": "stated"
           },
@@ -393,13 +366,23 @@
     "family": {
       "nursery": {
         "value": {
-          "duringService": true
+          "duringService": true,
+          "ages": {
+            "min": "birth",
+            "max": "transitional Kindergarten"
+          }
         },
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Nursery and childcare available during service",
-            "path": "/plan-a-visit",
+            "quote": "Our nursery is available for all services",
+            "path": "/children",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Dianna (top) has been faithfully serving as our Nursery Director for our newborns - transitional Kindergarten children",
+            "path": "/children",
             "read": "2026-10-30",
             "basis": "stated"
           }
@@ -423,6 +406,22 @@
             ]
           },
           {
+            "name": "Discoveryland",
+            "ages": {
+              "min": "Kindergarten",
+              "max": "5th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:45",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
             "name": "Nursery",
             "ages": {
               "min": "birth",
@@ -439,7 +438,19 @@
             "basis": "stated"
           },
           {
-            "quote": "[name] (top) has been faithfully serving as our Nursery Director for our newborns - transitional Kindergarten children",
+            "quote": "Discoveryland … Kindergarten - 5th grade",
+            "path": "/children",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sundays at 10:45 am",
+            "path": "/children",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Birth to Transitional Kindergarten",
             "path": "/children",
             "read": "2026-10-30",
             "basis": "stated"
@@ -479,6 +490,12 @@
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Fervent Youth Sunday School\n\nEvery Sunday, 9:00 am - 10:00 am",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
           {
             "quote": "Fervent Youth Sunday School\n\nEvery Sunday, 9:00 am - 10:00 am",
             "path": "/youth",
@@ -627,37 +644,6 @@
           }
         ]
       },
-      "prayer": {
-        "value": {
-          "groups": [
-            {
-              "name": "Group Prayer",
-              "ages": {
-                "min": "adult",
-                "max": "adult"
-              },
-              "meets": [
-                {
-                  "days": [
-                    "sunday"
-                  ],
-                  "time": "08:30",
-                  "frequency": "weekly"
-                }
-              ]
-            }
-          ]
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "8:30 am | Group Prayer",
-            "path": "/",
-            "read": "2026-10-30",
-            "basis": "stated"
-          }
-        ]
-      },
       "volunteer": {
         "value": [
           "hospitality",
@@ -710,14 +696,14 @@
       },
       "statementOfFaith": {
         "value": {
-          "summary": "The church believes the Bible is God's truth and seeks to apply it to life. They emphasize the gospel as the core message of the Bible.",
-          "path": "https://hillcountrychurch.org/plan-a-visit"
+          "summary": "The church believes in one God in three Persons, the inerrancy of the Bible, the sinfulness of humanity, and salvation through the atoning work of Jesus Christ. They hold to the bodily return of Christ and the necessity of faith in Him.",
+          "path": "/our-beliefs"
         },
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "The Bible is God’s truth. At Hill Country, we seek to explore, understand and apply God’s truth to our lives at every level in a spirit of love",
-            "path": "/plan-a-visit",
+            "quote": "We believe in one God, Creator of all things … the Bible is without error … Only through God’s saving work in Jesus Christ can we be rescued",
+            "path": "/our-beliefs",
             "read": "2026-10-30",
             "basis": "stated"
           }
@@ -796,7 +782,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "homosexuality, and pedophilia are inconsistent with the teachings of the Bible and the Church",
+            "quote": "homosexuality … are inconsistent with the teachings of the Bible and the Church",
             "path": "/our-beliefs",
             "read": "2026-10-30",
             "basis": "stated"
@@ -849,7 +835,6 @@
       "leadPastor": {
         "value": {
           "name": "Stephen P. Sammons",
-          "title": "Pastor",
           "role": "lead_pastor"
         },
         "badge": "beta",
@@ -915,19 +900,23 @@
           },
           {
             "title": "Young Adults Director",
-            "role": "other"
+            "role": "volunteer_leader"
           },
           {
             "title": "Women's Ministry Director",
-            "role": "other"
+            "role": "volunteer_leader"
           },
           {
             "title": "Women's Ministry Director",
-            "role": "other"
+            "role": "volunteer_leader"
+          },
+          {
+            "title": "Women's Ministry Director",
+            "role": "volunteer_leader"
           },
           {
             "title": "Young Adults Director",
-            "role": "other"
+            "role": "volunteer_leader"
           }
         ],
         "badge": "published",
@@ -957,18 +946,6 @@
             "basis": "stated"
           },
           {
-            "quote": "[name]\n\nChurch Administrator / Children's Ministry Director",
-            "path": "/our-team",
-            "read": "2026-10-30",
-            "basis": "stated"
-          },
-          {
-            "quote": "[name]\n\nMen's Ministry Director / Treasurer / Facilities",
-            "path": "/our-team",
-            "read": "2026-10-30",
-            "basis": "stated"
-          },
-          {
             "quote": "[name]\n\nMen's Ministry Director / Treasurer / Facilities",
             "path": "/our-team",
             "read": "2026-10-30",
@@ -981,13 +958,19 @@
             "basis": "stated"
           },
           {
-            "quote": "Mickey [name], [name], & [name]\n\nWomen's Ministry Directors",
+            "quote": "[name], [name], & [name]\n\nWomen's Ministry Directors",
             "path": "/our-team",
             "read": "2026-10-30",
             "basis": "stated"
           },
           {
-            "quote": "Mickey [name], [name], & [name]\n\nWomen's Ministry Directors",
+            "quote": "[name], [name], & [name]\n\nWomen's Ministry Directors",
+            "path": "/our-team",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], [name], & [name]\n\nWomen's Ministry Directors",
             "path": "/our-team",
             "read": "2026-10-30",
             "basis": "stated"
@@ -1087,7 +1070,8 @@
         "value": {
           "platforms": [
             "youtube"
-          ]
+          ],
+          "path": "/sermons"
         },
         "badge": "alpha",
         "evidence": [
