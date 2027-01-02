@@ -27,11 +27,157 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Join us for our Sunday morning worship service at 9:30 am",
+            "path": "/",
+            "read": "2026-06-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Worship:  \n9:30 AM",
+            "path": "/welcome-to-trinity",
+            "read": "2026-06-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "During the summer months, we have an additional opportunity to worship on Wednesday evenings at 7:00 PM",
+            "path": "/",
+            "read": "2026-06-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Summer Worship:\n7:00 PM",
+            "path": "/welcome-to-trinity",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Preschool - 5th Grade",
+            "ages": {
+              "min": "preschool",
+              "max": "5th grade"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Check out our Preschool - 5th Grade school as well",
+            "path": "/",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "school": {
+        "value": {
+          "name": "Trinity Lutheran Church & School",
+          "grades": [
+            "preschool",
+            "elementary"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Check out our Preschool - 5th Grade school as well",
+            "path": "/",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Lutheran",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to Trinity Lutheran Church & School",
+            "path": "/",
+            "read": "2026-06-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "Trinity is a rural congregation that is affiliated with the Lutheran Church-Missouri Synod",
+            "path": "/our-history",
+            "read": "2026-06-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "WHAT LUTHERANS BELIEVE",
+            "path": "/what-we-believe",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "lutheran"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "WHAT LUTHERANS BELIEVE",
+            "path": "/what-we-believe",
+            "read": "2026-06-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "Trinity Lutheran Church",
+            "path": "/welcome-to-trinity",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in the Triune God, the inspired Word of the Bible, and salvation through faith in Jesus Christ's death and resurrection alone, received through God's grace and means of grace like Baptism and the Lord's Supper.",
+          "path": "About the Bible, About God, About Being Saved, About Faith, About Grace"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Everything Lutherans believe comes from the Bible … The Son is Jesus Christ, who came to earth as a human and redeemed us",
+            "path": "/what-we-believe",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -43,13 +189,31 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "There is only one true God – the Triune God – who exists in three separate but equal persons: Father, Son, and Holy Spirit",
+            "path": "/what-we-believe",
+            "read": "2026-06-22",
+            "basis": "stated"
+          },
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "It is through faith in Jesus that we receive the forgiveness of sins and eternal life",
+            "path": "/what-we-believe",
+            "read": "2026-06-22",
+            "basis": "stated"
           }
         ]
       },
@@ -60,11 +224,31 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
+            "read": "2026-10-28",
+            "basis": "denomination_default"
+          }
+        ]
+      },
+      "lgbtqStance": {
+        "value": {
+          "stance": "traditional"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We believe that any form of sexual immorality (including … homosexual behavior … is sinful and offensive to God",
+            "path": "/what-we-believe",
+            "read": "2026-06-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "God has given marriage as the lifelong union of a man and a woman for their mutual help and joy and for the procreation and nurturing of children.",
+            "path": "https://www.lcms.org/how-we-serve/family/marriage",
             "read": "2026-10-28",
             "basis": "denomination_default"
           }
@@ -89,6 +273,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "These are called the “means of grace” and are God’s Word, Baptism, and the Lord’s Supper",
+            "path": "/what-we-believe",
+            "read": "2026-06-22",
+            "basis": "stated"
+          },
+          {
             "quote": "Baptism is a Sacrament, a physical means established by Christ to give salvation.",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
@@ -96,9 +286,24 @@
           }
         ]
       },
+      "ritesOffered": {
+        "value": [
+          "baptism",
+          "communion"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "These are called the “means of grace” and are God’s Word, Baptism, and the Lord’s Supper",
+            "path": "/what-we-believe",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -114,13 +319,100 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Trinity Lutheran Church & School",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to Trinity Lutheran Church & School",
+            "path": "/",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "To provide pastoral care for its members, to teach the Word of God and to administer the Sacraments, to preserve purity of doctrine, to exercise Christian love and fellowship, to provide Christian training for the young, and to extend the Kingdom of God at large.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "To provide pastoral care for its members, to teach the Word of God and to administer the Sacraments, to preserve purity of doctrine, to exercise Christian love and fellowship, to provide Christian training for the young, and to extend the Kingdom of God at large",
+            "path": "/",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a family of faith in this rural west Michigan congregation",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "learn more about who we are as a family of faith in this rural west Michigan congregation",
+            "path": "/",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1865,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Established in 1865",
+            "path": "/our-history",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "synod",
+            "name": "Lutheran Church-Missouri Synod"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "affiliated with the Lutheran Church-Missouri Synod",
+            "path": "/our-history",
+            "read": "2026-06-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "provide pastoral care for its members",
+          "teach the Word of God",
+          "administer the Sacraments",
+          "preserve purity of Doctrine",
+          "exercise Christian love and fellowship",
+          "provide Christian training for the young",
+          "extend the Kingdom of God at large"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "to provide pastoral care for its members, to teach the Word of God and to administer the Sacraments, to preserve purity of Doctrine, to exercise Christian love and fellowship, to provide Christian training for the young, and to extend the Kingdom of God at large",
+            "path": "/welcome-to-trinity",
+            "read": "2026-06-22",
+            "basis": "stated"
           }
         ]
       }

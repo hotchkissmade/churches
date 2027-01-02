@@ -27,11 +27,144 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:15",
+            "kind": "prayer",
+            "name": "Early Morning Prayer",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "main_worship",
+            "name": "Morning Worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "bible_study",
+            "name": "Prayer, Praise and Bible Study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Early Morning Prayer at 9:15 am",
+            "path": "/",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Morning Worship at 11am",
+            "path": "/",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday\nPrayer, Praise and Bible Study at 7 pm",
+            "path": "/",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 75,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A typical service will last about 75 minutes",
+            "path": "/i-m-new",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "kind": "bible_study"
+          },
+          {
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Prayer, Praise and Bible Study at 7 pm",
+            "path": "/",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School at 9:30 am",
+            "path": "/",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men's Ministry",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "time": "08:30",
+                "frequency": "monthly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We gather on the 1st Saturday of the month at 8:30 am to study Scripture, share some snacks, and get to know one another",
+            "path": "/men",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "groups": [
+            {
+              "name": "Early Morning Prayer"
+            }
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Early Morning Prayer at 9:15 am",
+            "path": "/",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "As the divinely-inspired word of God, the Bible for us reveals our faith and its mandated practice.",
@@ -43,13 +176,31 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "There is one eternally existing God who has three distinct persons: God the Father, God the Son, and God the Holy Spirit",
+            "path": "/what-we-believe",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
           {
             "quote": "the most authoritative guide to knowing and serving the triune God: Father, Son and Holy Spirit",
             "path": "https://www.abc-usa.org/what-we-believe-the-bible",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "God raised him from the dead and now, by grace, offers as a free gift eternal life to all who follow Christ, by faith",
+            "path": "/what-we-believe",
+            "read": "2026-08-19",
+            "basis": "stated"
           }
         ]
       }
@@ -69,6 +220,42 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Richard E. Herbert",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Richard E. Herbert\n\n\n\n\n\nPastor Herbert is a charter member and accepted the call to serve Canaan as  Pastor on October 12, 2008",
+            "path": "/meet-our-pastor",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Richard E. Herbert Pastor",
+            "path": "/rightnow-media",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2008,
+          "summary": "Pastor Herbert is a charter member who accepted the call to serve as Pastor in 2008. He has a passion for teaching and excellence in ministry."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Herbert is a charter member and accepted the call to serve Canaan as  Pastor on October 12, 2008",
+            "path": "/meet-our-pastor",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "congregational"
@@ -80,6 +267,75 @@
             "path": "https://www.abc-usa.org/what-we-believe-local-churches",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Canaan Christian Covenant is a place where people can meet Jesus, believers can engage in life-giving community, and everyone is welcome.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Canaan Christian Covenant is a place where people can meet Jesus, believers can engage in life-giving community, and everyone is welcome",
+            "path": "/",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a place where people can meet Jesus, believers can engage in life-giving community, and everyone is welcome.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Canaan Christian Covenant is a place where people can meet Jesus, believers can engage in life-giving community, and everyone is welcome",
+            "path": "/",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1985,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Canaan Christian Covenant was organized on September 25, 1985",
+            "path": "/our-story",
+            "read": "2026-08-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "sharing the love of God",
+          "sharing the message of Good News",
+          "evangelism",
+          "discipleship",
+          "Christian education",
+          "community outreach",
+          "meet Jesus",
+          "engage in life-giving community",
+          "everyone is welcome",
+          "authentic encounters with Christ",
+          "discover their gifts",
+          "use them for God's glory"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Canaan Christian Covenant is committed to sharing the love of God and the message of Good News throughout the world. We welcome people of all ages & cultural backgrounds as we joyfully celebrate worship and fellowship, and carry out ministries of evangelism, discipleship, Christian education and community outreach",
+            "path": "/our-story",
+            "read": "2026-08-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Canaan Christian Covenant is a place where people can meet Jesus,  engage in life-giving community, and everyone is welcome",
+            "path": "/i-m-new",
+            "read": "2026-08-19",
+            "basis": "stated"
           }
         ]
       }

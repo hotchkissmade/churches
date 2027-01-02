@@ -27,11 +27,176 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "11:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sunday Worship  10 am",
+            "path": "/",
+            "read": "2027-01-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Worship Service\n\n10 am\n\n-\n\n11 am\n\nSanctuary",
+            "path": "/calendar",
+            "read": "2027-01-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Adult Bible Study  11am",
+            "path": "/",
+            "read": "2027-01-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Youth Study 11 am",
+            "path": "/",
+            "read": "2027-01-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Adult Bible Study\n\n11 am\n\n-\n\n12 noon\n\nFellowship Hall",
+            "path": "/calendar",
+            "read": "2027-01-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "5802 North Old Settlers Road",
+            "city": "Morgantown",
+            "state": "IN",
+            "zip": "46160",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "5802 North Old Settlers Road, Morgantown, Indiana 46160, United States",
+            "path": "/",
+            "read": "2027-01-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "5802 North Old Settlers Road, Morgantown, Indiana 46160, United States",
+            "path": "/contact",
+            "read": "2027-01-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "5802 North Old Settlers Road, Morgantown, Indiana 46160, United States",
+            "path": "/location%2Finformation",
+            "read": "2027-01-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Shepherd of the Hills Lutheran Church",
+            "address": {
+              "street": "5802 North Old Settlers Road",
+              "city": "Morgantown",
+              "state": "IN",
+              "zip": "46160",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Shepherd of the Hills Lutheran Church\n\n5802 North Old Settlers Road, Morgantown, Indiana 46160, United States",
+            "path": "/",
+            "read": "2027-01-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Shepherd of the Hills Lutheran Church\n\n5802 North Old Settlers Road, Morgantown, Indiana 46160, United States",
+            "path": "/contact",
+            "read": "2027-01-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Shepherd of the Hills Lutheran Church\n\n5802 North Old Settlers Road, Morgantown, Indiana 46160, United States",
+            "path": "/location%2Finformation",
+            "read": "2027-01-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "parking": {
+        "value": "Parking located behind the building. Please use the carport entrance or follow signs.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Parking located behind the building. Please use the carport entrance or follow signs",
+            "path": "/location%2Finformation",
+            "read": "2027-01-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday Adult Bible Study",
+            "ages": {
+              "min": "18",
+              "max": "99"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "11:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday Adult Bible Study  11am",
+            "path": "/",
+            "read": "2027-01-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The LCMS believes that the Bible is unlike any other book, namely, it is the inspired and inerrant Word of God.",
@@ -43,7 +208,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "These creeds state that the three persons of the Holy Trinity are coequal and coeternal, one God.",
@@ -60,7 +225,7 @@
           "athanasian_creed",
           "book_of_concord"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Lutheran Church—Missouri Synod (LCMS) confesses the three ecumenical creeds: The Apostles' Creed, the Nicene Creed and the Athanasian Creed.",
@@ -98,7 +263,7 @@
       },
       "communionAccess": {
         "value": "closed",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Members in good standing of the LCMS and her sister church bodies may commune at LCMS congregations. This practice, known variably as close, closed or close(d) Communion, stands in contrast to open Communion",
@@ -114,13 +279,63 @@
         "value": {
           "stance": "male_only_clergy"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "especially with regard to topics like homosexuality, abortion and a male-only pastoral office",
             "path": "https://www.lcms.org/what-we-believe/beliefs",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Shepherd of the Hills Lutheran Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Shepherd of the Hills Lutheran Church",
+            "path": "/",
+            "read": "2027-01-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Shepherd of the Hills Lutheran Church",
+            "path": "/contact",
+            "read": "2027-01-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Shepherd of the Hills Lutheran Church",
+            "path": "/location%2Finformation",
+            "read": "2027-01-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Joining Jesus on His mission in the heart of beautiful Brown County.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Joining Jesus on His mission in the heart of beautiful Brown County",
+            "path": "/",
+            "read": "2027-01-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Discover the beauty of faith at Shepherd of the Hills. Join us as we explore spiritual growth, community support, and Bible teaching that inspires our lives.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Discover the beauty of faith at Shepherd of the Hills. Join us as we explore spiritual growth, community support, and Bible teaching that inspires our lives",
+            "path": "/",
+            "read": "2027-01-01",
+            "basis": "stated"
           }
         ]
       }

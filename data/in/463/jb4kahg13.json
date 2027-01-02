@@ -31,11 +31,143 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "join us on Sunday morning at 10:30 A.M",
+            "path": "/",
+            "read": "2027-01-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "you can join us online where we livestream the worship service on our Facebook page",
+            "path": "/",
+            "read": "2027-01-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Children and youth ministries"
+          },
+          {
+            "name": "Little Lights Pre-School"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "she also coordinates the activities offered through the\n\nchurch for young people",
+            "path": "/about",
+            "read": "2027-01-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] serves as the director for Little Lights Pre-School",
+            "path": "/about",
+            "read": "2027-01-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Children and youth ministries"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "she also coordinates the activities offered through the\n\nchurch for young people",
+            "path": "/about",
+            "read": "2027-01-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "volunteer": {
+        "value": [
+          "kids",
+          "outreach"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Volunteers are needed to help prepare food, serve food, and even to eat and interact with those partaking in the free meal",
+            "path": "/get-involved",
+            "read": "2027-01-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Volunteers will be needed for teaching, caring for children, and helping with planning and organization",
+            "path": "/get-involved",
+            "read": "2027-01-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Methodist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Chris is a Licensed Local Pastor in the United Methodist Church",
+            "path": "/about",
+            "read": "2027-01-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes that God loves everyone and seeks to transform the world into a more kind and loving place through service and inclusion.",
+          "path": "/"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe that God loves everyone, and it is our desire to prove that belief through our actions",
+            "path": "/",
+            "read": "2027-01-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -47,7 +179,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
@@ -112,7 +244,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
@@ -124,17 +256,92 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Chris Kosary",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Chris Kosary, Pastor",
+            "path": "/about",
+            "read": "2027-01-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "administration"
+          },
+          {
+            "role": "preschool_director"
+          },
+          {
+            "role": "volunteer_leader"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name], Office Administrator",
+            "path": "/about",
+            "read": "2027-01-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Pre-school director/Children and youth ministries",
+            "path": "/about",
+            "read": "2027-01-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name], Kid’s Closet Team Leader",
+            "path": "/about",
+            "read": "2027-01-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "to join our Creator in transforming our world into a more kind and loving place.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "as we seek to join our Creator in transforming our world into a more kind and loving place",
+            "path": "/",
+            "read": "2027-01-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A community of faith that believes in serving our community and is a place where everyone is welcome, included, and wanted without question.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a community of faith that believes in serving our community … We are a place where everyone is welcome, included, and wanted without question",
+            "path": "/",
+            "read": "2027-01-01",
+            "basis": "stated"
           }
         ]
       }

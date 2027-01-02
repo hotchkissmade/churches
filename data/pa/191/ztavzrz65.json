@@ -31,13 +31,186 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "wednesday",
+            "time": "12:00",
+            "kind": "mass",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Wednesday Mass\n\nSt. Margaret's Chapel 12:00 pm",
+            "path": "/",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "5421 Germantown Ave",
+            "city": "Philadelphia",
+            "state": "PA",
+            "zip": "19144",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "5421 Germantown Ave,\n\nPhiladelphia, PA 19144",
+            "path": "/",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "St. Luke's Episcopal Church",
+            "address": {
+              "street": "5421 Germantown Ave",
+              "city": "Philadelphia",
+              "state": "PA",
+              "zip": "19144",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "5421 Germantown Ave,\n\nPhiladelphia, PA 19144",
+            "path": "/",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "time": "10:00",
+            "frequency": "weekly"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Mon-Fri 10:00 AM - 3:30 PM",
+            "path": "/",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "chapel"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "8:30am in the Lady Chapel \n\n10:00am in the Main Sanctuary",
+            "path": "/",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "musicArts": {
+        "value": [
+          {
+            "name": "St. Cecilia Choir",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "time": "19:15",
+                "frequency": "weekly"
+              },
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The choir rehearses weekly on Thursday evenings and Sunday mornings before the 10am Eucharist",
+            "path": "/thechoir",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "community_events",
+            "name": "The Girls’ Friendly Society"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Girls’ Friendly Society … Girls Friendly is active at St. Luke’s",
+            "path": "/",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "As Episcopalians, we believe in a loving, liberating, and life-giving God: Father, Son, and Holy Spirit. We believe in following the teachings of Jesus Christ, whose life, death and resurrection saved the world.",
+          "path": "Celebrating diversity & unity at St. Lukes"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "As Episcopalians, we believe in a loving, liberating, and life-giving God: Father, Son, and Holy Spirit.  We believe in following the teachings of Jesus Christ, whose life, death and resurrection saved the world",
+            "path": "/",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "book_of_common_prayer"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "A catechism is a set of questions and answers that teach the foundational truths of a church’s faith. The catechism of The Episcopal Church is contained in the Book of Common Prayer.",
@@ -54,7 +227,7 @@
           "immersion",
           "pouring"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "we believe that baptism—through immersion or the pouring of water—marks a formal entrance into the body of Christ, the church.",
@@ -78,21 +251,127 @@
       },
       "ritesOffered": {
         "value": [
-          "baptism",
-          "communion",
-          "confirmation",
-          "reconciliation",
-          "anointing_of_sick",
-          "marriage",
-          "holy_orders"
+          "communion"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "The Eucharist … is a central aspect of worship for Episcopalians",
+            "path": "/",
+            "read": "2026-12-29",
+            "basis": "stated"
+          },
           {
             "quote": "We recognize baptism and Eucharist as the two sacraments Christ gave the church. Our journey of faith and worship also commonly includes these sacramental markers: confirmation, confession, marriage, ordination, and anointing with oil those who are sick or dying.",
             "path": "https://www.episcopalchurch.org/who-we-are/what-we-believe/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "weddings": {
+        "value": {
+          "prepRequired": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Should you choose to celebrate any of the following Sacraments with us, we invite you to enter into the preparatory process outlined below",
+            "path": "/sacramentalrites",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. Luke's Episcopal Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Luke's Episcopal Church",
+            "path": "/",
+            "read": "2026-12-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "St. Luke's Episcopal Church has a long and storied history",
+            "path": "/aboutus",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "To know Jesus and change the world, we are committed to proclaiming the Gospel, empowering our members, and addressing the pain and poverty that exists.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "With a clear vision to know Jesus and change the world, we are committed to proclaiming the Gospel, empowering our members, and addressing the pain and poverty that exists",
+            "path": "/",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A true place of belonging, where acceptance meets love",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A true place of belonging, where acceptance meets love",
+            "path": "/",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "St. Luke's Episcopal Church has a long and storied history dating back to 1811.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "St. Luke's Episcopal Church has a long and storied history that dates back to 1811",
+            "path": "/aboutus",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1811,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "dates back to 1811",
+            "path": "/aboutus",
+            "read": "2026-12-29",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "inclusivity",
+          "acceptance",
+          "love",
+          "compassion",
+          "faith"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "With a focus on inclusivity and acceptance, we strive to make everyone feel welcome and valued",
+            "path": "/",
+            "read": "2026-12-29",
+            "basis": "stated"
+          },
+          {
+            "quote": "we have remained steadfast in our mission to spread love, compassion, and faith to all",
+            "path": "/aboutus",
+            "read": "2026-12-29",
+            "basis": "stated"
           }
         ]
       }

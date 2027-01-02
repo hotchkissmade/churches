@@ -31,11 +31,163 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:45",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Worship is each Sunday morning at 10:45 AM",
+            "path": "/",
+            "read": "2026-08-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "10:45 am Worship Service",
+            "path": "/calendar",
+            "read": "2026-08-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "address": {
+        "value": [
+          {
+            "street": "309 N Kansas St.",
+            "city": "Benton",
+            "state": "KS",
+            "zip": "67017",
+            "kind": "physical"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "309 N Kansas St. Benton, KS 67017",
+            "path": "/",
+            "read": "2026-08-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "locations": {
+        "value": [
+          {
+            "name": "Kirk of the Plains",
+            "address": {
+              "street": "309 N Kansas St.",
+              "city": "Benton",
+              "state": "KS",
+              "zip": "67017",
+              "kind": "physical"
+            },
+            "kind": "main"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "309 N Kansas St. Benton, KS 67017",
+            "path": "/",
+            "read": "2026-08-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "nursery",
+            "ages": {
+              "min": "0",
+              "max": "3"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Yes, we do offer a nursery during our worship service for kids up to 3 years old",
+            "path": "/",
+            "read": "2026-08-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:15",
+                "frequency": "seasonal"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We also have Sunday School at 9:15 AM in the Spring & Fall",
+            "path": "/",
+            "read": "2026-08-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Fellowship Luncheon",
+            "when": "1st Sunday of the month"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Fellowship Luncheon\n\n1st Sunday of the month",
+            "path": "/",
+            "read": "2026-08-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inerrant",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "subordinate to the Scriptures of the Old and New Testaments, the inerrant Word Of God",
@@ -49,7 +201,7 @@
         "value": [
           "westminster_standards"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "consists of its doctrinal standards set forth in the Westminster Confession of Faith, together with the Larger and Shorter Catechisms, and the Book of Church Order",
@@ -66,7 +218,7 @@
           "pouring",
           "sprinkling"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "he is to baptize the child with water, by pouring or sprinkling it on the head of the child, without adding any other ceremony",
@@ -81,6 +233,12 @@
         "badge": "beta",
         "evidence": [
           {
+            "quote": "You have been baptized (either as an infant or as an adult",
+            "path": "/should-i-take-communion-here",
+            "read": "2026-08-27",
+            "basis": "stated"
+          },
+          {
             "quote": "That the promise is made to believers and their children; and that the children of believers have an interest in the covenant, and right to the seal of it",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
             "read": "2026-10-28",
@@ -90,7 +248,7 @@
       },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "may either invite all those who profess the true religion, and are communicants in good standing in any evangelical church, to participate in the ordinance",
@@ -123,13 +281,83 @@
         "value": {
           "stance": "male_clergy_and_elders"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "In accord with Scripture, these offices are open to men only.",
             "path": "https://www.pcaac.org/wp-content/uploads/2026/07/BCO_2026.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "selfDescription": {
+        "value": "A vibrant, Reformed Church eagerly working toward the fullness of Christ’s Kingdom.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a vibrant, Reformed Church eagerly working toward the fullness of Christ’s Kingdom",
+            "path": "/",
+            "read": "2026-08-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "sizeBand": {
+        "value": "50_99",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Kirk of the Plains is a smaller church of 50-60 in attendance on Sunday morning",
+            "path": "/",
+            "read": "2026-08-27",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "convention",
+            "name": "Presbyterian Church in America"
+          },
+          {
+            "kind": "presbytery",
+            "name": "Heartland Presbytery"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "KOTP is a member of the Heartland Presbytery in the Presbyterian Church in America (PCA",
+            "path": "/",
+            "read": "2026-08-27",
+            "basis": "stated"
+          },
+          {
+            "quote": "KOTP is a member of the Heartland Presbytery in the Presbyterian Church in America (PCA",
+            "path": "/",
+            "read": "2026-08-27",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "app": {
+        "value": {
+          "provider": "other",
+          "name": "Our Church"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The KOTP “Our Church” app is a great tool to enhance communication",
+            "path": "/app",
+            "read": "2026-08-27",
+            "basis": "stated"
           }
         ]
       }

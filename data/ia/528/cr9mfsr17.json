@@ -27,12 +27,334 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "scriptureView": {
-        "value": "inspired_authoritative",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "main_worship",
+            "name": "Traditional",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "name": "Modern",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Traditional @ 9:00 a.m",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Traditional services are at 9:00 a.m",
+            "path": "/i-m-new",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Modern @ 10:30 a.m",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "modern are at 10:30 a.m",
+            "path": "/i-m-new",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "traditional",
+          "contemporary"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Traditional @ 9:00 a.m.  |  Modern @ 10:30 a.m",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "We offer both traditional and modern services",
+            "path": "/i-m-new",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "casual",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "we don't care how you're dressed",
+            "path": "/i-m-new",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "classrooms"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our Kids wing has a nursery and children's classes located inside the secure area",
+            "path": "/kids",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We offer kids ministry at both services and also have a cry room",
+            "path": "/i-m-new",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Elementary",
+            "ages": {
+              "min": "K",
+              "max": "6th grade"
+            }
+          },
+          {
+            "name": "kids ministry"
+          },
+          {
+            "name": "Preschool",
+            "ages": {
+              "min": "3",
+              "max": "5"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Elementary: Grades K-6",
+            "path": "/kids",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "We offer kids ministry at both services",
+            "path": "/i-m-new",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Preschool: 3-5",
+            "path": "/kids",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "preschool": {
+        "value": {
+          "name": "Preschool",
+          "ages": {
+            "min": "3",
+            "max": "5"
+          }
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Preschool: 3-5",
+            "path": "/kids",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "prayer"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "lives are formed and transformed in these groups when we meet together, pray, study, build relationships or work together",
+            "path": "/small-groups",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "men": {
+        "value": [
+          {
+            "name": "Men's Ministry",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "frequency": "monthly"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our Men's Ministry regularly meets on the second Saturday of every month",
+            "path": "/ministries",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "requestPath": "Prayer Request"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Prayer Request",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "name": "Modern Worship Band",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "band"
+          },
+          {
+            "name": "Chancel Choir",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "frequency": "seasonal"
+              }
+            ],
+            "kind": "choir"
+          },
+          {
+            "name": "Sanctuary Bells",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "frequency": "seasonal"
+              }
+            ],
+            "kind": "handbells"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our modern band leads our 10:30 a.m. service every week",
+            "path": "/ministries",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Chancel Choir meets on Wednesday nights during the school year for practice",
+            "path": "/ministries",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Chancel Choir Director",
+            "path": "/staff",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "They practice on Wednesday nights",
+            "path": "/ministries",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sanctuary Bells Director",
+            "path": "/staff",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in the inspired Word of God, one God in three persons, and that Jesus is the sinless Savior whose resurrection provides salvation. They believe the Holy Spirit empowers believers and the Church is a spiritual organism called to serve God's mission.",
+          "path": "God, Jesus, Holy Spirit, Bible, and Church"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe the scriptures … are the inspired word of God … We believe in one God, who exists in three distinct persons … Jesus is the Christ, the Savior",
+            "path": "/beliefs",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inspired_authoritative",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We believe the scriptures of both the Old and New Testaments are the inspired word of God",
+            "path": "/beliefs",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
             "path": "https://irp.cdn-website.com/1876eae9/files/uploaded/25.09.12+BDD+Text+and+Cover.pdf",
@@ -43,8 +365,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "We believe in one God, who exists in three distinct persons … the Father, Son and Holy Spirit",
+            "path": "/beliefs",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
           {
             "quote": "And in unity of this Godhead there are three persons",
             "path": "https://irp.cdn-website.com/1876eae9/files/uploaded/25.09.12+BDD+Text+and+Cover.pdf",
@@ -69,7 +397,7 @@
         "value": [
           "articles_of_religion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "both the Articles of Religion and the Confession of Faith define the doctrinal boundaries of our church",
@@ -136,17 +464,147 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Josh Swaim",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Josh Swaim \n\n\nLead Pastor",
+            "path": "/staff",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "youth"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] \n\n\nYouth Director",
+            "path": "/staff",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "please get in touch with [name] | [email]",
+            "path": "/ministries",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\n\nAdministrative Financial Assistant",
+            "path": "/staff",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "please get in touch with\n[name]",
+            "path": "/ministries",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "please contact\n[name]",
+            "path": "/ministries",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Chair: [name]",
+            "path": "/staff",
+            "read": "2026-10-31",
+            "basis": "stated"
+          },
+          {
+            "quote": "Secretary: [name]",
+            "path": "/staff",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "the Global Methodist Church affirms the biblical and theological support of persons regardless of gender, race, ethnic or tribal origin, or disabilities for these ministries",
             "path": "https://irp.cdn-website.com/1876eae9/files/uploaded/25.09.12+BDD+Text+and+Cover.pdf",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "selfDescription": {
+        "value": "vibrant kids ministry",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "At Christ Church, we have a vibrant kids ministry",
+            "path": "/",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "pointing people to Jesus"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "at Christ Church, we're all about pointing people to Jesus",
+            "path": "/i-m-new",
+            "read": "2026-10-31",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "app": {
+        "value": {
+          "provider": "other",
+          "name": "The App"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Get The App\n\n\nStay connected and get the latest content.\n\n\nDownload The App",
+            "path": "/i-m-new",
+            "read": "2026-10-31",
+            "basis": "stated"
           }
         ]
       }

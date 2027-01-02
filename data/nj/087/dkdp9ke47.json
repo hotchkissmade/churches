@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -42,6 +42,14 @@
             "day": "thursday",
             "time": "09:00",
             "kind": "prayer",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "thursday",
+            "time": "18:30",
+            "kind": "other",
+            "name": "REFUEL",
             "language": "en",
             "seasonal": false
           },
@@ -83,6 +91,12 @@
           {
             "quote": "THURSDAY @ 9:00 AM\n\nLed by Pastor Chris & Nanci Schiavo at the church office",
             "path": "/prayer-gatherings",
+            "read": "2026-10-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "REFUEL — a one hour coffee house-style worship service on Thursday nights at 6:30",
+            "path": "/in-person",
             "read": "2026-10-05",
             "basis": "stated"
           },
@@ -151,25 +165,17 @@
             "path": "/",
             "read": "2026-10-05",
             "basis": "stated"
-          }
-        ]
-      }
-    },
-    "family": {
-      "nursery": {
-        "value": {
-          "duringService": true
-        },
-        "badge": "beta",
-        "evidence": [
+          },
           {
-            "quote": "Each classroom is uniquely designed with your child in mind … Our kids join us in the main auditorium for the first 15 minutes of service before being dismissed to their age-appropriate classrooms",
+            "quote": "Each classroom is uniquely designed with your child in mind",
             "path": "/in-person",
             "read": "2026-10-05",
             "basis": "stated"
           }
         ]
-      },
+      }
+    },
+    "family": {
       "children": {
         "value": [
           {
@@ -184,18 +190,19 @@
             ]
           },
           {
-            "name": "Bible Camp",
-            "ages": {
-              "min": "Preschool",
-              "max": "5th Grade"
-            }
-          },
-          {
             "name": "Kids Ministry",
             "ages": {
               "min": "0",
               "max": "5th Grade"
-            }
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
           }
         ],
         "badge": "alpha",
@@ -203,12 +210,6 @@
           {
             "quote": "Every Sunday we create a loving and caring environment where children can discover God’s grand story",
             "path": "/in-person",
-            "read": "2026-10-05",
-            "basis": "stated"
-          },
-          {
-            "quote": "Send your child to our fun-filled, Bible-based, “day camp” this August! Children entering Preschool-5th Grade are welcome",
-            "path": "/",
             "read": "2026-10-05",
             "basis": "stated"
           },
@@ -233,7 +234,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "Send your child to our fun-filled, Bible-based, “day camp” this August",
+            "quote": "Send your child to our fun-filled, Bible-based, “day camp” this August! Children entering Preschool-5th Grade are welcome",
             "path": "/",
             "read": "2026-10-05",
             "basis": "stated"
@@ -243,10 +244,17 @@
       "marriageFamily": {
         "value": [
           {
-            "name": "Couples Groups",
+            "name": "Couples",
             "ages": {
               "min": "adult",
               "max": "adult"
+            }
+          },
+          {
+            "name": "Kids",
+            "ages": {
+              "min": "child",
+              "max": "child"
             }
           },
           {
@@ -266,6 +274,12 @@
             "basis": "stated"
           },
           {
+            "quote": "REGISTER YOUR CHILD\n\nComplete this short form and someone from our Kids Department will reach out to you this week",
+            "path": "/family",
+            "read": "2026-10-05",
+            "basis": "stated"
+          },
+          {
             "quote": "Whether you’re a teenager or a 20-something, we’d love you to be part of our community",
             "path": "/family",
             "read": "2026-10-05",
@@ -278,7 +292,24 @@
       "smallGroups": {
         "value": [
           {
-            "name": "Men's Group (Mon)",
+            "name": "Assisted Living Home Ministry",
+            "meets": [
+              {
+                "days": [
+                  "monday"
+                ],
+                "frequency": "by_appointment",
+                "note": "Schedule varies"
+              }
+            ],
+            "kind": "affinity"
+          },
+          {
+            "name": "Men's Discussion Group (Mon)",
+            "ages": {
+              "min": "men",
+              "max": "men"
+            },
             "meets": [
               {
                 "days": [
@@ -292,6 +323,10 @@
           },
           {
             "name": "Men's Support & Recovery Group",
+            "ages": {
+              "min": "men",
+              "max": "men"
+            },
             "meets": [
               {
                 "days": [
@@ -304,7 +339,28 @@
             "kind": "recovery"
           },
           {
-            "name": "Men's Group (Tue - Brick)",
+            "name": "Homework Club",
+            "ages": {
+              "min": "student",
+              "max": "student"
+            },
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "time": "15:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "affinity"
+          },
+          {
+            "name": "Men's Discussion Group (Tue AM)",
+            "ages": {
+              "min": "men",
+              "max": "men"
+            },
             "meets": [
               {
                 "days": [
@@ -327,10 +383,14 @@
                 "frequency": "weekly"
               }
             ],
-            "kind": "life_group"
+            "kind": "community_group"
           },
           {
-            "name": "Men's Group (Tue - Point Pleasant)",
+            "name": "Men's Discussion Group (Tue PM)",
+            "ages": {
+              "min": "men",
+              "max": "men"
+            },
             "meets": [
               {
                 "days": [
@@ -343,7 +403,7 @@
             "kind": "mens"
           },
           {
-            "name": "Grief Share",
+            "name": "Grief Share Support Group",
             "meets": [
               {
                 "days": [
@@ -356,7 +416,24 @@
             "kind": "recovery"
           },
           {
+            "name": "ESL Ministry",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "language"
+          },
+          {
             "name": "Married Couples Discussion Group (Wed)",
+            "ages": {
+              "min": "married",
+              "max": "married"
+            },
             "meets": [
               {
                 "days": [
@@ -383,6 +460,10 @@
           },
           {
             "name": "Parents of Young Kids Discussion Group",
+            "ages": {
+              "min": "parent",
+              "max": "parent"
+            },
             "meets": [
               {
                 "days": [
@@ -392,10 +473,14 @@
                 "frequency": "weekly"
               }
             ],
-            "kind": "life_group"
+            "kind": "community_group"
           },
           {
-            "name": "Women's Group (Fri)",
+            "name": "Women's Discussion Group (Fri)",
+            "ages": {
+              "min": "women",
+              "max": "women"
+            },
             "meets": [
               {
                 "days": [
@@ -409,6 +494,10 @@
           },
           {
             "name": "Married Couples Discussion Group (Fri)",
+            "ages": {
+              "min": "married",
+              "max": "married"
+            },
             "meets": [
               {
                 "days": [
@@ -431,23 +520,14 @@
                 "frequency": "weekly"
               }
             ],
-            "kind": "life_group"
+            "kind": "community_group"
           },
           {
-            "name": "Spanish Speaking Group",
-            "meets": [
-              {
-                "days": [
-                  "friday"
-                ],
-                "time": "19:00",
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "language"
-          },
-          {
-            "name": "Women's Group (Sat)",
+            "name": "Women's Discussion Group (Sat)",
+            "ages": {
+              "min": "women",
+              "max": "women"
+            },
             "meets": [
               {
                 "days": [
@@ -460,103 +540,68 @@
             "kind": "womens"
           },
           {
-            "name": "Couples Groups",
-            "kind": "couples"
-          },
-          {
-            "name": "Life Groups",
             "kind": "life_group"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "MEN\n\nMon @ 12:00PM\n\nBrick\n\n[name]",
+            "quote": "ASSISTED LIVING HOME\n\n(Schedule varies",
             "path": "/life-groups",
             "read": "2026-10-05",
             "basis": "stated"
           },
           {
-            "quote": "MEN\n\nMon @ 7:00PM\n\nBrielle\n\n[name]",
+            "quote": "MEN\n\nMon @ 12:00PM",
             "path": "/life-groups",
             "read": "2026-10-05",
             "basis": "stated"
           },
           {
-            "quote": "MEN\n\nTue @ 5:30PM\n\nBrick\n\n[name]",
+            "quote": "MEN\n\nMon @ 7:00PM",
             "path": "/life-groups",
             "read": "2026-10-05",
             "basis": "stated"
           },
           {
-            "quote": "EVERYONE\n\nTue @ 6:30PM\n\nFreehold\n\n[name] & [name] DiStefano\n\n[name] & [name] [name]",
+            "quote": "HOMEWORK CLUB\n\nTue @ 3:00PM",
             "path": "/life-groups",
             "read": "2026-10-05",
             "basis": "stated"
           },
           {
-            "quote": "MEN\n\nTue @ 7:00PM\n\nPoint Pleasant\n\n[name]",
+            "quote": "MEN\n\nTue @ 5:30PM",
             "path": "/life-groups",
             "read": "2026-10-05",
             "basis": "stated"
           },
           {
-            "quote": "GRIEF SHARE\n\nWed @ 11:00AM\n\nBrick\n\n[name]",
+            "quote": "EVERYONE\n\nTue @ 6:30PM",
             "path": "/life-groups",
             "read": "2026-10-05",
             "basis": "stated"
           },
           {
-            "quote": "MARRIED COUPLES\n\nWed @ 6:30PM\n\nBrick\n\n[name] & [name] [name]\n\n[name] & [name] [name]",
+            "quote": "MEN\n\nTue @ 7:00PM",
             "path": "/life-groups",
             "read": "2026-10-05",
             "basis": "stated"
           },
           {
-            "quote": "EVERYONE\n\nThu @ 9:00AM\n\nBrick\n\n[name]",
+            "quote": "GRIEF SHARE\n\nWed @ 11:00AM",
             "path": "/life-groups",
             "read": "2026-10-05",
             "basis": "stated"
           },
           {
-            "quote": "PARENTS OF YOUNG KIDS\n\nThu @ 6:30PM\n\nBrick\n\n[name]",
+            "quote": "ESL\n\nWed @ 6:30PM",
             "path": "/life-groups",
             "read": "2026-10-05",
             "basis": "stated"
           },
           {
-            "quote": "WOMEN\n\nFri @ 10:00AM\n\nBrick\n\n[name]",
+            "quote": "MARRIED COUPLES\n\nWed @ 6:30PM",
             "path": "/life-groups",
-            "read": "2026-10-05",
-            "basis": "stated"
-          },
-          {
-            "quote": "MARRIED COUPLES\n\nFri @ 6:30PM\n\nBrick\n\n[name] & [name] [name]\n\n[name] & [name] [name]",
-            "path": "/life-groups",
-            "read": "2026-10-05",
-            "basis": "stated"
-          },
-          {
-            "quote": "EVERYONE\n\nFri @ 7:00PM\n\nBrick\n\n[name]",
-            "path": "/life-groups",
-            "read": "2026-10-05",
-            "basis": "stated"
-          },
-          {
-            "quote": "SPANISH SPEAKING\n\nFri @ 7:00PM\n\nBrick\n\n[name]",
-            "path": "/life-groups",
-            "read": "2026-10-05",
-            "basis": "stated"
-          },
-          {
-            "quote": "WOMEN\n\nSat @ 10:00AM\n\nOcean Twp\n\n[name]",
-            "path": "/life-groups",
-            "read": "2026-10-05",
-            "basis": "stated"
-          },
-          {
-            "quote": "GROUPS FOR COUPLES\n\nLet’s find the group that works best for you and your spouse",
-            "path": "/",
             "read": "2026-10-05",
             "basis": "stated"
           },
@@ -567,14 +612,50 @@
             "basis": "stated"
           },
           {
-            "quote": "GROUPS FOR COUPLES",
+            "quote": "GROUPS FOR COUPLES\n\nLet’s find the group that works best for you and your spouse",
             "path": "/groups-classes",
             "read": "2026-10-05",
             "basis": "stated"
           },
           {
-            "quote": "In addition to our mid-week Life Groups",
-            "path": "/",
+            "quote": "EVERYONE\n\nThu @ 9:00AM",
+            "path": "/life-groups",
+            "read": "2026-10-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "PRAYER GATHERINGS",
+            "path": "/about-us",
+            "read": "2026-10-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "PARENTS OF YOUNG KIDS\n\nThu @ 6:30PM",
+            "path": "/life-groups",
+            "read": "2026-10-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "WOMEN\n\nFri @ 10:00AM",
+            "path": "/life-groups",
+            "read": "2026-10-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "MARRIED COUPLES\n\nFri @ 6:30PM",
+            "path": "/life-groups",
+            "read": "2026-10-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "EVERYONE\n\nFri @ 7:00PM",
+            "path": "/life-groups",
+            "read": "2026-10-05",
+            "basis": "stated"
+          },
+          {
+            "quote": "WOMEN\n\nSat @ 10:00AM",
+            "path": "/life-groups",
             "read": "2026-10-05",
             "basis": "stated"
           },
@@ -615,12 +696,6 @@
             "path": "/",
             "read": "2026-10-05",
             "basis": "stated"
-          },
-          {
-            "quote": "NEXT STEPS CLASS\n\nWhat are your next steps toward God and community",
-            "path": "/life-groups",
-            "read": "2026-10-05",
-            "basis": "stated"
           }
         ]
       },
@@ -652,26 +727,14 @@
       "outreach": {
         "value": [
           {
-            "kind": "other",
-            "name": "Assisted Living"
+            "kind": "food"
           },
           {
-            "kind": "food",
-            "name": "Soup Kitchen"
-          },
-          {
-            "kind": "tutoring_school",
-            "name": "Tutoring Program"
+            "kind": "tutoring_school"
           }
         ],
         "badge": "beta",
         "evidence": [
-          {
-            "quote": "Assisted Living",
-            "path": "/",
-            "read": "2026-10-05",
-            "basis": "stated"
-          },
           {
             "quote": "Soup Kitchen",
             "path": "/",
@@ -816,6 +879,23 @@
       }
     },
     "online": {
+      "socialMedia": {
+        "value": [
+          {
+            "platform": "facebook",
+            "url": "https://www.facebook.com/truelifenj"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "JOIN US ON FACEBOOK",
+            "path": "/watch-online",
+            "read": "2026-10-05",
+            "basis": "stated"
+          }
+        ]
+      },
       "onlineGiving": {
         "value": {
           "methods": [

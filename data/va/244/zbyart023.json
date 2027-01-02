@@ -27,7 +27,188 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:30",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "19:00",
+            "kind": "midweek",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays at 10:30 am",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Worship\n\nSunday, August 9, 2026\n10:30AM - 12:00PM",
+            "path": "/events",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Service @ 10:30 am",
+            "path": "/about/im-new",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesdays at 7:00 pm",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Fellowship\n\nWednesday, August 12, 2026\n7:00PM - 8:15PM",
+            "path": "/events",
+            "read": "2026-08-06",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Fellowship @ 7:00 pm",
+            "path": "/about/im-new",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "Enter the building through the front entrance",
+            "Park in the main parking lot near the oak trees"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The best place to enter the building is the front entrance. You'll see it from the main parking lot near the oak trees",
+            "path": "/about/im-new",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 75,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A typical Sunday morning service lasts about 1 hour and 15 minutes",
+            "path": "/about/im-new",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "mixed",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "On Sunday mornings, you'll find people dressed in business casual as well as jeans and t-shirts",
+            "path": "/about/im-new",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "parking": {
+        "value": "Main parking lot near the oak trees.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "You'll see it from the main parking lot near the oak trees",
+            "path": "/about/im-new",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "infant",
+            "max": "4"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Nursery is availble for infants and children through age 4",
+            "path": "/about/im-new",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "kind": "bible_study"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our mid-week gatherings are opportunities for connection, Bible study,  prayer and service",
+            "path": "/events",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "prayer": {
+        "value": {
+          "groups": [
+            {
+              "name": "Ladies' Prayer Brunch",
+              "ages": {
+                "min": "adult",
+                "max": "adult"
+              },
+              "meets": [
+                {
+                  "days": [
+                    "friday"
+                  ],
+                  "time": "10:30",
+                  "frequency": "seasonal"
+                }
+              ]
+            }
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Ladies' Prayer Brunch\nAug\n8\n10:30AM",
+            "path": "/",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "sacraments": {
       "baptismMeaning": {
         "value": "ordinance_symbol",
@@ -58,17 +239,92 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Brandon Carter",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Brandon Carter\nPastor",
+            "path": "/media",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
       "womenInLeadership": {
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "we will intentionally prepare and release men and women across generations and cultures into all positions of leadership and areas of ministry.",
             "path": "https://www.foursquare.org/about/beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "selfDescription": {
+        "value": "We live well by walking in communion, community, and calling.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We live well by walking in communion, community, and calling",
+            "path": "/about",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Communion",
+          "Community",
+          "Calling"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We live well by walking in communion, community, and calling",
+            "path": "/about",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "app": {
+        "value": {
+          "name": "Church App"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Download our Church App",
+            "path": "/about/im-new",
+            "read": "2026-08-06",
+            "basis": "stated"
+          }
+        ]
+      },
+      "registrationSystem": {
+        "value": {
+          "system": "other"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Worship and tech team members can login to Worship Tools for planning resources here",
+            "path": "/events",
+            "read": "2026-08-06",
+            "basis": "stated"
           }
         ]
       }

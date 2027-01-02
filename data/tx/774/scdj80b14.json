@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -145,7 +145,7 @@
             ],
             "time": "09:00",
             "frequency": "weekly",
-            "note": "Office hours are Monday through Friday from 9:00 am to 2:30 pm."
+            "note": "The office is open from 9:00 am to 2:30 pm on weekdays."
           }
         ],
         "badge": "published",
@@ -161,14 +161,15 @@
       "firstVisit": {
         "value": {
           "steps": [
-            "Children under the age of 5 are invited to our well-equipped and friendly staffed nursery or may stay with their parents"
+            "friendly greeting from one of our ushers or greeters",
+            "complete a visitor’s form which can be found in the small holder in the pew"
           ]
         },
         "badge": "published",
         "evidence": [
           {
-            "quote": "Children under the age of 5 are invited to our well-equipped and friendly staffed nursery or may stay with their parents during the remainder of the service",
-            "path": "/services",
+            "quote": "you may always expect a friendly greeting from one of our ushers or greeters … Visitors are encouraged to complete a visitor’s form",
+            "path": "/first-time-visitors",
             "read": "2026-08-22",
             "basis": "stated"
           }
@@ -269,27 +270,15 @@
           }
         ]
       },
-      "children": {
-        "value": [
-          {
-            "name": "Leaps and Bounds Mother’s Day Out Program",
-            "ages": {
-              "min": "2 years old",
-              "max": "5 years old"
-            },
-            "meets": [
-              {
-                "days": [
-                  "tuesday",
-                  "thursday"
-                ],
-                "time": "08:30",
-                "frequency": "weekly",
-                "note": "The program runs on Tuesdays and Thursdays from 8:30 am-2:30 pm."
-              }
-            ]
-          }
-        ],
+      "preschool": {
+        "value": {
+          "name": "Leaps and Bounds Mother’s Day Out Program",
+          "ages": {
+            "min": "2 years old",
+            "max": "5 year olds"
+          },
+          "hours": "Tuesdays and Thursdays from 8:30 am-2:30 pm"
+        },
         "badge": "alpha",
         "evidence": [
           {
@@ -315,6 +304,13 @@
                 "frequency": "monthly"
               }
             ]
+          },
+          {
+            "name": "Women’s Guild – Women’s Ministry",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            }
           }
         ],
         "badge": "beta",
@@ -322,6 +318,12 @@
           {
             "quote": "Immanuel’s Women’s Guild is a group of women within our church who get together once a month",
             "path": "/womens-guild-womens-ministry",
+            "read": "2026-08-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "Women’s Guild – Women’s Ministry",
+            "path": "/brotherhood-mens-ministry",
             "read": "2026-08-22",
             "basis": "stated"
           }
@@ -466,13 +468,32 @@
     "beliefs": {
       "theologicalTradition": {
         "value": [
-          "evangelical"
+          "evangelical",
+          "reformed"
         ],
         "badge": "published",
         "evidence": [
           {
+            "quote": "We affirm with evangelical Christians across the globe … summary of Reformed faith",
+            "path": "/what-we-believe",
+            "read": "2026-08-22",
+            "basis": "stated"
+          },
+          {
             "quote": "As an Evangelical Church, we practice open communion",
             "path": "/first-time-visitors",
+            "read": "2026-08-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inspired_authoritative",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "God’s inspired and authoritative Word",
+            "path": "/what-we-believe",
             "read": "2026-08-22",
             "basis": "stated"
           }
@@ -537,20 +558,8 @@
             "basis": "stated"
           },
           {
-            "quote": "the Rite of Confirmation with first Communion",
+            "quote": "the Rite of Confirmation … Highlights of the year include … the Rite of Confirmation with first Communion",
             "path": "/confirmation",
-            "read": "2026-08-22",
-            "basis": "stated"
-          }
-        ]
-      },
-      "communionFrequency": {
-        "value": "monthly",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "We celebrate Holy Communion on the first Sunday of each month",
-            "path": "/first-time-visitors",
             "read": "2026-08-22",
             "basis": "stated"
           }
@@ -565,19 +574,22 @@
             "role": "preschool_director"
           },
           {
+            "title": "2 year old teacher",
             "role": "other"
           },
           {
+            "title": "3 year old teacher",
             "role": "other"
           },
           {
+            "title": "Pre-K teacher",
             "role": "other"
           }
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "[name], Director [phone]",
+            "quote": "[name], Director",
             "path": "/programs/leaps-and-bounds",
             "read": "2026-08-22",
             "basis": "stated"
@@ -648,18 +660,6 @@
           }
         ]
       },
-      "history": {
-        "value": "The church originated in the 1890s, building its first church in 1900. After several transitions and name changes, including membership in the United Church of Christ, the congregation joined the Evangelical Association of Reformed & Congregational Christian Churches in 2016.",
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Immanuel Evangelical Church History … In the spring of 2016, our church decided to leave the UCC and become a part of the Evangelical Association of Reformed & Congregational Christian Churches",
-            "path": "/history",
-            "read": "2026-08-22",
-            "basis": "stated"
-          }
-        ]
-      },
       "affiliations": {
         "value": [
           {
@@ -677,20 +677,6 @@
           },
           {
             "quote": "become a part of the Evangelical Association of Reformed & Congregational Christian Churches (EA",
-            "path": "/history",
-            "read": "2026-08-22",
-            "basis": "stated"
-          }
-        ]
-      },
-      "coreValues": {
-        "value": [
-          "IMMANUEL - GOD WITH US"
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "IMMANUEL - GOD WITH US",
             "path": "/history",
             "read": "2026-08-22",
             "basis": "stated"

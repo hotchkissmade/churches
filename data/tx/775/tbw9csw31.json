@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -39,7 +39,14 @@
             "day": "sunday",
             "time": "09:00",
             "kind": "main_worship",
-            "name": "Magnify Contemporary Worship Service",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "other",
+            "name": "Sunday School Classes",
             "language": "en",
             "seasonal": false
           },
@@ -47,7 +54,6 @@
             "day": "sunday",
             "time": "11:00",
             "kind": "main_worship",
-            "name": "Traditional Worship Service",
             "language": "en",
             "seasonal": false
           }
@@ -61,20 +67,14 @@
             "basis": "stated"
           },
           {
-            "quote": "On Sundays at 9AM, we come together as a family in a contemporary worship service",
-            "path": "/your-visit",
+            "quote": "Sunday School Classes are offered weekly on Sundays @ 10AM",
+            "path": "/next-steps",
             "read": "2026-08-02",
             "basis": "stated"
           },
           {
             "quote": "Join us for service at 9 AM or 11 AM",
             "path": "/",
-            "read": "2026-08-02",
-            "basis": "stated"
-          },
-          {
-            "quote": "Sundays at 11AM offer a traditional service",
-            "path": "/your-visit",
             "read": "2026-08-02",
             "basis": "stated"
           }
@@ -107,12 +107,6 @@
           {
             "quote": "1601 W. League City Pkwy, League City, TX 77573",
             "path": "/next-steps",
-            "read": "2026-08-02",
-            "basis": "stated"
-          },
-          {
-            "quote": "1601 W. League City Pkwy, League City, Texas, 77573",
-            "path": "/your-visit",
             "read": "2026-08-02",
             "basis": "stated"
           },
@@ -160,34 +154,7 @@
           },
           {
             "quote": "1601 W. League City Pkwy, League City, TX 77573",
-            "path": "/your-visit",
-            "read": "2026-08-02",
-            "basis": "stated"
-          },
-          {
-            "quote": "1601 W. League City Pkwy, League City, TX 77573",
             "path": "/contact-us-1",
-            "read": "2026-08-02",
-            "basis": "stated"
-          }
-        ]
-      },
-      "worshipStyle": {
-        "value": [
-          "traditional",
-          "contemporary"
-        ],
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "Magnify Contemporary Worship Service",
-            "path": "/your-visit",
-            "read": "2026-08-02",
-            "basis": "stated"
-          },
-          {
-            "quote": "Attend Our Traditional Worship Service",
-            "path": "/your-visit",
             "read": "2026-08-02",
             "basis": "stated"
           }
@@ -196,13 +163,15 @@
       "musicStyle": {
         "value": [
           "choir",
+          "contemporary_band",
+          "praise_team",
           "handbells"
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "characterized by a choir, bells, and liturgy readings",
-            "path": "/your-visit",
+            "quote": "Our Contemporary praise team brings in the timeless message of the faith through modern sounds and experiences",
+            "path": "/worship-and-music",
             "read": "2026-08-02",
             "basis": "stated"
           },
@@ -256,7 +225,7 @@
           {
             "name": "Children's Ministry",
             "ages": {
-              "min": "2 yrs",
+              "min": "2 years",
               "max": "5th grade"
             },
             "meets": [
@@ -286,20 +255,23 @@
             ]
           },
           {
-            "name": "Acolytes"
+            "name": "Acolytes",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "11:00",
+                "frequency": "weekly"
+              }
+            ]
           }
         ],
         "badge": "alpha",
         "evidence": [
           {
-            "quote": "We offer a wonderful learning experience at 10 am for those that are age 2 yrs - 5th grade with age appropriate programming",
+            "quote": "We offer a wonderful learning experience at 10 am for those that are age 2 yrs - 5th grade",
             "path": "/next-steps",
-            "read": "2026-08-02",
-            "basis": "stated"
-          },
-          {
-            "quote": "We offer a wonderful learning experience at 10 am for those that are 2 yrs - 5 grade of age",
-            "path": "/your-visit",
             "read": "2026-08-02",
             "basis": "stated"
           },
@@ -388,41 +360,21 @@
       "vbsCamps": {
         "value": [
           {
-            "name": "Summer Thursday day Camp"
-          },
-          {
-            "name": "Vacation Bible School"
+            "name": "Summer Thursday day Camp",
+            "meets": [
+              {
+                "days": [
+                  "thursday"
+                ],
+                "frequency": "seasonal"
+              }
+            ]
           }
         ],
         "badge": "beta",
         "evidence": [
           {
             "quote": "Summer Thursday day Camp",
-            "path": "/children",
-            "read": "2026-08-02",
-            "basis": "stated"
-          },
-          {
-            "quote": "One of the summer opportunities we offer here at League City UMC is Vacation Bible School",
-            "path": "/children",
-            "read": "2026-08-02",
-            "basis": "stated"
-          }
-        ]
-      },
-      "preschool": {
-        "value": {
-          "name": "Creative Corners Pre-School",
-          "ages": {
-            "min": "3",
-            "max": "4"
-          },
-          "hours": "Monday-Thursday, 9-2, and Fridays, 9-12"
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Creative Corners Pre-School (ages 3 & 4 … Class hours are Monday-Thursday,  9-2, and Fridays, 9-12",
             "path": "/children",
             "read": "2026-08-02",
             "basis": "stated"
@@ -465,7 +417,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The women's group LIFT (Ladies in Faith Together) meets in the conference room … Meets Tuesdays @ 1pm\n\nLed by [name]",
+            "quote": "The women's group LIFT (Ladies in Faith Together) meets in the conference room … Meets Tuesdays @ 1pm",
             "path": "/adult-classes-and-groups",
             "read": "2026-08-02",
             "basis": "stated"
@@ -524,7 +476,15 @@
             "ages": {
               "min": "60",
               "max": "99"
-            }
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
           }
         ],
         "badge": "beta",
@@ -537,42 +497,9 @@
           }
         ]
       },
-      "supportRecovery": {
-        "value": [
-          {
-            "name": "Stephen Ministry",
-            "kind": "other"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Our congregation's Stephen Ministry equips lay people to provide confidential, one-to-one Christian care",
-            "path": "/caring-ministries",
-            "read": "2026-08-02",
-            "basis": "stated"
-          }
-        ]
-      },
-      "care": {
-        "value": [
-          {
-            "name": "Stephen Ministry"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Stephen Ministers, come into a person's life immediately after a crisis has hit and then provide emotional and spiritual care",
-            "path": "/caring-ministries",
-            "read": "2026-08-02",
-            "basis": "stated"
-          }
-        ]
-      },
       "prayer": {
         "value": {
-          "requestPath": "Contact Us > Prayer Request"
+          "requestPath": "Contact Us or Prayer Request link"
         },
         "badge": "alpha",
         "evidence": [
@@ -651,18 +578,19 @@
       "volunteer": {
         "value": [
           "hospitality",
+          "kids",
           "care"
         ],
         "badge": "published",
         "evidence": [
           {
-            "quote": "This team is for people with a calling to hospitality and grief support",
-            "path": "/caring-ministries",
+            "quote": "We offer a broad array of activities and service opportunities in our children's program",
+            "path": "/children",
             "read": "2026-08-02",
             "basis": "stated"
           },
           {
-            "quote": "Stephen Ministers are members who listen, care, encourage, and provide emotional and spiritual support",
+            "quote": "This team is for people with a calling to hospitality and grief support",
             "path": "/caring-ministries",
             "read": "2026-08-02",
             "basis": "stated"
@@ -676,11 +604,6 @@
           {
             "kind": "food",
             "name": "Food Distribution Truck"
-          },
-          {
-            "kind": "food",
-            "name": "food drives",
-            "partner": "Galveston County Food Bank"
           },
           {
             "kind": "food",
@@ -714,13 +637,7 @@
             "basis": "stated"
           },
           {
-            "quote": "we hosted food drives and collected hundreds of pounds of food for the Galveston County Food Bank",
-            "path": "/food-truck-schedule",
-            "read": "2026-08-02",
-            "basis": "stated"
-          },
-          {
-            "quote": "Food Truck Distribution",
+            "quote": "Food Truck Distribution … League City UMC's Scheduled Days 2026",
             "path": "/food-truck-schedule",
             "read": "2026-08-02",
             "basis": "stated"
@@ -787,7 +704,7 @@
             "basis": "stated"
           },
           {
-            "quote": "Galveston County Food Bank",
+            "quote": "collected hundreds of pounds of food for the Galveston County Food Bank",
             "path": "/food-truck-schedule",
             "read": "2026-08-02",
             "basis": "stated"
@@ -926,12 +843,6 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "we baptize infants whose faith will be nurtured through their ongoing participation in the life of the church",
-            "path": "/what-we-believe",
-            "read": "2026-08-02",
-            "basis": "stated"
-          },
-          {
             "quote": "The Baptism of young children is to be retained in the Church.",
             "path": "https://www.umc.org/en/content/articles-of-religion",
             "read": "2026-10-28",
@@ -989,6 +900,67 @@
         "evidence": [
           {
             "quote": "Pat Bell\n\nSenior Pastor",
+            "path": "/our-staff",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "youth"
+          },
+          {
+            "role": "children"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "volunteer_leader"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Asst. Youth Director\n\n& College Ministry\n\nE-mail [name]",
+            "path": "/our-staff",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nChildren & Youth Director",
+            "path": "/our-staff",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nDirector of Contemporary Worship",
+            "path": "/our-staff",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nPianist",
+            "path": "/our-staff",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nSecretary",
+            "path": "/our-staff",
+            "read": "2026-08-02",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nCreative Corners Director",
             "path": "/our-staff",
             "read": "2026-08-02",
             "basis": "stated"
@@ -1094,7 +1066,7 @@
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The United Methodist Church, along with many other protestant churches, recognizes two sacraments",
+            "quote": "The United Methodist Church, along with many other protestant churches, recognizes two sacraments ordained by Christ",
             "path": "/what-we-believe",
             "read": "2026-08-02",
             "basis": "stated"
@@ -1130,6 +1102,24 @@
           {
             "quote": "LCUMC seeks to fulfill our church mission of Worshiping, Sharing, Serving, and Winning Disciples for Christ",
             "path": "/your-visit",
+            "read": "2026-08-02",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "sermonArchive": {
+        "value": {
+          "platforms": [
+            "youtube"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Find more messages on our YouTube Channel",
+            "path": "/livestream-%26-archives",
             "read": "2026-08-02",
             "basis": "stated"
           }

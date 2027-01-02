@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -230,6 +230,10 @@
         "value": [
           {
             "name": "Weekly Bible Study",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
             "meets": [
               {
                 "days": [
@@ -298,18 +302,22 @@
             "partner": "Local food pantries"
           },
           {
-            "kind": "immigrant_refugee",
-            "partner": "America For Christ"
+            "kind": "other",
+            "name": "Heifer International",
+            "partner": "Heifer International"
           },
           {
             "kind": "food",
             "name": "Local food pantries",
-            "partner": "local organizations and grocery stores"
+            "partner": "local organizations and grocery stores like Stop & Shop"
+          },
+          {
+            "kind": "other",
+            "partner": "Tech Goes Home"
           },
           {
             "kind": "prison",
-            "name": "Prison Ministry",
-            "partner": "Nashua Street Jail Boston and Boston South Bay"
+            "name": "Prison Ministry"
           },
           {
             "kind": "service_projects",
@@ -317,17 +325,11 @@
           },
           {
             "kind": "clothing",
-            "name": "Sock Ministry",
-            "partner": "Pilgrim Church in Dorchester"
+            "name": "Sock Ministry"
           },
           {
             "kind": "community_events",
             "name": "Standish Village Ministry"
-          },
-          {
-            "kind": "community_events",
-            "name": "Standish Village service",
-            "partner": "Standish Village Assisted Living community"
           },
           {
             "kind": "service_projects",
@@ -359,19 +361,13 @@
             "basis": "stated"
           },
           {
-            "quote": "aid those around the world who suffer the effects of disaster, conflict, poverty or severe economic hardship",
-            "path": "/missions/global-missions",
-            "read": "2026-05-14",
-            "basis": "stated"
-          },
-          {
             "quote": "Within our community: Local food pantries",
             "path": "/missions",
             "read": "2026-05-14",
             "basis": "stated"
           },
           {
-            "quote": "supports American Baptist home missions … for marginalized children, disaster response, prisoner re-entry and aftercare, immigration and refugee resettlement",
+            "quote": "FBCD raises money to\ndonate livestock, such as goats or chickens or geese, to a needy family somewhere in the world",
             "path": "/missions/global-missions",
             "read": "2026-05-14",
             "basis": "stated"
@@ -383,25 +379,19 @@
             "basis": "stated"
           },
           {
+            "quote": "Tech Goes Home",
+            "path": "/missions",
+            "read": "2026-05-14",
+            "basis": "stated"
+          },
+          {
             "quote": "Prison Ministry\n\nMinistering to inmates at the Nashua Street Jail in Boston",
             "path": "/",
             "read": "2026-05-14",
             "basis": "stated"
           },
           {
-            "quote": "We also bring our ministry to the inmates at Nashua Street Jail Boston and Boston South Bay",
-            "path": "/ministries",
-            "read": "2026-05-14",
-            "basis": "stated"
-          },
-          {
             "quote": "Boston Project Ministries summer program",
-            "path": "/missions",
-            "read": "2026-05-14",
-            "basis": "stated"
-          },
-          {
-            "quote": "Tech Goes Home",
             "path": "/missions",
             "read": "2026-05-14",
             "basis": "stated"
@@ -413,20 +403,8 @@
             "basis": "stated"
           },
           {
-            "quote": "In collaboration with the Pilgrim Church in Dorchester, our ongoing sock ministry collects socks and other clothing items",
-            "path": "/ministries",
-            "read": "2026-05-14",
-            "basis": "stated"
-          },
-          {
             "quote": "Monthly Communion Service\n\nWorshiping with residents at the Standish Village Assisted Living Facility",
             "path": "/",
-            "read": "2026-05-14",
-            "basis": "stated"
-          },
-          {
-            "quote": "Every first Sunday of the month, deacons and members of our congregation bring their best singing voices and enthusiasm to worship with the residents of the Standish Village Assisted Living community",
-            "path": "/ministries",
             "read": "2026-05-14",
             "basis": "stated"
           },
@@ -453,7 +431,7 @@
       "foodAssistance": {
         "value": [
           {
-            "name": "Deacon's Fund",
+            "name": "Deacon’s Fund",
             "kind": "financial_assistance"
           }
         ],
@@ -473,12 +451,6 @@
         "value": "Baptist",
         "badge": "published",
         "evidence": [
-          {
-            "quote": "First Baptist Church Dorchester",
-            "path": "/",
-            "read": "2026-05-14",
-            "basis": "stated"
-          },
           {
             "quote": "We are the First Baptist Church in Dorchester",
             "path": "/about-us",
@@ -514,6 +486,18 @@
           },
           {
             "quote": "As the divinely-inspired word of God, the Bible for us reveals our faith and its mandated practice.",
+            "path": "https://www.abc-usa.org/what-we-believe-the-bible",
+            "read": "2026-10-28",
+            "basis": "denomination_default"
+          }
+        ]
+      },
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "the most authoritative guide to knowing and serving the triune God: Father, Son and Holy Spirit",
             "path": "https://www.abc-usa.org/what-we-believe-the-bible",
             "read": "2026-10-28",
             "basis": "denomination_default"
@@ -608,6 +592,18 @@
           }
         ]
       },
+      "history": {
+        "value": "The church began as the First Baptist Society in Dorchester over 180 years ago in a small wooden meeting house. It moved to its current location in 1907.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The First Baptist Church in Dorchester first began as the First Baptist Society in Dorchester over 180 years ago … moved to its present location … in 1907",
+            "path": "/about-us",
+            "read": "2026-05-14",
+            "basis": "stated"
+          }
+        ]
+      },
       "foundedYear": {
         "value": 1837,
         "badge": "published",
@@ -620,6 +616,20 @@
           }
         ]
       },
+      "culturalIdentity": {
+        "value": [
+          "multiethnic"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We are a multicultural American Baptist congregation",
+            "path": "/about-us",
+            "read": "2026-05-14",
+            "basis": "stated"
+          }
+        ]
+      },
       "affiliations": {
         "value": [
           {
@@ -627,12 +637,12 @@
             "name": "American Baptist Churches – USA (ABC-USA)"
           },
           {
-            "kind": "convention",
-            "name": "American Baptist Churches USA"
+            "kind": "association",
+            "name": "American Baptist Churches of Massachusetts (TABCOM)"
           },
           {
             "kind": "association",
-            "name": "American Baptist Churches of Massachusetts (TABCOM)"
+            "name": "American Baptist Churches USA"
           }
         ],
         "badge": "beta",
@@ -644,13 +654,7 @@
             "basis": "stated"
           },
           {
-            "quote": "We are a member of the American Baptist Churches of Massachusetts (TABCOM), a regional chapter of American Baptist Churches USA",
-            "path": "/about-us",
-            "read": "2026-05-14",
-            "basis": "stated"
-          },
-          {
-            "quote": "We are a member of the American Baptist Churches of Massachusetts (TABCOM), a regional chapter of American Baptist Churches USA",
+            "quote": "We are a member of the American Baptist Churches of Massachusetts (TABCOM",
             "path": "/about-us",
             "read": "2026-05-14",
             "basis": "stated"
@@ -666,12 +670,18 @@
             "path": "/missions/global-missions",
             "read": "2026-05-14",
             "basis": "stated"
+          },
+          {
+            "quote": "a regional chapter of American Baptist Churches USA",
+            "path": "/about-us",
+            "read": "2026-05-14",
+            "basis": "stated"
           }
         ]
       },
       "coreValues": {
         "value": [
-          "sharing the love of Christ"
+          "share the love of Christ"
         ],
         "badge": "alpha",
         "evidence": [

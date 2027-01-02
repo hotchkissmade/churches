@@ -27,11 +27,147 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "other",
+            "language": "en",
+            "seasonal": true
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays at 10 a.m",
+            "path": "/",
+            "read": "2026-12-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday Worship begins at 10 a.m",
+            "path": "/visit",
+            "read": "2026-12-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sunday School classes for all ages precede the service at 9 a.m. during the school year",
+            "path": "/visit",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "fellowship_hall"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Hospitality (coffee, snacks, and more) is offered after the service in the fellowship hall",
+            "path": "/visit",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "child",
+              "max": "child"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "seasonal"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Sunday School classes for children, from Labor Day through Memorial Day, begin at 9 a.m",
+            "path": "/visit",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "musicArts": {
+        "value": [
+          {
+            "name": "praise team",
+            "kind": "band"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "musical (praise team",
+            "path": "/ministry-interns",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mediaTech": {
+        "value": [
+          {
+            "name": "audio/visual"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "technical areas (audio/visual",
+            "path": "/ministry-interns",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church is a Christ-centered community where God's Word is honored and proclaimed, focusing on God's mercy, grace, and forgiveness through Jesus.",
+          "path": "/visit"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Shiloh is a congregation where God’s Word is honored and proclaimed, people are loved, growing in Christ, and are equipped to engage culture",
+            "path": "/visit",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We accept and believe in the Holy Bible as the complete written Word of God, preserved to us by the Holy Spirit for our salvation and instruction.",
@@ -48,13 +184,166 @@
           "athanasian_creed",
           "augsburg_confession"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "We accept the ancient ecumenical symbols, namely, the Apostles', the Nicene, and the Athanasian Creeds; Luther's Small Catechism and the unaltered Augsburg Confession",
             "path": "https://www.aflc.org/what-we-believe/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Jon Langness",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Jon Langness accepted a call to serve alongside Pastor Andy in April 2023",
+            "path": "/about",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2023,
+          "education": [
+            "Bachelor’s degree in Intercultural Studies from the University of Northwestern, St. Paul (2012)",
+            "M.Div from the Free Lutheran Theological Seminary in Plymouth, MN (2016)",
+            "currently working towards a D.Min in Leadership through Midwestern Baptist Theological Seminary"
+          ],
+          "summary": "Pastor Jon accepted a call in April 2023. He previously pastored Abiding Word Lutheran Church and served as a youth leader."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Jon Langness accepted a call to serve alongside Pastor Andy in April 2023",
+            "path": "/about",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "polity": {
+        "value": {
+          "polity": "congregational"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Each congregation is autonomous",
+            "path": "/about",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "SHILOH CHURCH",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "2026 SHILOH CHURCH",
+            "path": "/contact",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Biblically Rooted. Christ Proclaiming. Historically Connected. Mission Driven.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Biblically Rooted. Christ Proclaiming. Historically Connected. Mission Driven",
+            "path": "/",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A new and growing church in the Rapid City, SD Area",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A new and growing church in the\n\n\nRapid City, SD ARea",
+            "path": "/about",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "association",
+            "name": "Association of Free Lutheran Congregations"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Shiloh Church belongs to a larger group called the Association of Free Lutheran Congregations (aflc.org",
+            "path": "/about",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "Biblically Rooted",
+          "Christ Proclaiming",
+          "Historically Connected",
+          "Mission Driven",
+          "God’s Word is honored and proclaimed",
+          "people are loved",
+          "growing in Christ",
+          "equipped to engage culture",
+          "mission is ongoing"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Biblically Rooted. Christ Proclaiming. Historically Connected. Mission Driven",
+            "path": "/",
+            "read": "2026-12-19",
+            "basis": "stated"
+          },
+          {
+            "quote": "Shiloh is a congregation where God’s Word is honored and proclaimed, people are loved, growing in Christ, and are equipped to engage culture, and mission is ongoing",
+            "path": "/visit",
+            "read": "2026-12-19",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "other",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Give Online",
+            "path": "/",
+            "read": "2026-12-19",
+            "basis": "stated"
           }
         ]
       }

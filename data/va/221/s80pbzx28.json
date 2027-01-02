@@ -31,11 +31,611 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "wednesday",
+            "time": "20:00",
+            "kind": "bible_study",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We worship at 10 am on Sunday mornings",
+            "path": "/",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "We hope we’ll get to worship with you Sundays at 10 am",
+            "path": "/worship",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "We worship online every Sunday at 10 am",
+            "path": "/worship",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Night Bible Study - Every Wednesday on Zoom at 8pm",
+            "path": "/events-1",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "officeHours": {
+        "value": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "time": "09:00",
+            "frequency": "weekly",
+            "note": "The page specifies 9 am-1 pm for Monday-Friday."
+          },
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday"
+            ],
+            "time": "09:00",
+            "frequency": "seasonal",
+            "note": "Summer hours are Monday - Thursday, 9 am - 1 pm (July 1 - September 1)."
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our office hours are Monday - Friday, 9 am-1 pm",
+            "path": "/our-staff",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Our summer hours are Monday - Thursday, 9 am - 1 pm (July 1 - September 1",
+            "path": "/our-staff",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicStyle": {
+        "value": [
+          "organ",
+          "piano",
+          "choir"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Solos, duets, piano, violin, brass, guitar … Ben Paris, Organist/Pianist",
+            "path": "/music",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube",
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "You can join us via our livestream on YouTube or Facebook",
+            "path": "/worship",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "0",
+            "max": "5"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our nursery is open for children ages 5 and under from 9am-noon each Sunday",
+            "path": "/children",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "youth": {
+        "value": [
+          {
+            "name": "Youth Group",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "11:30",
+                "frequency": "monthly",
+                "note": "1st and 3rd Sundays"
+              },
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "monthly",
+                "note": "Last Sunday of the month"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Join us on the 1st and 3rd Sundays of every month for Youth Group meet-ups … On the last Sunday of the month, we have fun outings",
+            "path": "/youth",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "school": {
+        "value": {
+          "name": "Oakton Christian Preschool",
+          "grades": [
+            "preschool",
+            "pre_k"
+          ]
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Oakton Christian Preschool (OCP) is a developmentally appropriate play-based preschool program for children ages 2 1/2 years through Pre-K",
+            "path": "/",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "smallGroups": {
+        "value": [
+          {
+            "name": "The Chosen Study Group",
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "frequency": "biweekly"
+              }
+            ],
+            "kind": "life_group"
+          },
+          {
+            "kind": "bible_study"
+          },
+          {
+            "name": "Lunch Bunch",
+            "kind": "affinity"
+          },
+          {
+            "kind": "recovery"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The Chosen Study Group - Every Other Tuesday of the Month In Person",
+            "path": "/discipleship",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Night Bible Study - Every Wednesday on Zoom at 8pm",
+            "path": "/events-1",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturdays In Scripture - Saturdays, 8-9 AM in the small hall",
+            "path": "/events-1",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Join us for our monthly Lunch Bunch, a fellowship group open to all adults",
+            "path": "/events",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Join our Grief Support Group for a compassionate space of comfort and understanding",
+            "path": "/events-1",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "adultEducation": {
+        "value": [
+          {
+            "name": "The Chosen Study Group",
+            "meets": [
+              {
+                "days": [
+                  "tuesday"
+                ],
+                "frequency": "biweekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "Wednesday Night Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "Saturday Morning Bible Study",
+            "meets": [
+              {
+                "days": [
+                  "saturday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "bible_study"
+          },
+          {
+            "name": "discipleship opportunities",
+            "kind": "discipleship_course"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Chosen Study Group - Every Other Tuesday of the Month In Person",
+            "path": "/discipleship",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Night Bible Study - Every Wednesday on Zoom",
+            "path": "/discipleship",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday Morning Bible Study - Saturday Mornings in Person",
+            "path": "/discipleship",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Click HERE to learn more about discipleship opportunities",
+            "path": "/connect",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "care": {
+        "value": [
+          {
+            "name": "Pastoral Care Assistants"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Pastoral Care Assistants are volunteers specifically trained to minister and care for individuals within our congregation",
+            "path": "/our-staff",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "musicArts": {
+        "value": [
+          {
+            "name": "Children’s Choir",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "choir"
+          },
+          {
+            "name": "Sanctuary Choir",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "choir"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Children’s Choir … Kids’ choir meets for 30 minutes after worship on Sunday mornings",
+            "path": "/music",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Sings Sundays at 10am Worship Service",
+            "path": "/music",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "volunteer": {
+        "value": [
+          "hospitality",
+          "kids",
+          "youth",
+          "music",
+          "tech",
+          "outreach",
+          "care",
+          "facilities",
+          "administration",
+          "liturgical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Children’s Church\n\nHelp teach and guide young children in their faith",
+            "path": "/get-involved",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Nursery Leaders\n\nCare for infants and toddlers in the nursery",
+            "path": "/get-involved",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Vacation Bible School\n\nHelp organize, plan, and run VBS during the summer",
+            "path": "/get-involved",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Children’s Time\n\nShare a short message with children during worship",
+            "path": "/get-involved",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "students who have completed 6th grade and older can volunteer as crew leaders",
+            "path": "/children",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Cafe\n\nSet up and manage post-worship coffee and refreshments",
+            "path": "/get-involved",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Cooking/Baking\n\nPrepare meals or baked goods for church events",
+            "path": "/get-involved",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Ushers/Greeters\n\nWelcome members and visitors",
+            "path": "/get-involved",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Liturgists\n\nRead scripture and lead prayers during services",
+            "path": "/get-involved",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Pew Steward\n\nEnsure that worship materials in the pews are maintained",
+            "path": "/get-involved",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Serve Communion\n\nAssist in preparing and distributing communion elements",
+            "path": "/get-involved",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "AV Team\n\nAssist with sound, lighting, and streaming",
+            "path": "/get-involved",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Photo Team\n\nCapture meaningful moments from church events",
+            "path": "/get-involved",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Homework Club (Mosaic Elementary School)\n\nHelp students with schoolwork",
+            "path": "/get-involved",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Lamb Center Volunteers\n\nServe and support individuals experiencing homelessness",
+            "path": "/get-involved",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Choir\n\nJoin the choir to uplift the congregation",
+            "path": "/get-involved",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Musicians\n\nPlay an instrument or provide vocal support",
+            "path": "/get-involved",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Facilities Work Team\n\nAssist in the upkeep of our church",
+            "path": "/get-involved",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Office Substitutes\n\nAssist in the church office when needed",
+            "path": "/get-involved",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Youth Leaders\n\nSupport our youth group by mentoring, leading activities",
+            "path": "/get-involved",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Souper Heroes\n\nHelp prepare and distribute meals to members of our congregation and community",
+            "path": "/get-involved",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "community",
+            "name": "Lamb Center Lunches"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "On the second Saturday of each month, OUMC works together to provide and serve lunch",
+            "path": "/events-1",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mediaTech": {
+        "value": [
+          {
+            "name": "AV Team"
+          },
+          {
+            "name": "Photo Team"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "AV Team\n\nAssist with sound, lighting, and streaming for worship services",
+            "path": "/get-involved",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "Photo Team\n\nCapture meaningful moments from church events",
+            "path": "/get-involved",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "service_projects",
+            "name": "serving neighbors"
+          },
+          {
+            "kind": "community_events",
+            "name": "The Sign"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "learn more about how we can serve our neighbors here in the Oakton community and beyond",
+            "path": "/connect",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "We love our community - and we love getting to share love and good news through our sign out front of OUMC",
+            "path": "/",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -47,7 +647,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
@@ -112,7 +712,7 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
@@ -124,17 +724,140 @@
       }
     },
     "leadership": {
-      "womenInLeadership": {
+      "leadPastor": {
         "value": {
-          "stance": "all_offices_open"
+          "name": "Chan Suh",
+          "title": "Pastor",
+          "role": "lead_pastor"
         },
         "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Chan Suh - Pastor",
+            "path": "/our-staff",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "advanced degrees in Divinity",
+            "advanced degrees in Christian/Religious Education"
+          ],
+          "summary": "Chan served in various places in the VA Conference since 2015."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Before joining Oakton UMC, Chan served in various places in the VA Conference since 2015",
+            "path": "/our-staff",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "preschool_director"
+          },
+          {
+            "role": "volunteer_leader"
+          },
+          {
+            "role": "volunteer_leader"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name] is the Oakton United Methodist Music Director",
+            "path": "/our-staff",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] - Operations Manager",
+            "path": "/our-staff",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] has been on staff as the Ministries and Events Coordinator at OUMC since 2023",
+            "path": "/our-staff",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] - Oakton Christian Preschool Director",
+            "path": "/our-staff",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] - Nursery Attendant",
+            "path": "/our-staff",
+            "read": "2026-07-15",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name] - Nursery Attendant",
+            "path": "/our-staff",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "womenInLeadership": {
+        "value": {
+          "stance": "all_offices_open",
+          "femaleClergyListed": true,
+          "femaleLeadersListed": true
+        },
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Oakton UMC",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to Oakton UMC",
+            "path": "/",
+            "read": "2026-07-15",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "The mission of OUMC is to make new disciples of Jesus Christ for the transformation of the world, we will: * Know Jesus as Christ * Invite others to follow Him * Develop devoted disciples * Serve those in need",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The mission of OUMC is to make new disciples of Jesus Christ for the transformation of the world, we will",
+            "path": "/",
+            "read": "2026-07-15",
+            "basis": "stated"
           }
         ]
       }

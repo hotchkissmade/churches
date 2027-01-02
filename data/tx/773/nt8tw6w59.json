@@ -31,7 +31,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "serviceSchedule": {
         "value": [
@@ -189,18 +189,6 @@
             "basis": "stated"
           }
         ]
-      },
-      "dressCode": {
-        "value": "casual",
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Our members and guests typically dress casual. You will find anything from coat and tie to flip flops and T-shirt",
-            "path": "/visit-us",
-            "read": "2026-08-04",
-            "basis": "stated"
-          }
-        ]
       }
     },
     "family": {
@@ -322,8 +310,19 @@
                   "sunday"
                 ],
                 "time": "09:15",
-                "frequency": "weekly",
-                "note": "The text states they meet every Sunday morning."
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Wednesday Encounter",
+            "meets": [
+              {
+                "days": [
+                  "wednesday"
+                ],
+                "time": "18:30",
+                "frequency": "weekly"
               }
             ]
           }
@@ -332,6 +331,12 @@
         "evidence": [
           {
             "quote": "Life Groups is the Sunday morning Bible study for 6th - 12th grade. Life groups meet every Sunday morning at 9:15am to 10:15am",
+            "path": "/students",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "Wednesday Encounter meets from 6:30 - 7:30 PM weekly",
             "path": "/students",
             "read": "2026-08-04",
             "basis": "stated"
@@ -399,25 +404,10 @@
             "path": "/",
             "read": "2026-08-04",
             "basis": "stated"
-          }
-        ]
-      },
-      "adultEducation": {
-        "value": [
+          },
           {
-            "name": "First Connections Class",
-            "ages": {
-              "min": "adult",
-              "max": "adult"
-            },
-            "kind": "class"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "Ready to learn more about Porter First? Join our first connections class to learn more about us",
-            "path": "/",
+            "quote": "9:15 AM Life Groups for All Ages",
+            "path": "/events",
             "read": "2026-08-04",
             "basis": "stated"
           }
@@ -495,42 +485,7 @@
       "musicArts": {
         "value": [
           {
-            "name": "Worship Choir",
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "time": "18:30",
-                "frequency": "weekly"
-              },
-              {
-                "days": [
-                  "sunday"
-                ],
-                "frequency": "weekly"
-              }
-            ],
-            "kind": "choir"
-          },
-          {
             "name": "Band",
-            "meets": [
-              {
-                "days": [
-                  "wednesday"
-                ],
-                "time": "19:30",
-                "frequency": "weekly"
-              },
-              {
-                "days": [
-                  "sunday"
-                ],
-                "time": "08:30",
-                "frequency": "weekly"
-              }
-            ],
             "kind": "band"
           },
           {
@@ -540,18 +495,16 @@
           {
             "name": "Tech Team",
             "kind": "media_tech"
+          },
+          {
+            "name": "Worship Choir",
+            "kind": "choir"
           }
         ],
         "badge": "beta",
         "evidence": [
           {
-            "quote": "The Worship Choir is for adults who enjoy singing with others and are willing to attend weekly rehearsals. This choir sings most Sundays",
-            "path": "/creativearts",
-            "read": "2026-08-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "The Worship Band plays for congregational worship and accompanies the choir. This group rehearses at 7:30 PM on Wednesdays and on Sunday mornings at 8:30 AM",
+            "quote": "The Worship Band plays for congregational worship and accompanies the choir",
             "path": "/creativearts",
             "read": "2026-08-04",
             "basis": "stated"
@@ -565,6 +518,29 @@
           {
             "quote": "The technical arts team is comprised of volunteers running the sound, lights, lyric computer, cameras, and video production console",
             "path": "/creativearts",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "The Worship Choir is for adults who enjoy singing with others and are willing to attend weekly rehearsals",
+            "path": "/creativearts",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "recurringEvents": {
+        "value": [
+          {
+            "kind": "retreat",
+            "name": "Senior Adult retreats"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "regularly sponsors retreats and trips for the Seniors",
+            "path": "/adults",
             "read": "2026-08-04",
             "basis": "stated"
           }
@@ -584,11 +560,7 @@
           },
           {
             "kind": "service_projects",
-            "name": "Kids Hope"
-          },
-          {
-            "kind": "service_projects",
-            "name": "Local Mission Support"
+            "name": "Prayer Walks"
           },
           {
             "kind": "community_events",
@@ -599,12 +571,6 @@
         "evidence": [
           {
             "quote": "Some of these include (but are not limited to):  Church Planting, Block Parties, Local Mission Support, Vacation Bible School, Prayer Walks",
-            "path": "/missions",
-            "read": "2026-08-04",
-            "basis": "stated"
-          },
-          {
-            "quote": "Some of these include (but are not limited to):  Church Planting, Block Parties, Local Mission Support, Vacation Bible School, Prayer Walks, Men's & Women's  Ministry Activities, Student Community Activities, Baptist Campus Ministries, Support local programs, Holiday Celebrations, Kids Hope, AC Ministry, Special Needs and much more",
             "path": "/missions",
             "read": "2026-08-04",
             "basis": "stated"
@@ -633,7 +599,7 @@
     "beliefs": {
       "statementOfFaith": {
         "value": {
-          "summary": "The church believes in the inerrant Word of God, the Trinity, the deity of Jesus Christ, and the necessity of salvation through faith in Him. They believe in the Holy Spirit's role in the believer and that salvation is a free gift received through repentance and faith.",
+          "summary": "The church believes in the inerrant Word of God, the Trinity, the deity and resurrection of Jesus Christ, and the necessity of salvation through faith in Him. They believe human beings are sinners in need of salvation and that the Holy Spirit empowers believers.",
           "path": "/visit-us"
         },
         "badge": "alpha",
@@ -811,21 +777,10 @@
           }
         ]
       },
-      "selfDescription": {
-        "value": "No matter your age or stage of life, there is a place for you at Porter First.",
-        "badge": "published",
-        "evidence": [
-          {
-            "quote": "No matter your age or stage of life, there is a place for you at Porter First",
-            "path": "/",
-            "read": "2026-08-04",
-            "basis": "stated"
-          }
-        ]
-      },
       "membershipProcess": {
         "value": {
           "steps": [
+            "class",
             "profession_of_faith",
             "baptism",
             "transfer_letter"

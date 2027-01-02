@@ -31,12 +31,162 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
-    "beliefs": {
-      "scriptureView": {
-        "value": "inerrant",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "Our weekly worship service is in on Sunday at 10:00 AM",
+            "path": "/about",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "join us on a Sunday at 10:00am",
+            "path": "/about/what-to-expect",
+            "read": "2026-07-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "stop by our visitor and information center -- located in the church lobby"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "When you join us on a Sunday, please stop by our visitor and information center -- located in the church lobby",
+            "path": "/about",
+            "read": "2026-07-22",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true,
+          "ages": {
+            "min": "baby",
+            "max": "toddler"
+          }
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "The babies and toddlers class is available from 9:50 AM until the end of worship",
+            "path": "/kids-epcc",
+            "read": "2026-07-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "Children's classes",
+            "ages": {
+              "min": "K",
+              "max": "4th grade"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "classes for babies, toddlers and children",
+            "ages": {
+              "min": "baby",
+              "max": "child"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly",
+                "note": "Meets concurrently with the worship service"
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The children (K-4th grades) are dismissed from worship after the music before the teaching time",
+            "path": "/kids-epcc",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
+          {
+            "quote": "On Sundays we have classes for babies, toddlers and children that meet concurrently with the worship service",
+            "path": "/about",
+            "read": "2026-07-22",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "theologicalTradition": {
+        "value": [
+          "evangelical"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Elmwood Park Community Church is an evangelical church",
+            "path": "/about/what-we-believe",
+            "read": "2026-07-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church believes in one God in three persons, the inerrancy of the Bible, human sinfulness, the divinity and resurrection of Jesus, salvation by grace through faith, the indwelling of the Holy Spirit, and the return of Christ.",
+          "path": "What We Believe"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We believe … In one God who exists eternally in three, equal, fully divine persons … the 66 books of the Holy Bible are the inspired and inerrant word of God",
+            "path": "/about/what-we-believe",
+            "read": "2026-07-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "inerrant",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "the 66 books of the Holy Bible are the inspired and inerrant word of God",
+            "path": "/about/what-we-believe",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
           {
             "quote": "It has God for its author, salvation for its end, and truth, without any mixture of error, for its matter.",
             "path": "https://bfm.sbc.net/bfm2000/",
@@ -47,8 +197,14 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "In one God who exists eternally in three, equal, fully divine persons - Father, Son, and Holy Spirit",
+            "path": "/about/what-we-believe",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
           {
             "quote": "The eternal triune God reveals Himself to us as Father, Son, and Holy Spirit, with distinct personal attributes, but without division of nature, essence, or being.",
             "path": "https://bfm.sbc.net/bfm2000/",
@@ -61,6 +217,12 @@
         "value": "grace_through_faith",
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "forgiveness of sins, regeneration, redemption, and adoption into God's family are available to all people by God's grace alone through faith alone in Jesus Christ alone",
+            "path": "/about/what-we-believe",
+            "read": "2026-07-22",
+            "basis": "stated"
+          },
           {
             "quote": "There is no salvation apart from personal faith in Jesus Christ as Lord.",
             "path": "https://bfm.sbc.net/bfm2000/",
@@ -89,7 +251,7 @@
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Christian baptism is the immersion of a believer in water in the name of the Father, the Son, and the Holy Spirit.",
@@ -140,7 +302,7 @@
       },
       "communionAccess": {
         "value": "baptized_christians",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "Being a church ordinance, it is prerequisite to the privileges of church membership and to the Lord’s Supper.",
@@ -152,6 +314,40 @@
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Sean Stevenson",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pastor Sean accepted the calling to pastor Elmwood Park Community Church",
+            "path": "/about/staff",
+            "read": "2026-07-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2018,
+          "education": [
+            "Belmont University",
+            "Southwestern Baptist Theological Seminary"
+          ],
+          "summary": "Sean is a graduate of Belmont University in Nashville, TN and Southwestern Baptist Theological Seminary in Fort Worth, TX. He accepted the calling to pastor Elmwood Park Community Church in February 2018."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In February 2018 Pastor Sean accepted the calling to pastor Elmwood Park Community Church",
+            "path": "/about/staff",
+            "read": "2026-07-22",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "congregational"
@@ -163,6 +359,34 @@
             "path": "https://bfm.sbc.net/bfm2000/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "Love God, love people and serve one another!",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "together we Love God, love people and serve one another",
+            "path": "/give",
+            "read": "2026-07-22",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "authenticity"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "we do the best we can to avoid pretension and pursue authenticity",
+            "path": "/about/what-to-expect",
+            "read": "2026-07-22",
+            "basis": "stated"
           }
         ]
       }

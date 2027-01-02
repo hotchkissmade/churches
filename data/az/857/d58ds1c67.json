@@ -27,14 +27,183 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We worship in-person on Sundays with one service at 10 a.m",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "We have ONE “blended” worship service at 10 am",
+            "path": "/visitors-page",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "We worship in person at 10 am on Sundays",
+            "path": "/online-worship",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "worshipStyle": {
+        "value": [
+          "blended"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We have ONE “blended” worship service at 10 am",
+            "path": "/visitors-page",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "youtube",
+            "facebook"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Worship services are streamed on our Facebook page each week.\n\nWatch live at 10 am or catch the replay on Facebook or our YouTube channel",
+            "path": "/",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "accessibility": {
+        "value": [
+          "wheelchair_access"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We have automatic doors and ramps to ensure accessibility for all",
+            "path": "/visitors-page",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "nursery": {
+        "value": {
+          "duringService": true
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "There is childcare available during the service for you to use or not use",
+            "path": "/visitors-page",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "children's programs"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "We have programs that incorporate children into the life of worship",
+            "path": "/visitors-page",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "food",
+            "name": "Sol Food Initiatives",
+            "partner": "Tucson nonprofits and religious communities"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Saguaro formed “the Sol Food Initiatives”. This 501(c)3’s purpose is three-fold:\n\n1. Create a collective impact between nonprofits",
+            "path": "/sol-food",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foodAssistance": {
+        "value": [
+          {
+            "name": "community kitchen",
+            "kind": "community_meal"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Saguaro Christian Church is building East Tucson's first and only community kitchen",
+            "path": "/sol-food",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "socialJustice": {
+        "value": [
+          "poverty_hunger"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We see this community kitchen as a tool to eliminate food insecurity within the surrounding neighborhoods",
+            "path": "/sol-food",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "sacraments": {
       "baptismMode": {
         "value": [
           "immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "Although we practice baptism by immersion, other baptism traditions are honored",
+            "path": "/faq-1",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
           {
             "quote": "Those who founded the Disciples movement taught baptism by immersion as the accepted form.",
             "path": "https://disciples.org/our-identity/communion-and-baptism/",
@@ -56,26 +225,170 @@
         ]
       },
       "communionAccess": {
-        "value": "believers",
-        "badge": "beta",
+        "value": "open_to_all",
+        "badge": "published",
         "evidence": [
           {
-            "quote": "The Lord’s Supper or Communion is celebrated in weekly worship. It is open to all who are followers of Jesus Christ.",
-            "path": "https://disciples.org/our-identity/communion-and-baptism/",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "It is open to all who believe in Jesus the Christ",
+            "path": "/faq-1",
+            "read": "2026-08-04",
+            "basis": "stated"
           }
         ]
       },
       "communionFrequency": {
         "value": "weekly",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "The Lord's supper, or Communion, is celebrated weekly in worship",
+            "path": "/faq-1",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
           {
             "quote": "Most congregations do this by celebrating communion every Sunday.",
             "path": "https://disciples.org/our-identity/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Kelley Dick",
+          "title": "Rev.",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Kelley Dick\n\nSenior Minister",
+            "path": "/about",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "summary": "Passionate about life, ministry and pizza. Loves the Wildcats. Accent declared the official accent of the commonwealth of Kentucky."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Passionate about life, ministry and pizza. Loves the Wildcats. Don't ask which one. Accent declared the official accent of the commonwealth of Kentucky",
+            "path": "/about",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "Rev.",
+            "role": "associate_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Rev. [name]\n\nMinister",
+            "path": "/about",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "staff": {
+        "value": [
+          {
+            "role": "worship_music"
+          },
+          {
+            "role": "administration"
+          },
+          {
+            "role": "business_finance"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "[name]\n\nDirector of Worship",
+            "path": "/about",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nChurch Administrator",
+            "path": "/about",
+            "read": "2026-08-04",
+            "basis": "stated"
+          },
+          {
+            "quote": "[name]\n\nBookkeeper",
+            "path": "/about",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Saguaro Christian Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Saguaro Christian Church is part of the soul of the Tucson community",
+            "path": "/about",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "to ensure that we empower the most professional, caring and called individuals to be the stewards of the vision God placed on our community's heart.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Part of our mission is to ensure that we empower the most professional, caring and called individuals to be the stewards of the vision God placed on our community's heart",
+            "path": "/about",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Part of the soul of the Tucson community, offering inclusive welcome, inter-generational service, spirit filled worship, creativity, education, and a pursuit of justice.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Saguaro Christian Church is part of the soul of the Tucson community … our values of inclusive welcome, our commitment to inter-generational service and mission, our desire for spirit filled worship, creativity and education, and our pursuit of justice",
+            "path": "/about",
+            "read": "2026-08-04",
+            "basis": "stated"
+          }
+        ]
+      },
+      "coreValues": {
+        "value": [
+          "sacred",
+          "intergenerational",
+          "missional",
+          "inclusive"
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "SACRED, INTERGENERATIONAL, MISSIONAL, INCLUSIVE",
+            "path": "/visitors-page",
+            "read": "2026-08-04",
+            "basis": "stated"
           }
         ]
       }

@@ -31,11 +31,96 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Sundays at 10:00 a.m",
+            "path": "/",
+            "read": "2027-01-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "We worship at 10 a.m. on Sundays",
+            "path": "/about",
+            "read": "2027-01-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Join us in person or live online on Sunday morning at 10:00 a.m",
+            "path": "/worship",
+            "read": "2027-01-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "livestream": {
+        "value": {
+          "platforms": [
+            "zoom"
+          ],
+          "live": true
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Join via Zoom",
+            "path": "/worship",
+            "read": "2027-01-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "chapel",
+          "fellowship_hall"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "present sanctuary, Northrop Chapel, Fellowship Hall and Fireplace Room",
+            "path": "/about",
+            "read": "2027-01-01",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Methodist",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to Grace United Methodist Church",
+            "path": "/",
+            "read": "2027-01-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Grace United Methodist Church",
+            "path": "/about",
+            "read": "2027-01-01",
+            "basis": "stated"
+          }
+        ]
+      },
       "scriptureView": {
         "value": "inspired_authoritative",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "The Holy Scripture containeth all things necessary to salvation",
@@ -47,7 +132,7 @@
       },
       "trinity": {
         "value": "trinitarian",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "And in unity of this Godhead there are three persons, of one substance, power, and eternity—the Father, the Son, and the Holy Ghost.",
@@ -97,11 +182,16 @@
       },
       "ritesOffered": {
         "value": [
-          "baptism",
           "communion"
         ],
         "badge": "beta",
         "evidence": [
+          {
+            "quote": "The first Sunday of the month we celebrate the sacrament of Holy Communion",
+            "path": "/about",
+            "read": "2027-01-01",
+            "basis": "stated"
+          },
           {
             "quote": "There are two Sacraments ordained of Christ our Lord in the Gospel; that is to say, Baptism and the Supper of the Lord.",
             "path": "https://www.umc.org/en/content/articles-of-religion",
@@ -112,13 +202,31 @@
       },
       "communionAccess": {
         "value": "open_to_all",
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "which is open to all who desire to receive it",
+            "path": "/about",
+            "read": "2027-01-01",
+            "basis": "stated"
+          },
           {
             "quote": "There are no conditions for church membership or completion of a class required. The baptized present are all invited, even if they belong to a different church. Those not baptized are not barred from receiving",
             "path": "https://www.umc.org/content/an-open-table-how-united-methodists-understand-communion",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "communionFrequency": {
+        "value": "monthly",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The first Sunday of the month we celebrate the sacrament of Holy Communion",
+            "path": "/about",
+            "read": "2027-01-01",
+            "basis": "stated"
           }
         ]
       }
@@ -128,13 +236,98 @@
         "value": {
           "stance": "all_offices_open"
         },
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
             "quote": "The United Methodist Church continues to declare its belief in the full equality of women and the importance of women in decision-making and leadership positions at all levels of the church.",
             "path": "https://www.umc.org/content/ask-the-umc-why-does-the-united-methodist-church-ordain-women",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Grace United Methodist Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Welcome to Grace United Methodist Church",
+            "path": "/",
+            "read": "2027-01-01",
+            "basis": "stated"
+          },
+          {
+            "quote": "Grace United Methodist Church",
+            "path": "/about",
+            "read": "2027-01-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "Grace United Methodist Church, empowered by the example and teachings of Jesus Christ, welcomes all to: GATHER as a church family to worship God, GROW in faith from believer to disciple, and SERVE others, working for justice and mercy in the world.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Grace United Methodist Church, empowered by the example and teachings of Jesus Christ, welcomes all to:\n\n * GATHER as a church family to worship God,\n * GROW in faith from believer to disciple, and\n * SERVE others, working for justice and mercy in the world",
+            "path": "/about",
+            "read": "2027-01-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "All are welcome!",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "ALL ARE WELCOME",
+            "path": "/about",
+            "read": "2027-01-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Grace United Methodist Church was founded in 1887. The original congregation met in homes until the first building was erected in 1891. The current site was chosen in 1899, and the present sanctuary and buildings were established through renovations in 1948 and an addition in 1959.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Grace United Methodist Church was founded in 1887 on a tradition of Christian fellowship that is older than the Village of Lake Bluff",
+            "path": "/about",
+            "read": "2027-01-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1887,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Grace United Methodist Church was founded in 1887",
+            "path": "/about",
+            "read": "2027-01-01",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "affirming_network",
+            "name": "Reconciling Ministries Network"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Read more about the Reconciling Ministries Network",
+            "path": "/about",
+            "read": "2027-01-01",
+            "basis": "stated"
           }
         ]
       }

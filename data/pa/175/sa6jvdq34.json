@@ -27,19 +27,492 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "other",
+            "name": "Adult Sunday School",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "10:00",
+            "kind": "main_worship",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "We offer two adult Sunday school classes … All classes meet at 9:00 am",
+            "path": "/new-here",
+            "read": "2026-12-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "We offer … a children’s Sunday school class for elementary-age children. All classes meet at 9:00 am",
+            "path": "/new-here",
+            "read": "2026-12-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "We gather together every Sunday morning for worship starting at 10:00 am",
+            "path": "/",
+            "read": "2026-12-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "We gather together every Sunday morning for worship starting at 10:00 am",
+            "path": "/new-here",
+            "read": "2026-12-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "firstVisit": {
+        "value": {
+          "steps": [
+            "greeted by someone from our church family at the door",
+            "find worship guides in the sanctuary",
+            "sit wherever you like"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "As you enter, you should expect to be greeted by someone from our church family at the door. Our sanctuary is upstairs, and you will find worship guides for our service there. Feel free to sit wherever you like",
+            "path": "/new-here",
+            "read": "2026-12-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "serviceDuration": {
+        "value": 70,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our service typically lasts 70 minutes",
+            "path": "/new-here",
+            "read": "2026-12-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "dressCode": {
+        "value": "mixed",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "You’ll find everything from suits to jeans. Please come as you are",
+            "path": "/new-here",
+            "read": "2026-12-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "accessibility": {
+        "value": [
+          "wheelchair_access",
+          "elevator"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our church is wheelchair accessible and has an elevator that takes you into the sanctuary",
+            "path": "/new-here",
+            "read": "2026-12-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "buildings": {
+        "value": [
+          "sanctuary",
+          "cafe"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Following worship, everyone is welcome downstairs to our café for fellowship and refreshments",
+            "path": "/",
+            "read": "2026-12-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "family": {
+      "children": {
+        "value": [
+          {
+            "name": "Children’s Sunday School",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "children’s Sunday school class",
+            "ages": {
+              "min": "elementary",
+              "max": "elementary"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Sunday School",
+            "ages": {
+              "min": "elementary",
+              "max": "elementary"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ]
+          },
+          {
+            "name": "Children's Church",
+            "ages": {
+              "min": "elementary",
+              "max": "elementary"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "10:00",
+                "frequency": "weekly",
+                "note": "Takes place during the sermon of the main service."
+              }
+            ]
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Children’s programs on Sunday morning include ‘Children’s Sunday School’ at 9:00 am",
+            "path": "/ministries/ministries",
+            "read": "2026-12-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "We offer … a children’s Sunday school class for elementary-age children. All classes meet at 9:00 am",
+            "path": "/",
+            "read": "2026-12-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "We offer … a children’s Sunday school class for elementary-age children. All classes meet at 9:00 am",
+            "path": "/new-here",
+            "read": "2026-12-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Elementary-age children can attend Children’s Church, a time of age-specific teaching focused on the truths of God’s Word; this takes place during the sermon",
+            "path": "/new-here",
+            "read": "2026-12-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Children’s Church’ for elementary-age kids during the sermon",
+            "path": "/ministries/ministries",
+            "read": "2026-12-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "adultEducation": {
+        "value": [
+          {
+            "name": "Adult classes",
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "class"
+          },
+          {
+            "name": "adult Sunday school classes",
+            "ages": {
+              "min": "adult",
+              "max": "adult"
+            },
+            "meets": [
+              {
+                "days": [
+                  "sunday"
+                ],
+                "time": "09:00",
+                "frequency": "weekly"
+              }
+            ],
+            "kind": "sunday_school"
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Two adult classes meet Sunday mornings at 9:00 am",
+            "path": "/ministries/ministries",
+            "read": "2026-12-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "We offer two adult Sunday school classes … All classes meet at 9:00 am",
+            "path": "/",
+            "read": "2026-12-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "community_events",
+            "name": "community meals"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "facilitating church and community meals along with special events held at the church throughout the year",
+            "path": "/ministries/ministries",
+            "read": "2026-12-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "beliefs": {
+      "tradition": {
+        "value": "Presbyterian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "rooted in the Presbyterian and Reformed tradition",
+            "path": "/about-us/our-beliefs",
+            "read": "2026-12-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "reformed"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "rooted in the Presbyterian and Reformed tradition",
+            "path": "/about-us/our-beliefs",
+            "read": "2026-12-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church aims to know Christ and make him known, believing that everyone should experience God's power and grace through Jesus Christ.",
+          "path": "/"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "At Union Presbyterian Church, we want to know Christ and make him known. \n\nOur vision is that everyone who participates in the life of UPC will know more of God's power and grace in their lives through Jesus Christ",
+            "path": "/",
+            "read": "2026-12-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "scriptureView": {
+        "value": "infallible",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The infallible Word of God—the 66 books of the Old and New Testaments—is a complete and unified witness",
+            "path": "/about-us/our-beliefs",
+            "read": "2026-12-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "infinitely perfect and eternally existing in three Persons: Father, Son, and Holy Spirit",
+            "path": "/about-us/our-beliefs",
+            "read": "2026-12-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "salvation": {
+        "value": "grace_through_faith",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "our salvation is wholly dependent upon the work of God’s free grace. God credits His righteousness to those who put their faith in Christ alone",
+            "path": "/about-us/our-beliefs",
+            "read": "2026-12-30",
+            "basis": "stated"
+          }
+        ]
+      },
       "creeds": {
         "value": [
           "westminster_standards"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
+          {
+            "quote": "These essentials are set forth in greater detail in the Westminster Confession of Faith and its catechisms",
+            "path": "/about-us/our-beliefs",
+            "read": "2026-12-30",
+            "basis": "stated"
+          },
           {
             "quote": "receive and adopt the Westminster Confession of Faith and Catechisms as containing the system of doctrine taught in the Scriptures.",
             "path": "https://epc.org/beliefs/",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "leadership": {
+      "leadPastorBio": {
+        "value": {
+          "education": [
+            "Cairn School of Divinity"
+          ],
+          "summary": "Jeremy trained for the ministry at Cairn School of Divinity and loves opening God's word with others."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "He trained for the ministry at Cairn School of Divinity and loves opening God's word with others",
+            "path": "/about-us/our-staff",
+            "read": "2026-12-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "polity": {
+        "value": {
+          "polity": "presbyterian"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "rooted in the Presbyterian and Reformed tradition",
+            "path": "/about-us/our-beliefs",
+            "read": "2026-12-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "about": {
+      "mission": {
+        "value": "that all Kirkwood, the Southern End, and beyond will experience life and peace with God through Jesus Christ.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Our mission is that all Kirkwood, the Southern End, and beyond will experience life and peace with God through Jesus Christ",
+            "path": "/",
+            "read": "2026-12-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "Union's doors are always open.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "If you don't have a church family and want to know more about the good news of Jesus, Union's doors are always open",
+            "path": "/",
+            "read": "2026-12-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "Founded in 1811, the church grew from a union of seceder Presbyterians and other congregations. After purchasing land in 1812 and building a stone structure, the church was officially granted a charter in 1816.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "On June 22, 1811, 209 people met and pledged $1,588 to build the first Union Church building",
+            "path": "/about-us/our-history",
+            "read": "2026-12-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1811,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "On June 22, 1811, 209 people met and pledged $1,588 to build the first Union Church building",
+            "path": "/about-us/our-history",
+            "read": "2026-12-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "presbytery",
+            "name": "New Castle presbytery"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "the New Castle presbytery ordained the first elders in the church",
+            "path": "/about-us/our-history",
+            "read": "2026-12-30",
+            "basis": "stated"
           }
         ]
       }

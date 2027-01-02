@@ -31,13 +31,157 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "divine_liturgy",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Divine Liturgy: 9:00 AM",
+            "path": "/",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Divine Liturgy: 9:00 AM",
+            "path": "/announcements",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "languages": {
+        "value": [
+          "en"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "All services are in English",
+            "path": "/",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "ministries": {
+      "prayer": {
+        "value": {
+          "requestPath": "https://hrocberlin.org/prayer"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Submit Prayer Request\n\nUse the form below to submit names for commemoration",
+            "path": "/prayer",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Buy candles online that we will light during the next Divine Liturgy",
+            "path": "/prayer",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "community": {
+      "outreach": {
+        "value": [
+          {
+            "kind": "service_projects",
+            "name": "Knights of St. Olga assistance"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Need assistance with snow removal, groceries, odd jobs, or other tasks? The Knights are here to help our community",
+            "path": "/",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Orthodox",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "A Parish of the Orthodox Church in America",
+            "path": "/",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "Holy Resurrection Orthodox Church stands like a gem overlooking the city of Berlin, NH",
+            "path": "/history",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "statementOfFaith": {
+        "value": {
+          "summary": "The church follows the ancient faith passed down through Holy Tradition, centered on the salvation of humanity through union with Christ, the Messiah, who rose from the dead.",
+          "path": "Nicene-Constantinopolitan Creed and Holy Tradition"
+        },
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "The Orthodox Christian faith is the Faith \"handed once to the saints\" (Jude 3), passed on in Holy Tradition to the Apostles by Jesus Christ",
+            "path": "/faith",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "trinity": {
+        "value": "trinitarian",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "I believe in one God, the Father Almighty … And I believe in the Holy Spirit, the Lord, and Giver of Life",
+            "path": "/faith",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "nicene_creed"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Nicene-Constantinopolitan Creed",
+            "path": "/faith",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "sacraments": {
       "baptismMode": {
         "value": [
           "trine_immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the person is immersed three times in the water in the name of the Father, the Son and the Holy Spirit.",
@@ -58,25 +202,25 @@
             "basis": "denomination_default"
           }
         ]
-      },
-      "ritesOffered": {
-        "value": [
-          "baptism",
-          "communion",
-          "chrismation"
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "It is also the Orthodox tradition that the mysteries of baptism and chrismation, called officially “holy illumination,” are fulfilled in the immediate reception by the “newly-enlightened” of Holy Communion in the eucharistic liturgy of the Church.",
-            "path": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/chrismation",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
-          }
-        ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Zachary Wasuta",
+          "title": "Rev. Fr.",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Rev. Fr. Zachary Wasuta - Rector",
+            "path": "/",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "episcopal"
@@ -88,6 +232,108 @@
             "path": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/holy-orders",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "Holy Resurrection Orthodox Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Holy Resurrection Orthodox Church",
+            "path": "/",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "a growing worshipping community of men, women and children of all ages",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a growing worshipping community of men, women and children of all ages",
+            "path": "/",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "history": {
+        "value": "The church has been proclaiming the light of Christ since 1915 and occupies a historic building built in 1915.",
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our historic building, built in 1915",
+            "path": "/",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 1915,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Proclaiming the light of Christ since 1915",
+            "path": "/",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "In March of 1915, the priest was appointed who would act as the catalyst for the founding of Holy Resurrection parish",
+            "path": "/history",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "diocese",
+            "name": "New England Diocese"
+          },
+          {
+            "kind": "diocese",
+            "name": "Orthodox Church in America"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "has served to preserve and spread the light of Orthodox Christianity throughout the northern reaches of the New England Diocese",
+            "path": "/history",
+            "read": "2026-05-12",
+            "basis": "stated"
+          },
+          {
+            "quote": "A Parish of the Orthodox Church in America",
+            "path": "/",
+            "read": "2026-05-12",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "paypal",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "You can use a credit card or PayPal account",
+            "path": "/restoration",
+            "read": "2026-05-12",
+            "basis": "stated"
           }
         ]
       }

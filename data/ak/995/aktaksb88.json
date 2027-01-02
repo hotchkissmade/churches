@@ -31,13 +31,119 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "",
+    "version": "1.2",
+    "visit": {
+      "serviceSchedule": {
+        "value": [
+          {
+            "day": "sunday",
+            "time": "08:45",
+            "kind": "other",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "sunday",
+            "time": "09:00",
+            "kind": "divine_liturgy",
+            "language": "en",
+            "seasonal": false
+          },
+          {
+            "day": "saturday",
+            "time": "17:00",
+            "kind": "vigil_mass",
+            "language": "en",
+            "seasonal": false
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "8:45 am – Third and Sixth Hours",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "9:00 am – Divine Liturgy",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saturday\n5:00 pm – Vigil (Confession Following",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "languages": {
+        "value": [
+          "en",
+          "avu",
+          "slv",
+          "tln",
+          "yip"
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Our services are held primarily in English with a mixture of Slavonic, Unangam Tunuu (Aleut), Yupik, and Tlingit",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "beliefs": {
+      "tradition": {
+        "value": "Orthodox",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Juvenaly and his Companion Orthodox Church",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saint Juvenaly Orthodox Church serves Wasilla, Palmer, Fishhook, Big Lake, and Houston",
+            "path": "/about-orthodoxy",
+            "read": "2026-10-30",
+            "basis": "stated"
+          },
+          {
+            "quote": "Saint Juvenaly & his Companion Orthodox Church",
+            "path": "/administration",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "theologicalTradition": {
+        "value": [
+          "orthodox"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Saint Juvenaly & his Companion Orthodox Church",
+            "path": "/administration",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
     "sacraments": {
       "baptismMode": {
         "value": [
           "trine_immersion"
         ],
-        "badge": "beta",
+        "badge": "published",
         "evidence": [
           {
             "quote": "the person is immersed three times in the water in the name of the Father, the Son and the Holy Spirit.",
@@ -59,24 +165,79 @@
           }
         ]
       },
-      "ritesOffered": {
+      "confessionSchedule": {
         "value": [
-          "baptism",
-          "communion",
-          "chrismation"
+          {
+            "days": [
+              "saturday"
+            ],
+            "time": "17:00",
+            "frequency": "weekly"
+          }
         ],
-        "badge": "beta",
+        "badge": "alpha",
         "evidence": [
           {
-            "quote": "It is also the Orthodox tradition that the mysteries of baptism and chrismation, called officially “holy illumination,” are fulfilled in the immediate reception by the “newly-enlightened” of Holy Communion in the eucharistic liturgy of the Church.",
-            "path": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/chrismation",
-            "read": "2026-10-28",
-            "basis": "denomination_default"
+            "quote": "Saturday\n5:00 pm – Vigil (Confession Following",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
           }
         ]
       }
     },
     "leadership": {
+      "leadPastor": {
+        "value": {
+          "name": "Simeon B. Johnson",
+          "title": "Priest",
+          "role": "lead_pastor"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Priest Simeon B. Johnson\n\n\nParish Rector | St. Juvenaly Orthodox Church, Wasilla, AK",
+            "path": "/administration",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "leadPastorBio": {
+        "value": {
+          "since": 2023,
+          "education": [
+            "B.A. in Political Science from the university of Regis"
+          ],
+          "summary": "Fr. Simeon was assigned to Juneau, where he served from 2010-2012. In 2012, Fr Simeon was relocated to Calhan Colorado... In July of 2023 Fr. Simeon relocated to Wasilla to take on duties as Rector of St. Juvenaly Orthodox Church."
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "In July of 2023 Fr. Simeon relocated to Wasilla to take on duties as Rector of St. Juvenaly Orthodox Church",
+            "path": "/administration",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "clergy": {
+        "value": [
+          {
+            "title": "Associate Priest",
+            "role": "associate_pastor"
+          }
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Priest [name]\n\n\nAssociate Priest",
+            "path": "/administration",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
       "polity": {
         "value": {
           "polity": "episcopal"
@@ -88,6 +249,106 @@
             "path": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/holy-orders",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      }
+    },
+    "about": {
+      "name": {
+        "value": "St. Juvenaly and his Companion Orthodox Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "St. Juvenaly and his Companion Orthodox Church, Wasilla, relies on generous donations",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "mission": {
+        "value": "proclaiming the Gospel of our Lord, God, and Savior Jesus Christ in Wasilla, Palmer, Fishhook, Fairview Houston, and Big Lake, Alaska.",
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "proclaiming the Gospel of our Lord, God, and Savior Jesus Christ in Wasilla, Palmer, Fishhook, Fairview Houston, and Big Lake, Alaska",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A Pan-Alaskan Orthodox Church",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "We are a Pan-Alaskan Orthodox Church",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "foundedYear": {
+        "value": 2011,
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Saint Juvenaly & his Companion Mission was founded in 2011",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "affiliations": {
+        "value": [
+          {
+            "kind": "diocese",
+            "name": "Orthodox Diocese of Sitka and Alaska"
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Pan-Alaskan Orthodox Church of the Orthodox Diocese of Sitka and Alaska",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      }
+    },
+    "online": {
+      "onlineGiving": {
+        "value": {
+          "platform": "tithely",
+          "methods": [
+            "online"
+          ]
+        },
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "Our chosen vendor is Tithe.ly., which allows you to safely, securely, and conveniently make your donation with a credit card",
+            "path": "/",
+            "read": "2026-10-30",
+            "basis": "stated"
+          }
+        ]
+      },
+      "registrationSystem": {
+        "value": {
+          "system": "other"
+        },
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Tickets may be purchased through Tithe.ly",
+            "path": "/st-juvenalys-starlight-winter-gala",
+            "read": "2026-10-30",
+            "basis": "stated"
           }
         ]
       }

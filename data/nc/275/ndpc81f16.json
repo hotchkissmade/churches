@@ -27,7 +27,7 @@
   ],
   "advisories": [],
   "profile": {
-    "version": "1.1",
+    "version": "1.2",
     "visit": {
       "address": {
         "value": [
@@ -37,49 +37,12 @@
             "state": "NC",
             "zip": "27514",
             "kind": "physical"
-          },
-          {
-            "street": "P.O. Box 3573",
-            "city": "Chapel Hill",
-            "state": "NC",
-            "zip": "27515",
-            "kind": "mailing"
           }
         ],
         "badge": "published",
         "evidence": [
           {
             "quote": "The Foundry is located at 7326 Sunrise Road, Chapel Hill, NC 27514",
-            "path": "/im-new",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "P.O. Box 3573\n\nChapel Hill, NC 27515",
-            "path": "/about-us/contact-us",
-            "read": "2026-07-18",
-            "basis": "stated"
-          }
-        ]
-      },
-      "locations": {
-        "value": [
-          {
-            "name": "The Foundry",
-            "address": {
-              "street": "7326 Sunrise Road",
-              "city": "Chapel Hill",
-              "state": "NC",
-              "zip": "27514",
-              "kind": "physical"
-            },
-            "kind": "main"
-          }
-        ],
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "We meet in our new home lovingly called \"The Foundry\" (7326 Sunrise Road",
             "path": "/im-new",
             "read": "2026-07-18",
             "basis": "stated"
@@ -141,6 +104,57 @@
           {
             "quote": "We provide three different  age-based classroom experiences for nursery, pre-school, and elementary ages. We offer care for infants through age 3 for the length of the entire gathering",
             "path": "/im-new",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "children": {
+        "value": [
+          {
+            "name": "LCHkids",
+            "ages": {
+              "min": "pre-school",
+              "max": "5th grade"
+            }
+          }
+        ],
+        "badge": "alpha",
+        "evidence": [
+          {
+            "quote": "Pre-K through Grade 5 participate in the first part of our worship with the entire church, before being dismissed to their class",
+            "path": "/im-new",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "vbsCamps": {
+        "value": [
+          {
+            "name": "Vacation Bible School",
+            "ages": {
+              "min": "4",
+              "max": "12"
+            },
+            "meets": [
+              {
+                "days": [
+                  "monday",
+                  "tuesday",
+                  "wednesday",
+                  "thursday"
+                ],
+                "frequency": "seasonal"
+              }
+            ]
+          }
+        ],
+        "badge": "beta",
+        "evidence": [
+          {
+            "quote": "Ages 4–12",
+            "path": "/summervbs",
             "read": "2026-07-18",
             "basis": "stated"
           }
@@ -239,23 +253,6 @@
       }
     },
     "ministries": {
-      "smallGroups": {
-        "value": [
-          {
-            "name": "Covenant Communities",
-            "kind": "community_group"
-          }
-        ],
-        "badge": "beta",
-        "evidence": [
-          {
-            "quote": "Covenant Communities are smaller groups (3-4 people) that meet regularly together and offer space for confession, accountability, and discernment",
-            "path": "/get-involved/discipleship-pathway",
-            "read": "2026-07-18",
-            "basis": "stated"
-          }
-        ]
-      },
       "adultEducation": {
         "value": [
           {
@@ -281,8 +278,16 @@
             "name": "CEF"
           },
           {
+            "kind": "food",
+            "partner": "IFC"
+          },
+          {
             "kind": "housing_homeless",
             "name": "Furniture Project"
+          },
+          {
+            "kind": "housing_homeless",
+            "name": "Habitat for Humanity Orange County"
           },
           {
             "kind": "housing_homeless",
@@ -315,7 +320,19 @@
             "basis": "stated"
           },
           {
+            "quote": "Our friends at IFC are providing meals daily to all in need",
+            "path": "/about-us/community-resources",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
             "quote": "Furniture Project: Collect and deliver furniture for newly house neighbors in Chapel Hill",
+            "path": "/get-involved/love-missions",
+            "read": "2026-07-18",
+            "basis": "stated"
+          },
+          {
+            "quote": "Habitat for Humanity Orange County",
             "path": "/get-involved/love-missions",
             "read": "2026-07-18",
             "basis": "stated"
@@ -385,27 +402,6 @@
           }
         ]
       },
-      "statementOfFaith": {
-        "value": {
-          "summary": "The church believes in the inspired truth of Scripture and the Apostle's Creed, affirming God the Father, Jesus Christ, and the Holy Spirit. They emphasize grace, the Gospel as self-giving love, and the transformation of lives through faith.",
-          "path": "/about-us"
-        },
-        "badge": "alpha",
-        "evidence": [
-          {
-            "quote": "We believe in God, the Father almighty",
-            "path": "/about-us",
-            "read": "2026-07-18",
-            "basis": "stated"
-          },
-          {
-            "quote": "We believe that grace has the strength to work its way into every corner of who we are",
-            "path": "/about-us",
-            "read": "2026-07-18",
-            "basis": "stated"
-          }
-        ]
-      },
       "scriptureView": {
         "value": "inerrant",
         "badge": "published",
@@ -427,6 +423,20 @@
             "path": "https://www.wesleyan.org/about/articles-of-religion",
             "read": "2026-10-28",
             "basis": "denomination_default"
+          }
+        ]
+      },
+      "creeds": {
+        "value": [
+          "apostles_creed"
+        ],
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "The Apostle Creed",
+            "path": "/about-us",
+            "read": "2026-07-18",
+            "basis": "stated"
           }
         ]
       },
@@ -493,6 +503,18 @@
         "evidence": [
           {
             "quote": "Our Name is Our Mission: To Love Chapel Hill with the Heart of Jesus",
+            "path": "/",
+            "read": "2026-07-18",
+            "basis": "stated"
+          }
+        ]
+      },
+      "selfDescription": {
+        "value": "A community that practices a love that is a great reversal, a protest against the way things are and a vision of how they could be.",
+        "badge": "published",
+        "evidence": [
+          {
+            "quote": "This kind of love is the great reversal, turning the whole story on its head. It is a protest against the way things are",
             "path": "/",
             "read": "2026-07-18",
             "basis": "stated"
